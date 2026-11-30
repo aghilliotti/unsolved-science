@@ -201,10 +201,6 @@
       "head": "a55c3d1513f192bae1b3389996211060fea3c3c0",
       "basis": "Peer-verified explicit variable-coupling solid-torus counterexample. Exact rational Fourier and transverse identities and repository checks passed on the primary written proof."
     },
-    "submit/form-22035-qaoa-large-loop-mixture": {
-      "head": "6a5fb602812c9dbb0abeb1e55ec299817d796725",
-      "basis": "Independent source, angle convention, and exact arithmetic checks passed. Supplying one explicit finite disconnected witness refutes the literal arbitrary-regular large-loop bound. Binkowski’s uniform theorem is a cited input."
-    },
     "submit/form-20180-cyclic-power-map-groups-reviewed": {
       "head": "42d36b69c84a3fd1fb086ef3c793546b15c67c6d",
       "basis": "Independently checked original finite/infinite cyclic group question, Pettet’s convention, CRT stabilizers and constant factors. Exact tests, isolated merge replay, and hosted Verify passed; no registered verifier."
@@ -259,7 +255,8 @@
     "FORM-20299": "Lean checks the order-one patch model, kernel bounds and coefficient obstruction. The record claims all positive orders. The general claim and the formal link from the order-one model to the published definition need further verification.",
     "FORM-21250": "The manuscript proves the proposed uniform obstruction by recoloring. The Lean lemma assumes the all-graph recoloring implication and checks the arithmetic consequences. Exact verification of that implication is pending.",
     "FORM-20778": "The written proof places the symbol in the rational-pole plus VMOA class. Lean verifies a fixed Hardy-space obstruction, with exact evidence of VMOA membership pending. An earlier published construction already implies a negative answer without that class restriction.",
-    "ARXC-30042": "The same nine recurrences in Chen–Kauers Problem 17 are claimed in an open upstream submission. [Upstream PR #2111](https://github.com/Okidoki9903/unsolved-science/pull/2111)"
+    "ARXC-30042": "The same nine recurrences in Chen–Kauers Problem 17 are claimed in an open upstream submission. [Upstream PR #2111](https://github.com/Okidoki9903/unsolved-science/pull/2111)",
+    "FORM-22035": "The connected strengthening passed independent local replay and awaits checks on the updated fork head. The earlier proof remains available below."
   },
   "unlisted_heads": {
     "ARXC-30020": "9b2f35b283dc0c27c19dd09e54221bd78b954c9b",
