@@ -3,6 +3,7 @@
 import argparse
 from dataclasses import dataclass
 from datetime import datetime, timezone
+import hashlib
 import json
 import re
 import subprocess
@@ -14,7 +15,7 @@ FORK = "aghilliotti/unsolved-science"
 OWNER = "aghilliotti"
 BASE = "b85742e2961a36d117d7f582c92b353e4e8127ad"
 FORMS = "47f0863c0298b61854de6bd0ee94da0bf3b67f49"
-NEXT_FORMS = "b3938b20948db7aa15dde24c369e7979f8273d01"
+NEXT_FORMS = "ac522b13628e7b1e972a81f35aefdb36aa3da1cb"
 FEED = "web/data/verified.json"
 
 @dataclass(frozen=True)
@@ -223,6 +224,15 @@ READY = (
     Submission("FORM-21786", "symmetric-palintiple-carries",
                "249bdd0fb6847497d5fd05a77a20bf7b8fbf18d4", ('SOLUTION.md', 'SymmetricCarries.lean'),
                forms_revision=NEXT_FORMS),
+    Submission("FORM-21599", "inclusive-variety-closure",
+               "7ce4f11636ae09517450b24e6eb57bf8a7a4ba1c", ('SOLUTION.md',),
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-20701", "even-cycle-book-labels",
+               "56d5f615c5085b134413fd44dc556e4c287e2f52", ('EvenBooks.lean', 'PROOF.md', 'verify.py'),
+               forms_revision=NEXT_FORMS),
+    Submission("ARXC-30147", "metric-chromatic-inapproximability",
+               "fffd45c8f7bfd7aadf0d78584c26c102c04d17ed", ('Bounds.lean', 'SOLUTION.md', 'verify.py'),
+               branch_override='submit/arxc-30147-chromatic-hardness', includes_feed=False, forms_revision=NEXT_FORMS),
 )
 
 # Reviewed distinct questions or a catalog-only audit. A changed head requires review.
@@ -233,6 +243,19 @@ DISTINCT = {
     "FORM-21183": {668: "fe5717f107e886fdb7f432897703ef1b64039508"},
 }
 DISTINCT_WHILE_OPEN = {
+    "ARXC-30147": {
+        1451: ("26fbf340c2c83a316913d46ee59ed7c661cb05e7",
+               "[ARXC-30147] Solution: Disproof of the complete continuous graph chromatic "
+               "conjecture with exact sqrt 2 min..."),
+        949: ("d118ccf4ece8de21a17f6dd12032f25327f35fa2",
+              "[ARXC-30147] Sharp unit-radius packing and covering gaps on continuous graphs"),
+        482: ("ee535bdb4c9645c65a128cb58e1fa976a3afa79a",
+              "[ARXC-30147] Dead end: grid search on K4 metric graph gives unstable lower bounds"),
+    },
+    "FORM-20701": {
+        957: ("7bf657b79dd75d3b61926c3b4c5773edd0536cb5",
+              "[FORM-20701] Bound triangle pages and reduce cycle-book labeling to exact cover"),
+    },
     "ARXC-30060": {
         1252: ("f0ad10a3fa859cd9c26e8d94bfbc1d584c9f5d11",
                "[Catalog Hygiene] 2 source-verified spec audits (ARXC-30020..ARXC-30060)"),
@@ -258,6 +281,12 @@ DISTINCT_WHILE_OPEN = {
         1347: ("0cf8df7094efc2bcf44651f3d4370efa5ccb39e3",
                "ARXC-30100: Lean 4.36.0 solution — undecidability of confluence modulo "
                "a single commutation rule (Open Problem 42 / Problem 18(1))"),
+    },
+}
+DISTINCT_ISSUES = {
+    "FORM-20701": {
+        4: ("Catalogue audit: 196 'open' entries whose source paper already resolves them",
+            "2026-11-30T02:27:37Z", "f36a302588decd090d7cd8d6081765c74ac16ccd4644a5cc80d419193ea5e94a"),
     },
 }
 DISTINCT_MERGED_AUDITS = {
@@ -450,6 +479,13 @@ def existing_claims(item):
             allowed.add(number)
         else:
             overlaps.append(f"reviewed audit PR #{number} has changed")
+    reviewed_issues = DISTINCT_ISSUES.get(item.pid, {})
+    for number, (title, updated, body_hash) in reviewed_issues.items():
+        issue = api(f"repos/{UPSTREAM}/issues/{number}")
+        actual_hash = hashlib.sha256((issue.get("body") or "").encode()).hexdigest()
+        if (issue["state"], issue["title"], issue["updated_at"], actual_hash) != (
+                "open", title, updated, body_hash):
+            overlaps.append(f"reviewed catalog issue #{number} has changed")
     for match in matches:
         if not token.search(f"{match['title']}\n{match.get('body') or ''}"):
             continue
@@ -461,6 +497,8 @@ def existing_claims(item):
             if reviewed_head and api(f"repos/{UPSTREAM}/pulls/{number}")["head"]["sha"] == reviewed_head:
                 continue
             overlaps.append(f"PR #{number}")
+        elif number in reviewed_issues:
+            continue
         elif active_lease(match):
             overlaps.append(f"active lease #{number}")
         elif "lease" not in {label["name"] for label in match["labels"]}:
