@@ -6,7 +6,17 @@ Submission forms are on hold while evidence is reviewed against each problem's v
 
 [Ready-to-submit table (7)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
+[Source audits (1)](ready-to-submit.md#source-audits)
+
 ## Ready to submit
+
+### FORM-21572 · Spec audit: Specify the lagged noise moments needed for stability
+
+**Points if merged** · 50 (spec audit)
+
+Identifies the lagged conditional noise moments missing from Eq. (1.2) and needed in Appendix A.3. An exact counterexample under the printed marginal moments shows why the specification must disambiguate the noise law.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21572-spec-audit-lagged-noise-moments?expand=1&title=%5BFORM-21572%5D+Spec+audit%3A+Specify+the+lagged+noise+moments+needed+for+stability&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+spec_audit%0A-+%2A%2AProblem%3A%2A%2A+FORM-21572%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21572%2Faghilliotti-spec-audit-lagged-noise-moments.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AIdentifies+the+lagged+conditional+noise+moments+missing+from+Eq.+%281.2%29+and+needed+in+Appendix+A.3.+An+exact+counterexample+under+the+printed+marginal+moments+shows+why+the+specification+must+disambiguate+the+noise+law.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Spec+audit%0A-+%5Bx%5D+Spec+loophole+documented.%0A-+%5Bx%5D+Proposed+fix+supplied.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21572%2Fartifacts%2Faghilliotti-spec-audit-lagged-noise-moments%2FLiteralNoise.lean%60.+Eq.+%281.2%29+gives+marginal+moments.+Appendix+A.3+uses+conditional+moments+at+the+lag.+AUDIT.md+proposes+exact+replacement+hypotheses+and+supplies+a+deterministic-history+witness.+Run+the+repository+Lean+checker+on+LiteralNoise.lean+for+the+general+exact+counterexample+under+the+printed+conditions.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21572-spec-audit-lagged-noise-moments-form.md)
 
 ### FORM-21786 · Solution: Determine the carries and base divisibility of symmetric palintiples
 
@@ -488,7 +498,7 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 **Points if merged** · 500 (solution)
 
-**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46389996244) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46390002352).
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46390002352).
 
 Refutes Banderier's Dreidel Conjecture 3. Under the printed first-ruin rules, two players starting with three tokens give E[T]^2/Var(T) = 1374778084/1023145823, distinct from 2/3.
 
@@ -517,14 +527,6 @@ Solves Swita et al.'s Problem 1. Every mixed cycle book with 2r square pages and
 **Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46389076813).
 
 Answers Durán–Grippo–Safe Problem 8. Split composition preserves Helly circle graphs exactly when the two marker neighborhoods have no opposing adjacent and nonadjacent pairs.
-
-### FORM-21572 · Spec audit: Specify the lagged noise moments needed for stability
-
-**Points if merged** · 50 (spec audit)
-
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46388539643).
-
-Identifies the lagged conditional noise moments missing from Eq. (1.2) and needed in Appendix A.3. An exact counterexample under the printed marginal moments shows why the specification must disambiguate the noise law.
 
 ## Open
 
