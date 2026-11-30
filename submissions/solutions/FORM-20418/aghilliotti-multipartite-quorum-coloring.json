@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20418",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol"],
+  "date": "2026-11-30",
+  "summary": "Answers Sahbi’s §6 Open Problem 3 by determining the quorum coloring number of every complete multipartite graph.",
+  "payload": {
+    "source_question": "Sahbi (2021), §6 Open Problem 3, asks for complete multipartite graphs of quorum coloring number one beyond Corollary 4.2.",
+    "claim": "For order N>=2 the number is one exactly when N is odd and at least three parts are odd. Aside from edgeless graphs and stars, K3,3 is the unique complete multipartite graph admitting three or more colors. The manuscript supplies all values and matching colorings, including all small cases.",
+    "reproduction": "Run python verify.py in the artifact directory to compare the formula with exhaustive set partitions and the original closed-neighborhood quorum condition for all 96 complete multipartite shapes through order nine.",
+    "proof": "artifacts/aghilliotti-multipartite-quorum-coloring/SOLUTION.md",
+    "verifier": "artifacts/aghilliotti-multipartite-quorum-coloring/verify.py"
+  },
+  "proof_file": "artifacts/aghilliotti-multipartite-quorum-coloring/SOLUTION.md",
+  "references": [
+    "https://www.numdam.org/item/10.1051/ro/2021116.pdf",
+    "https://repub.eur.nl/pub/37620/EI2012-20.pdf",
+    "https://mpcs.sci.am/index.php/mpcs/article/download/68/46"
+  ]
+}
