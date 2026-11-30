@@ -4,7 +4,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (22)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (23)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -79,6 +79,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
 ## Ready for Dot
+
+### FORM-22048 · Solution: Classify the most irregular connected graph at every order
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-22048-pineapple-irregularity?expand=1&title=%5BFORM-22048%5D+Solution%3A+Classify+the+most+irregular+connected+graph+at+every+order&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-22048%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-22048%2Faghilliotti-all-order-pineapple-irregularity.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4%2C+Python+3%2C+SymPy%2C+C%2B%2B+exact%0A%0A%23%23%23+Summary%0AThe+unique+maximizer+is+a+pineapple.+Its+clique+size+is+2+for+orders+3%E2%80%937%2C+5+for+8%E2%80%939%2C+and+ceil%28n%2F2%29%2B1+thereafter.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+From+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-22048%2Fartifacts%2Faghilliotti-all-order-pineapple-irregularity%2FTail.lean%60.+Published+Brualdi%E2%80%93Solheid+reduction.+Lean+verifies+the+actual+graph+and+tail+spectral+comparisons.+GCC%2FPython+exhaust+172%2C061%2C505+finite+cases+under+UBSan.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-22048-all-order-pineapple-irregularity-form.md)
 
 ### FORM-20501 · Solution: Convergence with consecutive delays
 

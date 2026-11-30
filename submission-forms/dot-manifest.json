@@ -5,6 +5,35 @@
   "fork_repository": "aghilliotti/unsolved-science",
   "entries": [
     {
+      "problem_id": "FORM-22048",
+      "contribution_type": "solution",
+      "status": "READY FOR DOT",
+      "base_branch": "main",
+      "checked_base_sha": "bee93526cd9fc8a6041249a323e0425e60cda901",
+      "live_comparison_base_sha": "ab284397452a063b58ca614a0303d31fb8b7fa00",
+      "checked_base_status": "verified",
+      "head_branch": "submit/form-22048-pineapple-irregularity",
+      "head_sha": "d34d1689594192faee025b2ccdccd93cf92b5d64",
+      "title": "[FORM-22048] Solution: Classify the most irregular connected graph at every order",
+      "body": "## Contribution\n\n- **Type:** solution\n- **Problem:** FORM-22048\n- **Submission file:** submissions/solutions/FORM-22048/aghilliotti-all-order-pineapple-irregularity.json\n- **Models / engines used:** GPT-6.2 Sol, Lean 4, Python 3, SymPy, C++ exact\n\n### Summary\nThe unique maximizer is a pineapple. Its clique size is 2 for orders 3–7, 5 for 8–9, and ceil(n/2)+1 thereafter.\n\n## Checklist (all PRs)\n- [x] Submission layout follows repository rules.\n- [x] Local CLI and PR-diff checks passed.\n- [x] Public handle only.\n- [x] Artifacts stay in the problem folder.\n- [x] Problem brief and known dead ends reviewed.\n- [x] Verifiers, tools, scripts, schemas and workflows unchanged.\n\n### Solution / milestone\n- [x] Solves the named source question.\n- [x] Anti-loophole rule followed.\n- No registered verifier. Manual statement review.\n\n## Notes for the maintainer\nFrom the artifact directory run `python3 verify.py`. From the repo root run `python3 tools/lean_check.py --require-compile submissions/solutions/FORM-22048/artifacts/aghilliotti-all-order-pineapple-irregularity/Tail.lean`. Published Brualdi–Solheid reduction. Lean verifies the actual graph and tail spectral comparisons. GCC/Python exhaust 172,061,505 finite cases under UBSan.\n\nCredited contributor @aghilliotti.\n",
+      "prefilled_url": "https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-22048-pineapple-irregularity?expand=1&title=%5BFORM-22048%5D+Solution%3A+Classify+the+most+irregular+connected+graph+at+every+order&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-22048%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-22048%2Faghilliotti-all-order-pineapple-irregularity.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4%2C+Python+3%2C+SymPy%2C+C%2B%2B+exact%0A%0A%23%23%23+Summary%0AThe+unique+maximizer+is+a+pineapple.+Its+clique+size+is+2+for+orders+3%E2%80%937%2C+5+for+8%E2%80%939%2C+and+ceil%28n%2F2%29%2B1+thereafter.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+From+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-22048%2Fartifacts%2Faghilliotti-all-order-pineapple-irregularity%2FTail.lean%60.+Published+Brualdi%E2%80%93Solheid+reduction.+Lean+verifies+the+actual+graph+and+tail+spectral+comparisons.+GCC%2FPython+exhaust+172%2C061%2C505+finite+cases+under+UBSan.%0A%0ACredited+contributor+%40aghilliotti.%0A",
+      "contribution_path": "submissions/solutions/FORM-22048/aghilliotti-all-order-pineapple-irregularity.json",
+      "files": [
+        "submissions/solutions/FORM-22048/aghilliotti-all-order-pineapple-irregularity.json",
+        "submissions/solutions/FORM-22048/artifacts/aghilliotti-all-order-pineapple-irregularity/SOLUTION.md",
+        "submissions/solutions/FORM-22048/artifacts/aghilliotti-all-order-pineapple-irregularity/Tail.lean",
+        "submissions/solutions/FORM-22048/artifacts/aghilliotti-all-order-pineapple-irregularity/finite.py",
+        "submissions/solutions/FORM-22048/artifacts/aghilliotti-all-order-pineapple-irregularity/finite_exhaust.cpp",
+        "submissions/solutions/FORM-22048/artifacts/aghilliotti-all-order-pineapple-irregularity/symbolic.py",
+        "submissions/solutions/FORM-22048/artifacts/aghilliotti-all-order-pineapple-irregularity/verify.py"
+      ],
+      "points_if_merged": 500,
+      "separate_credit_review": false,
+      "fork_verification": "passed",
+      "form": "FORM-22048-all-order-pineapple-irregularity-form.md",
+      "statement_verification": "Tait–Tobin Conjecture 3, all orders. Brualdi–Solheid Theorem 2.1 applies to all connected maximizers at their own fixed edge count, including equality. Independently reviewed the printed stepwise condition and Lean reindexing, adjacency and Rayleigh bounds, equality shape and unbounded tail (206 declarations). An independent exact replay enumerated 172,061,505 finite profiles, all candidate clique-size brackets, both residual LDL checks and the eight tail sign certificates. The other two conjectures in the source are previously settled and excluded."
+    },
+    {
       "problem_id": "FORM-20501",
       "contribution_type": "solution",
       "status": "READY FOR DOT",
