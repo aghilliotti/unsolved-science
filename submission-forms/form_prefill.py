@@ -180,7 +180,7 @@ def fallback_filename(row):
     return f"{row['pid']}-{row['slug']}-form.md"
 
 
-def render_fallback(row, body, *, status_note=""):
+def render_fallback(row, body, *, status_note="", snapshot_only=False):
     verify_prefill(row["url"], row["branch"], row["title"], body)
     if not body.endswith("\n"):
         raise ValueError("The prefilled description must end in a newline")
@@ -188,11 +188,13 @@ def render_fallback(row, body, *, status_note=""):
     evidence = f"https://github.com/{FORK}/blob/{row['sha']}/{row['path']}"
     fence = "~" * max(3, 1 + max((len(m) for m in re.findall("~+", body)), default=0))
     status = f"{status_note}\n\n" if status_note else ""
-    return (
-        f"# {row['title']}\n\n"
-        f"{status}"
+    links = "" if snapshot_only else (
         f"**[Open the prefilled GitHub form]({row['url']})**\n\n"
         f"[Open the short GitHub form]({short}) if you need to copy the description below. "
+    )
+    return (
+        f"# {row['title']}\n\n"
+        f"{status}{links}"
         f"[Submission and evidence]({evidence})\n\n"
         f"## Title\n\n{fence}text\n{row['title']}\n{fence}\n\n"
         f"## Description\n\n{fence}markdown\n{body}{fence}\n"
