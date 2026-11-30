@@ -236,6 +236,14 @@
     "submit/form-20731-haar": {
       "head": "eba188b03d22976bc1024960f75b303b5ce9e516",
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
+    },
+    "submit/arxm-30185-separate-residual-properties": {
+      "head": "157a0622164c323954389f605508bdce1f277bfd",
+      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
+    },
+    "submit/arxm-30178-gradient": {
+      "head": "0a1e23fca16e4358790a4d22d101384915e06fcd",
+      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
