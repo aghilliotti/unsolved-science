@@ -4,7 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (35)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (36)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
@@ -19,6 +19,16 @@ Use the ready-to-submit table for current forms. Earlier links for held entries 
 Disproves Akiyama's Dynamical Norm Conjecture, Problem 13. A non-simple Parry number with minimal preperiod 3 and period 15 has absolute algebraic norm 236 and the conjectured digit difference 472.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20394-dynamical-norm?expand=1&title=%5BFORM-20394%5D+Solution%3A+Disprove+the+Dynamical+Norm+Conjecture&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20394%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20394%2Faghilliotti-dynamical-norm.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+exact%0A%0A%23%23%23+Summary%0ADisproves+Akiyama%27s+Dynamical+Norm+Conjecture%2C+Problem+13.+A+non-simple+Parry+number+with+minimal+preperiod+3+and+period+15+has+absolute+algebraic+norm+236+and+the+conjectured+digit+difference+472.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+verify.py%60+in+the+artifact+directory.+%5BProblem+13%2C+printed+p.+8%5D%28https%3A%2F%2Fwww.numdam.org%2Fitem%2F10.5802%2Facirm.2.pdf%23page%3D7%29.+%231803+audits+Problem+9.+Integer%2C+rational+and+finite-field+checks+verify+the+witness.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20394-dynamical-norm-form.md)
+
+### FORM-21908 · Solution: The Cauchy limit for Nörlund polynomial zeros
+
+**Points if merged** · 500 (solution)
+
+[PR #792](https://github.com/Okidoki9903/unsolved-science/pull/792) audits the separate §12.1 zero-locus conjecture. This result answers the §12.2 limiting Cauchy law.
+
+Proves Oury’s §12.2 Cauchy zero law for every fixed positive integer order of the Nörlund polynomials. The CDF converges at every real cutoff, with uniform error O(p^(-1/2)) proved in writing.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21908-norlund-cauchy-zero-law?expand=1&title=%5BFORM-21908%5D+Solution%3A+The+Cauchy+limit+for+N%C3%B6rlund+polynomial+zeros&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21908%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21908%2Faghilliotti-norlund-cauchy-zero-law.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AProves+Oury%E2%80%99s+%C2%A712.2+Cauchy+zero+law+for+every+fixed+positive+integer+order+of+the+N%C3%B6rlund+polynomials.+The+CDF+converges+at+every+real+cutoff%2C+with+uniform+error+O%28p%5E%28-1%2F2%29%29+proved+in+writing.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21908%2Fartifacts%2Faghilliotti-norlund-cauchy-zero-law%2FRootGrid.lean%60.+Oury+%C2%A712.2+p43.+Lean+checks+exact+Cauchy+CDF+limit+for+the+source+finite-difference+roots%2C+conditional+on+published+KTV+Prop.+2.5+degree%2C+line+and+simplicity+facts+mapped+in+manuscript.+L%C3%B3pez%E2%80%93Temme+credited.+%23792+treats+%C2%A712.1+instead.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21908-norlund-cauchy-zero-law-form.md)
 
 ### FORM-20050 · Solution: Improve binary regular expression omission bound
 
@@ -718,15 +728,15 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
-### FORM-21908 · Solution: The Cauchy limit for Nörlund polynomial zeros
+### FORM-20646 · Solution: Nonseparability of fuzzy Gromov–Hausdorff spaces
 
 **Points if merged** · 500 (solution)
 
-[PR #792](https://github.com/Okidoki9903/unsolved-science/pull/792) audits the separate §12.1 zero-locus conjecture. This result answers the §12.2 limiting Cauchy law.
+[PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) is a Q2 spec audit. This result answers Q1 for the minimum t-norm and proves the attributed finite-net consequence in Q2.
 
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46405596486).
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46406283341).
 
-Proves Oury’s §12.2 Cauchy zero law for every fixed positive integer order of the Nörlund polynomials. The CDF converges at every real cutoff, with uniform error O(p^(-1/2)) proved in writing.
+Q1 fails for the minimum t-norm even with arbitrary ambient fuzzy metric spaces. Q2 is the attributed Gregori–Romaguera finite-net corollary.
 
 ## Open
 
