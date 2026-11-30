@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21810",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Lean 4.36"],
+  "agent": "Codex",
+  "summary": "Answers the measure-valuedness question restated in Terauds's Section 3. All phase processes admit almost-sure Radon realizations exactly when the total pure-point diffraction mass is finite.",
+  "date": "2026-11-30",
+  "payload": {
+    "source_question": "Terauds (2013), Section 3 immediately before Example 3.3, restating the first question in Lenz and Moody (2011), Section 15.4. Determine when all associated stationary processes with a given pure-point diffraction are measure-valued.",
+    "scope": "Positive, symmetric, backward-transformable pure-point diffraction on locally compact abelian groups and associated full ergodic real spatial processes. Measure-valuedness means a sample Radon representation as in Lenz and Moody (44).",
+    "theorem": "Finite total mass is necessary and sufficient. Finite mass gives locally square-integrable densities in every phase model. At infinite mass, almost every choice of the independent active phase coordinates gives almost-sure local mollifier norms unbounded in the smoothing parameter. The explicit infinite-support geometric example also works at the distinguished origin and refutes the support-size criterion in Theorem 3.4.",
+    "verification": "The proof uses the phase construction, an open sigma-compact subgroup for global sample densities, and random-phase mollifier bounds. Lean checks the moment identities, dimensionless lower-tail constant and geometric sums. Independent review checked the arbitrary-LCA argument and its relation to the source."
+  },
+  "artifact_file": "artifacts/aghilliotti-diffraction-finite-mass/proof.md",
+  "proof_file": "artifacts/aghilliotti-diffraction-finite-mass/SmoothedMoments.lean",
+  "references": [
+    "https://doi.org/10.1007/s10955-013-0790-0",
+    "https://arxiv.org/pdf/1303.3260v2#page=11",
+    "https://arxiv.org/pdf/1111.3617v1#page=54",
+    "https://arxiv.org/pdf/1612.09492#page=5",
+    "https://github.com/Okidoki9903/unsolved-science/pull/1858"
+  ]
+}
