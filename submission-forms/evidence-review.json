@@ -269,6 +269,14 @@
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
   "upstream_creation_note": "The latest automated attempt to create an upstream PR returned HTTP 403. The forms can be opened directly in GitHub.",
   "hold_reasons": {
-    "FORM-20733": "[PR #2009](https://github.com/Okidoki9903/unsolved-science/pull/2009) gives an overlapping periodic counterexample. Review of the full article and its exact hypotheses is pending."
+    "FORM-20733": "[PR #2009](https://github.com/Okidoki9903/unsolved-science/pull/2009) gives an overlapping periodic counterexample. Review of the full article and its exact hypotheses is pending.",
+    "ARXC-30020": "The written hardness proof was reviewed. Lean checks supporting statements, and the finite replay checks test instances. Full proof or exact verification of the stated equivalence is pending.",
+    "ARXC-30062": "The written scheduling proof was reviewed. The checked artifacts cover supporting statements, with the full proof or exact verification of the stated theorem pending.",
+    "FORM-20509": "The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending."
+  },
+  "unlisted_heads": {
+    "ARXC-30020": "45bea4b8eff19b278367357bb0c06f7905b10e4b",
+    "ARXC-30062": "6119c0b85ebd5a50d85464820c600f57054e5ace",
+    "FORM-20509": "52b3459eb930158c4c15fe7059f39b17a2b5a5af"
   }
 }
