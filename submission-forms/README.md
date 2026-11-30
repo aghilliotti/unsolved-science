@@ -4,6 +4,14 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 ## Ready to submit
 
+### FORM-21940 · Solution: Decide just touching from invariant digit lattices
+
+**Points if merged** · 500 (solution)
+
+Gives an invariant-subspace test for when a digit system is just touching in the source's matrix class and an elementary diagonal counterexample to sufficiency of coordinatewise gcd one.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21940-invariant-subspaces-for-jtcs-reviewed?expand=1&title=%5BFORM-21940%5D+Solution%3A+Decide+just+touching+from+invariant+digit+lattices&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21940%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21940%2Faghilliotti-invariant-subspaces-for-jtcs.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%0A%0A%23%23%23+Summary%0AGives+an+invariant-subspace+test+for+when+a+digit+system+is+just+touching+in+the+source%27s+matrix+class+and+an+elementary+diagonal+counterexample+to+sufficiency+of+coordinatewise+gcd+one.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AThe+proof+derives+a+polynomial-bit-time+test+from+Lagarias-Wang.+The+diagonal+counterexample+generates+the+full+grid+and+has+overlap+area+two+with+its+unit+translate.+With+SymPy%2C+run+python3+verify.py+to+compare+against+exact+carry-state+reachability+on+55+digit+systems%2C+including+a+genuinely+two-dimensional+invariant-subspace+obstruction.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21940-invariant-subspaces-for-jtcs-form.md)
+
 ### FORM-21022 · Solution: Compute all exact parking-count moments for trees and mappings
 
 **Points if merged** · 500 (solution)
@@ -202,11 +210,31 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
+### FORM-21190 · Solution: Characterize agreement and properness of belief compositions
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46369966078).
+
+Answers Kratochvíl and Jiroušek’s Open Problems 1 and 2. An overlap-set kernel gives necessary and sufficient input conditions for D/F agreement and for a proper D-composition under the original signed convention.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21190-belief-composition-overlap?expand=1&title=%5BFORM-21190%5D+Solution%3A+Characterize+agreement+and+properness+of+belief+compositions&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21190%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21190%2Faghilliotti-belief-composition-overlap.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0AAnswers+Kratochv%C3%ADl+and+Jirou%C5%A1ek%E2%80%99s+Open+Problems+1+and+2.+An+overlap-set+kernel+gives+necessary+and+sufficient+input+conditions+for+D%2FF+agreement+and+for+a+proper+D-composition+under+the+original+signed+convention.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21190%2Fartifacts%2Faghilliotti-belief-composition-overlap%2FOverlapKernel.lean%60.+Original+Problems+1%E2%80%932.+Lean+checks+the+overlap+kernel.+Exact+rational+replay+compares+250+instances+with+full+joint-frame+inversion%2C+including+signed+data.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21190-belief-composition-overlap-form.md)
+
+### FORM-21139 · Solution: Narrow both bounds for grid obstruction sets
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46369880492).
+
+Answers Gasarch's Section 3, item 2 request to narrow both bounds on the number of minimal grids with no rectangle-free c-coloring. A cyclic matching schedule gives at least 2 floor(c/2) obstructions. An antichain split and a column pair-count bound give O(c^(61/40)) obstructions for all c, and O(c^(3/2)) when c is a prime power.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21139-grid-obstruction-count-bounds?expand=1&title=%5BFORM-21139%5D+Solution%3A+Narrow+both+bounds+for+grid+obstruction+sets&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21139%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21139%2Faghilliotti-grid-obstruction-count-bounds.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+exact%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AAnswers+Gasarch%27s+Section+3%2C+item+2+request+to+narrow+both+bounds+on+the+number+of+minimal+grids+with+no+rectangle-free+c-coloring.+A+cyclic+matching+schedule+gives+at+least+2+floor%28c%2F2%29+obstructions.+An+antichain+split+and+a+column+pair-count+bound+give+O%28c%5E%2861%2F40%29%29+obstructions+for+all+c%2C+and+O%28c%5E%283%2F2%29%29+when+c+is+a+prime+power.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Gasarch+%C2%A73%282%29.+Proves+a+linear+lower+bound+and+subquadratic+upper+bounds.+Independent+audit+cleared+both.+Exact+Python+checks+and+four+Lean+lemmas.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21139-grid-obstruction-count-bounds-form.md)
+
 ### FORM-21147 · Solution: Resolve the sensor capacity transition in the Bernoulli model
 
 **Points if merged** · 500 (solution)
 
-**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46369581442) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46369585356).
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46369585356).
 
 Disproves the proposed first-order transition in Murayama and Davis’s ideal Bernoulli model. Under their increasing capacity law the global error infimum occurs as individual rates vanish for every interior noise value. The exact fixed-capacity comparison has a continuous threshold.
 
