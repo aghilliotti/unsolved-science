@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20308",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol",
+    "Lean 4.36.0",
+    "Mathlib"
+  ],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "Disproves Lezama's §4.3 Problem 4 over every field. An indecomposable connected semi-graded Artin–Schelter regular algebra of GK and left global dimension two has a nonzero augmentation quotient, zero divisors, and an infinite strict chain of left ideals.",
+  "proof_file": "artifacts/aghilliotti-triangular-sas/SASCandidates.lean",
+  "references": [
+    "https://arxiv.org/abs/1908.04880v2",
+    "https://doi.org/10.1007/s40304-021-00238-7",
+    "https://www.researchgate.net/publication/353762945_Some_Open_Problems_in_the_Context_of_Skew_PBW_Extensions_and_Semi-graded_Rings",
+    "https://doi.org/10.1007/s40065-022-00410-z"
+  ],
+  "payload": {
+    "source_question": "Lezama §4.3 Problem 4 asks whether a semi-graded Artin–Schelter regular algebra of finite Gelfand–Kirillov dimension must be a left Noetherian domain.",
+    "written_proof": "artifacts/aghilliotti-triangular-sas/SOLUTION.md",
+    "formal_scope": "SASCounterexample.counterexample_certificate verifies the exact triangular algebra over an arbitrary field, failure of left Noetherianity, zero divisors, the central idempotent criterion, nonzero augmentation, and dual Koszul exactness with a nonzero top class. The multiplication_coordinates theorem identifies the ring, and koszulFirst_is_corner_multiplication ties the cochain to its corner action.",
+    "written_scope": "The manuscript constructs the connected semi-grading and proves quadratic word-growth, gives the path-algebra resolution and triangular induction bound for left global dimension, and identifies the formally verified Koszul cochain complex with the augmentation Ext in Definition 4.3.",
+    "nondegeneracy": "The augmentation quotient and the top Ext are both K, gld=GKdim=2, the ring is indecomposable, and the Noetherian and domain assertions both fail."
+  }
+}
