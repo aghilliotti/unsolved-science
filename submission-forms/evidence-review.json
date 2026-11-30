@@ -295,7 +295,7 @@
     },
     "submit/form-20069-betti-table-recognition": {
       "head": "479e1694b67cdc9d3dba76a6cae3843ad7ddc3e6",
-      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+      "basis": "Source and exact algorithm independently reviewed. Current upstream PR-event checks and both hosted fork workflows passed. Lean verifies the supporting certificate. The manuscript supplies the full recognition proof."
     },
     "submit/form-20925-f-smooth-triples": {
       "head": "67e8a7a2622673299884188a0e75fa8be74828ef",
