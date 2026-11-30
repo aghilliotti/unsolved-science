@@ -4,14 +4,26 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (3)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (1)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
 
+## Checked PR forms with full fork CI pending
+
+### FORM-20223 · Solution: Solve Pell equations in cyclic refinements
+
+[Copyable description](FORM-20223-cyclic-pell-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46475390819)
+
+### FORM-20735 · Solution: The sharp 2n−1 bound on palindromic factor length
+
+[Copyable description](FORM-20735-palindromic-factor-width-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46472370885)
+
 ## Recently submitted upstream
 
+- **FORM-20755** · [View upstream PR #2455](https://github.com/Okidoki9903/unsolved-science/pull/2455) (open)
+- **ARXC-30062** · [View upstream PR #2457](https://github.com/Okidoki9903/unsolved-science/pull/2457) (open)
 - **FORM-21771** · [View upstream PR #2329](https://github.com/Okidoki9903/unsolved-science/pull/2329) (open)
 - **FORM-20191** · [View upstream PR #2394](https://github.com/Okidoki9903/unsolved-science/pull/2394) (open)
 - **FORM-20789** · [View upstream PR #2330](https://github.com/Okidoki9903/unsolved-science/pull/2330) (open)
@@ -74,16 +86,6 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-20127** · [View upstream PR #2392](https://github.com/Okidoki9903/unsolved-science/pull/2392) (open)
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
-## Checked PR forms with full fork CI pending
-
-### FORM-20223 · Solution: Solve Pell equations in cyclic refinements
-
-[Copyable description](FORM-20223-cyclic-pell-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46475390819)
-
-### FORM-20735 · Solution: The sharp 2n−1 bound on palindromic factor length
-
-[Copyable description](FORM-20735-palindromic-factor-width-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46472370885)
-
 ## Ready to submit
 
 ### FORM-20835 · Solution: Characterize ternary adjacency-kernel bases by false-twin quotients
@@ -97,26 +99,6 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 False-twin multiplicities and the quotient Graver basis characterize ternary adjacency-kernel bases. The published Graver bound gives an induced subgraph on at most 2^r(2r+1)^r vertices that preserves the answer at rank r.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20835-twin-kernels?expand=1&title=%5BFORM-20835%5D+Solution%3A+Characterize+ternary+adjacency-kernel+bases+by+false-twin+quotients&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20835%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20835%2Faghilliotti-ternary-kernels.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%2C+Python%0A%0A%23%23%23+Summary%0AFor+Problem+1.1%2C+false-twin+multiplicities+and+the+quotient+Graver+basis+characterize+ternary+adjacency-kernel+bases.+The+published+Graver+bound+gives+an+induced+subgraph+of+at+most+2%5Er%282r%2B1%29%5Er+vertices+that+preserves+the+answer+at+rank+r.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AEarlier+PR+%232262+concerns+Problem+1.2+%28row+space%29.+We+solve+Problem+1.1+%28nullspace%29.+The+first+verified+solution+for+this+catalog+ID+gets+credit.+Lean+checks+the+graph+criterion+and+induced+truncation+from+a+primitive+bound.+The+manuscript+applies+that+bound+and+proves+the+degree-three+reduction.+From+root+run+%60python+tools%2Flean_check.py+--require-compile+--changed+origin%2Fmain%60.+From+artifacts+run+%60python+verify.py%60.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20835-ternary-kernels-form.md)
-
-### FORM-20755 · Solution: A non-narrow Maurey isometry for every finite p
-
-**Points if merged** · 500 (solution)
-
-[PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) audits Problem 1.1 on James-space renorming. This result answers the separate Maurey-operator question in Problem 3.1.
-
-Answers Krasikova’s Problem 3.1 by constructing an onto non-narrow Maurey isometry on real L^p[0,1] for every 1 ≤ p < ∞.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20755-maurey-signed-reflection?expand=1&title=%5BFORM-20755%5D+Solution%3A+A+non-narrow+Maurey+isometry+for+every+finite+p&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20755%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20755%2Faghilliotti-maurey-signed-reflection.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AAnswers+Krasikova%E2%80%99s+Problem+3.1+by+constructing+an+onto+non-narrow+Maurey+isometry+on+real+L%5Ep%5B0%2C1%5D+for+every+1+%E2%89%A4+p+%3C+%E2%88%9E.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ALean+4.36.0+and+independent+replay+checked+Problem+3.1+on+real+Lebesgue+L%5Ep.+From+formal%2F%2C+run+lake+env+lean+on+the+linked+proof.+Signed+reflection+preserves+norm+and+gives+zero+pairing.+The+written+proof+verifies+weak-star+nontriviality%2C+bounded+signs+and+both+partition-defined+measures.+Krasikova%27s+Example+1+covers+p%3D2.+%231840+audits+Problem+1.1.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20755-maurey-signed-reflection-form.md)
-
-### ARXC-30062 · Solution: FPT three-machine flow-shop makespan
-
-**Points if merged** · 500 (solution)
-
-[PR #1226](https://github.com/Okidoki9903/unsolved-science/pull/1226) is a merged reduction for Open Problem 6 on unit-time precedence scheduling on parallel machines. This result answers Open Problem 11 on three-machine flow shops.
-
-OP11 is affirmative. Positive integral F3 makespan is FPT in the maximum duration. Zero durations use endpoint separation. Jobs (0,2,0),(1,0,1) take 3 with endpoint separation and 2 with interior insertion.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxc-30062-three-machine-flow-shop-formal?expand=1&title=%5BARXC-30062%5D+Solution%3A+FPT+three-machine+flow-shop+makespan&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXC-30062%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXC-30062%2Faghilliotti-three-machine-flow-shop.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Python+3%0A%0A%23%23%23+Summary%0AOP11+is+affirmative.+Positive+integral+F3+makespan+is+FPT+in+the+maximum+duration.+Zero+durations+use+endpoint+separation.+Jobs+%280%2C2%2C0%29%2C%281%2C0%2C1%29+take+3+with+endpoint+separation+and+2+with+interior+insertion.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ALean+audit+passed+on+2012+declarations.+exact_deadline_scan+has+linear+table+probes.+exact_minimization+uses+logarithmic+deadline+calls.+Python+supplies+effective+preprocessing.+Run+python3+verify.py.+Merged+%231226+%28head+f594b48762d6adf1d743a995c486769d188f2fed%2C+merge+5c278d95b914a1220fbfa46ad68b4254a48ade4e%29+is+the+separate+OP6+reduction.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](ARXC-30062-three-machine-flow-shop-form.md)
 
 ## Evidence review hold
 
