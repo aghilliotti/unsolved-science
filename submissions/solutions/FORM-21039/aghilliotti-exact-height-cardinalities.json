@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21039",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol"],
+  "date": "2026-11-30",
+  "summary": "Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matrices at every characteristic height and order, answering the cardinality question in Sendra's Sections 5 and 7. It also determines the sharp order threshold for stabilization of the cumulative count at each height at least six.",
+  "payload": {
+    "source_question": "The fixed-characteristic-height cardinality question in Sections 5 and 7 of Juana Sendra, The Challenge of the Characteristic Height of Bohemian Matrices.",
+    "claim": "For each order and height cap H, at most max(0, n-2g+1) ternary symbols interact, where g=max(1,n-H+1). The exact cumulative count is a sum over those symbols of products of independent coefficient constraints. Taking differences gives exact height strata. For n at least 2H-2 and H at least two, there are exactly 2*3^(H-1) matrices of height H.",
+    "reproduction": "Run python3 verify.py --verify-to 7 in the artifact folder. It checks all 6,558 matrices over both subdiagonal signs by Faddeev-LeVerrier, reproduces the source's order-four table, and checks the coefficient envelopes and the threshold formula for cap values through 100.",
+    "proof": "artifacts/aghilliotti-exact-height-cardinalities/SOLUTION.md",
+    "verifier": "artifacts/aghilliotti-exact-height-cardinalities/verify.py"
+  },
+  "proof_file": "artifacts/aghilliotti-exact-height-cardinalities/SOLUTION.md",
+  "references": [
+    "https://doi.org/10.5206/mt.v4i4.21827",
+    "https://doi.org/10.1016/j.laa.2020.03.037"
+  ]
+}
