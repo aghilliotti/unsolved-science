@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20486",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0 with pinned Mathlib"
+  ],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "Answers Leiderman and Morris’s Problem 7 negatively. The 2-adic affine group has a compact separable subgroup of countable index and lies outside their generated class.",
+  "payload": {
+    "source_question": "Leiderman and Morris, Separability of Topological Groups: A Survey with Open Problems, §4.5, Problem 7, p. 10. Does a compact separable subgroup of countable index characterize membership in the class generated from compact separable and countable groups under finite products, closed subgroups and continuous homomorphic images?",
+    "construction": "Take the semidirect product of the additive 2-adic field and discrete Z, acting by multiplication by 2^n. The subgroup of translations by 2-adic integers is compact, separable and has countably many cosets.",
+    "method": "All three generating operations preserve existence of a compact normal subgroup of countable index. A compact normal subgroup of the affine group projects trivially to Z, and dilation conjugates make every nonzero translation unbounded. The group is uncountable.",
+    "scope": "Full negative answer to the named equivalence. The counterexample is also strongly separable by the original authors’ Theorem 2.5. The generated class is the subject of Problem 7.",
+    "verification": "Lean theorem GeneratedGroup.leiderman_morris_problem_7 uses the actual Mathlib p-adic field, checks the topological group construction and countable cosets, and excludes membership in the inductively generated class. #1976 is the separate catalog spec audit.",
+    "related_work": "Leiderman and Tkachenko §2 Problem 4 is the earlier exact question. Their Proposition 2.4 defines the operations and Theorem 2.5 proves strong separability under the compact-subgroup condition. The classical affine group provides a counterexample for membership."
+  },
+  "artifact_file": "artifacts/aghilliotti-padic-affine-class/proof.md",
+  "proof_file": "artifacts/aghilliotti-padic-affine-class/GeneratedGroup.lean",
+  "references": [
+    "https://doi.org/10.3390/axioms8010003",
+    "https://www.sidneymorris.net/Morris167.pdf#page=10",
+    "https://arxiv.org/pdf/1701.00084#page=7"
+  ]
+}
