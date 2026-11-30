@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21785",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol", "Lean 4.36.0", "Mathlib"],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "Answers Wiśła’s Section 3 questions on continuous p-Amemiya norm-attainment selectors. For p=1 the selector criterion survives the no-affine-asymptote weakening, and the tail-growth condition can be omitted for p>1 with the source’s origin condition.",
+  "proof_file": "artifacts/aghilliotti-continuous-amemiya-selectors/Attainment.lean",
+  "references": [
+    "https://doi.org/10.14708/cm.v55i2.1132",
+    "https://bibliotekanauki.pl/articles/746287.pdf#page=6",
+    "https://www.dml.cz/handle/10338.dmlcz/118556",
+    "https://doi.org/10.1016/j.jmaa.2019.123659"
+  ],
+  "payload": {
+    "source_question": "Wiśła, Geometric properties of Orlicz spaces equipped with p-Amemiya norms, §3 following Theorem 3.5. Can superlinear tail growth be weakened for the p=1 continuous-selector results, or dropped for 1<p≤∞?",
+    "formal_scope": "Lean checks the convex endpoint and midpoint comparisons, the Luxemburg threshold and its uniqueness comparison, the small-indicator nonattainment inequality, and the exact finite-valued singleton counterexample. The functional-analytic and nonatomic perturbation arguments are in the manuscript.",
+    "written_proof": "artifacts/aghilliotti-continuous-amemiya-selectors/SOLUTION.md",
+    "prior_work": "Wiśła’s Theorem 3.3 already classifies attainment. Chen–Wiśła 1993 gives the p=1 continuous-selector criterion with superlinear finite-valued N-functions. The new proof weakens the latter assumption for continuity and extends the selector analysis across p."
+  }
+}

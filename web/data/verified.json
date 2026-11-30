@@ -2,10 +2,10 @@
   "updated_at": "2026-11-30",
   "note": "Machine-verified breakthroughs only: Lean 4 proofs (compiled, no sorry, standard axioms) and results accepted by a registered verifier. Spec audits, reductions and dead ends are excluded.",
   "counts": {
-    "lean4": 28,
+    "lean4": 29,
     "machine": 5,
-    "total": 33,
-    "problems": 31
+    "total": 34,
+    "problems": 32
   },
   "entries": [
     {
@@ -496,6 +496,24 @@
       "proof_path": "submissions/solutions/FORM-21605/artifacts/aghilliotti-two-prime-phases/ConsecutivePhases.lean",
       "proof_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-21605/artifacts/aghilliotti-two-prime-phases/ConsecutivePhases.lean",
       "problem_path": "/problems/#FORM-21605",
+      "handle_url": "https://github.com/aghilliotti"
+    },
+    {
+      "problem_id": "FORM-21785",
+      "title": "Geometric properties of Orlicz spaces equipped with \\(p\\)-Amemiya norms − results and open questions",
+      "domain": "Formal Sciences",
+      "field": "Mathematics",
+      "subfield": "Analysis & PDEs",
+      "contribution_type": "solution",
+      "kind": "lean4",
+      "handle": "aghilliotti",
+      "date": "2026-11-30",
+      "summary": "Answers Wiśła’s Section 3 questions on continuous p-Amemiya norm-attainment selectors. For p=1 the selector criterion survives the no-affine-asymptote weakening, and the tail-growth condition can be omitted for p>1 with the source’s origin condition.",
+      "submission_path": "submissions/solutions/FORM-21785/aghilliotti-continuous-amemiya-selectors.json",
+      "submission_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-21785/aghilliotti-continuous-amemiya-selectors.json",
+      "proof_path": "submissions/solutions/FORM-21785/artifacts/aghilliotti-continuous-amemiya-selectors/Attainment.lean",
+      "proof_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-21785/artifacts/aghilliotti-continuous-amemiya-selectors/Attainment.lean",
+      "problem_path": "/problems/#FORM-21785",
       "handle_url": "https://github.com/aghilliotti"
     },
     {
