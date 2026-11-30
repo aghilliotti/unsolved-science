@@ -91,3 +91,11 @@ $$
 0,0,1,2,2,3,3,3,4,4,5,5,6,6,7,7,8,8.
 $$
 A full period contributes eight reds, eight blues and one green, and the largest color class of a nonempty window of length at least 17 is red or blue. The same offset table holds on $1\le t\le17$ for $a=0$ with $Q(1)=1$. The least $n$ with $f(n)>k$ gives the formula and the two exceptions at the beginning.
+
+## Lean verification scope
+
+`Threshold.lean` proves `upper_cap` at every positive length, including the two exceptional words. It checks the period-17 progressions on all pairs of residues, lifts the check to all starting points and step sizes, and proves the cap from exact window counts. It also checks the lower red count for every period-15 phase, the lower red-or-blue count for every period-17 phase, and the displayed predecessor condition for both short periods.
+
+`density_and_margins_forever` proves both exclusion margins and all accompanying density inequalities at every length at least 159. `global_lower` checks coverage of the 49 residual lengths and uses restriction to smaller intervals where the proposed cap stays level. `exact_threshold` proves the displayed all-k least length from that reduction, using the directly verified upper colorings and adjacent cap inequalities.
+
+The Lean theorem takes three inputs. The `small` and `residual` inputs are the exclusions checked by `small.cpp` and `green_patterns.cpp`. The `geometry` input is the written near-green and color-counting argument, which uses the published three-color density theorem and solitary-color lemmas cited above. Lean checks the arithmetic and the passage from these inputs to the all-k result. Use `python verify.py` for the exhaustive tests and `python tools/lean_check.py --require-compile <path-to-Threshold.lean>` from the repository root for the Lean proof.
