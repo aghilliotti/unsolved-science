@@ -2,10 +2,10 @@
   "updated_at": "2026-11-30",
   "note": "Machine-verified breakthroughs only: Lean 4 proofs (compiled, no sorry, standard axioms) and results accepted by a registered verifier. Spec audits, reductions and dead ends are excluded.",
   "counts": {
-    "lean4": 28,
+    "lean4": 29,
     "machine": 5,
-    "total": 33,
-    "problems": 31
+    "total": 34,
+    "problems": 32
   },
   "entries": [
     {
@@ -479,6 +479,24 @@
       "problem_path": "/problems/#CS-10004",
       "handle_url": "https://github.com/NOELOO6",
       "milestone_id": "CS-10004.M1"
+    },
+    {
+      "problem_id": "FORM-20221",
+      "title": "Hyers–Ulam Stability of 2D-Convex Mappings and Some Related New Hermite–Hadamard, Pachpatte, and Fejér Type Integral Inequalities Using Novel Fractional Integral Operators via Totally Interval-Order Relations with Open Problem",
+      "domain": "Formal Sciences",
+      "field": "Mathematics",
+      "subfield": "Analysis & PDEs",
+      "contribution_type": "solution",
+      "kind": "lean4",
+      "handle": "aghilliotti",
+      "date": "2026-11-30",
+      "summary": "Section 6. No finite stability constant exists for the intended one-sided coordinate-convex inequality on the unit square. The literal display has sharp constant 1 there.",
+      "submission_path": "submissions/solutions/FORM-20221/aghilliotti-coordinate-stability.json",
+      "submission_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-20221/aghilliotti-coordinate-stability.json",
+      "proof_path": "submissions/solutions/FORM-20221/artifacts/aghilliotti-coordinate-stability/CoordinateStability.lean",
+      "proof_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-20221/artifacts/aghilliotti-coordinate-stability/CoordinateStability.lean",
+      "problem_path": "/problems/#FORM-20221",
+      "handle_url": "https://github.com/aghilliotti"
     },
     {
       "problem_id": "FORM-21605",
