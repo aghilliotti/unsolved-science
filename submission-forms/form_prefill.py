@@ -33,6 +33,26 @@ def checklist_items(template):
     return sections
 
 
+def reproduction_note(notes, problem, files):
+    """Use the contribution’s documented check or its conventional verifier entry point."""
+    runnable = re.search(r"\b(?:python3?|g\+\+|lake env lean|lean --run)\s+\S+", notes)
+    if runnable:
+        return notes
+    scripts = [Path(name).name for name in files if name.endswith("/verify.py") or
+               re.search(r"/verify_[a-z0-9_]+\.py$", name)]
+    args = {"FORM-20457": " --verify", "FORM-21039": " --verify-to 7"}.get(problem, "")
+    if scripts:
+        command = f"From the artifact directory run `python3 {scripts[0]}{args}`."
+    elif any(name.endswith("/transfer.py") for name in files):
+        command = "From the artifact directory run `python3 transfer.py --verify`."
+    else:
+        lean = next((name for name in files if name.endswith(".lean")), None)
+        if not lean:
+            return notes
+        command = f"From the repo root run `python3 tools/lean_check.py --require-compile {lean}`."
+    return f"{command} {notes}".strip()
+
+
 def render_form(template, path, entry, report, notes, reviewed_source, *, files=(), summary=None):
     """Keep all applicable upstream checks in a compact, truthful PR description."""
     kind = entry["contribution_type"]
@@ -73,7 +93,7 @@ def render_form(template, path, entry, report, notes, reviewed_source, *, files=
     def checkboxes(checks):
         return [f"- [{'x' if checked else ' '}] {message}" for checked, message in checks]
 
-    notes = notes.strip()
+    notes = reproduction_note(notes.strip(), entry["problem_id"], files)
     if SHOWCASE in files:
         notes += " Showcase feed regenerated."
     return "\n".join([
