@@ -52,6 +52,14 @@
     "submit/form-20586-separated-gaussian-zero-density": {
       "head": "71b4439fb80bb2c2dbf3c4303921ec8bd1cc0ddf",
       "basis": "Lean witnesses a bounded Gaussian coefficient sequence, its resulting zeros, and strict upper Beurling-density reversal with rigorous constants, resolving P4.12. Sharper densities are stated in the separate written supplement."
+    },
+    "submit/form-21935-positive-weight-orbital-stability": {
+      "head": "77cd0c6c1d223006bd6818f39ae56cddfcb20ffe",
+      "basis": "Lean verifies the source original-equation residual bounds, well-posedness iff uniqueness under stability, and precise scalar/constant sharpness examples with positive second weights in both source classes."
+    },
+    "submit/form-21202-subgroup-exponent-classification": {
+      "head": "21b2ff87a04c68590372578b2fe628294d8ea713",
+      "basis": "Lean checks the full subgroup-exponent classification and all three closures of the stated finite-group class, for subgroups, homomorphic images and quotient groups."
     }
   },
   "notice": "Submission forms are on hold while evidence is reviewed against each problem's verification criteria. Earlier direct links are stale. Use only forms listed on the current ready-to-submit page."
