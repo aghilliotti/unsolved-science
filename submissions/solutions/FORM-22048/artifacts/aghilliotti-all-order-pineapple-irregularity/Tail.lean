@@ -1,4 +1,8 @@
+import Mathlib.Combinatorics.SimpleGraph.AdjMatrix
+import Mathlib.Analysis.Matrix.Spectrum
 import Mathlib.Tactic
+import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace Pineapple
 noncomputable section
@@ -730,3 +734,973 @@ theorem tail_odd_degree_profiles (m a : Nat) (hm : 128≤m) (ha : 1≤a)
 
 end
 end Pineapple
+
+namespace PineappleSchur
+
+open scoped BigOperators
+
+noncomputable section
+variable {C I : Type*} [Fintype C] [Fintype I]
+
+def S (u : C → ℝ) : ℝ := ∑ j,u j
+def D (u v : C → ℝ) : ℝ := ∑ j,u j*v j
+
+lemma sum_scale (x : ℝ) (u : C → ℝ) : S (fun i=>x*u i)=x*S u := by
+  exact (Finset.mul_sum ..).symm
+
+lemma sum_sub (u v : C → ℝ) : S (fun i=>u i-v i)=S u-S v := by
+  unfold S
+  exact Finset.sum_sub_distrib _ _
+
+lemma dot_scale (x : ℝ) (u v : C → ℝ) : D (fun i=>x*u i) v=x*D u v := by
+  unfold D
+  simp only [mul_assoc,Finset.mul_sum]
+
+lemma dot_sub (u v w : C → ℝ) : D (fun i=>u i-v i) w=D u w-D v w := by
+  unfold D
+  simp only [sub_mul,Finset.sum_sub_distrib]
+
+lemma dot_comm (u v : C → ℝ) : D u v=D v u := by
+  unfold D
+  simp only [mul_comm]
+
+lemma dot_nonneg (u : C → ℝ) : 0≤D u u :=
+  Finset.sum_nonneg (fun _ _=>mul_self_nonneg _)
+
+def B (α : ℝ) (u v : C → ℝ) : ℝ := D u v-S u*S v/α
+
+lemma B_smul (α k : ℝ) (u v : C → ℝ) : B α (fun i=>k*u i) v=k*B α u v := by
+  unfold B
+  rw [dot_scale,sum_scale]
+  ring
+
+lemma B_sub (α : ℝ) (u v w : C → ℝ) :
+    B α (fun i=>u i-v i) w=B α u w-B α v w := by
+  unfold B
+  rw [dot_sub,sum_sub]
+  ring
+
+lemma B_comm (α : ℝ) (u v : C → ℝ) : B α u v=B α v u := by
+  unfold B
+  rw [dot_comm u v, mul_comm (S u)]
+
+lemma B_nonneg (α : ℝ) (hα : 0<α) (hk : (Fintype.card C:ℝ)≤α) (u : C → ℝ) :
+    0≤B α u u := by
+  have hs := Finset.sum_mul_sq_le_sq_mul_sq Finset.univ u (fun _=> (1:ℝ))
+  have hs' : (S u)^2 ≤ D u u*(Fintype.card C:ℝ) := by
+    simpa [S,D,pow_two] using hs
+  have hsu := hs'.trans (mul_le_mul_of_nonneg_left hk (dot_nonneg u))
+  unfold B
+  rw [sub_nonneg]
+  apply (div_le_iff₀ hα).mpr
+  nlinarith only [hsu]
+
+lemma B_cauchy (α : ℝ) (hα : 0<α) (hk : (Fintype.card C:ℝ)≤α) (u v : C → ℝ)
+    (hv : 0<B α v v) : (B α u v)^2 ≤ B α u u*B α v v := by
+  let a := B α v v
+  let b := B α u v
+  have hz := B_nonneg α hα hk (fun i=>a*u i-b*v i)
+  have hlin : ∀ w : C → ℝ, B α (fun i=>a*u i-b*v i) w=a*B α u w-b*B α v w := by
+    intro w
+    rw [B_sub,B_smul,B_smul]
+  rw [hlin,B_comm α u,B_comm α v,hlin,hlin,B_comm α v u] at hz
+  have he : B α v v * (B α u u*B α v v-(B α u v)^2) ≥ 0 := by
+    dsimp [a,b] at hz
+    nlinarith only [hz]
+  exact sub_nonneg.mp (nonneg_of_mul_nonneg_right he hv)
+
+lemma mask_dual (α δ : ℝ) (hδ : 0<δ) (hEq : α=Fintype.card C+δ)
+    (p : C → ℝ) (hp : ∀ j,p j=0 ∨ p j=1) :
+    ∃ z : C → ℝ, (∀ u, B α u z=D p u) ∧ D p z=S p+(S p)^2/δ := by
+  let d := S p
+  let w := d/δ
+  let z : C → ℝ := fun i=>p i+w
+  have hα : 0<α := by rw [hEq]; positivity
+  have hk : (Fintype.card C:ℝ)≤α := by rw [hEq]; linarith
+  have hsum : S z=d+(Fintype.card C:ℝ)*w := by
+    simp [S,z,d,Finset.sum_add_distrib]
+  have hdot : ∀ v : C → ℝ, D v z=D p v+w*S v := by
+    intro v
+    have haux : (∑ i, v i*w)=w*S v := by
+      unfold S
+      rw [Finset.mul_sum]
+      apply Finset.sum_congr rfl
+      intro i _
+      ring
+    unfold D
+    change (∑ i,v i*(p i+w))=(∑ i,p i*v i)+w*S v
+    simp only [mul_add,Finset.sum_add_distrib,haux]
+    simp only [mul_comm]
+  have hdp : D p p=d := by
+    unfold D d S
+    apply Finset.sum_congr rfl
+    intro i _
+    rcases hp i with h|h <;> simp [h]
+  have halpha : S z/α=w := by
+    rw [div_eq_iff hα.ne',hsum]
+    dsimp [w]
+    field_simp [hδ.ne']
+    rw [hEq]
+    ring
+  have hz (v : C → ℝ) : B α v z=D p v := by
+    unfold B
+    rw [hdot, mul_div_assoc,halpha]
+    ring
+  have hpz : D p z=d+d^2/δ := by rw [hdot,hdp]; dsimp [w,d]; ring
+  exact ⟨z,hz,hpz⟩
+
+lemma mask_dot_bound (α δ : ℝ) (hδ : 0<δ) (hEq : α=Fintype.card C+δ)
+    (p u : C → ℝ) (hp : ∀ j,p j=0 ∨ p j=1) (hd : 0<S p) :
+    (D p u)^2 ≤ (S p+(S p)^2/δ)*B α u u := by
+  obtain ⟨z,hz,hpz⟩ := mask_dual α δ hδ hEq p hp
+  have hα : 0<α := by rw [hEq]; positivity
+  have hk : (Fintype.card C:ℝ)≤α := by rw [hEq]; linarith
+  have hzpos : 0<B α z z := by
+    rw [hz,hpz]
+    exact add_pos_of_pos_of_nonneg hd (div_nonneg (sq_nonneg _) hδ.le)
+  have h := B_cauchy α hα hk u z hzpos
+  rw [hz,hz,hpz,mul_comm] at h
+  exact h
+
+def adjValue (p : I → C → ℝ) (u : C → ℝ) (v : I → ℝ) : ℝ :=
+  (S u)^2-D u u+2*∑ i,v i*D (p i) u
+
+def mass (u : C → ℝ) (v : I → ℝ) : ℝ := D u u+D v v
+
+lemma complete_squares (p : I → C → ℝ) (u : C → ℝ) (v : I → ℝ)
+    (x : ℝ) (hx : 0<x) :
+    x*(x*mass u v-adjValue p u v)
+      = x*(x+1)*B (x+1) u u - (∑ i,(D (p i) u)^2) + ∑ i,(x*v i - D (p i) u)^2 := by
+  have hs :
+      (∑ i,(x*v i - D (p i) u)^2)
+      = x^2*D v v-2*x*(∑ i,v i*D (p i) u)+(∑ i,(D (p i) u)^2) := by
+    unfold D
+    rw [Finset.mul_sum,Finset.mul_sum]
+    rw [← Finset.sum_sub_distrib,← Finset.sum_add_distrib]
+    apply Finset.sum_congr rfl
+    intro i _
+    ring
+  rw [hs]
+  unfold mass adjValue B
+  field_simp [show x+1≠0 by linarith]
+  ring
+
+lemma dot_pos {u : C → ℝ} (hu : u ≠ 0) : 0<D u u := by
+  have he : ∃ i,u i≠0 := by
+    by_contra! hh
+    exact hu (funext hh)
+  obtain ⟨i,hi⟩ := he
+  have h := Finset.single_le_sum (s:=Finset.univ) (f:=fun i=>u i*u i)
+    (fun j _=>mul_self_nonneg (u j)) (Finset.mem_univ i)
+  unfold D
+  exact (mul_self_pos.mpr hi).trans_le h
+
+lemma B_pos (α δ : ℝ) (hδ : 0<δ) (hEq : α=Fintype.card C+δ) {u : C → ℝ}
+    (hu : u≠0) : 0<B α u u := by
+  have hα : 0<α := by rw [hEq]; positivity
+  have hs := Finset.sum_mul_sq_le_sq_mul_sq Finset.univ u (fun _=> (1:ℝ))
+  have hd := dot_pos hu
+  have hs' : (S u)^2 ≤ D u u*(Fintype.card C:ℝ) := by
+    simpa [S,D,pow_two] using hs
+  have hlt : (S u)^2 < D u u*α := by
+    apply hs'.trans_lt
+    rw [hEq]
+    nlinarith only [mul_pos hd hδ]
+  unfold B
+  rw [sub_pos]
+  exact (div_lt_iff₀ hα).mpr (by nlinarith only [hlt])
+
+theorem spectral_upper (p : I → C → ℝ) (hp : ∀ i j,p i j=0 ∨ p i j=1)
+    (hd : ∀ i,0<S (p i)) (x δ : ℝ) (hx : 0<x) (hδ : 0<δ)
+    (hEq : x+1=Fintype.card C+δ)
+    (budget : (∑ i, (S (p i)+(S (p i))^2/δ)) < x*(x+1)) :
+    ∀ u v, u≠0 ∨ v≠0 → adjValue p u v < x*mass u v := by
+  intro u v hu
+  by_cases hz : u=0
+  · subst u
+    obtain h|hv := hu
+    · contradiction
+    · have hpos := mul_pos hx (dot_pos hv)
+      simpa [adjValue,mass,S,D,Pi.zero_apply] using hpos
+  have hb := B_pos (x+1) δ hδ hEq hz
+  have hcols : (∑ i,(D (p i) u)^2) ≤ (∑ i,(S (p i)+(S (p i))^2/δ))*B (x+1) u u := by
+    rw [Finset.sum_mul]
+    exact Finset.sum_le_sum (fun i _=>mask_dot_bound (x+1) δ hδ hEq (p i) u (hp i) (hd i))
+  have hbound := mul_lt_mul_of_pos_right budget hb
+  have hh := complete_squares p u v x hx
+  have hrem : 0≤∑ i,(x*v i-D (p i) u)^2 := Finset.sum_nonneg (fun _ _=>sq_nonneg _)
+  have h : 0<x*(x*mass u v-adjValue p u v) := by
+    rw [hh]
+    nlinarith only [hcols,hbound,hrem]
+  exact sub_pos.mp (pos_of_mul_pos_right h hx.le)
+
+theorem one_mask_lower (p : C → ℝ) (hp : ∀ j,p j=0 ∨ p j=1)
+    (hd : 0<S p) (x δ : ℝ) (hx : 0<x) (hδ : 0<δ)
+    (hEq : x+1=Fintype.card C+δ)
+    (budget : x*(x+1) < (Fintype.card I:ℝ)*(S p+(S p)^2/δ)) :
+    ∃ (u : C → ℝ) (v : I → ℝ), x*mass u v < adjValue (fun _=>p) u v := by
+  obtain ⟨z,hz,hpz⟩ := mask_dual (x+1) δ hδ hEq p hp
+  let v : I → ℝ := fun _=>D p z/x
+  have hpos : 0<D p z := by
+    rw [hpz]
+    exact add_pos_of_pos_of_nonneg hd (div_nonneg (sq_nonneg _) hδ.le)
+  have h := complete_squares (fun _=>p) z v x hx
+  have hv : ∀ i, x*v i-D p z=0 := by
+    intro i
+    dsimp [v]
+    field_simp [hx.ne']
+    ring
+  have hs : (∑ i : I,(x*v i - D p z)^2)=0 := by simp [hv]
+  have hconst : (∑ i : I,(D p z)^2)=(Fintype.card I:ℝ)*(D p z)^2 := by simp
+  change x*(x*mass z v-adjValue (fun _=>p) z v)
+    =x*(x+1)*B (x+1) z z-(∑ i : I,(D p z)^2)+∑ i,(x*v i-D p z)^2 at h
+  rw [hs,hconst,hz] at h
+  rw [← hpz] at budget
+  have hn : x*(x*mass z v-adjValue (fun _=>p) z v)<0 := by
+    rw [h]
+    nlinarith only [mul_lt_mul_of_pos_right budget hpos]
+  exact ⟨z,v,sub_neg.mp (neg_of_mul_neg_right hn hx.le)⟩
+
+
+lemma budget_from_degrees (d : I → ℝ) (a x : ℝ) (hδ : 0<x-a) (hx : 0<x)
+    (h : 0<x*(x-a) - (∑ i,d i) +
+      ((Fintype.card I:ℝ)*a + ∑ i,(d i-1)*(a-d i))/(x+1)) :
+    (∑ i,(d i+(d i)^2/(x-a))) < x*(x+1) := by
+  have hx1 : 0<x+1 := by linarith
+  have hE : (Fintype.card I:ℝ)*a+∑ i,(d i-1)*(a-d i)
+      =(a+1)*(∑ i,d i)-∑ i,(d i)^2 := by
+    have hs : (∑ i,(d i-1)*(a-d i)) =
+        ∑ i,((a+1)*d i-(d i)^2-a) := by
+      apply Finset.sum_congr rfl
+      intro i _
+      ring
+    rw [hs]
+    simp only [Finset.sum_sub_distrib,← Finset.mul_sum,Finset.sum_const,
+      Finset.card_univ,nsmul_eq_mul]
+    ring
+  have h' : (∑ i,d i)*(x+1) <
+      x*(x-a)*(x+1)+(a+1)*(∑ i,d i)-∑ i,(d i)^2 := by
+    rw [hE] at h
+    have hh := mul_pos h hx1
+    rw [add_mul,div_mul_cancel₀ _ hx1.ne'] at hh
+    nlinarith only [hh]
+  simp only [Finset.sum_add_distrib]
+  rw [← Finset.sum_div]
+  have hh : (∑ i,(d i)^2)/(x-a) < x*(x+1)-(∑ i,d i) := by
+    apply (div_lt_iff₀ hδ).mpr
+    nlinarith only [h']
+  linarith only [hh]
+
+theorem profile_spectral_upper (p : I → C → ℝ) (hp : ∀ i j,p i j=0 ∨ p i j=1)
+    (hd : ∀ i,0<S (p i)) (a x : ℝ) (hx : 0<x) (hδ : 0<x-a)
+    (hclique : (Fintype.card C:ℝ)=a+1)
+    (h : 0<x*(x-a) - (∑ i,S (p i)) +
+      ((Fintype.card I:ℝ)*a+∑ i,(S (p i)-1)*(a-S (p i)))/(x+1)) :
+    ∀ u v, u≠0 ∨ v≠0 → adjValue p u v < x*mass u v := by
+  exact spectral_upper p hp hd x (x-a) hx hδ (by linarith)
+    (budget_from_degrees (fun i=>S (p i)) a x hδ hx h)
+
+lemma mask_degree (p : C → ℝ) (hp : ∀ j,p j=0 ∨ p j=1) :
+    S p = ((Finset.univ.filter (fun j=>p j=1)).card:ℝ) := by
+  classical
+  unfold S
+  have h : (∑ j,p j) = ∑ j, if p j=1 then (1:ℝ) else 0 := by
+    apply Finset.sum_congr rfl
+    intro j _
+    rcases hp j with h|h <;> simp [h]
+  rw [h,← Finset.sum_filter]
+  simp
+
+
+open Matrix
+open scoped Matrix
+
+def splitGraph (p : I → C → ℝ) : SimpleGraph (C ⊕ I) where
+  Adj
+    | .inl j, .inl k => j ≠ k
+    | .inl j, .inr i => p i j=1
+    | .inr i, .inl j => p i j=1
+    | .inr _, .inr _ => False
+  symm := by constructor; intro a b h; cases a <;> cases b <;> first | exact Ne.symm h | exact h
+  loopless := by constructor; intro a; cases a <;> simp
+
+lemma adjacency_value (p : I → C → ℝ) (hp : ∀ i j,p i j=0 ∨ p i j=1)
+    (u : C → ℝ) (v : I → ℝ) :
+    let _ : DecidableRel (splitGraph p).Adj := fun _ _=>Classical.propDecidable _
+    let A := (splitGraph p).adjMatrix ℝ
+    let z := Sum.elim u v
+    z ⬝ᵥ (A *ᵥ z) = adjValue p u v := by
+  classical
+  intro _ A z
+  have hclique (j : C) :
+      (A *ᵥ z) (.inl j) = S u-u j + ∑ i,v i*p i j := by
+    change (∑ k,A (.inl j) k*z k) = _
+    rw [Fintype.sum_sum_type]
+    have hcl : (∑ k : C, A (.inl j) (.inl k)*u k)=S u-u j := by
+      have h (k : C) : A (.inl j) (.inl k)*u k=u k-(if k=j then u k else 0) := by
+        by_cases hk : k=j
+        · subst k; simp [A,SimpleGraph.adjMatrix,splitGraph]
+        · simp [A,SimpleGraph.adjMatrix,splitGraph,hk,Ne.symm hk]
+      simp_rw [h]
+      simp [S,Finset.sum_sub_distrib,Finset.sum_ite_eq']
+    have hI (i : I) : A (.inl j) (.inr i)=p i j := by
+      change (if p i j=1 then (1:ℝ) else 0)=p i j
+      rcases hp i j with h|h <;> simp [h]
+    change (∑ k : C,A (.inl j) (.inl k)*u k)+(∑ i : I,A (.inl j) (.inr i)*v i)=_
+    rw [hcl]
+    simp_rw [hI,mul_comm (p _ j)]
+  have hind (i : I) : (A *ᵥ z) (.inr i) = D (p i) u := by
+    change (∑ k,A (.inr i) k*z k) = _
+    rw [Fintype.sum_sum_type]
+    have hC (j : C) : A (.inr i) (.inl j)=p i j := by
+      change (if p i j=1 then (1:ℝ) else 0)=p i j
+      rcases hp i j with h|h <;> simp [h]
+    have hI (j : I) : A (.inr i) (.inr j)=0 := by
+      simp [A,SimpleGraph.adjMatrix,splitGraph]
+    change (∑ j : C,A (.inr i) (.inl j)*u j)+(∑ j : I,A (.inr i) (.inr j)*v j)=_
+    simp [hC,hI,D]
+  have hxL (j : C) : (A *ᵥ z) (.inl j)=S u-u j+∑ i,v i*p i j := hclique j
+  have hxR (i : I) : (A *ᵥ z) (.inr i)=D (p i) u := hind i
+  unfold dotProduct
+  rw [Fintype.sum_sum_type]
+  change (∑ j,u j*(A *ᵥ z) (.inl j))+(∑ i,v i*(A *ᵥ z) (.inr i))=_
+  simp_rw [hxL,hxR,mul_add,mul_sub]
+  simp only [Finset.sum_add_distrib,Finset.sum_sub_distrib,adjValue]
+  have h1 : (∑ j,u j*S u)=(S u)^2 := by rw [← Finset.sum_mul]; exact (pow_two _).symm
+  have h2 : (∑ j,u j*(∑ i,v i*p i j))=(∑ i,v i*D (p i) u) := by
+    simp_rw [Finset.mul_sum]
+    rw [Finset.sum_comm]
+    unfold D
+    simp_rw [Finset.mul_sum]
+    apply Finset.sum_congr rfl
+    intro i _
+    apply Finset.sum_congr rfl
+    intro j _
+    ring
+  rw [h1,h2]
+  change (S u)^2-D u u+(∑ i,v i*D (p i) u)+(∑ i,v i*D (p i) u)=_
+  ring
+
+lemma mass_value (u : C → ℝ) (v : I → ℝ) :
+    let z : C ⊕ I → ℝ := Sum.elim u v
+    z ⬝ᵥ z=mass u v := by
+  simp [dotProduct,mass,D,Fintype.sum_sum_type]
+
+
+/-- The other inequality in a closed lower bracket, including a
+trial value equal to the winning eigenvalue. -/
+theorem one_mask_weak_lower (p : C → ℝ) (hp : ∀ j,p j=0 ∨ p j=1)
+    (hd : 0<S p) (x δ : ℝ) (hx : 0<x) (hδ : 0<δ)
+    (hEq : x+1=Fintype.card C+δ)
+    (budget : x*(x+1) ≤ (Fintype.card I:ℝ)*(S p+(S p)^2/δ)) :
+    ∃ (u : C → ℝ) (v : I → ℝ), u≠0 ∧ x*mass u v ≤ adjValue (fun _=>p) u v := by
+  obtain ⟨z,hz,hpz⟩ := mask_dual (x+1) δ hδ hEq p hp
+  let v : I → ℝ := fun _=>D p z/x
+  have hpos : 0<D p z := by
+    rw [hpz]
+    exact add_pos_of_pos_of_nonneg hd (div_nonneg (sq_nonneg _) hδ.le)
+  have h := complete_squares (fun _=>p) z v x hx
+  have hv : ∀ i, x*v i-D p z=0 := by
+    intro i
+    dsimp [v]
+    field_simp [hx.ne']
+    ring
+  have hs : (∑ i : I,(x*v i - D p z)^2)=0 := by simp [hv]
+  have hconst : (∑ i : I,(D p z)^2)=(Fintype.card I:ℝ)*(D p z)^2 := by simp
+  change x*(x*mass z v-adjValue (fun _=>p) z v)
+    =x*(x+1)*B (x+1) z z-(∑ i : I,(D p z)^2)+∑ i,(x*v i-D p z)^2 at h
+  rw [hs,hconst,hz] at h
+  rw [← hpz] at budget
+  have hn : x*(x*mass z v-adjValue (fun _=>p) z v)≤0 := by
+    rw [h]
+    nlinarith only [mul_le_mul_of_nonneg_right budget hpos.le]
+  refine ⟨z,v,?_,sub_nonpos.mp (nonpos_of_mul_nonpos_right hn hx)⟩
+  intro hzero
+  rw [hzero] at hpos
+  simp [D,Pi.zero_apply] at hpos
+
+end
+end PineappleSchur
+
+namespace Pineapple
+open scoped BigOperators Matrix
+noncomputable section
+
+lemma degree_profile_sums {L a : ℕ} (d : Fin L → ℕ)
+    (hd : ∀ i,1≤d i ∧ d i≤a) :
+    (∑ i,(d i:ℝ))=(L:ℝ)+degreeExcess (List.ofFn d) ∧
+    (∑ i,((d i:ℝ)-1)*((a:ℝ)-d i))=degreeGap a (List.ofFn d) := by
+  have hcup (i : Fin L) : (((d i-1 : ℕ)):ℝ)=(d i:ℝ)-1 :=
+    Nat.cast_sub ((hd i).1)
+  have hcdn (i : Fin L) : (((a-d i : ℕ)):ℝ)=(a:ℝ)-d i :=
+    Nat.cast_sub ((hd i).2)
+  constructor
+  · unfold degreeExcess
+    rw [List.map_ofFn,List.sum_ofFn,Nat.cast_sum]
+    simp only [Function.comp_apply,hcup,Finset.sum_sub_distrib,Finset.sum_const,
+      Finset.card_univ,Fintype.card_fin,nsmul_eq_mul,mul_one]
+    ring
+  · unfold degreeGap
+    rw [List.map_ofFn,List.sum_ofFn,Nat.cast_sum]
+    simp only [Function.comp_apply,Nat.cast_mul,hcup,hcdn]
+
+lemma profile_from_tail {a L : ℕ} (n a0 : ℝ) (hs : n=(a:ℝ)+1+(L:ℝ))
+    (ha : 1≤a) (p : Fin L → Fin (a+1) → ℝ)
+    (hp : ∀ i j,p i j=0 ∨ p i j=1)
+    (d : Fin L → ℕ) (hd : ∀ i,1≤d i ∧ d i≤a)
+    (hdegree : ∀ i,PineappleSchur.S (p i)=d i)
+    (hδ : 0<comparisonGap n a0 a (degreeExcess (List.ofFn d)))
+    (hmargin : 0<traceComparison n a0 a (degreeExcess (List.ofFn d))+
+      degreeGap a (List.ofFn d)/((a:ℝ)+comparisonGap n a0 a (degreeExcess (List.ofFn d))+1)) :
+    let x := (a:ℝ)+comparisonGap n a0 a (degreeExcess (List.ofFn d))
+    ∀ u v, u≠0 ∨ v≠0 → PineappleSchur.adjValue p u v < x*PineappleSchur.mass u v := by
+  intro x
+  let t : ℝ := degreeExcess (List.ofFn d)
+  let E : ℝ := degreeGap a (List.ofFn d)
+  have hxa : 0<x-(a:ℝ) := by dsimp [x]; linarith
+  have hax : 0<(a:ℝ) := by exact_mod_cast (show 0<a by omega)
+  have hx : 0<x := by linarith
+  have hEquiv :
+      x*(x-(a:ℝ))-((L:ℝ)+t)+((L:ℝ)*a+E)/(x+1)
+        = traceComparison n a0 a t+E/(x+1) := by
+    unfold traceComparison
+    have hne : x+1≠0 := by linarith
+    have hz : n-(a:ℝ)-1=L := by linarith
+    rw [hz]
+    change x*(x-(a:ℝ))-((L:ℝ)+t)+((L:ℝ)*a+E)/(x+1)
+      = x*comparisonGap n a0 a t-t-(L:ℝ)*(comparisonGap n a0 a t+1)/(x+1)+E/(x+1)
+    have hx' : comparisonGap n a0 a t=x-a := by dsimp [x,t]; ring
+    rw [hx']
+    field_simp [hne]
+    ring
+  apply PineappleSchur.profile_spectral_upper p hp (fun i=>by
+    rw [hdegree]
+    exact_mod_cast (show 0<d i by have h:=hd i; omega)) a x hx hxa (by simp)
+  obtain ⟨hsum1,hsum2⟩ := degree_profile_sums d hd
+  simp only [hdegree,Fintype.card_fin]
+  rw [hsum1,hsum2]
+  change 0 < x*(x-(a:ℝ))-((L:ℝ)+t)+((L:ℝ)*a+E)/(x+1)
+  rw [hEquiv]
+  exact hmargin
+
+theorem even_tail_spectral {m a L : ℕ} (hm : 128≤m) (ha : 1≤a)
+    (hs : a+1+L=2*m) (p : Fin L → Fin (a+1) → ℝ)
+    (hp : ∀ i j,p i j=0 ∨ p i j=1)
+    (d : Fin L → ℕ) (hd : ∀ i,1≤d i ∧ d i≤a)
+    (hdegree : ∀ i,PineappleSchur.S (p i)=d i)
+    (hneq : a≠m ∨ 0<degreeExcess (List.ofFn d)) :
+    let x := (a:ℝ)+comparisonGap (2*(m:ℝ)) m a (degreeExcess (List.ofFn d))
+    ∀ u v, u≠0 ∨ v≠0 → PineappleSchur.adjValue p u v < x*PineappleSchur.mass u v := by
+  have hm' : (128:ℝ)≤m := by exact_mod_cast hm
+  have hs' : 2*(m:ℝ)=(a:ℝ)+1+(L:ℝ) := by exact_mod_cast hs.symm
+  have hadd : 0≤(tailB (2*(m:ℝ)) m a+2*(degreeExcess (List.ofFn d):ℝ))/(2*(m:ℝ)) := by
+    apply div_nonneg
+    · linarith only [show 0≤tailB (2*(m:ℝ)) m a from even_nonnegative,
+        show 0≤(degreeExcess (List.ofFn d):ℝ) by positivity]
+    · linarith
+  have hr := (rationalGap_estimate (n := 2*(m:ℝ)) (a0 := (m:ℝ))
+    (by linarith) (by linarith) (by linarith)).1
+  have hδ : 0<comparisonGap (2*(m:ℝ)) m a (degreeExcess (List.ofFn d)) :=
+    add_pos_of_pos_of_nonneg hr hadd
+  apply profile_from_tail (2*(m:ℝ)) m hs' ha p hp d hd hdegree hδ
+  apply tail_even_degree_profiles m a hm ha
+  · intro x hx
+    rw [List.mem_ofFn] at hx
+    obtain ⟨i,rfl⟩ := hx
+    exact hd i
+  · exact hneq
+
+theorem odd_tail_spectral {m a L : ℕ} (hm : 128≤m) (ha : 1≤a)
+    (hs : a+1+L=2*m+1) (p : Fin L → Fin (a+1) → ℝ)
+    (hp : ∀ i j,p i j=0 ∨ p i j=1)
+    (d : Fin L → ℕ) (hd : ∀ i,1≤d i ∧ d i≤a)
+    (hdegree : ∀ i,PineappleSchur.S (p i)=d i)
+    (hneq : a≠m+1 ∨ 0<degreeExcess (List.ofFn d)) :
+    let x := (a:ℝ)+comparisonGap (2*(m:ℝ)+1) ((m:ℝ)+1) a (degreeExcess (List.ofFn d))
+    ∀ u v, u≠0 ∨ v≠0 → PineappleSchur.adjValue p u v < x*PineappleSchur.mass u v := by
+  have hm' : (128:ℝ)≤m := by exact_mod_cast hm
+  have hs' : 2*(m:ℝ)+1=(a:ℝ)+1+(L:ℝ) := by exact_mod_cast hs.symm
+  have hadd : 0≤(tailB (2*(m:ℝ)+1) ((m:ℝ)+1) a+2*(degreeExcess (List.ofFn d):ℝ))/(2*(m:ℝ)+1) := by
+    apply div_nonneg
+    · linarith only [show 0≤tailB (2*(m:ℝ)+1) ((m:ℝ)+1) a from odd_nonnegative,
+        show 0≤(degreeExcess (List.ofFn d):ℝ) by positivity]
+    · linarith
+  have hr := (rationalGap_estimate (n := 2*(m:ℝ)+1) (a0 := ((m:ℝ)+1))
+    (by linarith) (by linarith) (by linarith)).1
+  have hδ : 0<comparisonGap (2*(m:ℝ)+1) ((m:ℝ)+1) a (degreeExcess (List.ofFn d)) :=
+    add_pos_of_pos_of_nonneg hr hadd
+  apply profile_from_tail (2*(m:ℝ)+1) ((m:ℝ)+1) hs' ha p hp d hd hdegree hδ
+  apply tail_odd_degree_profiles m a hm ha
+  · intro x hx
+    rw [List.mem_ofFn] at hx
+    obtain ⟨i,rfl⟩ := hx
+    exact hd i
+  · exact hneq
+
+end
+end Pineapple
+
+namespace Pineapple
+noncomputable section
+
+lemma winner_rational_budget (n a0 : ℝ) (hn : 256≤n) (ha0 : n/2≤a0)
+    (ha1 : a0≤n/2+1/2) :
+    let r := rationalGap n a0
+    let x := a0+r
+    0<r ∧ 0<x ∧ x*(x+1)<(n-a0-1)*(1+1/r) := by
+  let b := n/2
+  let s := 4/n
+  let L := n-a0-1
+  let T := (a0+s)*(a0+1+s)
+  have hn0 : 0<n := by linarith
+  have hs0 : 0<s := by positivity
+  have hb0 : 0≤b := by positivity
+  have hL : 0<L := by dsimp [L]; linarith
+  have hLb : L≤b := by dsimp [L,b]; linarith
+  have hTs : b*(b+1)≤T := by
+    apply mul_le_mul <;> dsimp [b] at *
+    · linarith
+    · linarith
+    · linarith
+    · linarith
+  have hLo : n+2≤s*T := by
+    have h := mul_le_mul_of_nonneg_left hTs hs0.le
+    have he : s*(b*(b+1))=n+2 := by dsimp [s,b]; field_simp; ring
+    rwa [he] at h
+  have hHi : L*(1+s)≤n/2+2 := by
+    have hh := mul_le_mul_of_nonneg_right hLb (by linarith : 0≤1+s)
+    have he : b*(1+s)=n/2+2 := by dsimp [s,b]; field_simp; ring
+    rwa [he] at hh
+  have hLt : L<s*(T-L) := by nlinarith only [hn,hLo,hHi]
+  have hpos : 0<T-L := by
+    by_contra! h
+    nlinarith only [hL,hLt,mul_nonpos_of_nonneg_of_nonpos hs0.le h]
+  let r := rationalGap n a0
+  let x := a0+r
+  have hr : r=L/(T-L) := rfl
+  have hr0 : 0<r := by rw [hr]; positivity
+  have hxs : 0<x := by dsimp [x]; linarith
+  have hrs : r<s := by
+    rw [hr]
+    exact (div_lt_iff₀ hpos).mpr hLt
+  have hsingle : L*(1+1/r)=T := by
+    rw [hr]
+    field_simp [hpos.ne',hL.ne']
+    ring
+  change 0<r ∧ 0<x ∧ x*(x+1)<L*(1+1/r)
+  rw [hsingle]
+  refine ⟨hr0,hxs,?_⟩
+  have hOne : x+1<a0+1+s := by dsimp [x]; linarith
+  have hTwo : x<a0+s := by dsimp [x]; linarith
+  exact mul_lt_mul'' hTwo hOne hxs.le (by linarith)
+
+open scoped BigOperators Matrix
+def centerMask (a : ℕ) (i : Fin (a+1)) : ℝ := if i=0 then 1 else 0
+
+lemma centerMask_bits (a : ℕ) (i : Fin (a+1)) : centerMask a i=0 ∨ centerMask a i=1 := by
+  unfold centerMask
+  split <;> simp
+
+lemma centerMask_degree (a : ℕ) : PineappleSchur.S (centerMask a)=1 := by
+  unfold PineappleSchur.S centerMask
+  rw [Finset.sum_ite_eq']
+  simp
+
+theorem winner_rayleigh_lower (n a L : ℕ) (hn : 256≤n) (hs : n=a+1+L)
+    (ha0 : (n:ℝ)/2≤a) (ha1 : (a:ℝ)≤(n:ℝ)/2+1/2) :
+    let x := (a:ℝ)+rationalGap n a
+    ∃ (u : Fin (a+1) → ℝ) (v : Fin L → ℝ),
+      x*PineappleSchur.mass u v < PineappleSchur.adjValue (fun _=>centerMask a) u v := by
+  obtain ⟨hr,hx,hbudget⟩ := winner_rational_budget n a (by exact_mod_cast hn) ha0 ha1
+  dsimp only at hr hx hbudget ⊢
+  apply PineappleSchur.one_mask_lower (centerMask a) (centerMask_bits a)
+    (by rw [centerMask_degree]; norm_num) _ (rationalGap n a) hx hr
+  · simp [Fintype.card_fin, Nat.cast_add]
+    ring
+  · have hl : (n:ℝ)=(a:ℝ)+1+(L:ℝ) := by exact_mod_cast hs
+    have hnL : (n:ℝ)-(a:ℝ)-1=(L:ℝ) := by linarith
+    rw [hnL] at hbudget
+    rw [centerMask_degree]
+    simpa using hbudget
+
+end
+end Pineapple
+
+namespace Pineapple
+open scoped Matrix
+noncomputable section
+
+def trialIrregularity (n a0 : ℝ) : ℝ :=
+  a0+rationalGap n a0-(a0*(a0+1)+2*(n-a0-1))/n
+
+def trialAverageDegree (n a t : ℝ) : ℝ :=
+  (a*(a+1)+2*(n-a-1+t))/n
+
+lemma trial_consistency (n a0 a t : ℝ) (hn : n≠0) :
+    a+comparisonGap n a0 a t
+      = trialIrregularity n a0+trialAverageDegree n a t := by
+  unfold comparisonGap trialIrregularity trialAverageDegree tailB
+  field_simp [hn]
+  ring
+
+lemma max_clique_tail_reindex {a L : ℕ} (p : Fin L → Fin (a+1) → ℝ)
+    (hp : ∀ i j,p i j=0 ∨ p i j=1) (x : ℝ)
+    (h : ∀ u v, u≠0 ∨ v≠0 → PineappleSchur.adjValue p u v < x*PineappleSchur.mass u v) :
+    let _ : DecidableRel (PineappleSchur.splitGraph p).Adj := fun _ _=>Classical.propDecidable _
+    ∀ z : Fin (a+1) ⊕ Fin L → ℝ, z≠0 →
+      z ⬝ᵥ ((PineappleSchur.splitGraph p).adjMatrix ℝ *ᵥ z) < x*(z ⬝ᵥ z) := by
+  intro _ z hz
+  let u : Fin (a+1) → ℝ := fun i=>z (.inl i)
+  let v : Fin L → ℝ := fun i=>z (.inr i)
+  have hrel : Sum.elim u v=z := by funext j; cases j <;> rfl
+  have hv : u≠0 ∨ v≠0 := by
+    by_contra! hh
+    exact hz (by rw [←hrel,hh.1,hh.2]; funext j; cases j <;> rfl)
+  rw [←hrel,PineappleSchur.adjacency_value p hp u v,PineappleSchur.mass_value u v]
+  exact h u v hv
+
+theorem even_tail_actual_adjacency {m a L : ℕ} (hm : 128≤m) (ha : 1≤a)
+    (hs : a+1+L=2*m) (p : Fin L → Fin (a+1) → ℝ)
+    (hp : ∀ i j,p i j=0 ∨ p i j=1)
+    (d : Fin L → ℕ) (hd : ∀ i,1≤d i ∧ d i≤a)
+    (hdegree : ∀ i,PineappleSchur.S (p i)=d i)
+    (hneq : a≠m ∨ 0<degreeExcess (List.ofFn d)) :
+    let _ : DecidableRel (PineappleSchur.splitGraph p).Adj := fun _ _=>Classical.propDecidable _
+    ∀ z : Fin (a+1) ⊕ Fin L → ℝ, z≠0 →
+      z ⬝ᵥ ((PineappleSchur.splitGraph p).adjMatrix ℝ *ᵥ z)
+        < (trialIrregularity (2*(m:ℝ)) m+
+          trialAverageDegree (2*(m:ℝ)) a (degreeExcess (List.ofFn d)))*(z ⬝ᵥ z) := by
+  have hm' : (128:ℝ)≤m := by exact_mod_cast hm
+  rw [←trial_consistency _ _ _ _ (by linarith)]
+  exact max_clique_tail_reindex p hp _ (even_tail_spectral hm ha hs p hp d hd hdegree hneq)
+
+theorem odd_tail_actual_adjacency {m a L : ℕ} (hm : 128≤m) (ha : 1≤a)
+    (hs : a+1+L=2*m+1) (p : Fin L → Fin (a+1) → ℝ)
+    (hp : ∀ i j,p i j=0 ∨ p i j=1)
+    (d : Fin L → ℕ) (hd : ∀ i,1≤d i ∧ d i≤a)
+    (hdegree : ∀ i,PineappleSchur.S (p i)=d i)
+    (hneq : a≠m+1 ∨ 0<degreeExcess (List.ofFn d)) :
+    let _ : DecidableRel (PineappleSchur.splitGraph p).Adj := fun _ _=>Classical.propDecidable _
+    ∀ z : Fin (a+1) ⊕ Fin L → ℝ, z≠0 →
+      z ⬝ᵥ ((PineappleSchur.splitGraph p).adjMatrix ℝ *ᵥ z)
+        < (trialIrregularity (2*(m:ℝ)+1) ((m:ℝ)+1)+
+          trialAverageDegree (2*(m:ℝ)+1) a (degreeExcess (List.ofFn d)))*(z ⬝ᵥ z) := by
+  have hm' : (128:ℝ)≤m := by exact_mod_cast hm
+  rw [←trial_consistency _ _ _ _ (by linarith)]
+  exact max_clique_tail_reindex p hp _ (odd_tail_spectral hm ha hs p hp d hd hdegree hneq)
+
+theorem winner_actual_adjacency (n a L : ℕ) (hn : 256≤n) (hs : n=a+1+L)
+    (ha0 : (n:ℝ)/2≤a) (ha1 : (a:ℝ)≤(n:ℝ)/2+1/2) :
+    let p : Fin L → Fin (a+1) → ℝ := fun _=>centerMask a
+    let _ : DecidableRel (PineappleSchur.splitGraph p).Adj := fun _ _=>Classical.propDecidable _
+    ∃ z : Fin (a+1) ⊕ Fin L → ℝ,
+      (trialIrregularity n a+trialAverageDegree n a 0)*(z ⬝ᵥ z)
+        < z ⬝ᵥ ((PineappleSchur.splitGraph p).adjMatrix ℝ *ᵥ z) := by
+  intro p _
+  obtain ⟨u,v,h⟩ := winner_rayleigh_lower n a L hn hs ha0 ha1
+  refine ⟨Sum.elim u v,?_⟩
+  have hn0 : (n:ℝ)≠0 := by exact_mod_cast (show n≠0 by omega)
+  rw [PineappleSchur.adjacency_value p (fun _=>centerMask_bits a) u v,
+    PineappleSchur.mass_value u v,←trial_consistency _ _ _ _ hn0]
+  unfold comparisonGap tailB
+  simp
+  exact h
+
+end
+end Pineapple
+
+#print axioms PineappleSchur.profile_spectral_upper
+#print axioms Pineapple.even_tail_actual_adjacency
+#print axioms Pineapple.odd_tail_actual_adjacency
+#print axioms Pineapple.winner_actual_adjacency
+
+namespace Pineapple
+open scoped BigOperators Matrix
+noncomputable section
+
+/-- For nested neighbourhoods, omitting a degree profile with zero excess
+really omits only a pineapple, with the indicated number of clique vertices. -/
+theorem sharp_profile_is_pineapple {a L : ℕ} (hL : 0<L)
+    (p : Fin L → Fin (a+1) → ℝ)
+    (hp : ∀ i j,p i j=0 ∨ p i j=1)
+    (d : Fin L → ℕ) (hd : ∀ i,1≤d i)
+    (hdegree : ∀ i,PineappleSchur.S (p i)=d i)
+    (nested : ∀ i j, (∀ k,p i k=1 → p j k=1) ∨ (∀ k,p j k=1 → p i k=1))
+    (hex : degreeExcess (List.ofFn d)=0) :
+    ∃ c : Fin (a+1), ∀ i j,p i j=if j=c then 1 else 0 := by
+  classical
+  have hone (i : Fin L) : d i=1 := by
+    unfold degreeExcess at hex
+    rw [List.map_ofFn,List.sum_ofFn] at hex
+    have hex' : (∑ i : Fin L,(d i-1))=0 := by simpa only [Function.comp_apply] using hex
+    have h := Finset.single_le_sum (f := fun i=>d i-1) (s:=Finset.univ)
+      (fun j _=>Nat.zero_le _) (Finset.mem_univ i)
+    rw [hex'] at h
+    have hi := hd i
+    omega
+  let U (i : Fin L) : Finset (Fin (a+1)) := Finset.univ.filter (fun j=>p i j=1)
+  have hu (i : Fin L) : (U i).card=1 := by
+    have h := PineappleSchur.mask_degree (p i) (hp i)
+    rw [hdegree i,hone i] at h
+    exact_mod_cast h.symm
+  let i₀ : Fin L := ⟨0,hL⟩
+  obtain ⟨c,hc⟩ := Finset.card_eq_one.mp (hu i₀)
+  have he (i : Fin L) : U i=U i₀ := by
+    rcases nested i i₀ with h|h
+    · apply Finset.eq_of_subset_of_card_le
+      · simpa [U,Finset.subset_iff] using h
+      · simp only [hu,le_refl]
+    · symm
+      apply Finset.eq_of_subset_of_card_le
+      · simpa [U,Finset.subset_iff] using h
+      · simp only [hu,le_refl]
+  refine ⟨c,fun i j=>?_⟩
+  have hiff : p i j=1 ↔ j=c := by
+    have hh : j∈U i ↔ j=c := by rw [he i,hc,Finset.mem_singleton]
+    simpa [U] using hh
+  rcases hp i j with h|h
+  · have hnc : j≠c := by
+      intro heq
+      have hz := hiff.mpr heq
+      linarith
+    simp [h,hnc]
+  · rw [ite_eq_left (hiff.mp h),h]
+
+lemma split_ordered_edges {a L : ℕ} (p : Fin L → Fin (a+1) → ℝ)
+    (hp : ∀ i j,p i j=0 ∨ p i j=1) :
+    let _ : DecidableRel (PineappleSchur.splitGraph p).Adj := fun _ _=>Classical.propDecidable _
+    (∑ i, ∑ j, (PineappleSchur.splitGraph p).adjMatrix ℝ i j)
+      =(a:ℝ)*(a+1)+2*∑ i,PineappleSchur.S (p i) := by
+  intro inst
+  have H := PineappleSchur.adjacency_value p hp (fun _=>1) (fun _=>1)
+  dsimp only at H
+  have hconst : (Sum.elim (fun (_:Fin (a+1))=>(1:ℝ)) (fun (_:Fin L)=>1)) = fun _=>1 := by
+    funext i
+    cases i <;> rfl
+  rw [hconst] at H
+  simpa [dotProduct,Matrix.mulVec,PineappleSchur.adjValue,PineappleSchur.S,PineappleSchur.D,Nat.cast_add,
+    show ((a:ℝ)+1)^2-((a:ℝ)+1)=(a:ℝ)*(a+1) by ring] using H
+
+end
+end Pineapple
+
+#print axioms Pineapple.sharp_profile_is_pineapple
+#print axioms Pineapple.split_ordered_edges
+
+namespace PineappleStepwise
+
+def Stepwise {n : ℕ} (G : SimpleGraph (Fin n)) : Prop :=
+  ∀ i j k l : Fin n, i.val < j.val → G.Adj i j →
+    k.val < l.val → k.val ≤ i.val → l.val ≤ j.val → G.Adj k l
+
+/-- The adjacency pattern (1.1) in Brualdi–Solheid's Theorem 2.1
+gives the maximum-clique prefix and nested outside profiles. -/
+theorem stepwise_prefix {n : ℕ} (hn : 2≤n) (G : SimpleGraph (Fin n))
+    (hstep : Stepwise G) (hNoIso : ∀ i,∃ j,G.Adj i j) :
+    ∃ q : ℕ, 2≤q ∧ q≤n ∧
+      (∀ i j : Fin n, i.val<q → j.val<q → i≠j → G.Adj i j) ∧
+      (∀ i j : Fin n, q ≤ i.val → q ≤ j.val → (¬ G.Adj i j)) ∧
+      (∀ i j : Fin n, i.val+1=q → q ≤ j.val → (¬ G.Adj i j)) ∧
+      (∀ i j : Fin n, i.val=0 → 0<j.val → G.Adj i j) ∧
+      (∀ i j k : Fin n, i.val<q → q≤j.val → j.val≤k.val →
+        G.Adj i k → G.Adj i j) := by
+  classical
+  let x₀ : Fin n := ⟨0,by omega⟩
+  let x₁ : Fin n := ⟨1,by omega⟩
+  let last : Fin n := ⟨n-1,by omega⟩
+  obtain ⟨y,hy⟩ := hNoIso last
+  have hyne : y.val≠last.val := by
+    intro he
+    have heq : y=last := Fin.ext he
+    exact G.loopless.irrefl last (heq ▸ hy)
+  have hyl : y.val < last.val := by dsimp [last] at *; omega
+  have hUniversal (i j : Fin n) (hi : i.val=0) (hj : 0<j.val) : G.Adj i j :=
+    hstep y last i j hyl hy.symm (by omega) (by omega) (by dsimp [last]; omega)
+  let P : ℕ → Prop := fun q=> ∃ i j : Fin n, i.val+2=q ∧ j.val+1=q ∧ G.Adj i j
+  let S : Finset ℕ := (Finset.range (n+1)).filter P
+  have hS : S.Nonempty := ⟨2,by
+    apply Finset.mem_filter.mpr
+    exact ⟨Finset.mem_range.mpr (by omega),x₀,x₁,rfl,rfl,hUniversal x₀ x₁ rfl (by change 0<(1:ℕ); omega)⟩⟩
+  let q := S.max' hS
+  have hqmem := Finset.mem_filter.mp (S.max'_mem hS)
+  obtain ⟨i₀,j₀,hi₀,hj₀,hij⟩ := hqmem.2
+  have hq₂ : 2≤q := by change i₀.val+2=q at hi₀; omega
+  have hq_n : q≤n := by have hm:= Finset.mem_range.mp hqmem.1; omega
+  have hqmax (r : ℕ) (hr : r≤n) (h : P r) : r≤q :=
+    Finset.le_max' S r (Finset.mem_filter.mpr ⟨Finset.mem_range.mpr (by omega),h⟩)
+  have q_last (i j : Fin n) (hi : i.val+1=q) (hj : q≤j.val) : ¬G.Adj i j := by
+    intro h
+    have hqn : q<n := by omega
+    let z : Fin n := ⟨q,hqn⟩
+    have hz : z.val=q := rfl
+    have hedge := hstep i j i z (by omega) h (by omega) le_rfl (by omega)
+    have hcontr := hqmax (q+1) (by omega) ⟨i,z,by omega,by omega,hedge⟩
+    omega
+  refine ⟨q,hq₂,hq_n,?_,?_,q_last,hUniversal,?_⟩
+  · intro i j hi hj hne
+    have hne' : i.val≠j.val := fun h=>hne (Fin.ext h)
+    by_cases h : i.val<j.val
+    · exact hstep i₀ j₀ i j (by omega) hij h (by omega) (by omega)
+    · exact (hstep i₀ j₀ j i (by omega) hij (by omega) (by omega) (by omega)).symm
+  · intro i j hi hj hh
+    have hn' : q<n := by omega
+    let z : Fin n := ⟨q-1,by omega⟩
+    have hz : z.val+1=q := by dsimp [z]; omega
+    have hneq : i.val≠j.val := fun he => G.loopless.irrefl i ((Fin.ext he) ▸ hh)
+    by_cases h : i.val<j.val
+    · exact q_last z j hz hj (hstep i j z j h hh (by omega) (by omega) le_rfl)
+    · exact q_last z i hz hi (hstep j i z i (by omega) hh.symm (by omega) (by omega) le_rfl)
+  · intro i j k hi hj hjk h
+    exact hstep i k i j (by omega) h (by omega) le_rfl hjk
+
+#print axioms stepwise_prefix
+
+end PineappleStepwise
+
+namespace PineappleStepwise
+open scoped BigOperators
+noncomputable section
+
+theorem stepwise_reindex {n : ℕ} (hn : 2≤n) (G : SimpleGraph (Fin n)) (hG : G.Connected)
+    (hstep : Stepwise G) :
+    ∃ (a L : ℕ) (e : (Fin (a+1) ⊕ Fin L) ≃ Fin n)
+      (p : Fin L → Fin (a+1) → ℝ) (d : Fin L → ℕ),
+      1≤a ∧ a+1+L=n ∧
+      (∀ i j,p i j=0 ∨ p i j=1) ∧ (∀ i,1≤d i ∧ d i≤a) ∧
+      (∀ i,PineappleSchur.S (p i)=d i) ∧
+      (∀ i j k,p j k=1 → i.val≤j.val → p i k=1) ∧
+      (∀ i j k,p i k=1 → j.val≤k.val → p i j=1) ∧
+      (∀ i j,G.Adj (e i) (e j) ↔ (PineappleSchur.splitGraph p).Adj i j) := by
+  classical
+  have hNoIso (i : Fin n) : ∃ j,G.Adj i j := by
+    have : Nontrivial (Fin n) := ⟨⟨⟨0,by omega⟩,⟨1,by omega⟩,by
+      intro h
+      have h' := congrArg Fin.val h
+      change (0:ℕ)=1 at h'
+      omega⟩⟩
+    by_contra! H
+    exact (hG.preconnected.not_isIsolated i) H
+  obtain ⟨q,hq2,hqn,hcl,hin,hbound,hu,hnest⟩ := stepwise_prefix hn G hstep hNoIso
+  let a := q-1
+  let L := n-q
+  have ha : 1≤a := by dsimp [a]; omega
+  have hq : a+1=q := by dsimp [a]; omega
+  have hsize : a+1+L=n := by dsimp [L]; omega
+  let e : (Fin (a+1) ⊕ Fin L) ≃ Fin n :=
+    finSumFinEquiv.trans (finCongr hsize)
+  have eL (j : Fin (a+1)) : (e (.inl j)).val=j.val := by simp [e,finSumFinEquiv_apply_left]
+  have eR (i : Fin L) : (e (.inr i)).val=q+i.val := by simp [e,finSumFinEquiv_apply_right,hq]
+  let p (i : Fin L) (j : Fin (a+1)) : ℝ := if G.Adj (e (.inl j)) (e (.inr i)) then 1 else 0
+  have hp (i : Fin L) (j : Fin (a+1)) : p i j=0 ∨ p i j=1 := by
+    dsimp [p]; split <;> simp
+  have hpiff (i : Fin L) (j : Fin (a+1)) : p i j=1 ↔ G.Adj (e (.inl j)) (e (.inr i)) := by
+    by_cases h : G.Adj (e (.inl j)) (e (.inr i)) <;> simp [p,h]
+  let X (i : Fin L) : Finset (Fin (a+1)) := Finset.univ.filter (fun j=>p i j=1)
+  let d (i : Fin L) : ℕ := (X i).card
+  have hd (i : Fin L) : 1≤d i ∧ d i≤a := by
+    have hPos : (0 : Fin (a+1)) ∈ X i := by
+      simp only [X,Finset.mem_filter,Finset.mem_univ,true_and,hpiff]
+      apply hu
+      · simp [eL]
+      · rw [eR]; omega
+    have hlast : (⟨a,by omega⟩ : Fin (a+1)) ∉ X i := by
+      simp only [X,Finset.mem_filter,Finset.mem_univ,true_and,hpiff]
+      apply hbound
+      · rw [eL]; exact hq
+      · rw [eR]; omega
+    refine ⟨Finset.card_pos.mpr ⟨0,hPos⟩,?_⟩
+    let last : Fin (a+1) := ⟨a,by omega⟩
+    have hle : X i ⊆ Finset.univ.erase last := by
+      intro j hj
+      refine Finset.mem_erase.mpr ⟨?_,Finset.mem_univ _⟩
+      intro h
+      apply hlast
+      change last ∈ X i
+      rwa [←h]
+    simpa [d] using Finset.card_le_card hle
+  refine ⟨a,L,e,p,d,ha,hsize,hp,hd,fun i=>PineappleSchur.mask_degree (p i) (hp i),?_,?_,?_⟩
+  · intro i j k h hi
+    apply (hpiff i k).mpr
+    apply hnest (e (.inl k)) _ (e (.inr j))
+    · rw [eL]; omega
+    · rw [eR]; omega
+    · simp only [eR]; omega
+    · exact (hpiff j k).mp h
+  · intro i j k h hi
+    apply (hpiff i j).mpr
+    apply hstep (e (.inl k)) (e (.inr i)) _ _
+    · rw [eL,eR]; omega
+    · exact (hpiff i k).mp h
+    · rw [eL,eR]; omega
+    · rw [eL,eL]; exact hi
+    · exact le_rfl
+  · intro i j
+    cases i with
+    | inl i =>
+        cases j with
+        | inl j =>
+            change G.Adj (e (.inl i)) (e (.inl j)) ↔ i≠j
+            constructor
+            · intro h rfl
+              exact G.loopless.irrefl _ h
+            · intro h
+              apply hcl
+              · rw [eL]; omega
+              · rw [eL]; omega
+              · exact fun hh=>h (Sum.inl.inj (e.injective hh))
+        | inr j => exact (hpiff j i).symm
+    | inr i =>
+        cases j with
+        | inl j =>
+            change G.Adj (e (.inr i)) (e (.inl j)) ↔ p i j=1
+            exact ⟨fun h=>(hpiff i j).mpr h.symm,fun h=>((hpiff i j).mp h).symm⟩
+        | inr j =>
+            change G.Adj (e (.inr i)) (e (.inr j)) ↔ False
+            constructor
+            · apply hin <;> rw [eR] <;> omega
+            · exact False.elim
+
+end
+
+#print axioms stepwise_reindex
+
+end PineappleStepwise
+
+namespace PineappleStepwise
+open scoped BigOperators
+
+/-- The individual neighbourhood of each later vertex is determined by
+its degree, including for the two matrices in the finite residual case. -/
+theorem prefix_mask {q : ℕ} (p : Fin q → ℝ)
+    (hp : ∀ i,p i=0 ∨ p i=1) (below : ∀ i j,p j=1 → i.val≤j.val → p i=1)
+    (d : ℕ) (hd : PineappleSchur.S p=d) (j : Fin q) :
+    p j=if j.val<d then 1 else 0 := by
+  classical
+  let X := Finset.univ.filter (fun i : Fin q=>p i=1)
+  have hcard : X.card=d := by
+    have hh := PineappleSchur.mask_degree p hp
+    change PineappleSchur.S p=(X.card:ℝ) at hh
+    rw [hd] at hh
+    exact_mod_cast hh.symm
+  rcases hp j with h|h
+  · have hsub : X ⊆ Finset.Iio j := by
+      intro i hi
+      apply Finset.mem_Iio.mpr
+      by_contra! hh
+      have hpi : p i=1 := (Finset.mem_filter.mp hi).2
+      have hpj := below j i hpi hh
+      linarith
+    have hcap := Finset.card_le_card hsub
+    rw [hcard,Fin.card_Iio] at hcap
+    rw [ite_eq_right (not_lt_of_ge hcap),h]
+  · have hsub : Finset.Iic j ⊆ X := by
+      intro i hi
+      refine Finset.mem_filter.mpr ⟨Finset.mem_univ _,?_⟩
+      exact below i j h (show i≤j from Finset.mem_Iic.mp hi)
+    have hcap := Finset.card_le_card hsub
+    rw [hcard,Fin.card_Iic] at hcap
+    rw [ite_eq_left (by omega : j.val<d),h]
+
+#print axioms prefix_mask
+
+end PineappleStepwise
