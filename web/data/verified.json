@@ -2,10 +2,10 @@
   "updated_at": "2026-11-30",
   "note": "Machine-verified breakthroughs only: Lean 4 proofs (compiled, no sorry, standard axioms) and results accepted by a registered verifier. Spec audits, reductions and dead ends are excluded.",
   "counts": {
-    "lean4": 28,
+    "lean4": 29,
     "machine": 5,
-    "total": 33,
-    "problems": 31
+    "total": 34,
+    "problems": 32
   },
   "entries": [
     {
@@ -496,6 +496,24 @@
       "proof_path": "submissions/solutions/FORM-21605/artifacts/aghilliotti-two-prime-phases/ConsecutivePhases.lean",
       "proof_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-21605/artifacts/aghilliotti-two-prime-phases/ConsecutivePhases.lean",
       "problem_path": "/problems/#FORM-21605",
+      "handle_url": "https://github.com/aghilliotti"
+    },
+    {
+      "problem_id": "FORM-21832",
+      "title": "25 open questions about vector bundles and their moduli",
+      "domain": "Formal Sciences",
+      "field": "Mathematics",
+      "subfield": "Number Theory",
+      "contribution_type": "solution",
+      "kind": "lean4",
+      "handle": "aghilliotti",
+      "date": "2026-11-30",
+      "summary": "Answers Question 22 for rank-two bundles with c1=0 on the resolved conifold. Splitting type two has exactly the h¹(End E) values 6, 7, 9 and 10, excluding the numerically admissible value 8 in the whole rank-two class. With rank and Chern class unrestricted, split bundles realize every nonnegative value.",
+      "submission_path": "submissions/solutions/FORM-21832/aghilliotti-conifold-cohomology.json",
+      "submission_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-21832/aghilliotti-conifold-cohomology.json",
+      "proof_path": "submissions/solutions/FORM-21832/artifacts/aghilliotti-conifold-cohomology/Conifold.lean",
+      "proof_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-21832/artifacts/aghilliotti-conifold-cohomology/Conifold.lean",
+      "problem_path": "/problems/#FORM-21832",
       "handle_url": "https://github.com/aghilliotti"
     },
     {

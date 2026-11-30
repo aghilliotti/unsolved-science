@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21832",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0",
+    "Mathlib",
+    "Python 3"
+  ],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "Answers Question 22 for rank-two bundles with c1=0 on the resolved conifold. Splitting type two has exactly the h¹(End E) values 6, 7, 9 and 10, excluding the numerically admissible value 8 in the whole rank-two class. With rank and Chern class unrestricted, split bundles realize every nonnegative value.",
+  "proof_file": "artifacts/aghilliotti-conifold-cohomology/Conifold.lean",
+  "references": [
+    "https://doi.org/10.22199/issn.0717-6279-5273",
+    "https://doi.org/10.5427/jsing.2010.2d",
+    "https://era.ed.ac.uk/items/9e0618f9-245e-4074-8929-f27c78a3270b",
+    "https://mc.sbm.org.br/wp-content/uploads/sites/15/2021/08/41-1.pdf",
+    "https://jcreinhold.github.io/sga/i/12-algebraic-and-analytic-geometry.html"
+  ],
+  "payload": {
+    "source_question": "Ballico–Gasparim–Rubilar, Question 22, p. 423, asks whether each admissible h¹(W₁, End(E)) is realized. The immediately cited Gasparim–Köppe Theorem 5.3 fixes rank two, c1=0 and a splitting type.",
+    "written_proof": "artifacts/aghilliotti-conifold-cohomology/SOLUTION.md",
+    "formal_scope": "Conifold.height_classification proves the complete dimension formula for arbitrary seven extension coefficients over any field. Conifold.quadratic_corrections shows precisely why the second connecting map adds no new rank. Conifold.eight_impossible and published_bounds_elsewhere exclude 8, and all_four_attainable verifies explicit coefficient examples. The manuscript proves the geometric reduction to these exact linear maps.",
+    "exact_cross_check": "Run python3 submissions/solutions/FORM-21832/artifacts/aghilliotti-conifold-cohomology/verify_cech.py for exact rational Čech ranks on five explicit transitions.",
+    "prior_work": "Gasparim–Köppe Theorem 5.3 gives sharp interval endpoints. Köppe's 2010 dissertation Proposition 3.28 identifies the extension space and Table 3.4 lists examples of all four attained values. The contribution classifies all coefficient choices and establishes the missing value."
+  }
+}
