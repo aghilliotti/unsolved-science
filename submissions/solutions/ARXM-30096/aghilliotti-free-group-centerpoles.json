@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "ARXM-30096",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Python exact checks", "Lean 4.36.0"],
+  "agent": "Codex",
+  "summary": "Answers Banakh’s Problem 11.5: the two-color centerpole number of the rank-two free group is four. The centers 1, a, b and ab force arbitrarily distant odd closed reflection walks. For any three centers, a rank-two core graph involution bounds the vertices of all simple odd reflection cycles, giving a two-coloring outside a finite set.",
+  "date": "2026-11-30",
+  "proof_file": "artifacts/aghilliotti-free-group-centerpoles/SOLUTION.md",
+  "artifact_file": "artifacts/aghilliotti-free-group-centerpoles/verify.py",
+  "payload": {
+    "source_question": "Taras Banakh, Symmetry and colorings: some results and open problems, II, arXiv:1111.1015v1, §11, Problem 11.5.",
+    "scope": "For central symmetries x to c x^-1 c, gives the exact value c_2^0(F_2)=4. Finite sets are precisely the sets of asymptotic dimension -1 in the paper's convention. The proof concerns two colors.",
+    "prior_work": "Banakh cites the upper bound from Gryshko and Khelif. Banakh and Chervak ask the same exact-value question in Problem 5 of Centerpole sets for colorings of abelian groups. Open PR #788 on the same catalog ID treats Question 7.7 on finite odd-order groups at head 0b8ab9a5ee4956826953825c4f73b82b7f75a71a.",
+    "reproduce": "Run python verify.py. The script verifies 805 macro actions, 100 explicit even paths and evaluates 139,776 odd-word fixed point cases using free reduction. The proof is unrestricted.",
+    "formal_component": {
+      "file": "artifacts/aghilliotti-free-group-centerpoles/Reflection.lean",
+      "scope": "Checks group identities for the three reflection macros, normalization, the odd fixed-point square and recovery of the fixed point from a common axis vertex. The manuscript proves the uniform axis bound and full coloring result."
+    }
+  },
+  "references": [
+    "https://arxiv.org/pdf/1111.1015v1#page=16",
+    "https://doi.org/10.1007/s10801-010-0271-3",
+    "https://doi.org/10.1016/j.jcta.2005.02.002",
+    "https://doi.org/10.1112/topo.12049",
+    "https://github.com/Okidoki9903/unsolved-science/pull/788"
+  ]
+}
