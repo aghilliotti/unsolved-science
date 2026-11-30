@@ -10,7 +10,7 @@ The full upstream PR-event workflow passed locally for fork head `318ddb6247d096
 
 [Open the short GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20031-daroczy-regular-variation?expand=1&title=%5BFORM-20031%5D+Solution%3A+Nonunique+regularly+varying+Dar%C3%B3czy+solutions) if you need to copy the description below. [Submission and evidence](https://github.com/aghilliotti/unsolved-science/blob/318ddb6247d09651dfe05efd228481df6d713c7b/submissions/solutions/FORM-20031/aghilliotti-daroczy-regular-variation.json)
 
-Official single-entry verification and comparison passed on upstream `bee93526cd9fc8a6041249a323e0425e60cda901` at 2026-11-30 22:21 UTC.
+Official single-entry verification and comparison passed on upstream `a399d63885096ba4d0f20861a4576029f0c0baee` at 2026-11-30 23:24 UTC.
 
 ## Title
 

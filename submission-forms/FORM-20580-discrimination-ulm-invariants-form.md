@@ -8,7 +8,7 @@ The full upstream PR-event workflow passed locally for fork head `dd06086fde7baf
 
 [Open the short GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20580-discrimination-ulm-invariants?expand=1&title=%5BFORM-20580%5D+Solution%3A+Show+Ulm+invariants+cannot+determine+discrimination) if you need to copy the description below. [Submission and evidence](https://github.com/aghilliotti/unsolved-science/blob/dd06086fde7baf7a86bbb9b3cede2cd51d61aac6/submissions/solutions/FORM-20580/aghilliotti-discrimination-ulm-invariants.json)
 
-Official single-entry verification and comparison passed on upstream `bee93526cd9fc8a6041249a323e0425e60cda901` at 2026-11-30 22:21 UTC.
+Official single-entry verification and comparison passed on upstream `a399d63885096ba4d0f20861a4576029f0c0baee` at 2026-11-30 23:24 UTC.
 
 ## Title
 

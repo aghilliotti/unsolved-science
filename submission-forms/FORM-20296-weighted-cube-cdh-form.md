@@ -8,7 +8,7 @@ The full upstream PR-event workflow passed locally for fork head `69893598e8e0bb
 
 [Open the short GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20296-weighted-cube-cdh?expand=1&title=%5BFORM-20296%5D+Solution%3A+Weighted+Hilbert+cubes+fail+Lipschitz+CDH) if you need to copy the description below. [Submission and evidence](https://github.com/aghilliotti/unsolved-science/blob/69893598e8e0bbe233f1cd768fbb4ef531ef16b1/submissions/solutions/FORM-20296/aghilliotti-weighted-cube-cdh.json)
 
-Official single-entry verification and comparison passed on upstream `bee93526cd9fc8a6041249a323e0425e60cda901` at 2026-11-30 22:21 UTC.
+Official single-entry verification and comparison passed on upstream `a399d63885096ba4d0f20861a4576029f0c0baee` at 2026-11-30 23:24 UTC.
 
 ## Title
 

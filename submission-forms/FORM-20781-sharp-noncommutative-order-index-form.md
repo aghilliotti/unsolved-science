@@ -8,7 +8,7 @@ The full upstream PR-event workflow passed locally for fork head `89dbeb59a194a2
 
 [Open the short GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20781-sharp-order-index?expand=1&title=%5BFORM-20781%5D+Solution%3A+Compute+the+sharp+order-index+across+noncommutative+inclines) if you need to copy the description below. [Submission and evidence](https://github.com/aghilliotti/unsolved-science/blob/89dbeb59a194a2c1e06ee62d639306cf53f7281a/submissions/solutions/FORM-20781/aghilliotti-sharp-noncommutative-order-index.json)
 
-Official single-entry verification and comparison passed on upstream `bee93526cd9fc8a6041249a323e0425e60cda901` at 2026-11-30 22:21 UTC.
+Official single-entry verification and comparison passed on upstream `a399d63885096ba4d0f20861a4576029f0c0baee` at 2026-11-30 23:24 UTC.
 
 ## Title
 

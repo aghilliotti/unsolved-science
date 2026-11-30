@@ -10,7 +10,7 @@ The full upstream PR-event workflow passed locally for fork head `e502c06d78fbc8
 
 [Open the short GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21805-borel-stable-saturation?expand=1&title=%5BFORM-21805%5D+Solution%3A+Borel+classification+of+the+structurally+stable+saturation) if you need to copy the description below. [Submission and evidence](https://github.com/aghilliotti/unsolved-science/blob/e502c06d78fbc85a99433c3be398da736e8cc36e/submissions/solutions/FORM-21805/aghilliotti-borel-stable-saturation.json)
 
-Official single-entry verification and comparison passed on upstream `bee93526cd9fc8a6041249a323e0425e60cda901` at 2026-11-30 22:21 UTC.
+Official single-entry verification and comparison passed on upstream `a399d63885096ba4d0f20861a4576029f0c0baee` at 2026-11-30 23:24 UTC.
 
 ## Title
 

@@ -10,7 +10,7 @@ The full upstream PR-event workflow passed locally for fork head `425f5b6afeedd2
 
 [Open the short GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20711-exceptional-area?expand=1&title=%5BFORM-20711%5D+Solution%3A+Conjecture+2%3A+exceptional+area+grows+superlinearly) if you need to copy the description below. [Submission and evidence](https://github.com/aghilliotti/unsolved-science/blob/425f5b6afeedd2b24c0c204018e265505cf0e905/submissions/solutions/FORM-20711/aghilliotti-exceptional-area.json)
 
-Official single-entry verification and comparison passed on upstream `bee93526cd9fc8a6041249a323e0425e60cda901` at 2026-11-30 22:21 UTC.
+Official single-entry verification and comparison passed on upstream `a399d63885096ba4d0f20861a4576029f0c0baee` at 2026-11-30 23:24 UTC.
 
 ## Title
 
