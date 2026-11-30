@@ -4,7 +4,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (4)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (5)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
@@ -23,10 +23,6 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 ### FORM-20296 · Solution: Weighted Hilbert cubes fail Lipschitz CDH
 
 [Copyable description](FORM-20296-weighted-cube-cdh-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46481706708)
-
-### FORM-20070 · Solution: Global and Nash equilibrium of the quartic Freud energy
-
-[Copyable description](FORM-20070-freud-global-equilibrium-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46477374191)
 
 ## Recently submitted upstream
 
@@ -95,6 +91,14 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
 ## Ready for Dot
+
+### FORM-20070 · Solution: Global and Nash equilibrium of the quartic Freud energy
+
+**Points if merged** · 500 (solution)
+
+Answers §4 for the quartic Freud weight with mass at zero. For positive mass in even degree every admissible configuration has a one-particle descent to unboundedly negative energy, ruling out global and one-particle Nash minima. In odd degree or at zero mass, the zeros uniquely minimize the ordered energy.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20070-freud-global-equilibrium?expand=1&title=%5BFORM-20070%5D+Solution%3A+Global+and+Nash+equilibrium+of+the+quartic+Freud+energy&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20070%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20070%2Faghilliotti-freud-global-equilibrium.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36.0%0A%0A%23%23%23+Summary%0A%0AAnswers+%C2%A74+for+the+quartic+Freud+weight+with+mass+at+zero.+For+positive+mass+in+even+degree+every+admissible+configuration+has+a+one-particle+descent+to+unboundedly+negative+energy%2C+ruling+out+global+and+one-particle+Nash+minima.+In+odd+degree+or+at+zero+mass%2C+the+zeros+uniquely+minimize+the+ordered+energy.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+from+repository+root+using+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20070%2Fartifacts%2Faghilliotti-freud-global-equilibrium%2FFreudEnergy.lean%60.+The+energy+and+descent+proofs+use+the+published+ladder+and+critical+equations.+The+supplemental+degree-two+local+threshold+has+a+written+proof+and+exact+symbolic+checks.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20070-freud-global-equilibrium-form.md)
 
 ### FORM-20096 · Solution: A fixed nonnilpotent element in the Fibonacci associative hull
 
