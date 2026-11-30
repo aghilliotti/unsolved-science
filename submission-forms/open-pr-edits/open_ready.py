@@ -14,7 +14,7 @@ FORK = "aghilliotti/unsolved-science"
 OWNER = "aghilliotti"
 BASE = "b85742e2961a36d117d7f582c92b353e4e8127ad"
 FORMS = "47f0863c0298b61854de6bd0ee94da0bf3b67f49"
-NEXT_FORMS = "c1573f8199cc0889b38b33ea4ea3a3c74b5b3acb"
+NEXT_FORMS = "ffd309b7977c67bf6bf79dd956fa4d242e2bdb09"
 FEED = "web/data/verified.json"
 
 @dataclass(frozen=True)
@@ -171,6 +171,15 @@ READY = (
                forms_revision=NEXT_FORMS),
     Submission("FORM-21147", "sensor-capacity-transition",
                "ace3d15244f4edf489752ec556fecc96387509f9", ('SensorExponent.lean', 'proof.md'),
+               forms_revision=NEXT_FORMS),
+    Submission("FORM-21940", "invariant-subspaces-for-jtcs",
+               "803042bd44f27c23386de644acdbfd5cfcf5767f", ('SOLUTION.md', 'verify.py'),
+               branch_override='submit/form-21940-invariant-subspaces-for-jtcs-reviewed', includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-21139", "grid-obstruction-count-bounds",
+               "8212b3437a37b93ec93596116619e0a2d28b9463", ('SOLUTION.md', 'ThresholdGap.lean', 'verify.py'),
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-21190", "belief-composition-overlap",
+               "21a2e66927656d334a897848eaf8b84c8479264f", ('OverlapKernel.lean', 'check.py', 'proof.md'),
                forms_revision=NEXT_FORMS),
 )
 
