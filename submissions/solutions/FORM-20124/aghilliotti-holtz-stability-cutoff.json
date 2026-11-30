@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20124",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Python 3 with FLINT exact polynomial arithmetic"
+  ],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "Answers Holtz and Schneider’s Problem 3a(i). Every Toeplitz–Hessenberg matrix A(n,k,t) in their class is positive stable through order 27. At order 28, k=11 and t=1/100 give a negative leading Hurwitz determinant.",
+  "proof_file": "artifacts/aghilliotti-holtz-stability-cutoff/SOLUTION.md",
+  "artifact_file": "artifacts/aghilliotti-holtz-stability-cutoff/verify.py",
+  "references": [
+    "https://doi.org/10.1016/S0024-3795(01)00492-X",
+    "https://people.math.wisc.edu/hans/paper_archive/other_papers/hs144.pdf#page=3",
+    "https://doi.org/10.1016/S0024-3795(99)00002-6",
+    "https://arxiv.org/pdf/math/0512586#page=2",
+    "https://github.com/Okidoki9903/unsolved-science/pull/1115"
+  ],
+  "payload": {
+    "source_question": "§3 Problem 3a for class (i), all positive integers n,k and 0<t<1. The answer is cutoff 27.",
+    "certificate": "All 6,175 leading Hurwitz determinants over 325 nontriangular pairs have nonnegative projectively transformed coefficients and at least one positive coefficient per determinant. The concrete order-28 matrix has negative 25th leading Hurwitz determinant. The exact algebraic certificate covers the entire continuous interval.",
+    "prior_work": "Holtz’s 1999 asymptotic instability proof and order-44 example are credited. Merged #1115 audits catalog scope and solves no part of the stability cutoff.",
+    "reproduction": "Install python-flint==0.9.0 and run python verify.py from the artifact directory."
+  }
+}
