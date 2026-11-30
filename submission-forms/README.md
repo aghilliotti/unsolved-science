@@ -14,6 +14,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-21762 · Solution: Banach group embeddings into the uniform null-sequence torus
+
+[Copyable description](FORM-21762-banach-null-sequence-torus-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46512252798)
+
 ### FORM-20959 · Solution: Euler Sombor extremizers at fixed domination
 
 [Copyable description](FORM-20959-sombor-extremizers-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46511826469)

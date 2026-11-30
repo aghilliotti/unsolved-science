@@ -376,6 +376,10 @@
     "submit/form-20959-sombor-extremizers": {
       "head": "5967c17b32e7541afc6739854e1f9a80af15b06d",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-21762-banach-null-sequence-torus": {
+      "head": "2667d5e244a20500f5ff8bfb6c55218dc323882f",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",
