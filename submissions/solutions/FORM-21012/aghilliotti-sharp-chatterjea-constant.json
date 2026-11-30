@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21012",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol"],
+  "date": "2026-11-30",
+  "summary": "Solves Kostić’s Problem 1 by proving the Chatterjea fixed point theorem on complete generalized Branciari spaces for every constant below 1/2. The integer shift gives an exact counterexample at 1/2.",
+  "payload": {
+    "source_question": "Problem 1 in Section 4 of Aleksandar Kostić, Generalized Branciari Metrics: Fixed Point Results and Open Problems.",
+    "claim": "For any nonempty complete generalized Branciari space, a Chatterjea map with constant lambda in [0,1/2) has a unique fixed point and iteration from every point converges. This holds for all nu-generalized Branciari spaces in the same paper. The bound 1/2 is optimal and excluded.",
+    "reproduction": "The written proof establishes the general theorem with a finite-prefix diameter estimate. Run lake env lean path/to/Sharp.lean with Lean 4.36.0 and Mathlib to check the endpoint example and rational absorption inequality.",
+    "proof": "artifacts/aghilliotti-sharp-chatterjea-constant/SOLUTION.md",
+    "certificate": "artifacts/aghilliotti-sharp-chatterjea-constant/Sharp.lean"
+  },
+  "proof_file": "artifacts/aghilliotti-sharp-chatterjea-constant/SOLUTION.md",
+  "references": [
+    "https://doi.org/10.29020/nybg.ejpam.v18i4.7116",
+    "https://doi.org/10.70530/kuset.v20i1.716"
+  ]
+}
