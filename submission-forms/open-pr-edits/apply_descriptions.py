@@ -7,9 +7,10 @@ import sys
 
 UPSTREAM = "Okidoki9903/unsolved-science"
 FORK = "aghilliotti/unsolved-science"
-REVIEWED_FILES = "1afc2457defcfe4fcd1c44d05b8afaf47b986b95"
+REVIEWED_FILES = "e929969b2910fa9fa50e5f5ec8fcd7798fd1a9c3"
 # Pull request number -> (reviewed head commit, digest of original description).
 REVIEWED = {
+    1123: ('e10371755639638d09f1c1d637d5b498444ec5c2', '9c5008ff4e472f3cb945ed1e23a3e5d6d60e3398df0b7e402a24d9211821e8a0'),
     741: ('15503ad7a4d719bb910af20a0c2d06f13cee8985', '0e8d7e58f37f1c0e19eb032a0a9ccb2319f0bd664f37b308c3ec31a8f80c7a58'),
     772: ('f208e329c9d86c139f33b840474157a786a96ae8', 'cc9a01d8ff4c423384ad26e356aebdf9e9c714c4492098c25e72273d5b555fde'),
     775: ('f78b191ce4cb5cff369ceeb86896e631dc67f405', '00e9f0f4231de973b8037b6bf11d3aabcf708cadd2d9b325a625a13f7e8b27f2'),
@@ -72,7 +73,7 @@ def process(number, head, original_digest, apply):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--apply", action="store_true", help="write the eight reviewed descriptions")
+    parser.add_argument("--apply", action="store_true", help="write the reviewed descriptions")
     args = parser.parse_args()
     if args.apply and api("user")["login"].casefold() != "aghilliotti":
         raise RuntimeError("Use the GitHub CLI account that owns these pull requests.")
