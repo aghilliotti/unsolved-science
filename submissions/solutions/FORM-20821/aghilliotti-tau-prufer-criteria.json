@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20821",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": [
+    "GPT-6.2 Sol",
+    "Lean 4.36.0"
+  ],
+  "summary": "For a faithful finite-type torsion theory on a commutative ring, every torsion-free module is flat exactly when its Gabriel quotient is von Neumann regular and each finitely generated ideal extending to the unit ideal is projective. Gives criteria for the three named torsion theories.",
+  "date": "2026-11-30",
+  "payload": {
+    "theorem_scope": "Pandey–Pandey, Problem 11.2, p. 343, DOI 10.36347/sjpms.2026.v13i10.002. The second sentence uses a specified faithful finite-type hereditary torsion theory on a commutative ring. The first sentence is addressed by a finite-relation matrix criterion for each named radical over an arbitrary ring, with simpler commutative characterizations.",
+    "manuscript": "artifacts/aghilliotti-tau-prufer-criteria/SOLUTION.md",
+    "auxiliary_lean": "artifacts/aghilliotti-tau-prufer-criteria/TauPrufer.lean",
+    "verification_scope": "The manuscript proves the full statement. Lean verifies complementary ideal splitting, clearing denominators for regularity, and the finite-relation equivalence on commutative rings under a closure interface. The Gabriel-filter and localization steps, named radical identifications and left-module argument over arbitrary rings are written."
+  },
+  "proof_file": "artifacts/aghilliotti-tau-prufer-criteria/SOLUTION.md"
+}
