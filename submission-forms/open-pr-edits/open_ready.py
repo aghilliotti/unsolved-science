@@ -14,7 +14,7 @@ FORK = "aghilliotti/unsolved-science"
 OWNER = "aghilliotti"
 BASE = "b85742e2961a36d117d7f582c92b353e4e8127ad"
 FORMS = "47f0863c0298b61854de6bd0ee94da0bf3b67f49"
-NEXT_FORMS = "ffd309b7977c67bf6bf79dd956fa4d242e2bdb09"
+NEXT_FORMS = "3cc3ca317e7511cd83a8d762b1fb65123b71f3f6"
 FEED = "web/data/verified.json"
 
 @dataclass(frozen=True)
@@ -181,6 +181,15 @@ READY = (
     Submission("FORM-21190", "belief-composition-overlap",
                "21a2e66927656d334a897848eaf8b84c8479264f", ('OverlapKernel.lean', 'check.py', 'proof.md'),
                forms_revision=NEXT_FORMS),
+    Submission("FORM-21046", "steiner-embedding-minima",
+               "da28f87d20e2dad309bf7d499d04a29dfb1f4bb4", ('SOLUTION.md', 'patch11.txt', 'patch5.txt', 'verify.py'),
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("ARXC-30114", "translucent-reversal",
+               "a22e8a359ef35db3085ed5aa01d72347761142a6", ('Reversal.lean', 'SOLUTION.md', 'verify.py'),
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-20733", "lagged-borel-cantelli",
+               "26c462b0b40b7d34622e9dccbd0b51d56220176a", ('LaggedSummability.lean', 'SOLUTION.md'),
+               forms_revision=NEXT_FORMS),
 )
 
 # Reviewed distinct questions or a catalog-only audit. A changed head requires review.
@@ -191,6 +200,11 @@ DISTINCT = {
     "FORM-21183": {668: "fe5717f107e886fdb7f432897703ef1b64039508"},
 }
 DISTINCT_WHILE_OPEN = {
+    "ARXC-30114": {
+        992: ("88e2511b33b64294b47ed00f502b3b01f53e9e62",
+              "[ARXC-30114] Spec audit: truncated abstract, misfiled taxonomy, "
+              "and translucent automata problems solved in arXiv:2606.26683v1"),
+    },
     "ARXM-30044": {
         1260: ("cfef71645d659f00dd88b9b06dbf6ebd254dbf86",
                "[ARXM-30044] Solution: Lean 4 proof of Problem 5 "
@@ -446,7 +460,7 @@ def process(item, apply):
     notice = ""
     if item.pid in DISTINCT_WHILE_OPEN:
         numbers = ", ".join(f"#{number}" for number in DISTINCT_WHILE_OPEN[item.pid])
-        notice = f" (distinct questions share this catalog ID with {numbers}. Maintainer decides credit.)"
+        notice = f" (shares a catalog ID with {numbers}. Maintainer decides credit.)"
     if not apply:
         return f"READY {item.head[:12]} {title}{notice}"
     return open_pr(item, title, body) + notice
