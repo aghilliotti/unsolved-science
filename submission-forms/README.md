@@ -12,6 +12,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Checked PR forms with full fork CI pending
 
+### FORM-20070 · Solution: Global and Nash equilibrium of the quartic Freud energy
+
+[Copyable description](FORM-20070-freud-global-equilibrium-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46477374191)
+
 ### FORM-20223 · Solution: Solve Pell equations in cyclic refinements
 
 [Copyable description](FORM-20223-cyclic-pell-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46475390819)
