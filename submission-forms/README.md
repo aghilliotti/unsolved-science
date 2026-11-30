@@ -2,32 +2,6 @@
 
 Each form opens one upstream pull request with a filled title and checklist. The submission record credits **@aghilliotti**. The site awards points after upstream review and merge.
 
-## Open
-
-### ARXM-30137 · Reduce the Alon–Tarsi coefficient and construct a zero family
-
-**Points if merged** · 40 (reduction)
-
-[View upstream PR #584](https://github.com/Okidoki9903/unsolved-science/pull/584)
-
-### MATH-10169 · Construct simultaneous crossing and halving witnesses
-
-**Points if merged** · 40 (reduction)
-
-[View upstream PR #583](https://github.com/Okidoki9903/unsolved-science/pull/583)
-
-### ARXM-30132 · Construct nested bimagic squares over finite fields
-
-**Points if merged** · 40 (reduction)
-
-[View upstream PR #588](https://github.com/Okidoki9903/unsolved-science/pull/588)
-
-### PHYS-0001 · Reduce finite surface-code distance to voltage constraints
-
-**Points if merged** · 40 (reduction)
-
-[View upstream PR #585](https://github.com/Okidoki9903/unsolved-science/pull/585)
-
 ## Merged
 
 ### ARXM-30195 · Two predictors disprove signed-permutation identification
@@ -41,6 +15,12 @@ Each form opens one upstream pull request with a filled title and checklist. The
 **Points for this merged contribution** · 40 (reduction)
 
 [View upstream PR #550](https://github.com/Okidoki9903/unsolved-science/pull/550)
+
+### ARXM-30137 · Reduce the Alon–Tarsi coefficient and construct a zero family
+
+**Points for this merged contribution** · 40 (reduction)
+
+[View upstream PR #584](https://github.com/Okidoki9903/unsolved-science/pull/584)
 
 ### CS-0001 · Certify a sharp integral obstruction for the published rank-48 orbit
 
@@ -78,8 +58,26 @@ Each form opens one upstream pull request with a filled title and checklist. The
 
 [View upstream PR #554](https://github.com/Okidoki9903/unsolved-science/pull/554)
 
+### MATH-10169 · Construct simultaneous crossing and halving witnesses
+
+**Points for this merged contribution** · 40 (reduction)
+
+[View upstream PR #583](https://github.com/Okidoki9903/unsolved-science/pull/583)
+
 ### MATH-10170 · Construct a 95-tripod packing in a cube of side 20
 
 **Points for this merged contribution** · 40 (reduction)
 
 [View upstream PR #549](https://github.com/Okidoki9903/unsolved-science/pull/549)
+
+### ARXM-30132 · Construct nested bimagic squares over finite fields
+
+**Points for this merged contribution** · 40 (reduction)
+
+[View upstream PR #588](https://github.com/Okidoki9903/unsolved-science/pull/588)
+
+### PHYS-0001 · Reduce finite surface-code distance to voltage constraints
+
+**Points for this merged contribution** · 40 (reduction)
+
+[View upstream PR #585](https://github.com/Okidoki9903/unsolved-science/pull/585)
