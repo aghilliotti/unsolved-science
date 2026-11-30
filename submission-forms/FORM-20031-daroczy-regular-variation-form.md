@@ -2,7 +2,7 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-The upstream PR-event checks passed locally for fork head `318ddb6247d09651dfe05efd228481df6d713c7b` against `6a5cde34f0385f11950df97b248020067cdaca9d`, including the changed Lean proofs and Lean self-tests. Dot handles final review and opening. The additional hosted full-repository Lean scan is still running. [Fork Lean run](https://github.com/aghilliotti/unsolved-science/actions/runs/46508333848)
+Fork head `318ddb6247d09651dfe05efd228481df6d713c7b` passed the merge replay against upstream `6a5cde34f0385f11950df97b248020067cdaca9d` at 2026-11-30 20:38 UTC.
 
 [PR #815](https://github.com/Okidoki9903/unsolved-science/pull/815) audits the separate Schröder equation. This result answers the §6 uniqueness question for Daróczy’s equation.
 

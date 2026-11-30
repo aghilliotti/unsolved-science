@@ -4,7 +4,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (24)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (25)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -41,10 +41,6 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 ### FORM-21880 · Solution: Exact criteria for ordered Clifford lifting
 
 [Copyable description](FORM-21880-clifford-lifting-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46509517143)
-
-### FORM-20031 · Solution: Nonunique regularly varying Daróczy solutions
-
-[Copyable description](FORM-20031-daroczy-regular-variation-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46508333848)
 
 ### FORM-20080 · Solution: Open Problem 4.8.1: exact reciprocal-delay basins
 
@@ -117,6 +113,16 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
 ## Ready for Dot
+
+### FORM-20031 · Solution: Nonunique regularly varying Daróczy solutions
+
+**Points if merged** · 500 (solution)
+
+[PR #815](https://github.com/Okidoki9903/unsolved-science/pull/815) audits the separate Schröder equation. This result answers the §6 uniqueness question for Daróczy’s equation.
+
+A positive continuous solution of Daróczy’s equation is regularly varying of index −1, while its rescaled values x f(x) have subsequential limits 1 and 3. This answers Baron and Jarczyk’s §6 uniqueness question in the negative.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20031-daroczy-regular-variation?expand=1&title=%5BFORM-20031%5D+Solution%3A+Nonunique+regularly+varying+Dar%C3%B3czy+solutions&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20031%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20031%2Faghilliotti-daroczy-regular-variation.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AA+positive+continuous+solution+of+Dar%C3%B3czy%E2%80%99s+equation+is+regularly+varying+of+index+%E2%88%921%2C+while+its+rescaled+values+x+f%28x%29+have+subsequential+limits+1+and+3.+This+answers+Baron+and+Jarczyk%E2%80%99s+%C2%A76+uniqueness+question+in+the+negative.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20031%2Fartifacts%2Faghilliotti-daroczy-regular-variation%2FRegularVariation.lean%60.+Baron%E2%80%93Jarczyk+%C2%A76+p.22.+Lean+proves+the+whole+regular-variation+counterexample.+%23815+studies+other+equations.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20031-daroczy-regular-variation-form.md)
 
 ### FORM-20609 · Solution: Equal lengths without a common round quotient manifold
 
