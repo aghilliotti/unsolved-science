@@ -4,7 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (47)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (48)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
@@ -16,10 +16,17 @@ These branches passed their exact fork workflows. Upstream main advanced during 
 - [FORM-20648](FORM-20648-rickart-embedding-form.md)
 - [FORM-20128](FORM-20128-convex-partition-variance-form.md)
 - [FORM-20777](FORM-20777-compact-perturbations-of-d-symmetric-operators-form.md)
-- [FORM-20489](FORM-20489-small-quasi-contraction-form.md)
 - [FORM-20714](FORM-20714-sparse-complements-form.md)
 
 ## Ready to submit
+
+### FORM-20489 · Solution: Six-point quasi-contraction with no fixed point
+
+**Points if merged** · 500 (solution)
+
+Six points and two-element images refute §2 at coefficient 4/5. Lean proves the exact five-term all-pairs Hausdorff statement fails.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20489-small-quasi-contraction?expand=1&title=%5BFORM-20489%5D+Solution%3A+Six-point+quasi-contraction+with+no+fixed+point&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20489%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20489%2Faghilliotti-small-quasi-contraction.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Z3%2C+Python+3%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ASix+points+and+two-element+images+refute+%C2%A72+at+coefficient+4%2F5.+Lean+proves+the+exact+five-term+all-pairs+Hausdorff+statement+fails.%0A%0A%23%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Named+source+question+addressed+in+the+stated+domain.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20489%2Fartifacts%2Faghilliotti-small-quasi-contraction%2FQuasiCounterexample.lean%60.+Lu+et+al.+give+a+positive+subrange+and+a+cyclic+example.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20489-small-quasi-contraction-form.md)
 
 ### FORM-20722 · Solution: Characterize integral sum graphs by rational rank
 
@@ -868,14 +875,6 @@ Disproves Vempala’s 2010 Conjecture 26. A finite convex partition of each prod
 **Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46416534722).
 
 Answers the norm-closure question negatively. The zero-first-weight limit of infinite-multiplicity D-symmetric shifts has an adjoint-derivation block that no compact perturbation can remove. An additional square-zero partial isometry has exact distance 1/2 from the set.
-
-### FORM-20489 · Solution: Six-point quasi-contraction with no fixed point
-
-**Points if merged** · 500 (solution)
-
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46416460619).
-
-Six points and two-element images refute §2 at coefficient 4/5. Lean proves the exact five-term all-pairs Hausdorff statement fails.
 
 ### FORM-20714 · Solution: Realize every density for highly sparse sets
 
