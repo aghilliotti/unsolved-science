@@ -437,9 +437,10 @@
     }
   },
   "dot_base_checkpoint": {
-    "upstream_main_sha": "5b3013fcc8479b8e4b5a6181f1cade2a2ace5101",
+    "upstream_main_sha": "4ea6462def0adb021fd4fa440a352d11fd530a3b",
+    "full_workflow_base_sha": "5b3013fcc8479b8e4b5a6181f1cade2a2ace5101",
     "status": "pending",
-    "reason": "Upstream changed the auto-merge script, workflow, and unit tests."
+    "reason": "Only unrelated CS-10038 and ARXC-30110 entries were added after the latest workflow inputs changed."
   },
   "proof_scope_holds": {
     "acc425681f6d8bd81bb1e5be36c9213474b8f5f7": {

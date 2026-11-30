@@ -2,7 +2,7 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-**Current-base revalidation underway.** Last checked on upstream `6a5cde34f0385f11950df97b248020067cdaca9d`. The exact head is being replayed on `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`.
+**Current-base revalidation underway.** Last checked on upstream `6a5cde34f0385f11950df97b248020067cdaca9d`. The exact head is being replayed on `4ea6462def0adb021fd4fa440a352d11fd530a3b`.
 
 Fork head `16f31d201793ca1eb5b6d26291be6cbc309ff1d1` passed the merge replay against upstream `6a5cde34f0385f11950df97b248020067cdaca9d` at 2026-11-30 20:12 UTC.
 

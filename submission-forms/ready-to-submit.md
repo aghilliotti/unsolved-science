@@ -2,7 +2,7 @@
 
 Dot handles final review and opens upstream pull requests. Each contribution credits @aghilliotti. Each form has the exact title and description for review. Older entries under evidence review are listed in the main index.
 
-**Current-base revalidation underway.** Upstream main advanced to `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`. Rows awaiting replay show their last checked base. Their saved descriptions remain available for review.
+**Current-base revalidation underway.** Upstream main advanced to `4ea6462def0adb021fd4fa440a352d11fd530a3b`. Rows awaiting replay show their last checked base. Their saved descriptions remain available for review.
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
