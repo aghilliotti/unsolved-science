@@ -192,9 +192,10 @@ def render_fallback(row, body, *, status_note="", snapshot_only=False):
         f"**[Open the prefilled GitHub form]({row['url']})**\n\n"
         f"[Open the short GitHub form]({short}) if you need to copy the description below. "
     )
+    handoff = "" if snapshot_only else "**Ready for Dot.** Dot performs final review and opens the upstream PR.\n\n"
     return (
         f"# {row['title']}\n\n"
-        f"{status}{links}"
+        f"{handoff}{status}{links}"
         f"[Submission and evidence]({evidence})\n\n"
         f"## Title\n\n{fence}text\n{row['title']}\n{fence}\n\n"
         f"## Description\n\n{fence}markdown\n{body}{fence}\n"

@@ -1,16 +1,16 @@
 # Unsolved Science submission forms
 
-Each primary link fills in one upstream pull request’s title and description. Use the short link and copy block if needed. The submission record credits **@aghilliotti**. The site awards points after upstream review and merge.
+Dot performs final review and opens upstream pull requests. Each form provides the exact title, description and fork head for review. The submission record credits **@aghilliotti**. The site awards points after upstream review and merge.
 
-Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
+Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready-to-submit table (2)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready for Dot table (2)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
 
-## Checked PR forms with full fork CI pending
+## Ready for Dot · additional fork Lean pending
 
 ### FORM-20070 · Solution: Global and Nash equilibrium of the quartic Freud energy
 
@@ -86,7 +86,7 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-20127** · [View upstream PR #2392](https://github.com/Okidoki9903/unsolved-science/pull/2392) (open)
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
-## Ready to submit
+## Ready for Dot
 
 ### FORM-20735 · Solution: The sharp 2n−1 bound on palindromic factor length
 

@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "reviewer": "Dot",
+  "upstream_repository": "Okidoki9903/unsolved-science",
+  "fork_repository": "aghilliotti/unsolved-science",
+  "entries": [
+    {
+      "problem_id": "FORM-20070",
+      "contribution_type": "solution",
+      "status": "READY FOR DOT",
+      "base_branch": "main",
+      "checked_base_sha": "c863d427694e40e6b5414d61c59eab8ab6beb55d",
+      "head_branch": "submit/form-20070-freud-global-equilibrium",
+      "head_sha": "b3ebb3c2e311eef3ea5200bae02a5ec652d3f340",
+      "title": "[FORM-20070] Solution: Global and Nash equilibrium of the quartic Freud energy",
+      "body": "## Contribution\n\n- **Type:** solution\n- **Problem:** FORM-20070\n- **Submission file:** submissions/solutions/FORM-20070/aghilliotti-freud-global-equilibrium.json\n- **Models / engines used:** GPT-6.2 Sol, Lean 4.36.0\n\n### Summary\n\nAnswers §4 for the quartic Freud weight with mass at zero. For positive mass in even degree every admissible configuration has a one-particle descent to unboundedly negative energy, ruling out global and one-particle Nash minima. In odd degree or at zero mass, the zeros uniquely minimize the ordered energy.\n\n## Checklist (all PRs)\n- [x] Submission layout follows repository rules.\n- [x] Local CLI and PR-diff checks passed.\n- [x] Public handle only.\n- [x] Artifacts stay in the problem folder.\n- [x] Problem brief and known dead ends reviewed.\n- [x] Verifiers, tools, scripts, schemas and workflows unchanged.\n\n### Solution / milestone\n- [x] Solves the named source question.\n- [x] Anti-loophole rule followed.\n- No registered verifier. Manual statement review.\n\n## Notes for the maintainer\nRun from repository root using `python3 tools/lean_check.py --require-compile submissions/solutions/FORM-20070/artifacts/aghilliotti-freud-global-equilibrium/FreudEnergy.lean`. The energy and descent proofs use the published ladder and critical equations. The supplemental degree-two local threshold has a written proof and exact symbolic checks.\n\nCredited contributor @aghilliotti.\n",
+      "files": [
+        "submissions/solutions/FORM-20070/aghilliotti-freud-global-equilibrium.json",
+        "submissions/solutions/FORM-20070/artifacts/aghilliotti-freud-global-equilibrium/DEGREE-TWO.md",
+        "submissions/solutions/FORM-20070/artifacts/aghilliotti-freud-global-equilibrium/FreudEnergy.lean",
+        "submissions/solutions/FORM-20070/artifacts/aghilliotti-freud-global-equilibrium/SOLUTION.md",
+        "submissions/solutions/FORM-20070/artifacts/aghilliotti-freud-global-equilibrium/verify_degree_two.py"
+      ],
+      "fork_verification": "full_lean_pending",
+      "form": "FORM-20070-freud-global-equilibrium-form.md",
+      "pending_fork_lean_run": "https://github.com/aghilliotti/unsolved-science/actions/runs/46477374191"
+    },
+    {
+      "problem_id": "FORM-20835",
+      "contribution_type": "solution",
+      "status": "READY FOR DOT",
+      "base_branch": "main",
+      "checked_base_sha": "c863d427694e40e6b5414d61c59eab8ab6beb55d",
+      "head_branch": "submit/form-20835-twin-kernels",
+      "head_sha": "2751268317932caeb2bcc36c15c3d68c3cd27d9d",
+      "title": "[FORM-20835] Solution: Characterize ternary adjacency-kernel bases by false-twin quotients",
+      "body": "## Contribution\n\n- **Type:** solution\n- **Problem:** FORM-20835\n- **Submission file:** submissions/solutions/FORM-20835/aghilliotti-ternary-kernels.json\n- **Models / engines used:** GPT-6.2 Sol (medium), Lean 4.36, Mathlib, Python\n\n### Summary\nFor Problem 1.1, false-twin multiplicities and the quotient Graver basis characterize ternary adjacency-kernel bases. The published Graver bound gives an induced subgraph of at most 2^r(2r+1)^r vertices that preserves the answer at rank r.\n\n## Checklist (all PRs)\n- [x] Submission layout follows repository rules.\n- [x] Local CLI and PR-diff checks passed.\n- [x] Public handle only.\n- [x] Artifacts stay in the problem folder.\n- [x] Problem brief and known dead ends reviewed.\n- [x] Verifiers, tools, scripts, schemas and workflows unchanged.\n\n### Solution / milestone\n- [x] Solves the named source question.\n- [x] Anti-loophole rule followed.\n- No registered verifier. Manual statement review.\n\n## Notes for the maintainer\nEarlier PR #2262 concerns Problem 1.2 (row space). We solve Problem 1.1 (nullspace). The first verified solution for this catalog ID gets credit. Lean checks the graph criterion and induced truncation from a primitive bound. The manuscript applies that bound and proves the degree-three reduction. From root run `python tools/lean_check.py --require-compile --changed origin/main`. From artifacts run `python verify.py`.\n\nCredited contributor @aghilliotti.\n",
+      "files": [
+        "submissions/solutions/FORM-20835/aghilliotti-ternary-kernels.json",
+        "submissions/solutions/FORM-20835/artifacts/aghilliotti-ternary-kernels/GraphNull.lean",
+        "submissions/solutions/FORM-20835/artifacts/aghilliotti-ternary-kernels/SOLUTION.md",
+        "submissions/solutions/FORM-20835/artifacts/aghilliotti-ternary-kernels/TwinQuotient.lean",
+        "submissions/solutions/FORM-20835/artifacts/aghilliotti-ternary-kernels/verify.py"
+      ],
+      "fork_verification": "passed",
+      "form": "FORM-20835-ternary-kernels-form.md"
+    },
+    {
+      "problem_id": "FORM-20223",
+      "contribution_type": "solution",
+      "status": "READY FOR DOT",
+      "base_branch": "main",
+      "checked_base_sha": "c863d427694e40e6b5414d61c59eab8ab6beb55d",
+      "head_branch": "submit/form-20223-cyclic-pell-solver",
+      "head_sha": "4082776c4b1818a9fe1edfcfcdd80dab30faa300",
+      "title": "[FORM-20223] Solution: Solve Pell equations in cyclic refinements",
+      "body": "## Contribution\n\n- **Type:** solution\n- **Problem:** FORM-20223\n- **Submission file:** submissions/solutions/FORM-20223/aghilliotti-cyclic-pell.json\n- **Models / engines used:** GPT-6.2 Sol (medium), Lean 4.36, Mathlib, Python, SymPy, mpmath\n\n### Summary\nThe manuscript gives a terminating algorithm that decides solvability and parameterizes all Pell solutions over each integral cyclic refinement in Open Problem 20. Lean verifies the inverse Fourier divisibility step, residue invariance and an explicit case where local solutions fail joint integrality.\n\n## Checklist (all PRs)\n- [x] Submission layout follows repository rules.\n- [x] Local CLI and PR-diff checks passed.\n- [x] Public handle only.\n- [x] Artifacts stay in the problem folder.\n- [x] Problem brief and known dead ends reviewed.\n- [x] Verifiers, tools, scripts, schemas and workflows unchanged.\n\n### Solution / milestone\n- [x] Solves the named source question.\n- [x] Anti-loophole rule followed.\n- No registered verifier. Manual statement review.\n\n## Notes for the maintainer\nSOLUTION.md gives global termination. Supplemental Lean checks cyclic residue assembly. From root run `python tools/lean_check.py --require-compile submissions/solutions/FORM-20223/artifacts/*/*.lean`. Run `python verify.py` in that artifact directory for eight exact fixtures and a 6,561-pair exhaustive box.\n\nCredited contributor @aghilliotti.\n",
+      "files": [
+        "submissions/solutions/FORM-20223/aghilliotti-cyclic-pell.json",
+        "submissions/solutions/FORM-20223/artifacts/aghilliotti-cyclic-pell/CyclicPell.lean",
+        "submissions/solutions/FORM-20223/artifacts/aghilliotti-cyclic-pell/SOLUTION.md",
+        "submissions/solutions/FORM-20223/artifacts/aghilliotti-cyclic-pell/solver.py",
+        "submissions/solutions/FORM-20223/artifacts/aghilliotti-cyclic-pell/verify.py"
+      ],
+      "fork_verification": "full_lean_pending",
+      "form": "FORM-20223-cyclic-pell-form.md",
+      "pending_fork_lean_run": "https://github.com/aghilliotti/unsolved-science/actions/runs/46475390819"
+    },
+    {
+      "problem_id": "FORM-20735",
+      "contribution_type": "solution",
+      "status": "READY FOR DOT",
+      "base_branch": "main",
+      "checked_base_sha": "c863d427694e40e6b5414d61c59eab8ab6beb55d",
+      "head_branch": "submit/form-20735-palindromic-factor-width",
+      "head_sha": "f222556ad01afdce9ed6a79c1d0535a44eef7d84",
+      "title": "[FORM-20735] Solution: The sharp 2n−1 bound on palindromic factor length",
+      "body": "## Contribution\n\n- **Type:** solution\n- **Problem:** FORM-20735\n- **Submission file:** submissions/solutions/FORM-20735/aghilliotti-palindromic-factor-width.json\n- **Models / engines used:** GPT-6.2 Sol (medium), Lean 4.36\n\n### Summary\nAnswers Néraud's Question 3.6.17.2 and Saarela's question after Theorem 7. If all prefixes of a finite or infinite word have palindromic length at most n≥1, every factor has palindromic length at most 2n−1. Saarela's published Example 9 proves sharpness for unrestricted alphabets.\n\n## Checklist (all PRs)\n- [x] Submission layout follows repository rules.\n- [x] Local CLI and PR-diff checks passed.\n- [x] Public handle only.\n- [x] Artifacts stay in the problem folder.\n- [x] Problem brief and known dead ends reviewed.\n- [x] Verifiers, tools, scripts, schemas and workflows unchanged.\n\n### Solution / milestone\n- [x] Solves the named source question.\n- [x] Anti-loophole rule followed.\n- No registered verifier. Manual statement review.\n\n## Notes for the maintainer\nFrom the repo root run `python3 tools/lean_check.py --require-compile submissions/solutions/FORM-20735/artifacts/aghilliotti-palindromic-factor-width/PalindromicWidth.lean`. Néraud §3.6 Q3.6.17.2, Saarela §3 and §8. Lean proves the full finite and infinite upper bound. Sharpness is Saarela Example 9. Open #1857 covers the distinct Q2.4.17.3.\n\nCredited contributor @aghilliotti.\n",
+      "files": [
+        "submissions/solutions/FORM-20735/aghilliotti-palindromic-factor-width.json",
+        "submissions/solutions/FORM-20735/artifacts/aghilliotti-palindromic-factor-width/PalindromicWidth.lean",
+        "submissions/solutions/FORM-20735/artifacts/aghilliotti-palindromic-factor-width/SOLUTION.md"
+      ],
+      "fork_verification": "passed",
+      "form": "FORM-20735-palindromic-factor-width-form.md"
+    }
+  ]
+}

@@ -270,8 +270,7 @@
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
-  "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
-  "upstream_creation_note": "The latest automated attempt to create an upstream PR returned HTTP 403. The forms can be opened directly in GitHub.",
+  "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",
   "hold_reasons": {
     "FORM-20733": "[PR #2009](https://github.com/Okidoki9903/unsolved-science/pull/2009) gives an overlapping periodic counterexample. Review of the full article and its exact hypotheses is pending.",
     "ARXC-30020": "The written hardness proof was reviewed. Lean checks supporting statements, and the finite replay checks test instances. Full proof or exact verification of the stated equivalence is pending.",
