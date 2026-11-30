@@ -41,10 +41,6 @@
       "head": "acb1cf2abfd91bb1ef3a690f95ce2a44a34c6470",
       "basis": "Lean book_super_edge_magic checks the exact source book graph in its spine and page edge-slot model, vertex and edge label bijections, and all magic totals for arbitrary page counts."
     },
-    "submit/form-20733-lagged-borel-cantelli": {
-      "head": "a8d9f12da32d8bd6cd3a69c21829e89f3068ae19",
-      "basis": "Lean proves the full measurable-event counterexample for every open lag in the published abstract, with summable lag products and both nonsummable marginal series. Supplementary written criterion excluded from the recorded claim."
-    },
     "submit/form-20794-dreidel-first-ruin-ratio-exact": {
       "head": "39b94fa5e992d35c9352c4abb349a3aa63f6d61b",
       "basis": "An exact rational absorbing-state computation covers every reachable state of the printed first-ruin game with two players and three tokens. It yields a counterexample to the universal ratio conjecture. The Lean finite matrix certificate supports the written first-step moment derivation."
@@ -176,8 +172,19 @@
     "submit/form-20739-partition-signs-lean": {
       "head": "4de9679b07e63e2cc2317e045b6ee8427802a3bf",
       "basis": "Full universal Lean sign proof for all four source classes from exact normalized recurrence (2), with manuscript deriving the source recurrence and independent integer witness replay."
+    },
+    "submit/form-21157-weak-set-contraction": {
+      "head": "8386966abb61971fd277d48992ad3ada507ee4a2",
+      "basis": "Peer-reviewed source Problem 1.3 and pinned proof of the sharp control minorant; existence follows by the cited Corollary 2.5."
+    },
+    "submit/form-20299-vanishing-berezin-coefficients": {
+      "head": "015e03f2da5aa95fc7915aac5ca2c95794af8d42",
+      "basis": "Peer-reviewed Problem 8 disproof for every positive m; exact Lean kernel and coefficient obstruction with written analytic bridge."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
-  "upstream_creation_note": "The latest automated attempt to create an upstream PR returned HTTP 403. The forms can be opened directly in GitHub."
+  "upstream_creation_note": "The latest automated attempt to create an upstream PR returned HTTP 403. The forms can be opened directly in GitHub.",
+  "hold_reasons": {
+    "FORM-20733": "[PR #2009](https://github.com/Okidoki9903/unsolved-science/pull/2009) gives an overlapping periodic counterexample. Review of the full article and its exact hypotheses is pending."
+  }
 }

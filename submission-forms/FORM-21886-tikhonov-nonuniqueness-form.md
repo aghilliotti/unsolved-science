@@ -1,3 +1,3 @@
 # [FORM-21886] Solution: Tikhonov regularization can have unbounded multiplicity
 
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46410920495).
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
