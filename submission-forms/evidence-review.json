@@ -260,6 +260,10 @@
     "submit/form-21747-endpoint-nsc": {
       "head": "a9ed5fffbd1ebf615409dbdd1dc5d095e6cb4647",
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
+    },
+    "submit/form-20376-poisson-complement-norm": {
+      "head": "2f0948d81c667a7f9488f5f071c59a9303acd103",
+      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
