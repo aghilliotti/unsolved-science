@@ -20,7 +20,8 @@
     "https://doi.org/10.1006/aama.1998.0615",
     "https://doi.org/10.5802/afst.1469",
     "https://doi.org/10.1216/JCA-2014-6-2-173",
-    "https://doi.org/10.1080/00949650410001690079"
+    "https://doi.org/10.1080/00949650410001690079",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4498913/"
   ],
   "payload": {
     "result": "For fixed positive finite capacities the property holds iff the graph has an isolated vertex (vacuous) or is chordal bipartite. For unbounded tables padded induced cycles give a finite equivalent test with sharp total bound I+J−3.",
@@ -35,6 +36,6 @@
     ],
     "reproduction": "Run python3 verify.py --verify in the artifact directory to compare 4,608 small patterns against a separate exact fiber census and check unequal finite capacities and sharpness examples. Run tools/lean_check.py --require-compile on PositiveMarginProof.lean from the repository root.",
     "source_question": "Yoshida (2010), Problem 4, pp. 20–21, and Rapallo–Yoshida (2010), Problem 1, p. 804, ask about the allowed-cell patterns for positive-margin two-way table fibers.",
-    "prior_work": "Rapallo–Yoshida Eq. (11) and Corollary 1 give bounded simple-cycle reachability. Their Corollary 2 reproduces Aoki–Takemura’s unbounded induced-cycle Markov basis. Ohsugi–Hibi characterize quadratic generation for unrestricted margins. Kahle–Rauh–Sullivant Lemma 2.5 gives criteria in terms of an ideal decomposition, equivalent in the prime case under its hypotheses. The positive-margin saturation obstruction and the sharp unbounded cutoff are proved directly here."
+    "prior_work": "Rapallo–Yoshida Eq. (11) and Corollary 1 give bounded simple-cycle reachability. Their Corollary 2 reproduces Aoki–Takemura’s unbounded induced-cycle Markov basis. Erdős–Kiss–Miklós–Soukup Lemma 4 gives the binary chord toggle, and Theorem 5 specializes to 4-cycle connectivity at unit capacities for chordal bipartite support. Ohsugi–Hibi characterize quadratic generation for unrestricted margins. Kahle–Rauh–Sullivant Lemma 2.5 gives criteria in terms of an ideal decomposition, equivalent in the prime case under its hypotheses. The positive-margin saturation obstruction and the sharp unbounded cutoff are proved directly here."
   }
 }
