@@ -2,10 +2,10 @@
   "updated_at": "2026-11-30",
   "note": "Machine-verified breakthroughs only: Lean 4 proofs (compiled, no sorry, standard axioms) and results accepted by a registered verifier. Spec audits, reductions and dead ends are excluded.",
   "counts": {
-    "lean4": 28,
+    "lean4": 29,
     "machine": 5,
-    "total": 33,
-    "problems": 31
+    "total": 34,
+    "problems": 32
   },
   "entries": [
     {
@@ -479,6 +479,24 @@
       "problem_path": "/problems/#CS-10004",
       "handle_url": "https://github.com/NOELOO6",
       "milestone_id": "CS-10004.M1"
+    },
+    {
+      "problem_id": "FORM-20322",
+      "title": "Polynomial inclusions: Definitions, applications, and open problems",
+      "domain": "Formal Sciences",
+      "field": "Mathematics",
+      "subfield": "Analysis & PDEs",
+      "contribution_type": "solution",
+      "kind": "lean4",
+      "handle": "aghilliotti",
+      "date": "2026-11-30",
+      "summary": "Refutes Yuan and Liu's planar Laurent-truncation conjecture. One bounded Jordan domain has infinitely many sections with transverse crossings. Analytic examples fail at arbitrarily late orders, while for each smooth Jordan domain all sufficiently late sections give polynomial inclusions.",
+      "submission_path": "submissions/solutions/FORM-20322/aghilliotti-laurent-truncation-crossings.json",
+      "submission_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-20322/aghilliotti-laurent-truncation-crossings.json",
+      "proof_path": "submissions/solutions/FORM-20322/artifacts/aghilliotti-laurent-truncation-crossings/Truncation.lean",
+      "proof_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-20322/artifacts/aghilliotti-laurent-truncation-crossings/Truncation.lean",
+      "problem_path": "/problems/#FORM-20322",
+      "handle_url": "https://github.com/aghilliotti"
     },
     {
       "problem_id": "FORM-21605",

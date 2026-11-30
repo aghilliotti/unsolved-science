@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20322",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Lean 4.36.0", "Mathlib 4.36.0"],
+  "date": "2026-11-30",
+  "summary": "Refutes Yuan and Liu's planar Laurent-truncation conjecture. One bounded Jordan domain has infinitely many sections with transverse crossings. Analytic examples fail at arbitrarily late orders, while for each smooth Jordan domain all sufficiently late sections give polynomial inclusions.",
+  "proof_file": "artifacts/aghilliotti-laurent-truncation-crossings/Truncation.lean",
+  "payload": {
+    "source_scope": "Yuan and Liu 2023, §5 after Figure 3, the planar conjecture about truncating the exterior Riemann map as in (5.1).",
+    "analytic_fixture": "F(z) = z(1 + (9/10) z^-3)^(2/3). Its order-two section crosses transversely at the images of the two unit-circle points with real part 5/6.",
+    "infinite_counterexample": "A uniformly convergent sequence of reciprocal disk maps preserves injectivity on the closed disk and a transverse crossing at each of infinitely many specified section orders.",
+    "positive_scope": "Smooth Jordan inputs have eventual valid sections with Hausdorff convergence. With dilation before truncation, every bounded Jordan boundary admits Hausdorff approximation by polynomial-inclusion boundaries.",
+    "verification_scope": "Lean verifies the explicit order-two example. The written proof gives the infinite counterexample and the smooth theorem using the cited conformal-mapping results."
+  },
+  "references": [
+    "https://doi.org/10.1016/j.jmps.2023.105440",
+    "https://par.nsf.gov/servlets/purl/10500897",
+    "https://projecteuclid.org/journals/bulletin-of-the-american-mathematical-society/volume-83/issue-5/Coefficients-of-univalent-functions/bams/1183539445.pdf",
+    "https://doi.org/10.1007/978-3-662-02770-7"
+  ]
+}
