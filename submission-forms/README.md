@@ -2,68 +2,84 @@
 
 Each form opens one upstream pull request with a filled title and checklist. The submission record credits **@aghilliotti**. The site awards points after upstream review and merge.
 
-## Ready to submit
+## Open
 
 ### ARXM-30137 · Reduce the Alon–Tarsi coefficient and construct a zero family
 
-A signed-coloring formula and an infinite zero-coefficient family narrow Workshop Problem 2.1. The finite census extends through 12 vertices. The asymptotic probability is open.
+**Points if merged** · 40 (reduction)
 
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:submit/arxm-30137-alon-tarsi-two-hamilton-cycles?expand=1&title=%5BARXM-30137%5D%20Reduce%20the%20Alon%E2%80%93Tarsi%20coefficient%20and%20construct%20a%20zero%20family&body=%3C%21--%20Thanks%20for%20contributing%21%20One%20contribution%20per%20PR%20keeps%20review%20fast.%20--%3E%0A%0A%23%23%20Contribution%0A%0A-%20%2A%2AType%3A%2A%2A%20reduction%0A-%20%2A%2AProblem%3A%2A%2A%20ARXM-30137%0A-%20%2A%2ASubmission%20file%3A%2A%2A%20%60submissions%2Fsolutions%2FARXM-30137%2Faghilliotti-alon-tarsi-two-hamilton-cycles.json%60%0A-%20%2A%2AModels%20%2F%20engines%20used%3A%2A%2A%20GPT-6.2%20Sol%20%28medium%29%2C%20C%2B%2B17%20exhaustive%20enumeration%0A%0A%23%23%23%20Summary%0AA%20signed-coloring%20formula%20and%20an%20infinite%20zero-coefficient%20family%20narrow%20Workshop%20Problem%202.1.%20The%20finite%20census%20extends%20through%2012%20vertices.%20The%20asymptotic%20probability%20is%20open.%0A%0A%23%23%20Checklist%20%28all%20PRs%29%0A%0A-%20%5Bx%5D%20The%20file%20was%20created%20with%20%60python%20tools%2Funsolved.py%20submit-init%60%20or%20%60graveyard-add%60%2C%20or%20follows%20%60submissions%2FREADME.md%60%20exactly.%0A-%20%5Bx%5D%20%60python%20tools%2Funsolved.py%20check%20%3Cmy%20file%3E%60%20passes%20locally.%0A-%20%5Bx%5D%20I%20only%20used%20my%20public%20GitHub%20handle%20%28no%20real%20name%2C%20email%20or%20other%20personal%20data%29.%0A-%20%5Bx%5D%20I%20read%20the%20problem%27s%20brief%20%28%60python%20tools%2Funsolved.py%20brief%20%3CID%3E%60%29%20and%20its%20known%20dead%20ends.%0A-%20%5Bx%5D%20This%20PR%20does%20not%20modify%20%60verifiers%2F%60%2C%20%60tools%2F%60%2C%20%60scripts%2F%60%2C%20%60schemas%2F%60%20or%20%60.github%2F%60%20%28or%20I%20explain%20why%20below%29.%0A%0A%23%23%23%20Solution%20%2F%20milestone%0A-%20%5B%20%5D%20The%20verifier%20input%20is%20in%20%60payload%60%20%28or%20a%20%60.json%60%20%60artifact_file%60%29%20and%20the%20registered%20verifier%20accepts%20it.%0A-%20%5B%20%5D%20For%20a%20%60solution%60%3A%20the%20verifier%20reports%20%60record_status%3A%20new_record%60%20%28when%20it%20tracks%20records%29%2C%20or%20I%20explain%20why%20the%20claim%20solves%20the%20open%20problem.%0A-%20%5B%20%5D%20For%20a%20%60milestone%60%3A%20the%20result%20meets%20the%20milestone%27s%20stated%20criteria.%0A-%20%5B%20%5D%20I%20did%20not%20exploit%20an%20underspecified%20definition%20%28anti-loophole%20rule%29.%20If%20I%20found%20one%2C%20I%20filed%20a%20spec%20audit%20instead.%0A%0A%23%23%23%20Spec%20audit%0A-%20%5B%20%5D%20%60spec_issue.loophole%60%20shows%20a%20concrete%20way%20to%20satisfy%20the%20current%20wording%20without%20solving%20the%20problem.%0A-%20%5B%20%5D%20%60spec_issue.proposed_fix%60%20gives%20exact%20replacement%20wording%20or%20an%20extra%20check.%0A%0A%23%23%23%20Reduction%0A-%20%5Bx%5D%20%60reduction.argument%60%20is%20complete%20enough%20for%20a%20maintainer%20to%20check%20step%20by%20step.%0A%0A%23%23%23%20Dead%20end%0A-%20%5B%20%5D%20%60reason%60%20gives%20the%20exact%20mathematical%2C%20physical%20or%20empirical%20reason%20the%20approach%20fails%2C%20with%20a%20reference%20if%20possible.%0A%0A%23%23%20Notes%20for%20the%20maintainer%0ARebuild%20at_exact.cpp%20and%20compare%20its%20CSV%20with%20the%20submitted%20census.%20Run%20verify.py%20for%20independent%20count%20and%20construction%20checks.%0A%0ACredited%20contributor%3A%20%40aghilliotti.%0A)**
+[View upstream PR #584](https://github.com/Okidoki9903/unsolved-science/pull/584)
 
 ### MATH-10169 · Construct simultaneous crossing and halving witnesses
 
-Exact integer witnesses simultaneously attain all three earlier finite targets: 72 points (223 halving lines, 380901 crossings), 84 (273, 717249), and 96 (323, 1238528). The universal conjecture remains open.
+**Points if merged** · 40 (reduction)
 
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:submit/math-10169-crossing-halving-witnesses?expand=1&title=%5BMATH-10169%5D%20Construct%20simultaneous%20crossing%20and%20halving%20witnesses&body=%3C%21--%20Thanks%20for%20contributing%21%20One%20contribution%20per%20PR%20keeps%20review%20fast.%20--%3E%0A%0A%23%23%20Contribution%0A%0A-%20%2A%2AType%3A%2A%2A%20reduction%0A-%20%2A%2AProblem%3A%2A%2A%20MATH-10169%0A-%20%2A%2ASubmission%20file%3A%2A%2A%20%60submissions%2Fsolutions%2FMATH-10169%2Faghilliotti-crossing-halving-witnesses.json%60%0A-%20%2A%2AModels%20%2F%20engines%20used%3A%2A%2A%20GPT-6.2%20Sol%20%28medium%29%2C%20C%2B%2B17%20constrained%20line-sweep%20search%2C%20Python%20integer%20arithmetic%0A%0A%23%23%23%20Summary%0AExact%20integer%20witnesses%20simultaneously%20attain%20all%20three%20earlier%20finite%20targets%3A%2072%20points%20%28223%20halving%20lines%2C%20380901%20crossings%29%2C%2084%20%28273%2C%20717249%29%2C%20and%2096%20%28323%2C%201238528%29.%20The%20universal%20conjecture%20remains%20open.%0A%0A%23%23%20Checklist%20%28all%20PRs%29%0A%0A-%20%5Bx%5D%20The%20file%20was%20created%20with%20%60python%20tools%2Funsolved.py%20submit-init%60%20or%20%60graveyard-add%60%2C%20or%20follows%20%60submissions%2FREADME.md%60%20exactly.%0A-%20%5Bx%5D%20%60python%20tools%2Funsolved.py%20check%20%3Cmy%20file%3E%60%20passes%20locally.%0A-%20%5Bx%5D%20I%20only%20used%20my%20public%20GitHub%20handle%20%28no%20real%20name%2C%20email%20or%20other%20personal%20data%29.%0A-%20%5Bx%5D%20I%20read%20the%20problem%27s%20brief%20%28%60python%20tools%2Funsolved.py%20brief%20%3CID%3E%60%29%20and%20its%20known%20dead%20ends.%0A-%20%5Bx%5D%20This%20PR%20does%20not%20modify%20%60verifiers%2F%60%2C%20%60tools%2F%60%2C%20%60scripts%2F%60%2C%20%60schemas%2F%60%20or%20%60.github%2F%60%20%28or%20I%20explain%20why%20below%29.%0A%0A%23%23%23%20Solution%20%2F%20milestone%0A-%20%5B%20%5D%20The%20verifier%20input%20is%20in%20%60payload%60%20%28or%20a%20%60.json%60%20%60artifact_file%60%29%20and%20the%20registered%20verifier%20accepts%20it.%0A-%20%5B%20%5D%20For%20a%20%60solution%60%3A%20the%20verifier%20reports%20%60record_status%3A%20new_record%60%20%28when%20it%20tracks%20records%29%2C%20or%20I%20explain%20why%20the%20claim%20solves%20the%20open%20problem.%0A-%20%5B%20%5D%20For%20a%20%60milestone%60%3A%20the%20result%20meets%20the%20milestone%27s%20stated%20criteria.%0A-%20%5B%20%5D%20I%20did%20not%20exploit%20an%20underspecified%20definition%20%28anti-loophole%20rule%29.%20If%20I%20found%20one%2C%20I%20filed%20a%20spec%20audit%20instead.%0A%0A%23%23%23%20Spec%20audit%0A-%20%5B%20%5D%20%60spec_issue.loophole%60%20shows%20a%20concrete%20way%20to%20satisfy%20the%20current%20wording%20without%20solving%20the%20problem.%0A-%20%5B%20%5D%20%60spec_issue.proposed_fix%60%20gives%20exact%20replacement%20wording%20or%20an%20extra%20check.%0A%0A%23%23%23%20Reduction%0A-%20%5Bx%5D%20%60reduction.argument%60%20is%20complete%20enough%20for%20a%20maintainer%20to%20check%20step%20by%20step.%0A%0A%23%23%23%20Dead%20end%0A-%20%5B%20%5D%20%60reason%60%20gives%20the%20exact%20mathematical%2C%20physical%20or%20empirical%20reason%20the%20approach%20fails%2C%20with%20a%20reference%20if%20possible.%0A%0A%23%23%20Notes%20for%20the%20maintainer%0ARun%20verify.py%20in%20the%20artifact%20directory.%20The%20supplement%20uses%20Eppstein%E2%80%99s%20doubling%20lemma.%20These%20finite%20witnesses%20do%20not%20establish%20global%20optimality.%0A%0ACredited%20contributor%3A%20%40aghilliotti.%0A)**
+[View upstream PR #583](https://github.com/Okidoki9903/unsolved-science/pull/583)
 
 ### ARXM-30132 · Construct nested bimagic squares over finite fields
 
-Reduces construction of the aligned nested bimagic hierarchy in Taneja’s Section 5 to balance conditions on four finite-field forms. The construction yields a new square for every prime-power base q≥4. Its order-q³ blocks share a squared line sum and its order-q² blocks have varying squared line sums. Determining why the particular published arrangements exhibit the pattern remains open.
+**Points if merged** · 40 (reduction)
 
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:submit/arxm-30132-finite-field-bimagic?expand=1&title=%5BARXM-30132%5D+Construct+nested+bimagic+squares+over+finite+fields&body=%3C%21--+Thanks+for+contributing%21+One+contribution+per+PR+keeps+review+fast.+--%3E%0A%0A%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+reduction%0A-+%2A%2AProblem%3A%2A%2A+ARXM-30132%0A-+%2A%2ASubmission+file%3A%2A%2A+%60submissions%2Fsolutions%2FARXM-30132%2Faghilliotti-finite-field-bimagic.json%60%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+and+NumPy+exact+integer+checks%0A%0A%23%23%23+Summary%0AReduces+construction+of+the+aligned+nested+bimagic+hierarchy+in+Taneja%E2%80%99s+Section+5+to+balance+conditions+on+four+finite-field+forms.+The+construction+yields+a+new+square+for+every+prime-power+base+q%E2%89%A54.+Its+order-q%C2%B3+blocks+share+a+squared+line+sum+and+its+order-q%C2%B2+blocks+have+varying+squared+line+sums.+Determining+why+the+particular+published+arrangements+exhibit+the+pattern+remains+open.%0A%0A%23%23+Checklist+%28all+PRs%29%0A%0A-+%5Bx%5D+The+file+was+created+with+%60python+tools%2Funsolved.py+submit-init%60+or+%60graveyard-add%60%2C+or+follows+%60submissions%2FREADME.md%60+exactly.%0A-+%5Bx%5D+%60python+tools%2Funsolved.py+check+%3Cmy+file%3E%60+passes+locally.%0A-+%5Bx%5D+I+only+used+my+public+GitHub+handle+%28no+real+name%2C+email+or+other+personal+data%29.%0A-+%5Bx%5D+I+read+the+problem%27s+brief+%28%60python+tools%2Funsolved.py+brief+%3CID%3E%60%29+and+its+known+dead+ends.%0A-+%5Bx%5D+This+PR+does+not+modify+%60verifiers%2F%60%2C+%60tools%2F%60%2C+%60scripts%2F%60%2C+%60schemas%2F%60+or+%60.github%2F%60+%28or+I+explain+why+below%29.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5B+%5D+The+verifier+input+is+in+%60payload%60+%28or+a+%60.json%60+%60artifact_file%60%29+and+the+registered+verifier+accepts+it.%0A-+%5B+%5D+For+a+%60solution%60%3A+the+verifier+reports+%60record_status%3A+new_record%60+%28when+it+tracks+records%29%2C+or+I+explain+why+the+claim+solves+the+open+problem.%0A-+%5B+%5D+For+a+%60milestone%60%3A+the+result+meets+the+milestone%27s+stated+criteria.%0A-+%5B+%5D+I+did+not+exploit+an+underspecified+definition+%28anti-loophole+rule%29.+If+I+found+one%2C+I+filed+a+spec+audit+instead.%0A%0A%23%23%23+Spec+audit%0A-+%5B+%5D+%60spec_issue.loophole%60+shows+a+concrete+way+to+satisfy+the+current+wording+without+solving+the+problem.%0A-+%5B+%5D+%60spec_issue.proposed_fix%60+gives+exact+replacement+wording+or+an+extra+check.%0A%0A%23%23%23+Reduction%0A-+%5Bx%5D+%60reduction.argument%60+is+complete+enough+for+a+maintainer+to+check+step+by+step.%0A%0A%23%23%23+Dead+end%0A-+%5B+%5D+%60reason%60+gives+the+exact+mathematical%2C+physical+or+empirical+reason+the+approach+fails%2C+with+a+reference+if+possible.%0A%0A%23%23+Notes+for+the+maintainer%0ADirect+scans+cover+orders+256%2C+625+and+2401.+The+general+written+proof+concerns+the+newly+constructed+squares.%0A%0ACredited+contributor%3A+%40aghilliotti.%0A)**
+[View upstream PR #588](https://github.com/Okidoki9903/unsolved-science/pull/588)
 
 ### PHYS-0001 · Reduce finite surface-code distance to voltage constraints
 
-In the finite graphlike specialization of PHYS-0001 using regular abelian cellular covers of a specified {5,5} surface, the distance-7 and distance-8 construction targets are equivalent to explicit nonzero cycle-voltage conditions. The resulting exact finite instances [[1320,266,7]], [[2640,530,7]], and [[5280,1058,8]] all have check weight five and rate above 0.20. This contribution addresses a finite construction specialization and leaves the bivariate-bicycle milestone, asymptotic distance growth and circuit-level thresholds open.
+**Points if merged** · 40 (reduction)
 
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:submit/phys-0001-finite-voltage-cover?expand=1&title=%5BPHYS-0001%5D+Reduce+finite+surface-code+distance+to+voltage+constraints&body=%3C%21--+Thanks+for+contributing%21+One+contribution+per+PR+keeps+review+fast.+--%3E%0A%0A%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+reduction%0A-+%2A%2AProblem%3A%2A%2A+PHYS-0001%0A-+%2A%2ASubmission+file%3A%2A%2A+%60submissions%2Fsolutions%2FPHYS-0001%2Faghilliotti-finite-voltage-cover.json%60%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+exact+GF%282%29+elimination+and+cycle+enumeration%2C+Z3+and+seeded+local+voltage+search%0A%0A%23%23%23+Summary%0AIn+the+finite+graphlike+specialization+of+PHYS-0001+using+regular+abelian+cellular+covers+of+a+specified+%7B5%2C5%7D+surface%2C+the+distance-7+and+distance-8+construction+targets+are+equivalent+to+explicit+nonzero+cycle-voltage+conditions.+The+resulting+exact+finite+instances+%5B%5B1320%2C266%2C7%5D%5D%2C+%5B%5B2640%2C530%2C7%5D%5D%2C+and+%5B%5B5280%2C1058%2C8%5D%5D+all+have+check+weight+five+and+rate+above+0.20.+This+contribution+addresses+a+finite+construction+specialization+and+leaves+the+bivariate-bicycle+milestone%2C+asymptotic+distance+growth+and+circuit-level+thresholds+open.%0A%0A%23%23+Checklist+%28all+PRs%29%0A%0A-+%5Bx%5D+The+file+was+created+with+%60python+tools%2Funsolved.py+submit-init%60+or+%60graveyard-add%60%2C+or+follows+%60submissions%2FREADME.md%60+exactly.%0A-+%5Bx%5D+%60python+tools%2Funsolved.py+check+%3Cmy+file%3E%60+passes+locally.%0A-+%5Bx%5D+I+only+used+my+public+GitHub+handle+%28no+real+name%2C+email+or+other+personal+data%29.%0A-+%5Bx%5D+I+read+the+problem%27s+brief+%28%60python+tools%2Funsolved.py+brief+%3CID%3E%60%29+and+its+known+dead+ends.%0A-+%5Bx%5D+This+PR+does+not+modify+%60verifiers%2F%60%2C+%60tools%2F%60%2C+%60scripts%2F%60%2C+%60schemas%2F%60+or+%60.github%2F%60+%28or+I+explain+why+below%29.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5B+%5D+The+verifier+input+is+in+%60payload%60+%28or+a+%60.json%60+%60artifact_file%60%29+and+the+registered+verifier+accepts+it.%0A-+%5B+%5D+For+a+%60solution%60%3A+the+verifier+reports+%60record_status%3A+new_record%60+%28when+it+tracks+records%29%2C+or+I+explain+why+the+claim+solves+the+open+problem.%0A-+%5B+%5D+For+a+%60milestone%60%3A+the+result+meets+the+milestone%27s+stated+criteria.%0A-+%5B+%5D+I+did+not+exploit+an+underspecified+definition+%28anti-loophole+rule%29.+If+I+found+one%2C+I+filed+a+spec+audit+instead.%0A%0A%23%23%23+Spec+audit%0A-+%5B+%5D+%60spec_issue.loophole%60+shows+a+concrete+way+to+satisfy+the+current+wording+without+solving+the+problem.%0A-+%5B+%5D+%60spec_issue.proposed_fix%60+gives+exact+replacement+wording+or+an+extra+check.%0A%0A%23%23%23+Reduction%0A-+%5Bx%5D+%60reduction.argument%60+is+complete+enough+for+a+maintainer+to+check+step+by+step.%0A%0A%23%23%23+Dead+end%0A-+%5B+%5D+%60reason%60+gives+the+exact+mathematical%2C+physical+or+empirical+reason+the+approach+fails%2C+with+a+reference+if+possible.%0A%0A%23%23+Notes+for+the+maintainer%0AThe+first+two+codes+fit+the+registry+verifier.+The+third+exceeds+its+4%2C096-qubit+cap.+The+bundled+cycle+certificates+check+all+three+distances.%0A%0ACredited+contributor%3A+%40aghilliotti.%0A)**
-
-## Open
-
-### CS-0001 · Certify a sharp integral obstruction for the published rank-48 orbit
-
-[View upstream PR #562](https://github.com/Okidoki9903/unsolved-science/pull/562)
+[View upstream PR #585](https://github.com/Okidoki9903/unsolved-science/pull/585)
 
 ## Merged
 
 ### ARXM-30195 · Two predictors disprove signed-permutation identification
 
+**Points for this merged contribution** · 500 (solution)
+
 [View upstream PR #509](https://github.com/Okidoki9903/unsolved-science/pull/509)
 
 ### ARXM-30194 · Verify trihex flip connectivity through 15 cells
 
+**Points for this merged contribution** · 40 (reduction)
+
 [View upstream PR #550](https://github.com/Okidoki9903/unsolved-science/pull/550)
 
+### CS-0001 · Certify a sharp integral obstruction for the published rank-48 orbit
+
+**Points for this merged contribution** · 20 (dead end)
+
+[View upstream PR #562](https://github.com/Okidoki9903/unsolved-science/pull/562)
+
 ### CS-0001 · Reduce a fixed-term rank-48 target to an explicit tensor
+
+**Points for this merged contribution** · 40 (reduction)
 
 [View upstream PR #555](https://github.com/Okidoki9903/unsolved-science/pull/555)
 
 ### PHYS-0001 · Bound the distance of commuting binomial-block quantum codes
 
+**Points for this merged contribution** · 20 (dead end)
+
 [View upstream PR #561](https://github.com/Okidoki9903/unsolved-science/pull/561)
 
 ### PHYS-0001 · Screen three finite projective-linear quantum code families
+
+**Points for this merged contribution** · 20 (dead end)
 
 [View upstream PR #559](https://github.com/Okidoki9903/unsolved-science/pull/559)
 
 ### HLTH-0001 · Bound early alert power when reporting delays shift
 
+**Points for this merged contribution** · 20 (dead end)
+
 [View upstream PR #557](https://github.com/Okidoki9903/unsolved-science/pull/557)
 
 ### MATH-10169 · Certify three finite halving-line lower bounds
 
+**Points for this merged contribution** · 40 (reduction)
+
 [View upstream PR #554](https://github.com/Okidoki9903/unsolved-science/pull/554)
 
 ### MATH-10170 · Construct a 95-tripod packing in a cube of side 20
+
+**Points for this merged contribution** · 40 (reduction)
 
 [View upstream PR #549](https://github.com/Okidoki9903/unsolved-science/pull/549)
