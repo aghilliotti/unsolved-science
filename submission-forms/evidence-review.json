@@ -292,6 +292,10 @@
     "submit/form-20486-padic-affine-class": {
       "head": "16f31d201793ca1eb5b6d26291be6cbc309ff1d1",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-20069-betti-table-recognition": {
+      "head": "479e1694b67cdc9d3dba76a6cae3843ad7ddc3e6",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",

@@ -12,6 +12,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-20069 · Solution: Decide realization of a graded Betti table
+
+[Copyable description](FORM-20069-betti-table-recognition-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46488183316)
+
 ### FORM-20486 · Solution: Padic affine counterexample to Problem 7
 
 [Copyable description](FORM-20486-padic-affine-class-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46485865271)
