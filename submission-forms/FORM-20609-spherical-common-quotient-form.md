@@ -2,7 +2,7 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-The upstream PR-event checks passed locally for fork head `68b9869beccbd15c5cd091462fc78ea239a77c5e` against `6a5cde34f0385f11950df97b248020067cdaca9d`, including the changed Lean proofs and Lean self-tests. Dot handles final review and opening. The additional hosted full-repository Lean scan is still running. [Fork Lean run](https://github.com/aghilliotti/unsolved-science/actions/runs/46505157451)
+Fork head `68b9869beccbd15c5cd091462fc78ea239a77c5e` passed the merge replay against upstream `6a5cde34f0385f11950df97b248020067cdaca9d` at 2026-11-30 20:21 UTC.
 
 [PR #1809](https://github.com/Okidoki9903/unsolved-science/pull/1809) audits the separate Question 1.15 and Theorem 1.16. This result answers Question 8.9 for common round quotient manifolds.
 

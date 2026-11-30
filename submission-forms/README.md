@@ -4,7 +4,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (22)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (24)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -29,14 +29,6 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 ### FORM-20080 · Solution: Open Problem 4.8.1: exact reciprocal-delay basins
 
 [Copyable description](FORM-20080-reciprocal-delay-basins-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46507554988)
-
-### FORM-20609 · Solution: Equal lengths without a common round quotient manifold
-
-[Copyable description](FORM-20609-spherical-common-quotient-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46505157451)
-
-### FORM-21805 · Solution: Borel classification of the structurally stable saturation
-
-[Copyable description](FORM-21805-borel-stable-saturation-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46504369987)
 
 ## Recently submitted upstream
 
@@ -105,6 +97,26 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
 ## Ready for Dot
+
+### FORM-20609 · Solution: Equal lengths without a common round quotient manifold
+
+**Points if merged** · 500 (solution)
+
+[PR #1809](https://github.com/Okidoki9903/unsolved-science/pull/1809) audits the separate Question 1.15 and Theorem 1.16. This result answers Question 8.9 for common round quotient manifolds.
+
+Answers Lauret–Linowitz Q8.9 for common round quotient manifolds. L(5;1,1) and L(5;1,2) have the same length set and no common finite-degree Riemannian quotient manifold. Their deck groups do lie in a finite nonfree group, satisfying the subsequent finite-index condition read without freeness.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20609-spherical-common-quotient?expand=1&title=%5BFORM-20609%5D+Solution%3A+Equal+lengths+without+a+common+round+quotient+manifold&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20609%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20609%2Faghilliotti-spherical-common-quotient.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AAnswers+Lauret%E2%80%93Linowitz+Q8.9+for+common+round+quotient+manifolds.+L%285%3B1%2C1%29+and+L%285%3B1%2C2%29+have+the+same+length+set+and+no+common+finite-degree+Riemannian+quotient+manifold.+Their+deck+groups+do+lie+in+a+finite+nonfree+group%2C+satisfying+the+subsequent+finite-index+condition+read+without+freeness.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20609%2Fartifacts%2Faghilliotti-spherical-common-quotient%2FOrders.lean%60.+Q8.9+uses+a+common+Riemannian+quotient+manifold.+A+finite+nonfree+overgroup+exists.+Credits+Cianci+for+lens+periods.+Lean+checks+the+algebraic+obstruction+and+residues+%2810+declarations%29.+Geometry+is+written.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20609-spherical-common-quotient-form.md)
+
+### FORM-21805 · Solution: Borel classification of the structurally stable saturation
+
+**Points if merged** · 500 (solution)
+
+[PR #1853](https://github.com/Okidoki9903/unsolved-science/pull/1853) audits Cantor-minimal conjugacy in Question 1.6. This result answers the separate smooth structural-stability saturation Question 1.5.
+
+Foreman's Question 1.5 has an affirmative answer. For every fixed compact smooth manifold, the diffeomorphisms topologically conjugate to a structurally stable diffeomorphism form a Borel set, and equality on the natural numbers classifies them up to conjugacy by homeomorphisms.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21805-borel-stable-saturation?expand=1&title=%5BFORM-21805%5D+Solution%3A+Borel+classification+of+the+structurally+stable+saturation&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21805%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21805%2Faghilliotti-borel-stable-saturation.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AForeman%27s+Question+1.5+has+an+affirmative+answer.+For+every+fixed+compact+smooth+manifold%2C+the+diffeomorphisms+topologically+conjugate+to+a+structurally+stable+diffeomorphism+form+a+Borel+set%2C+and+equality+on+the+natural+numbers+classifies+them+up+to+conjugacy+by+homeomorphisms.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AForeman%E2%80%93Gorodetski+proved+countability+on+the+stable+locus.+Pull+back+Borel+ambient+orbits.+Lean+checks+the+classification+given+Polish+stabilizer+quotients.+From+repository+root+run+%60python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21805%2Fartifacts%2Faghilliotti-borel-stable-saturation%2FStableSaturation.lean%60.+Open+%231853+concerns+Cantor-minimal+Question+1.6.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21805-borel-stable-saturation-form.md)
 
 ### FORM-21575 · Solution: Exact rainbow three-term progression thresholds
 
