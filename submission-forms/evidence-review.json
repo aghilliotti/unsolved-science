@@ -380,6 +380,10 @@
     "submit/form-20501-consecutive-delay-cycles": {
       "head": "acc425681f6d8bd81bb1e5be36c9213474b8f5f7",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-21880-clifford-lifting": {
+      "head": "228428164a849d312631e2387f2de14ea95a1ca1",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",
