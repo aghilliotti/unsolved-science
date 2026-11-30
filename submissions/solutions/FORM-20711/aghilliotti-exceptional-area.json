@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20711",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Lean 4.36.0"],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "Conjecture 2 is false. For cubic coordinate gaps and the series 1 + exp(z1), every exceptional set for the whole-plane Erdős–Macintyre relation has area divided by r tending to infinity.",
+  "proof_file": "artifacts/aghilliotti-exceptional-area/ExceptionalSlabs.lean",
+  "artifact_file": "artifacts/aghilliotti-exceptional-area/SOLUTION.md",
+  "references": [
+    "https://matstud.org.ua/ojs/index.php/matstud/article/download/382/173#page=6",
+    "https://doi.org/10.30970/ms.3.1.41-48",
+    "https://doi.org/10.3390/axioms14030216",
+    "https://doi.org/10.30970/ms.65.1.15-21",
+    "https://doi.org/10.3390/axioms15090667"
+  ],
+  "payload": {
+    "source_question": "Bandura, Salo and Skaskiv, Conjecture 2, printed p. 217. Can exceptional volume be bounded by O(r^(p-1)) for the full uniform asymptotics of Eq. (3) under the coordinatewise gap condition (4)?",
+    "construction": "The two-term series satisfies the cubic gap condition. The max-to-maximal-term ratio has a strictly positive uniform excess on every bounded first-coordinate slab. Uniform convergence forces each slab tail into the exceptional set, and Lebesgue rectangle volume gives a normalized lower bound as large as desired.",
+    "prior_scope": "The source's Proposition 2 gives a fixed-excess product lower bound, not divergence of the normalized volume. The 1994 whole-space result permits a slowly diverging factor. Later 2025/26 results concern different quotients or restricted polylinear geometry. Open #1840 covers a separate Question 1 spec audit.",
+    "verification": "Lean checks the absolutely summable Dirichlet expansion, entire function, gap condition, actual maximum modulus and maximal term, and Lebesgue-volume contradiction. The manuscript also gives a full-support variant and arbitrary-dimension extension."
+  }
+}
