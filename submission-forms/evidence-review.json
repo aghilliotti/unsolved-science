@@ -252,6 +252,10 @@
     "submit/form-20163-opposite-power-additive-maps": {
       "head": "0360610f987e2aeaad8abf0bca4ae7d3fca24734",
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
+    },
+    "submit/arxm-30117-bilateral-gabor-orbit": {
+      "head": "f23f05fd08e57bf94872635bad49e2bb8fc4b5b7",
+      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
