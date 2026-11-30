@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21914",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol", "Lean 4.36.0"],
+  "summary": "Proves Fortes's Conjectures 1 and 2. For every decimal input N at least 10, repeated actual permuted-square steps reach the fixed point 18. The proof excludes repdigit squares and certifies that every step stays at least 18 and divisible by 9.",
+  "date": "2026-11-30",
+  "proof_file": "artifacts/aghilliotti-permuted-square/PermutedSquare.lean"
+}
