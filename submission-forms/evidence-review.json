@@ -2,8 +2,8 @@
   "require_individual_clearance": true,
   "cleared_heads": {
     "submit/form-21135-chebyshev-orthogonality": {
-      "head": "68eb000162b1e146a8a8e705dde9d4fc960c9a56",
-      "basis": "Lean proves all norm axioms, unique monic minimizers in every degree and the compact-probability orthogonality impossibility in the recorded Problem 5.3 answer."
+      "head": "2fdb14e6cd878d52b7d89d025d122ac5b48c7784",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-21075-mh-group-small-orders-reviewed": {
       "head": "9c7c15471406ec4c057ea6aeb7a7cfe69e41f3ed",
@@ -34,8 +34,8 @@
       "basis": "The exact Lean arbitrary-graph diamond split criterion covers every novel case of Problem 8. The primary written proof applies the two published circle-graph bridges. The tree corollary is supplemental."
     },
     "submit/form-20701-even-cycle-book-labels": {
-      "head": "acb1cf2abfd91bb1ef3a690f95ce2a44a34c6470",
-      "basis": "Lean book_super_edge_magic checks the exact source book graph in its spine and page edge-slot model, vertex and edge label bijections, and all magic totals for arbitrary page counts."
+      "head": "5a6d354f94bdee51da4df40074627aac1b8f14af",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20794-dreidel-first-ruin-ratio-exact": {
       "head": "39b94fa5e992d35c9352c4abb349a3aa63f6d61b",
@@ -74,8 +74,8 @@
       "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20702-hole-cyclic-incidence-characterization": {
-      "head": "0f8f9325c4cf9251f28a808c020c742db2e0528b",
-      "basis": "Full Lean characterization of the original GROW 2024 p.9 Problem 1 for arbitrary graphs and indexed holes. Independent peer check, literature search and exact 33867 graph comparisons."
+      "head": "01a6155e2d1c6c3978eb1102f585295f7b065f39",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-21959-fractional-integral-ratio-conditions": {
       "head": "52b3cc262c13166d110ccf1d834385c70bdb3886",
@@ -118,8 +118,8 @@
       "basis": "Lean proves the full source’s Eq. (20) equivalence on arbitrary complex Hilbert spaces; independent pinned theorem, source and priority review, with earlier Eq. (19) credited."
     },
     "submit/form-20978-spatial-fractional-kernel": {
-      "head": "ae42741a2c6f56002ad4932acdec1d4d7cb3a6a3",
-      "basis": "Full Lean Euclidean kernel square-integrability iff weighted Fourier energy, exact Abel and singular atom, original §2 Problem 1 and independent source/paper comparison."
+      "head": "3f13e414cc837dc97b229e89f4648ce2235e0fbd",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20304-holder-spectrum": {
       "head": "53c53910ea2c1a75ce16ab819da02d0c7ffcb472",
@@ -158,8 +158,8 @@
       "basis": "Full Lean formalization of exact compact finite-exponent Haar result. Source-suggested infinite-exponent breadth extension is verified in the written proof with published Shalev criterion, symbolic GlideAlgebra and exact finite quotient replay."
     },
     "submit/form-20739-partition-signs-lean": {
-      "head": "4de9679b07e63e2cc2317e045b6ee8427802a3bf",
-      "basis": "Full universal Lean sign proof for all four source classes from exact normalized recurrence (2), with manuscript deriving the source recurrence and independent integer witness replay."
+      "head": "5bc06e1e3e9a60311de869d6b9318e8c28a34fce",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-21157-weak-set-contraction": {
       "head": "8386966abb61971fd277d48992ad3ada507ee4a2",
@@ -170,12 +170,12 @@
       "basis": "Peer-reviewed triangular semi-graded algebra counterexample. Lean checks the algebra and exact cochain computation; the written argument verifies the grading, resolution and identification of Ext."
     },
     "submit/form-20722-integral-sum-rank": {
-      "head": "d5265c32eefd1ad03efd991af0439c810e103bb8",
-      "basis": "Pinned Lean proves the complete integral row-span criterion as an equivalence, including finite hyperplane avoidance and clearing denominators. Exact replay and peer source/priority check pass; the separate written label-size bound is supplemental."
+      "head": "ac75052235a0fa671087fdd1adad5d2de47b449c",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20714-sparse-complements": {
-      "head": "25c86a6d39b0ffb9109dab2da22e5f575584b912",
-      "basis": "The full literal revised Chu Question 2.1 general result is kernel-checked on Lean; independent manuscript and source scope review passed."
+      "head": "a22b9e41872b4125afa74d48303be5aed681a239",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20489-small-quasi-contraction": {
       "head": "780bab750873557e6181068a34fe2b3f73df52d5",
@@ -190,8 +190,8 @@
       "basis": "Complete written Conjecture 26 disproof passes independent source, mathematics and prior review. Lean checks the explicit convex partition and generic moment/lower-bound components. Exact rational integration replay checks both distributions. Written proof is primary."
     },
     "submit/form-20648-rickart-embedding": {
-      "head": "b9136e89900ddd605183f7ec492da7d9fef7f224",
-      "basis": "Independently reviewed Rickart embedding. Full pinned Lean and current-main repo replay pass, with exact #1145 scope separately identified."
+      "head": "fddc26e3e1a5cf0316165bec0a7754abd82e1b4b",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20658-derivation-ranges": {
       "head": "6f3312f848a68ee7474f4671393f74e45c9dcae3",

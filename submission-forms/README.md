@@ -4,13 +4,87 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (33)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (41)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
 ## Ready to submit
+
+### FORM-20648 · Solution: Right-projection-preserving embedding for every weakly Rickart star ring
+
+**Points if merged** · 500 (solution)
+
+[PR #1145](https://github.com/Okidoki9903/unsolved-science/pull/1145) audits the unitification scope. This result proves the embedding criterion.
+
+Answers Berberian's question. Every weakly Rickart star ring embeds in a Rickart star ring preserving right projections.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20648-rickart-embedding?expand=1&title=%5BFORM-20648%5D+Solution%3A+Right-projection-preserving+embedding+for+every+weakly+Rickart+star+ring&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20648%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20648%2Faghilliotti-rickart-embedding.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36+with+pinned+Mathlib%0A%0A%23%23%23+Summary%0AAnswers+Berberian%27s+question.+Every+weakly+Rickart+star+ring+embeds+in+a+Rickart+star+ring+preserving+right+projections.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20648%2Fartifacts%2Faghilliotti-rickart-embedding%2FRickartEmbedding.lean%60.+Pinned+Lean+verifies+the+full+RP-preserving+embedding.+Thakare%E2%80%93Waphare+p.+189+states+the+unrestricted+question.+More+et+al.+%282025%29%2C+Thm.+2.9%2C+uses+scalar+hypotheses.+%231145+is+a+spec+audit.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20648-rickart-embedding-form.md)
+
+### FORM-20701 · Solution: Super edge-magic labels for Swita’s even-square cycle books
+
+**Points if merged** · 500 (solution)
+
+[PR #957](https://github.com/Okidoki9903/unsolved-science/pull/957) treats Problem 2 on odd-square obstructions. This result answers Problem 1 on even-square labels.
+
+Solves Swita et al.'s Problem 1. Every mixed cycle book with 2r square pages and b triangular pages has a super edge-magic total labeling when r,b are positive. The explicit magic constant is 11r+3b+6.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20701-even-cycle-book-labels?expand=1&title=%5BFORM-20701%5D+Solution%3A+Super+edge-magic+labels+for+Swita%E2%80%99s+even-square+cycle+books&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20701%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20701%2Faghilliotti-even-cycle-book-labels.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%2C+Python+3%0A%0A%23%23%23+Summary%0ASolves+Swita+et+al.%27s+Problem+1.+Every+mixed+cycle+book+with+2r+square+pages+and+b+triangular+pages+has+a+super+edge-magic+total+labeling+when+r%2Cb+are+positive.+The+explicit+magic+constant+is+11r%2B3b%2B6.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+python3+verify.py+in+the+artifact+directory.+Lean+book_super_edge_magic+proves+both+label+bijections+and+all+totals+on+the+actual+source+graph.+PR+%23957+treats+odd-square+Problem+2.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20701-even-cycle-book-labels-form.md)
+
+### FORM-20702 · Solution: Characterize hole-cyclically orientable graphs by incidence bipartiteness
+
+**Points if merged** · 500 (solution)
+
+[PR #1857](https://github.com/Okidoki9903/unsolved-science/pull/1857) audits the separate printed p. 13 edge-color multiplicity question. This result answers the p. 9 orientation-free characterization.
+
+Answers Beisegel's GROW 2024 p. 9 Problem 1. A graph is hole-cyclically orientable exactly when its undirected incidence graph joined at chordless-cycle corners is bipartite.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20702-hole-cyclic-incidence-characterization?expand=1&title=%5BFORM-20702%5D+Solution%3A+Characterize+hole-cyclically+orientable+graphs+by+incidence+bipartiteness&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20702%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20702%2Faghilliotti-hole-cyclic-incidence-characterization.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%2C+Python+3%0A%0A%23%23%23+Summary%0AAnswers+Beisegel%27s+GROW+2024+p.+9+Problem+1.+A+graph+is+hole-cyclically+orientable+exactly+when+its+undirected+incidence+graph+joined+at+chordless-cycle+corners+is+bipartite.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20702%2Fartifacts%2Faghilliotti-hole-cyclic-incidence-characterization%2FIncidence.lean%60+from+the+repo+root.+The+manuscript+gives+polynomial+recognition.+Linear+recognition+stays+open.+Prior+%231857+audits+p.+13+edge-color+multiplicities.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20702-hole-cyclic-incidence-characterization-form.md)
+
+### FORM-20714 · Solution: Realize every density for highly sparse sets
+
+**Points if merged** · 500 (solution)
+
+Answers Chu's revised Question 2.1. For every nonempty highly sparse B and every α in [0,1], some A+B has asymptotic density α.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20714-sparse-complements?expand=1&title=%5BFORM-20714%5D+Solution%3A+Realize+every+density+for+highly+sparse+sets&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20714%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20714%2Faghilliotti-sparse-complements.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36+with+pinned+Mathlib%0A%0A%23%23%23+Summary%0AAnswers+Chu%27s+revised+Question+2.1.+For+every+nonempty+highly+sparse+B+and+every+%CE%B1+in+%5B0%2C1%5D%2C+some+A%2BB+has+asymptotic+density+%CE%B1.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20714%2Fartifacts%2Faghilliotti-sparse-complements%2FHighlySparseComplements.lean%60.+HighlySparseComplements.lean+verifies+the+full+Question+2.1+theorem+with+pinned+Mathlib.+proof.md+explains+the+rotation+argument+and+credits+the+known+finite+case+and+Chu%27s+2022+correction.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20714-sparse-complements-form.md)
+
+### FORM-20722 · Solution: Characterize integral sum graphs by rational rank
+
+**Points if merged** · 500 (solution)
+
+Answers Ye and Wang, p. 4 Problems 1 and 2. A graph admits distinct integral sum labels exactly when some edge-witness choice makes each collision and nonedge form increase the rational edge-row rank.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20722-integral-sum-rank?expand=1&title=%5BFORM-20722%5D+Solution%3A+Characterize+integral+sum+graphs+by+rational+rank&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20722%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20722%2Faghilliotti-integral-sum-rank.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%2C+Python+3%0A%0A%23%23%23+Summary%0AAnswers+Ye+and+Wang%2C+p.+4+Problems+1+and+2.+A+graph+admits+distinct+integral+sum+labels+exactly+when+some+edge-witness+choice+makes+each+collision+and+nonedge+form+increase+the+rational+edge-row+rank.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20722%2Fartifacts%2Faghilliotti-integral-sum-rank%2FIntegralSum.lean%60.+The+2017+exclusive-label+method+is+credited.+The+separate+label-size+bound+is+written-only.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20722-integral-sum-rank-form.md)
+
+### FORM-20739 · Solution: Prove the partition power-product signs
+
+**Points if merged** · 500 (solution)
+
+[PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) audits Problem 7. This result proves all four partition coefficient signs of Problem 3.
+
+Proves all four signs conjectured in Problem 3 for the partition power-product coefficients. For k≥1, n(8k)>0 while n(8k+2), n(8k+4), and n(8k+6) are all negative.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20739-partition-signs-lean?expand=1&title=%5BFORM-20739%5D+Solution%3A+Prove+the+partition+power-product+signs&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20739%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20739%2Faghilliotti-partition-signs-lean.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36+with+pinned+Mathlib%2C+Python+exact%0A%0A%23%23%23+Summary%0AProves+all+four+signs+conjectured+in+Problem+3+for+the+partition+power-product+coefficients.+For+k%E2%89%A51%2C+n%288k%29%3E0+while+n%288k%2B2%29%2C+n%288k%2B4%29%2C+and+n%288k%2B6%29+are+all+negative.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20739%2Fartifacts%2Faghilliotti-partition-signs-lean%2FPartitionSigns.lean%60.+Lean+uses+recurrence+%282%29%2C+derived+in+proof.md.+Run+%60python3+verify.py%60+in+the+artifact+directory+for+replay.+%231840+audits+Problem+7.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20739-partition-signs-lean-form.md)
+
+### FORM-20978 · Solution: Square integrability of the Euclidean fractional walk kernel
+
+**Points if merged** · 500 (solution)
+
+Solves Surgailis’s Problem 1. The regular Euclidean fractional walk kernel is square-integrable exactly when its weighted characteristic-function energy is finite. The zero-step atom is singular.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20978-spatial-fractional-kernel?expand=1&title=%5BFORM-20978%5D+Solution%3A+Square+integrability+of+the+Euclidean+fractional+walk+kernel&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20978%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20978%2Faghilliotti-spatial-fractional-kernel.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0ASolves+Surgailis%E2%80%99s+Problem+1.+The+regular+Euclidean+fractional+walk+kernel+is+square-integrable+exactly+when+its+weighted+characteristic-function+energy+is+finite.+The+zero-step+atom+is+singular.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20978%2Fartifacts%2Faghilliotti-spatial-fractional-kernel%2FEuclideanAbel.lean%60.+Surgailis+%C2%A72+Problem+1.+Lean+checks+the+Abel+series%2C+L%C2%B2+criterion+and+singular+atom.+Credits+lattice+prior+work.+Written+proof+adds+sharp+drift+thresholds.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20978-spatial-fractional-kernel-form.md)
+
+### FORM-21135 · Solution: Chebyshev polynomials with no compact orthogonality measure in Problem 5.3
+
+**Points if merged** · 500 (solution)
+
+[PR #1842](https://github.com/Okidoki9903/unsolved-science/pull/1842) specifies Markov-exponent Problem 4.4. This result answers Chebyshev orthogonality Problem 5.3.
+
+Answers Problem 5.3 negatively. An explicit coefficient norm has unique monic Chebyshev polynomials in every degree, yet no compactly supported probability measure makes even the positive-degree minimizers pairwise orthogonal.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21135-chebyshev-orthogonality?expand=1&title=%5BFORM-21135%5D+Solution%3A+Chebyshev+polynomials+with+no+compact+orthogonality+measure+in+Problem+5.3&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21135%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21135%2Faghilliotti-chebyshev-orthogonality.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36%0A%0A%23%23%23+Summary%0AAnswers+Problem+5.3+negatively.+An+explicit+coefficient+norm+has+unique+monic+Chebyshev+polynomials+in+every+degree%2C+yet+no+compactly+supported+probability+measure+makes+even+the+positive-degree+minimizers+pairwise+orthogonal.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21135%2Fartifacts%2Faghilliotti-chebyshev-orthogonality%2FCounterexample.lean%60.+Lean+checks+the+norm%2C+unique+minimizers%2C+and+failure+of+orthogonality+for+every+compact+probability+measure.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21135-chebyshev-orthogonality-form.md)
 
 ### FORM-20215 · Solution: Disprove both noncommutative LFED assertions
 
@@ -359,30 +433,22 @@ Identifies the lagged conditional noise moments missing from Eq. (1.2) and neede
 ### Waiting for submission-only branches
 
 - [FORM-20658](FORM-20658-derivation-ranges-form.md)
-- [FORM-20648](FORM-20648-rickart-embedding-form.md)
-- [FORM-20714](FORM-20714-sparse-complements-form.md)
-- [FORM-20722](FORM-20722-integral-sum-rank-form.md)
 - [FORM-20308](FORM-20308-triangular-sas-form.md)
 - [FORM-21157](FORM-21157-weak-set-contraction-form.md)
-- [FORM-20739](FORM-20739-partition-signs-lean-form.md)
 - [FORM-21879](FORM-21879-compact-q-breadth-form.md)
 - [FORM-21883](FORM-21883-sparse-critical-survival-form.md)
 - [FORM-20728](FORM-20728-skew-lattice-ring-embedding-form.md)
 - [FORM-21886](FORM-21886-tikhonov-nonuniqueness-form.md)
 - [FORM-21908](FORM-21908-norlund-cauchy-zero-law-form.md)
-- [FORM-20978](FORM-20978-spatial-fractional-kernel-form.md)
 - [FORM-20430](FORM-20430-adjoint-norm-comparison-form.md)
 - [FORM-20986](FORM-20986-sixth-power-zeta-tail-form.md)
-- [FORM-20702](FORM-20702-hole-cyclic-incidence-characterization-form.md)
 - [FORM-20740](FORM-20740-hamming-directed-diameter-form.md)
 - [FORM-21076](FORM-21076-monic-group-power-subgroups-form.md)
 - [FORM-21202](FORM-21202-subgroup-exponent-classification-form.md)
 - [FORM-21935](FORM-21935-positive-weight-orbital-stability-form.md)
-- [FORM-20701](FORM-20701-even-cycle-book-labels-form.md)
 - [FORM-21786](FORM-21786-symmetric-palintiple-carries-form.md)
 - [FORM-21075](FORM-21075-mh-group-small-orders-form.md)
 - [FORM-21168](FORM-21168-primitive-tensor-counterexamples-form.md)
-- [FORM-21135](FORM-21135-chebyshev-orthogonality-form.md)
 - [FORM-21111](FORM-21111-spectral-convergence-domains-form.md)
 
 ### FORM-20272 · Solution: A polynomial algorithm for free-neighbor pairing
