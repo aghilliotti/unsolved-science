@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20735",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Lean 4.36.0"],
+  "summary": "Answers Néraud's Question 3.6.17.2 and Saarela's question after Theorem 7. If all prefixes of a finite or infinite word have palindromic length at most n≥1, every factor has palindromic length at most 2n−1. Saarela's published Example 9 proves sharpness for unrestricted alphabets.",
+  "date": "2026-11-30",
+  "proof_file": "artifacts/aghilliotti-palindromic-factor-width/PalindromicWidth.lean"
+}
