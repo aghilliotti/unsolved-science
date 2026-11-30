@@ -3,6 +3,8 @@ from pathlib import Path
 import re
 from urllib.parse import parse_qs, urlencode, urlsplit
 
+from showcase_check import SHOWCASE
+
 UPSTREAM = "Okidoki9903/unsolved-science"
 FORK = "aghilliotti/unsolved-science"
 FORK_OWNER, FORK_REPOSITORY = FORK.split("/")
@@ -49,7 +51,7 @@ def render_form(template, path, entry, report, notes, reviewed_source, *, files=
         problem += f" / {entry['milestone_id']}"
     submission = Path(path).as_posix()
     proof_directory = (Path(submission).parent / "artifacts").as_posix() + "/"
-    artifacts = [file for file in files if file != submission]
+    artifacts = [file for file in files if file not in {submission, SHOWCASE}]
     has_artifacts = bool(artifacts) and all(file.startswith(proof_directory) for file in artifacts)
     verified = bool(report["ok"])
     has_verifier = report.get("verifier_report") is not None
@@ -87,6 +89,8 @@ def render_form(template, path, entry, report, notes, reviewed_source, *, files=
     for label in selected:
         checked = verified and (reviewed_source or not label.startswith(SPEC_CHECK))
         lines.append(f"- [{'x' if checked else ' '}] {label}")
+    if SHOWCASE in files:
+        notes = notes.strip() + "\n\nThe branch includes the showcase feed regenerated for this submission."
     lines.extend(["", "## Notes for the maintainer", notes.strip(), "",
                   f"Credited contributor @{entry['github_handle']}.", ""])
     return "\n".join(lines)
@@ -117,6 +121,14 @@ def current_main_hold(row):
     if check.get("head") == row["sha"] and check.get("ok") is False:
         return check["reason"]
     return ""
+
+
+def required_workflows(row):
+    workflows = ["verify-pr.yml"]
+    files = row.get("files", [])
+    if SHOWCASE in files and any(path.endswith(".lean") for path in files):
+        workflows.append("lean-verify.yml")
+    return workflows
 
 
 def fallback_filename(row):
