@@ -4,13 +4,23 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (15)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (16)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
 ## Ready to submit
+
+### ARXM-30050 · Solution: Counterexample to Abate’s Open Problem 7
+
+**Points if merged** · 500 (solution)
+
+[PR #1721](https://github.com/Okidoki9903/unsolved-science/pull/1721) is a source audit of the catalog scope. This result disproves Abate’s Open Problem 7.
+
+Disproves Abate’s Open Problem 7. A finite superattracting germ can have a conical postcritical set and fail to be locally conjugate to its degenerate lowest homogeneous term.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxm-30050-op7-bottcher-cone?expand=1&title=%5BARXM-30050%5D+Solution%3A+Counterexample+to+Abate%E2%80%99s+Open+Problem+7&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXM-30050%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXM-30050%2Faghilliotti-degenerate-bottcher-cone.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36+with+pinned+Mathlib%0A%0A%23%23%23+Summary%0ADisproves+Abate%E2%80%99s+Open+Problem+7.+A+finite+superattracting+germ+can+have+a+conical+postcritical+set+and+fail+to+be+locally+conjugate+to+its+degenerate+lowest+homogeneous+term.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FARXM-30050%2Fartifacts%2Faghilliotti-degenerate-bottcher-cone%2FAbateCone.lean%60.+The+two+axes+are+postcritical.+The+zero+fiber+of+F+is+isolated%3B+the+zero+fiber+of+H+is+a+line.+AbateCone.abate_op7+checks+the+disproof.+Buff%E2%80%93Epstein%E2%80%93Koch+retain+both+powers+in+their+adapted+model.+%231721+audits+the+source.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](ARXM-30050-degenerate-bottcher-cone-form.md)
 
 ### FORM-22035 · Solution: Refute the arbitrary-regular QAOA large-loop conjecture
 

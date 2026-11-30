@@ -228,6 +228,10 @@
     "submit/arxm-30058-wijsman-baire-remetrization": {
       "head": "b52f2e9c318b22a94df74123df1bc547f2b5c3af",
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
+    },
+    "submit/arxm-30050-op7-bottcher-cone": {
+      "head": "a99da61d382ac22b15ea6176d94b7f615da2638b",
+      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
