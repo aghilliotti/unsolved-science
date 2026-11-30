@@ -74,6 +74,12 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-20127** · [View upstream PR #2392](https://github.com/Okidoki9903/unsolved-science/pull/2392) (open)
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
+## Checked PR forms with full fork CI pending
+
+### FORM-20735 · Solution: The sharp 2n−1 bound on palindromic factor length
+
+[Copyable description](FORM-20735-palindromic-factor-width-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46472370885)
+
 ## Ready to submit
 
 ### FORM-20755 · Solution: A non-narrow Maurey isometry for every finite p

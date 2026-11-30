@@ -256,6 +256,10 @@
     "submit/form-20755-maurey-signed-reflection": {
       "head": "de0cf5fcdd032bd096629d83850278c0dfec3ea4",
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
+    },
+    "submit/form-20735-palindromic-factor-width": {
+      "head": "f222556ad01afdce9ed6a79c1d0535a44eef7d84",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
