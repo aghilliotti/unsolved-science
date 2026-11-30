@@ -244,6 +244,10 @@
     "submit/form-21771-sign-l2": {
       "head": "d71bddc2b6cfebad1b0dfc34a0d4bcaf63c67aa1",
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
+    },
+    "submit/arxc-30062-three-machine-flow-shop-formal": {
+      "head": "09a5032375d194f14f07eb7d48659f35b0c80652",
+      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
