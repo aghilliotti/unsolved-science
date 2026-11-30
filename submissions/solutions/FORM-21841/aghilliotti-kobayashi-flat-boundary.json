@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21841",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol"],
+  "date": "2026-11-30",
+  "summary": "Disproves Bracci and Ökten’s Conjecture 3.5 using a product of a half disk and a disk. The exact escaping Kobayashi geodesics have distinct endpoint limits whose real segment lies in the boundary while its complex line enters the domain.",
+  "payload": {
+    "source_question": "Bracci and Ökten (2025), Conjecture 3.5 on cluster sets of non-visible real Kobayashi geodesic segments in bounded convex domains, using Definitions 3.4 and §2.",
+    "claim": "The product of the upper half unit disk with the disk admits the displayed 1-Lipschitz radial-height geodesic sequence. Its endpoint limits are (-1/2,0) and (1/2,0). Their real segment is in the boundary and their complex affine line contains (i/2,0) in the domain, ruling out both alternatives.",
+    "reproduction": "The proof gives an explicit conformal chart, exact product distance and infinitesimal speed computations, and checks escape against every compact set. It credits the bidisk escape construction in Example 3.2 and identifies the role of the new flat boundary chord.",
+    "proof": "artifacts/aghilliotti-kobayashi-flat-boundary/SOLUTION.md"
+  },
+  "proof_file": "artifacts/aghilliotti-kobayashi-flat-boundary/SOLUTION.md",
+  "references": [
+    "https://doi.org/10.1007/s40627-025-00172-2",
+    "https://arxiv.org/html/2507.19967v1#S3",
+    "https://doi.org/10.1007/s12220-024-01804-5",
+    "https://arxiv.org/abs/2610.12502"
+  ]
+}
