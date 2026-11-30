@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21537",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36",
+    "Mathlib 4.36.0"
+  ],
+  "agent": "Codex",
+  "summary": "Answers Ghosh–Goswami Open Problem 20 and both induced-obstruction questions of Hartke–Vandenbussche–Wenger. A five-cycle joined to 12,601 independent vertices is forbidden as an induced subgraph for every bar visibility parameter, though all its triangle-free induced subgraphs are planar.",
+  "date": "2026-11-30",
+  "payload": {
+    "source_question": "Ghosh–Goswami, Section 3.3, Open Problem 20, and Hartke–Vandenbussche–Wenger, Section 6, Questions 1 and 2. Find an additional forbidden induced graph and test whether the triangle-free nonplanar obstruction alone suffices.",
+    "theorem": "For every k >= 0, C5 joined to an independent set of size 12601 cannot occur as an induced subgraph of a bar k-visibility graph, even with ambient bars outside the induced copy. Every triangle-free induced subgraph of the example is planar. The corresponding entire-graph nonrepresentability already holds with 31 independent vertices.",
+    "method": "Any visibility edge of the induced copy skips at most one selected bar because four bars on a witnessing segment make a clique. Group leaf witness intervals by their extreme center-endpoint classes and height gap, then a nesting argument forces two intervening selected bars.",
+    "verification": "An independent mathematical review checked all geometric steps and source scope. The proof_file checks the interval-nesting contradiction for arbitrary ordered coordinates in Lean. The written artifact supplies the geometric reduction, graph facts and 31-leaf proof. Run the exact Lean command in the artifact.",
+    "prior_scope": "Same-ID PR #1850 is a catalog audit of separate Open Problem 4 on point visibility coloring. Hartke et al. Proposition 7 proves the earlier triangle-free nonplanar obstruction. Proposition 4 treats k-wheels that Figure 3 realizes at parameter k-1."
+  },
+  "artifact_file": "artifacts/aghilliotti-forbidden-bar-visibility/proof.md",
+  "proof_file": "artifacts/aghilliotti-forbidden-bar-visibility/IntervalNesting.lean",
+  "references": [
+    "https://arxiv.org/abs/1012.5187",
+    "https://doi.org/10.1137/050644240",
+    "https://citeseerx.ist.psu.edu/document?doi=8708e6ef832d6b0220f83dabc25f047a50d3b408&repid=rep1&type=pdf",
+    "https://github.com/Okidoki9903/unsolved-science/pull/1850"
+  ]
+}
