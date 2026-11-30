@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20296",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Lean 4.36.0", "Mathlib"],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "The weighted maximum metric on the Hilbert cube fails Lipschitz countable dense homogeneity for every positive decreasing weight sequence tending to zero. Two explicit dense countable sets refute Problem 29 at tolerance 1/4 because moving the origin to an interior coordinate requires distortion ratio at least 2.",
+  "proof_file": "artifacts/aghilliotti-weighted-cube-cdh/CubeDistortion.lean",
+  "references": [
+    "https://doi.org/10.1016/j.topol.2018.03.023",
+    "https://staff.fnwi.uva.nl/j.vanmill/papers/papers2018/HrusakMill_1-2018.pdf",
+    "https://www.few.vu.nl/~dijkstra/research/papers/2010lipschitz.pdf",
+    "https://doi.org/10.1016/0166-8641(80)90021-8",
+    "https://doi.org/10.1090/S0002-9947-1985-0797046-7",
+    "https://doi.org/10.1016/j.topol.2010.02.012"
+  ],
+  "payload": {
+    "source_question": "Hrušák and van Mill, §3.7, Problem 29 asks if the Hilbert cube in Dijkstra's standard metric is Lipschitz-CDH. Dijkstra, Question 22 and the immediately preceding definition give the exact weighted maximum metric for a positive nonincreasing null sequence.",
+    "formal_scope": "Lean builds the metric on the full cube and proves maximum attainment, the lower distortion ratio, countability and metric density of the rational-prefix witnesses, and nonexistence of a homeomorphism mapping the two witnesses at tolerance 1/4. A separate theorem gives the local obstruction in every ball about the origin.",
+    "prior_work": "Dijkstra Proposition 21 treats L-homogeneity via global eccentricity. Väisälä and Hohti treat bi-Lipschitz point homogeneity. Banakh and Repovš cover the compatible isometric-homogeneity option in Dijkstra's separate clause. The present proof answers Problem 29 and the fixed-metric clause of Question 22.",
+    "written_proof": "artifacts/aghilliotti-weighted-cube-cdh/SOLUTION.md",
+    "reproduction": "From the repository root run python tools/lean_check.py --require-compile submissions/solutions/FORM-20296/artifacts/aghilliotti-weighted-cube-cdh/CubeDistortion.lean. The primary result is CubeDistortion.question_29_metric."
+  }
+}
