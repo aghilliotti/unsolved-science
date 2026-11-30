@@ -4,13 +4,39 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (51)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (54)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
 ## Ready to submit
+
+### FORM-20430 · Solution: Closure of Seddik's adjoint norm comparison
+
+**Points if merged** · 500 (solution)
+
+[PR #2030](https://github.com/Okidoki9903/unsolved-science/pull/2030) is a merged specification audit recommending archival. The catalog status did not change. Seddik’s 2019 Propositions 1–2 concern the inequalities in (17)–(18). This result addresses the adjoint comparison (20) in Problem 3. [2019 paper](https://doi.org/10.7153/oam-2019-13-59)
+
+Classifies Seddik's Problem 3, equation (20). The inequality holds for every bounded test operator exactly when the invertible operator is a nonzero complex scalar multiple of a unitary or self-adjoint operator.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20430-adjoint-norm-comparison?expand=1&title=%5BFORM-20430%5D+Solution%3A+Closure+of+Seddik%27s+adjoint+norm+comparison&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20430%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20430%2Faghilliotti-adjoint-norm-comparison.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AClassifies+Seddik%27s+Problem+3%2C+equation+%2820%29.+The+inequality+holds+for+every+bounded+test+operator+exactly+when+the+invertible+operator+is+a+nonzero+complex+scalar+multiple+of+a+unitary+or+self-adjoint+operator.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20430%2Fartifacts%2Faghilliotti-adjoint-norm-comparison%2FSeddikComparison.lean%60.+Lean+proves+Eq.+%2820%29+in+both+directions+on+arbitrary+complex+Hilbert+spaces.+Earlier+classifications%2C+including+Seddik%27s+%2819%29%2C+are+credited.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20430-adjoint-norm-comparison-form.md)
+
+### FORM-20740 · Solution: Determine the directed geodesic diameter of Hamming graphs
+
+**Points if merged** · 500 (solution)
+
+Solves Protasov's Problem 7. In the Cartesian product of m complete graphs of order n, every orientation admits a directed geodesic of length min(m,n−1), and an explicit modular-color orientation admits no longer one.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20740-hamming-directed-diameter?expand=1&title=%5BFORM-20740%5D+Solution%3A+Determine+the+directed+geodesic+diameter+of+Hamming+graphs&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20740%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20740%2Faghilliotti-hamming-directed-diameter.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ASolves+Protasov%27s+Problem+7.+In+the+Cartesian+product+of+m+complete+graphs+of+order+n%2C+every+orientation+admits+a+directed+geodesic+of+length+min%28m%2Cn%E2%88%921%29%2C+and+an+explicit+modular-color+orientation+admits+no+longer+one.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20740%2Fartifacts%2Faghilliotti-hamming-directed-diameter%2FHammingDiameter.lean%60.+Lean+checks+the+exact+shortest-path+lower+bound+and+sharp+orientation.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20740-hamming-directed-diameter-form.md)
+
+### FORM-20986 · Solution: The sixth-power zeta-tail floor for every index
+
+**Points if merged** · 500 (solution)
+
+Proves Xu–Zhang–Chen’s sixth-power reciprocal zeta-tail floor formula for every positive index. The uncorrected polynomial first stabilizes at 782.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20986-sixth-power-zeta-tail?expand=1&title=%5BFORM-20986%5D+Solution%3A+The+sixth-power+zeta-tail+floor+for+every+index&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20986%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20986%2Faghilliotti-sixth-power-zeta-tail.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0AProves+Xu%E2%80%93Zhang%E2%80%93Chen%E2%80%99s+sixth-power+reciprocal+zeta-tail+floor+formula+for+every+positive+index.+The+uncorrected+polynomial+first+stabilizes+at+782.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20986%2Fartifacts%2Faghilliotti-sixth-power-zeta-tail%2FZetaSix.lean%60.+Remark+4.2+eq.+%284.19%29%2C+all+positive+n+at+s%3D6.+Lean+checks+the+literal+real+series%2C+rational+enclosure%2C+812+finite+cases+and+sharp+threshold+782.+Hwang%E2%80%93Song+and+Knyszewski+receive+credit+for+the+earlier+eventual+formulas.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20986-sixth-power-zeta-tail-form.md)
 
 ### FORM-21793 · Solution: Compactness and the interpolative fixed-point conclusions
 
@@ -549,9 +575,6 @@ Identifies the lagged conditional noise moments missing from Eq. (1.2) and neede
 ### Waiting for submission-only branches
 
 - [FORM-21883](FORM-21883-sparse-critical-survival-form.md)
-- [FORM-20430](FORM-20430-adjoint-norm-comparison-form.md)
-- [FORM-20986](FORM-20986-sixth-power-zeta-tail-form.md)
-- [FORM-20740](FORM-20740-hamming-directed-diameter-form.md)
 - [FORM-21076](FORM-21076-monic-group-power-subgroups-form.md)
 - [FORM-21202](FORM-21202-subgroup-exponent-classification-form.md)
 - [FORM-21935](FORM-21935-positive-weight-orbital-stability-form.md)

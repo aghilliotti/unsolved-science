@@ -62,8 +62,8 @@
       "basis": "Full exact all-point Lean coordinate contradiction and maximal extension; independently reviewed written CAT(0) gluing and tangent geometry; answers source Question 1, Approach C."
     },
     "submit/form-20740-hamming-directed-diameter": {
-      "head": "106d0df678a1e03b8a55e8271c77dc276741c913",
-      "basis": "Full Lean HammingDiameter.problem_seven proves exact directed diameter and geodesicity for arbitrary source parameters; independent source, novelty, and theorem review."
+      "head": "641aec0493171950b9649589c992e7a5957531b3",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20522-normality-from-weak-nets": {
       "head": "39d90fa87eea34974c442d0021bc55a70988a6aa",
@@ -98,8 +98,8 @@
       "basis": "Full exact finite-field verification of two distinct 33-arcs with same fixed exponent-four type and shared six-arc in PG(3,32); independently verified source and witness."
     },
     "submit/form-20986-sixth-power-zeta-tail": {
-      "head": "98d547a6ae90a154aad6d8f30c3f43bac5ea8d71",
-      "basis": "Full Lean floor formula for all positive indices and exact onset n=782; independently checked argument, source scope, priority and 812 exact tests."
+      "head": "516182b9cfe4d20f475ec695aa5929b51cf92441",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20215-laurent-lfed": {
       "head": "55045304196d65d89c68a61c031090dc14fdb08b",
@@ -114,8 +114,8 @@
       "basis": "Exact all-diameter labelled classification via unrestricted written reduction and two independent finite rational profile enumerators, with independently checked sufficiency and orbit count. Exact source §3.B.1 and Petersen case §3.A."
     },
     "submit/form-20430-adjoint-norm-comparison": {
-      "head": "5b1785d92e6973283464dd7e62a78158b750bc21",
-      "basis": "Lean proves the full source’s Eq. (20) equivalence on arbitrary complex Hilbert spaces; independent pinned theorem, source and priority review, with earlier Eq. (19) credited."
+      "head": "0dbe3d5aaeeb464563c8d4eb4dd0e9c2702ca8fa",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20978-spatial-fractional-kernel": {
       "head": "3f13e414cc837dc97b229e89f4648ce2235e0fbd",
