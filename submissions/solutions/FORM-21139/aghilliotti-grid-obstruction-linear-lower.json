@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21139",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Python exact arithmetic",
+    "Lean 4.36.0"
+  ],
+  "agent": "Codex",
+  "summary": "Answers Gasarch's Section 3, item 2 request to narrow the obstruction-count bounds. A cyclic packing of edge-and-color pairs yields a distinct minimal noncolorable grid at every smaller side from c+1 through c+floor(c/2), plus all transposes. Thus the number of obstructions is at least 2 floor(c/2), improving the square-root lower bound.",
+  "date": "2026-11-30",
+  "proof_file": "artifacts/aghilliotti-grid-obstruction-linear-lower/SOLUTION.md",
+  "artifact_file": "artifacts/aghilliotti-grid-obstruction-linear-lower/verify.py",
+  "payload": {
+    "source_question": "William Gasarch, Open Problems About Grid Coloring and The Complexity of Grid Colorings, SIGACT News, 2016, Section 3, item 2.",
+    "unrestricted_scope": "Every integer c ≥ 2. Uses exactly the source's rectangle-free c-colorability, with arbitrary axis-aligned rectangles and no prescribed cells.",
+    "prior_work": "Fenner et al., arXiv:1005.3750v2, Corollary 2.12 and Theorems 3.6 and 4.5 provide the pair-count upper bound, a coarser matching construction and the square-root obstruction bound.",
+    "reproduce": "Run verify.py with Python 3. It checks 218,708 columns from 275 explicitly constructed grids and 249,001 strict threshold comparisons through 1,000 colors.",
+    "formal_component": {
+      "file": "artifacts/aghilliotti-grid-obstruction-linear-lower/ThresholdGap.lean",
+      "scope": "Proves the cap difference and strict gap as well as the separation of indices across a group spanning two matching rounds. The manuscript proves the general obstruction lower bound."
+    }
+  },
+  "references": [
+    "https://doi.org/10.1145/2993749.2993758",
+    "https://www.cs.umd.edu/~gasarch/open/compgrid.pdf",
+    "https://arxiv.org/pdf/1005.3750v2"
+  ]
+}
