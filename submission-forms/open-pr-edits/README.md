@@ -1,4 +1,4 @@
-# Update the descriptions on eight open pull requests
+# Update descriptions on existing open pull requests
 
 Copy the Markdown from the replacement page. On the existing pull request, open the menu on the first description, choose **Edit**, paste, and save.
 
@@ -14,3 +14,4 @@ You can also download [apply_descriptions.py](apply_descriptions.py) and run `py
 | [#638](https://github.com/Okidoki9903/unsolved-science/pull/638) · [MATH-10261] Determine the minimum order of a line-graph counterexample | Confirm the artifact location and link the minimum-order proof. | [Copy description](PR-638.md) |
 | [#640](https://github.com/Okidoki9903/unsolved-science/pull/640) · [ARXM-30043] Verify separable permutation Möbius extrema through length 14 | Confirm the artifact location and link the enumeration results. | [Copy description](PR-640.md) |
 | [#987](https://github.com/Okidoki9903/unsolved-science/pull/987) · [ASTR-10052.M2] Certify a radiation decoder in a finite Page model | Restore the milestone checklist, exact rational result and reproduction instructions. | [Copy description](PR-987.md) |
+| [#1123](https://github.com/Okidoki9903/unsolved-science/pull/1123) · [FORM-20408] Solution: Exclude a proposed vertex of the four-dimensional torus coloring region | Restore the full verification notes and credit. | [Copy description](PR-1123.md) |
