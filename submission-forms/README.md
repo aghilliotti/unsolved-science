@@ -14,6 +14,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-21137 · Solution: Rational gap masses do not force a polynomial Julia set
+
+[Copyable description](FORM-21137-rational-gap-julia-obstruction-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46511450671)
+
 ### FORM-22048 · Solution: Classify the most irregular connected graph at every order
 
 [Copyable description](FORM-22048-all-order-pineapple-irregularity-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46510674193)

@@ -368,6 +368,10 @@
     "submit/form-22048-pineapple-irregularity": {
       "head": "ccb1c414288c8c28ffdf1dee02f62b29c174d01f",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-21137-rational-gap-julia-obstruction": {
+      "head": "8b5cd6374bb89fb3e1b033aa02830658220fdcf1",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",
