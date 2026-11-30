@@ -140,6 +140,10 @@
     "submit/form-20050-binary-regexp-shortest-omission": {
       "head": "6e895e8adaad5520ed57e7f0b7a656f4a241b6d8",
       "basis": "Written all-k width and least omission proof, independently reviewed. Two exact algorithms replay k=1…8. The new lower exponent improves 1/75 to 1/12; Martynova–Okhotin provide the separate earlier upper bound."
+    },
+    "submit/form-21908-norlund-cauchy-zero-law": {
+      "head": "472ce5ea72d621109a6681000f7b7852fade444e",
+      "basis": "Independent audit checked exact §12.2 law, source polynomial identity, KTV Proposition 2.5 inputs and full Lean CDF limit from those published inputs. Written supplement gives the uniform rate and local Hermite splitting."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",

@@ -4,11 +4,29 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (31)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (33)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 ## Ready to submit
+
+### FORM-20050 · Solution: Improve binary regular expression omission bound
+
+**Points if merged** · 500 (solution)
+
+[PR #1060](https://github.com/Okidoki9903/unsolved-science/pull/1060) is a spec audit of the separate B1 conversion question. This result improves the lower exponent in Open Problem 6.
+
+Improves the explicit lower exponent for Open Problem 6 from 1/75 to 1/12. A binary regular expression of width 12k+64 first omits a word of length (3k+4)2^(k-1)+2.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20050-binary-regexp-shortest-omission?expand=1&title=%5BFORM-20050%5D+Solution%3A+Improve+binary+regular+expression+omission+bound&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20050%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20050%2Faghilliotti-binary-regexp-shortest-omission.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+3%0A%0A%23%23%23+Summary%0AImproves+the+explicit+lower+exponent+for+Open+Problem+6+from+1%2F75+to+1%2F12.+A+binary+regular+expression+of+width+12k%2B64+first+omits+a+word+of+length+%283k%2B4%292%5E%28k-1%29%2B2.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Open+Problem+6+asks+for+improved+bounds.+New+lower+proof+handles+all+k%2C+with+exact+Thompson+BFS+checks+for+k%3D1%E2%80%938.+Martynova%E2%80%93Okhotin+supply+the+existing+upper+bound.+%231060+is+a+separate+open+conversion+spec+audit.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20050-binary-regexp-shortest-omission-form.md)
+
+### FORM-20978 · Solution: Square integrability of the Euclidean fractional walk kernel
+
+**Points if merged** · 500 (solution)
+
+Solves Surgailis’s Problem 1. The regular Euclidean fractional walk kernel is square-integrable exactly when its weighted characteristic-function energy is finite. The zero-step atom is singular.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20978-spatial-fractional-kernel?expand=1&title=%5BFORM-20978%5D+Solution%3A+Square+integrability+of+the+Euclidean+fractional+walk+kernel&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20978%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20978%2Faghilliotti-spatial-fractional-kernel.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0ASolves+Surgailis%E2%80%99s+Problem+1.+The+regular+Euclidean+fractional+walk+kernel+is+square-integrable+exactly+when+its+weighted+characteristic-function+energy+is+finite.+The+zero-step+atom+is+singular.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20978%2Fartifacts%2Faghilliotti-spatial-fractional-kernel%2FEuclideanAbel.lean%60.+Surgailis+%C2%A72+Problem+1.+Lean+checks+the+Abel+series%2C+L%C2%B2+criterion+and+singular+atom.+Credits+lattice+prior+work.+Written+proof+adds+sharp+drift+thresholds.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20978-spatial-fractional-kernel-form.md)
 
 ### FORM-20430 · Solution: Closure of Seddik's adjoint norm comparison
 
@@ -682,16 +700,6 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
-### FORM-20050 · Solution: Improve binary regular expression omission bound
-
-**Points if merged** · 500 (solution)
-
-[PR #1060](https://github.com/Okidoki9903/unsolved-science/pull/1060) is a spec audit of the separate B1 conversion question. This result improves the lower exponent in Open Problem 6.
-
-**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46405183434).
-
-Improves the explicit lower exponent for Open Problem 6 from 1/75 to 1/12. A binary regular expression of width 12k+64 first omits a word of length (3k+4)2^(k-1)+2.
-
 ### FORM-20304 · Solution: A gap in both Hölder extension spectra
 
 **Points if merged** · 500 (solution)
@@ -699,14 +707,6 @@ Improves the explicit lower exponent for Open Problem 6 from 1/75 to 1/12. A bin
 **Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46404313247).
 
 Disproves both metric-space interval assertions in Problem 5.5. The separate Banach-space question remains open.
-
-### FORM-20978 · Solution: Square integrability of the Euclidean fractional walk kernel
-
-**Points if merged** · 500 (solution)
-
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46403525220).
-
-Solves Surgailis’s Problem 1. The regular Euclidean fractional walk kernel is square-integrable exactly when its weighted characteristic-function energy is finite. The zero-step atom is singular.
 
 ## Open
 
