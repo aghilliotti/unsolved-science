@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20457",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0",
+    "Mathlib v4.36.0",
+    "Python exact arithmetic"
+  ],
+  "agent": "Codex",
+  "summary": "Answers Yoshida’s structural-zero Problem 4. For each fixed set of positive finite cell capacities, basic moves connect all positive-margin fibers exactly for chordal bipartite allowed-cell graphs. For unbounded cells, padded induced-cycle probes give a finite equivalent condition with sharp total-count cutoff I+J−3.",
+  "date": "2026-11-30",
+  "artifact_file": "artifacts/aghilliotti-positive-margin-connectivity/SOLUTION.md",
+  "proof_file": "artifacts/aghilliotti-positive-margin-connectivity/Padding.lean",
+  "references": [
+    "https://doi.org/10.18409/jas.v1i1.5",
+    "https://www.ism.ac.jp/editsec/aism/pdf/062_4_0785.pdf",
+    "https://doi.org/10.1006/aama.1998.0615",
+    "https://doi.org/10.5802/afst.1469",
+    "https://doi.org/10.1216/JCA-2014-6-2-173"
+  ],
+  "payload": {
+    "result": "Bounded tables admit an exact chordal-bipartite characterization. Unbounded tables admit exact finite recognition through padded induced cycles or all feasible positive fibers of total at most I+J−3, and the bound is sharp.",
+    "formal_scope": "Lean verifies common-translation lifting, extraction of a bounded 0–1 padding from an arbitrary positive-margin transition, and replacement of positive paths by paths using base moves. The written proof gives cycle decomposition, the bounded criterion, and sharpness.",
+    "theorems": [
+      "PositiveMargin.choose_small_padding",
+      "PositiveMargin.replace_step",
+      "PositiveMargin.replace_path"
+    ],
+    "reproduction": "Run python verify.py --verify in the artifact directory. This compares all 4,608 small patterns with an independent fiber census and verifies cutoff examples. Run python tools/lean_check.py --require-compile on the included Padding.lean.",
+    "source_question": "Yoshida (2010), Problem 4, and Rapallo–Yoshida (2010), Problem 1, on forbidden-cell patterns in positive-margin two-way table fibers.",
+    "prior_work": "Kahle, Rauh and Sullivant give earlier algebraic positive-margin criteria from binomial primary decompositions. This submission gives structural-zero graph tests and a sharp unbounded cutoff."
+  }
+}
