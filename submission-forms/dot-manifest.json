@@ -716,9 +716,9 @@
     }
   ],
   "current_base_revalidation": {
-    "upstream_main_sha": "4ea6462def0adb021fd4fa440a352d11fd530a3b",
+    "upstream_main_sha": "3813f53643a9c6f5eb46f79984b1d7afadc97f68",
     "full_workflow_base_sha": "5b3013fcc8479b8e4b5a6181f1cade2a2ace5101",
     "status": "pending",
-    "reason": "Only unrelated CS-10038 and ARXC-30110 entries were added after the latest workflow inputs changed."
+    "reason": "Latest changes add unrelated CS-10038, ARXC-30110 and MATH-10037 entries after the pinned workflow base."
   }
 }
