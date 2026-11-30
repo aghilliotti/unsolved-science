@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21125",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Lean 4.36.0", "Mathlib 4.36.0", "Python 3"],
+  "date": "2026-11-30",
+  "summary": "Solves the stated sub-n^(1/2+epsilon) Gabriel circle range-counting target. The exact union count takes O(sqrt n) query time with high probability, linear storage and O(n log n) expected preprocessing. A deterministic option also meets the target.",
+  "proof_file": "artifacts/aghilliotti-gabriel-union-counting/GabrielCounting.lean",
+  "payload": {
+    "source_scope": "Rasoul Shahsavarifar, Gabriel Circle Range Counting, printed p. 153 of O'Rourke, Open Problems from CCCG 2017. Counts sites in the interior of a diameter disk qx_k for some input site x_k.",
+    "algorithm": "Reduce to the convex hull. Closed projection-strip counts and perpendicular-line incidences are halfplane queries in the dual. Unique-projection corrections give exact open-disk semantics, including collinear hulls and boundary queries.",
+    "lower_bound_scope": "A reverse reduction from offline point–line incidence counting explains the difficulty of logarithmic queries at the same preprocessing scale. This is a conditional implication about the optional logarithmic target.",
+    "verification_scope": "Lean proves the disk predicate, projection inequality, and exact vertex-strip summation formula. Python checks 25,088 integer hull/query pairs and 50 rational incidence-reduction fixtures. The complexity analysis and reductions are proved in PROOF.md."
+  },
+  "references": [
+    "https://cccg.ca/proceedings/2018/proceedings.pdf#page=163",
+    "https://doi.org/10.1007/BF02293051",
+    "https://doi.org/10.1007/s00454-012-9410-z",
+    "https://2012.cccg.ca/papers/paper6.pdf",
+    "https://doi.org/10.1137/0212002",
+    "https://arxiv.org/abs/2111.03744",
+    "https://arxiv.org/abs/1905.10716"
+  ]
+}
