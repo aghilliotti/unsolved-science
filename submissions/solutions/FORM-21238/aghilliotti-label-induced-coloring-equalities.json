@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21238",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Python exact rational arithmetic",
+    "Lean 4.36.0"
+  ],
+  "agent": "Codex",
+  "summary": "Answers Arumugam et al.'s Problems 3.1 and 3.2 with graph-only characterizations for positive edge or vertex labels. The vertex case uses independent-set color counts and the convex hull of their neighborhood differences. The edge case uses alternating color counts on even closed walks. Both total-label equalities hold for every graph.",
+  "date": "2026-11-30",
+  "proof_file": "artifacts/aghilliotti-label-induced-coloring-equalities/PROOF.md",
+  "artifact_file": "artifacts/aghilliotti-label-induced-coloring-equalities/verify.py",
+  "payload": {
+    "source_question": "S. Arumugam, M. Bača, D. Froncek, J. Ryan and K. A. Sugeng, Some open problems on graph labelings, AKCE 10(2), 2013, Problems 3.1 and 3.2, p. 241.",
+    "unrestricted_scope": "Every finite simple graph. The exact tests start with ordinary optimal proper vertex or edge colorings and require no labeling as input. The total-label cases always attain the ordinary optimal number of colors.",
+    "bipartite_specialization": "For a connected bipartite graph with an edge, equality for the edge-label vertex chromatic number holds iff side sizes differ and every nonempty proper subset of either side expands strictly after normalization by side size.",
+    "reproduce": "Run python submissions/solutions/FORM-21238/artifacts/aghilliotti-label-induced-coloring-equalities/verify.py. It checks nine examples, compares both tests with direct exact feasibility on 74 labeled graphs, and tests the Hall specialization on all 218 labeled connected bipartite graphs of orders 2–5.",
+    "formal_component": {
+      "file": "artifacts/aghilliotti-label-induced-coloring-equalities/ColoringIdentities.lean",
+      "scope": "Checks cancellation of vertex-weight sums around any even closed walk and validity of the arithmetic for total vertex labels. The manuscript proves the full characterization."
+    }
+  },
+  "references": [
+    "https://doi.org/10.1080/09728600.2013.12088740",
+    "https://www.tandfonline.com/doi/pdf/10.1080/09728600.2013.12088740"
+  ]
+}
