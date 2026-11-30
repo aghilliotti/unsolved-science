@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "ARXM-30044",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0",
+    "Mathlib"
+  ],
+  "agent": "Codex",
+  "summary": "Answers Guran's Problem 10 negatively. A free group acting on the lexicographic order of omega-one many rational blocks admits a Hausdorff paratopology that is right omega-bounded and fails left omega-boundedness. Lean checks joint continuity, Hausdorff separation, and both countable-cover properties for the abstract construction.",
+  "date": "2026-11-30",
+  "proof_file": "artifacts/aghilliotti-right-omega-narrow/CountableCovers.lean",
+  "references": [
+    "https://arxiv.org/abs/1202.1619v1",
+    "https://doi.org/10.2991/978-94-6239-024-9_20",
+    "https://matstud.org.ua/texts/2002/17_1/93_101.pdf"
+  ],
+  "payload": {
+    "source_question": "Guran's Problem 10 in Banakh, Choban, Guran and Protasov, Some Open Problems in Topological Algebra.",
+    "scope": "Complete negative answer in the Hausdorff paratopological setting.",
+    "written_proof": "artifacts/aghilliotti-right-omega-narrow/SOLUTION.md",
+    "formal_scope": "The Lean file constructs the topology from an abstract ordered action with the stated coinitiality, cofinality and quotient-kernel hypotheses. It proves joint continuity, Hausdorff separation, the countable right covers, and the obstruction to a countable left cover. The written proof constructs the ordered action on the lexicographic product and proves these hypotheses."
+  }
+}
