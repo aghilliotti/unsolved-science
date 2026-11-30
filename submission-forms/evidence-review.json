@@ -232,6 +232,14 @@
     "submit/form-20778-hardy-spectral-boundary": {
       "head": "be1a2823eabc35c4a92a25a322756395687380d2",
       "basis": "Revised exact rational-pole and VMOA counterexample certificate. Earlier indirect generic disproof is credited; scope is the explicit sufficiency class for this witness."
+    },
+    "submit/form-21250-defective-chromatic-sequences": {
+      "head": "3a95a3934d2d3991b5d2edeb4acbb62cd7cc226c",
+      "basis": "Peer-reviewed exact Q1 counterexample with the prescribed chromatic sequence, exact finite replay and supplementary Lean. Distinct Q2 remains outside scope."
+    },
+    "submit/form-20301-unbounded-biclique-exponent": {
+      "head": "4f0907978de89bd3a7b99d60261290f26fe5ad2d",
+      "basis": "Peer-reviewed complete fixed-exponent refutation for Marx’s printed question. Written primary, finite-field exact replay and supporting Lean. Prior constructions credited."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
