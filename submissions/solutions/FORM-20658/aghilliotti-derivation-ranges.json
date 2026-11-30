@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20658",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol",
+    "Lean 4.36.0",
+    "Mathlib"
+  ],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "Answers Mecheri's §4 questions. The algebra α(f) is self-adjoint only for f=0. A scalar family gives the exact distance to the derivation range and the joint range of the adjoint-related pair. Explicit infinite-dimensional examples disprove Question 4.2 and both implications between Question 4.3(1) and (3).",
+  "proof_file": "artifacts/aghilliotti-derivation-ranges/RangePair.lean",
+  "references": [
+    "https://www.maths.tcd.ie/EMIS/journals/IJOPCM/Vol/09/IJOPCM%28vol.2.3.11.S.9%29.pdf",
+    "https://www.maths.tcd.ie/EMIS/journals/ASUO/mathematics/pdf18/Articol12.pdf",
+    "https://doi.org/10.1515/dema-2021-0037",
+    "https://jot.theta.ro/jot/archive/1979-002-002/1979-002-002-002.pdf"
+  ],
+  "payload": {
+    "source_question": "Mecheri 2009 §4 asks when the displayed α(f) is a C*-algebra, whether a normal self-adjoint annihilator implies generalized finiteness, and which range-density criteria characterize generalized finiteness.",
+    "written_proof": "artifacts/aghilliotti-derivation-ranges/SOLUTION.md",
+    "formal_scope": "GeneralizedFinite.optimum and joint_range prove the exact formulas for actual bounded operators on Hilbert sums for every complex parameter. The instantiated question_4_2_infinite, question_4_3_infinite and question_4_3_reverse_infinite give the exact signed bounded functional and both range witnesses on the direct sum of two sequence Hilbert spaces. Their dimension is also certified.",
+    "written_scope": "The manuscript proves Question 4.1 by the trace-class and Calkin decomposition, credits the classical Calkin projection family, applies the standard normality of vector functionals, and proves the closure equivalence for Questions 4.3(2) and (3) under the stated generated-pair bracket interpretation.",
+    "prior_work": "Mecheri 2009 Theorem 2.2 already characterizes generalized finiteness by positive normalized states. The 2021 Mesbah–Messaoudene–Alharbi Theorem 3.3 uses a different three-block nilpotent family to study similarity."
+  }
+}
