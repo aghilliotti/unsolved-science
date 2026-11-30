@@ -348,6 +348,10 @@
     "submit/form-21575-rainbow-threshold": {
       "head": "918c565c24b77ac9374f3958b345775519428d9c",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-20609-spherical-common-quotient": {
+      "head": "68b9869beccbd15c5cd091462fc78ea239a77c5e",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",

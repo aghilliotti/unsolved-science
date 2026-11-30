@@ -16,6 +16,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-20609 · Solution: Equal lengths without a common round quotient manifold
+
+[Copyable description](FORM-20609-spherical-common-quotient-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46505157451)
+
 ### FORM-21575 · Solution: Exact rainbow three-term progression thresholds
 
 [Copyable description](FORM-21575-rainbow-three-term-threshold-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46504306449)
