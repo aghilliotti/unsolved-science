@@ -292,6 +292,16 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
+### ARXC-30060 · Solution: Settle emptiness and equivalence with data-independent heads
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46373276913) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46373281542).
+
+Answers §4.2 item (2) on decidability. Equivalence and nonemptiness are undecidable already for deterministic one-way finite automata with two data-independent heads on a fixed schedule. A queue certificate is verified by one head reading pops and a second head checking the two outputs per step. Both problems are decidable with one head.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxc-30060-oblivious-head-decidability?expand=1&title=%5BARXC-30060%5D+Solution%3A+Settle+emptiness+and+equivalence+with+data-independent+heads&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXC-30060%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXC-30060%2Faghilliotti-oblivious-head-decidability.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+exact%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AAnswers+%C2%A74.2+item+%282%29+on+decidability.+Equivalence+and+nonemptiness+are+undecidable+already+for+deterministic+one-way+finite+automata+with+two+data-independent+heads+on+a+fixed+schedule.+A+queue+certificate+is+verified+by+one+head+reading+pops+and+a+second+head+checking+the+two+outputs+per+step.+Both+problems+are+decidable+with+one+head.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Resolves+%C2%A74.2%282%29+with+a+fixed+two-head+reduction+and+one-head+boundary.+Independently+reviewed.+Lean+FIFO+invariant+and+135%2C720+exact+scan+checks.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](ARXC-30060-oblivious-head-decidability-form.md)
+
 ### FORM-21168 · Solution: Counterexamples on local primitive degrees and irreducible tensors
 
 **Points if merged** · 500 (solution)
