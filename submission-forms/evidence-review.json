@@ -265,10 +265,6 @@
       "head": "b3ebb3c2e311eef3ea5200bae02a5ec652d3f340",
       "basis": "Source, exact proof and scope independently reviewed. Current upstream PR-event checks and both exact hosted workflows passed."
     },
-    "submit/form-20096-fibonacci-hull": {
-      "head": "144c53ad4d8fa9aa921e09415c0d6a764372f854",
-      "basis": "Intended and literal source variants independently reviewed. Exact written proof and supplemental cycle certificate checked. Current upstream PR-event checks and both exact hosted workflows passed."
-    },
     "submit/form-20296-weighted-cube-cdh": {
       "head": "69893598e8e0bbe233f1cd768fbb4ef531ef16b1",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks and both hosted fork workflows passed."
@@ -347,10 +343,6 @@
     },
     "submit/form-20711-exceptional-area": {
       "head": "425f5b6afeedd2b24c0c204018e265505cf0e905",
-      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
-    },
-    "submit/form-22048-pineapple-irregularity": {
-      "head": "ccb1c414288c8c28ffdf1dee02f62b29c174d01f",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     },
     "submit/form-21137-rational-gap-julia-obstruction": {
