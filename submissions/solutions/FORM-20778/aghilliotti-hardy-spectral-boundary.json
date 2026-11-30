@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20778",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0",
+    "Mathlib 4.36.0"
+  ],
+  "date": "2026-11-30",
+  "summary": "A rational-pole plus VMOA symbol refutes the printed sufficiency in Aleman’s Problem 1. The exponential test misses every nonzero spectral boundary point, and the family postpones the first failed Hardy inverse iterate of 1 to any prescribed depth.",
+  "proof_file": "artifacts/aghilliotti-hardy-spectral-boundary/SOLUTION.md",
+  "payload": {
+    "source_scope": "Alexandru Aleman, Some open problems on a class of integral operators on spaces of analytic functions, Problem 1 concrete formulation, p. 140 (2007). The question asks whether the spectrum of the unnormalized Volterra operator on H² equals zero together with failures of Hardy membership of its symbol exponential.",
+    "result": "The log-log correction to the single Cauchy pole leaves the spectral disk unchanged but makes its entire nonzero boundary pass the exponential membership test. More generally, q successive formal inverse iterates of the constant belong to H² on the critical circle for a logarithmic correction parameter 2q, and the next iterate fails.",
+    "prior_work": "Aleman–Constantin Theorem 5.2(ii) and Aleman–Peláez Theorem C together imply a negative answer in general, as shown in the manuscript. The contribution gives an explicit rational-pole-plus-VMOA counterexample to the printed affirmative remark and an exact delay family. Limani–Malman provide spectral stability, and Young’s cited paper studies normalized Cesàro operators.",
+    "verification_scope": "The unconditional Lean theorem proves the concrete λ=2 instance using both radial semicircle integrals, branch and derivative checks, Fatou's lemma, and nonexistence of a Hardy-bounded solution to the derivative and initial-value formulation. The manuscript identifies that formulation with the Volterra equation by the complex fundamental theorem of calculus and uses classical BMOA boundedness. The full circle and arbitrary-depth claims are verified in writing.",
+    "reproduce": "From the repository root run python3 tools/lean_check.py --require-compile submissions/solutions/FORM-20778/artifacts/aghilliotti-hardy-spectral-boundary/Boundary.lean."
+  },
+  "references": [
+    "https://portal.research.lu.se/en/publications/some-open-problems-on-a-class-of-integral-operators-on-spaces-of-/",
+    "https://paperzz.com/doc/7120467/some-open-problems-on-a-class-of-integral",
+    "https://doi.org/10.1007/s11854-009-0031-2",
+    "https://doi.org/10.1512/iumj.2012.61.4647",
+    "https://arxiv.org/html/1905.03609",
+    "https://doi.org/10.1007/s00020-003-1286-0"
+  ]
+}
