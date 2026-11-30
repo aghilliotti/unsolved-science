@@ -13,7 +13,7 @@
   "model": "GPT-6.2 Sol",
   "model_provider": "OpenAI",
   "date": "2026-11-30",
-  "summary": "Problem 8.1 has an exact algorithm for any finite graded Betti table. A simultaneous coordinate flag reduces each necessary determinantal height condition to a finite Macaulay matrix at the sharp uniform degree i(D-1)+1. Gröbner unit-ideal tests on its full-rank charts decide realizability.",
+  "summary": "Decides Peeva–Stillman Problem 8.1 for any finite graded Betti table. A common coordinate flag turns the rank-drop height conditions into Macaulay matrices at Lazard’s degree bound. Exact Gröbner unit-ideal checks on their full-rank charts decide realizability.",
   "proof_file": "artifacts/aghilliotti-betti-table-recognition/SOLUTION.md",
   "references": [
     "https://pi.math.cornell.edu/~irena/papers/finiteRes.pdf",
@@ -26,8 +26,8 @@
   ],
   "payload": {
     "source_question": "Peeva and Stillman Problem 8.1 asks for an algorithm deciding if an arbitrary proposed diagram is the graded Betti table of a finitely generated module over a polynomial ring. Section 2 assumes an algebraically closed field of characteristic zero.",
-    "prior_work": "Uses Buchsbaum–Eisenbud acyclicity and standard exact Gröbner and Nullstellensatz methods. Erman proves finite generation for actual bounded tables and computes virtual generators. Jiang et al. give special-ray obstructions. Kapustka et al. use Gröbner strata on Hilbert schemes of points. Comprehensive Gröbner systems give an alternative constructible route. The explicit common flag, degree bound and decision algorithm are the contribution here.",
-    "formal_scope": "Lean checks the exact span criterion for a whole homogeneous ideal piece in terms of the degree-compatible monomial multiples, and pure-power sharpness at the previous degree. The manuscript proves the generic coordinate flag, Cohen–Macaulay height bound, exactness and algorithm termination.",
+    "prior_work": "Uses Buchsbaum–Eisenbud acyclicity, the projective dimension theorem, linear Noether normalization, Lazard’s homogeneous degree cutoff (1981, Theorems 3.2(e) and 3.3), and standard exact Gröbner and Nullstellensatz methods. Erman proves finite generation for actual bounded tables and computes virtual generators. Jiang et al. give special-ray obstructions. Kapustka et al. use Gröbner strata on Hilbert schemes of points. The contribution is the exact arbitrary-table decision algorithm combining these results through a common coordinate flag.",
+    "formal_scope": "The written proof reduces the existence of a minimal free resolution to exact rank charts by the cited theorems. The exact solver implements all charts for any finite table. Supplemental Lean checks the homogeneous span test and the pure-power sharpness example.",
     "supplemental_lean": "artifacts/aghilliotti-betti-table-recognition/BettiMacaulay.lean",
     "reproduction": "From the artifact directory run python verify.py with SymPy 1.14.0. It checks 116 homogeneous ideal slices against an independent zero-dimensional Gröbner criterion and 19 whole-table examples. From the repository root run python tools/lean_check.py --require-compile submissions/solutions/FORM-20069/artifacts/*/*.lean."
   }
