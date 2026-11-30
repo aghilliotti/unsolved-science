@@ -124,6 +124,22 @@
     "submit/arxc-30104-geodetic-petersen-all-diameters": {
       "head": "021bd81c27184d32cf83ec6e3528242781df04cb",
       "basis": "Exact all-diameter labelled classification via unrestricted written reduction and two independent finite rational profile enumerators, with independently checked sufficiency and orbit count. Exact source §3.B.1 and Petersen case §3.A."
+    },
+    "submit/form-20430-adjoint-norm-comparison": {
+      "head": "5b1785d92e6973283464dd7e62a78158b750bc21",
+      "basis": "Lean proves the full source’s Eq. (20) equivalence on arbitrary complex Hilbert spaces; independent pinned theorem, source and priority review, with earlier Eq. (19) credited."
+    },
+    "submit/form-20978-spatial-fractional-kernel": {
+      "head": "ae42741a2c6f56002ad4932acdec1d4d7cb3a6a3",
+      "basis": "Full Lean Euclidean kernel square-integrability iff weighted Fourier energy, exact Abel and singular atom, original §2 Problem 1 and independent source/paper comparison."
+    },
+    "submit/form-20304-holder-spectrum": {
+      "head": "63c38663baaf2ea4e1716850b444d5ae5b9f67b4",
+      "basis": "Lean proves both metric-space noninterval assertions of Problem 5.5 with exact witnesses and quantification over all partial maps at the included exponents. Independent geometric replay and pinned compiler pass. The separate Banach-space version remains open."
+    },
+    "submit/form-20050-binary-regexp-shortest-omission": {
+      "head": "6e895e8adaad5520ed57e7f0b7a656f4a241b6d8",
+      "basis": "Written all-k width and least omission proof, independently reviewed. Two exact algorithms replay k=1…8. The new lower exponent improves 1/75 to 1/12; Martynova–Okhotin provide the separate earlier upper bound."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",

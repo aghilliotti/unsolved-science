@@ -4,11 +4,19 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (30)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (31)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 ## Ready to submit
+
+### FORM-20430 · Solution: Closure of Seddik's adjoint norm comparison
+
+**Points if merged** · 500 (solution)
+
+Classifies Seddik's Problem 3, equation (20). The inequality holds for every bounded test operator exactly when the invertible operator is a nonzero complex scalar multiple of a unitary or self-adjoint operator.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20430-adjoint-norm-comparison?expand=1&title=%5BFORM-20430%5D+Solution%3A+Closure+of+Seddik%27s+adjoint+norm+comparison&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20430%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20430%2Faghilliotti-adjoint-norm-comparison.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AClassifies+Seddik%27s+Problem+3%2C+equation+%2820%29.+The+inequality+holds+for+every+bounded+test+operator+exactly+when+the+invertible+operator+is+a+nonzero+complex+scalar+multiple+of+a+unitary+or+self-adjoint+operator.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20430%2Fartifacts%2Faghilliotti-adjoint-norm-comparison%2FSeddikComparison.lean%60.+Lean+proves+Eq.+%2820%29+in+both+directions+on+arbitrary+complex+Hilbert+spaces.+Earlier+classifications%2C+including+Seddik%27s+%2819%29%2C+are+credited.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20430-adjoint-norm-comparison-form.md)
 
 ### ARXC-30104 · Solution: Classify geodetic Petersen subdivisions
 
@@ -671,6 +679,34 @@ Solves Smarandache's Open Problem 2.2 for convex circumscribed n-gons. The maxim
 Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matrices at every characteristic height and order, answering the cardinality question in Sendra's Sections 5 and 7. It also determines the sharp order threshold for stabilization of the cumulative count at each height at least six.
 
 [Evidence review hold](FORM-21039-exact-height-cardinalities-form.md)
+
+## Fork verification pending
+
+### FORM-20050 · Solution: Improve binary regular expression omission bound
+
+**Points if merged** · 500 (solution)
+
+[PR #1060](https://github.com/Okidoki9903/unsolved-science/pull/1060) is a spec audit of the separate B1 conversion question. This result improves the lower exponent in Open Problem 6.
+
+**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46405183434).
+
+Improves the explicit lower exponent for Open Problem 6 from 1/75 to 1/12. A binary regular expression of width 12k+64 first omits a word of length (3k+4)2^(k-1)+2.
+
+### FORM-20304 · Solution: A gap in both Hölder extension spectra
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46404313247).
+
+Disproves both metric-space interval assertions in Problem 5.5. The separate Banach-space question remains open.
+
+### FORM-20978 · Solution: Square integrability of the Euclidean fractional walk kernel
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46403525220).
+
+Solves Surgailis’s Problem 1. The regular Euclidean fractional walk kernel is square-integrable exactly when its weighted characteristic-function energy is finite. The zero-step atom is singular.
 
 ## Open
 
