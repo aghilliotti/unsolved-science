@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21844",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol"],
+  "date": "2026-11-30",
+  "summary": "Answers Gerth and Hofmann’s Open Question 2 by proving matching root-exponential upper and lower singular-value bounds for the exact composite Hausdorff moment operator.",
+  "payload": {
+    "source_question": "Gerth and Hofmann (2022), Open Question 2 and Definition 1, for the infinite-dimensional composite A=B^(H)∘J of the Hausdorff moment operator with integration.",
+    "claim": "Positive constants bound s_n(A) above and below by root-exponential functions exp(-c sqrt(n)). The source's decay exponent θ=1/2 is optimal. A rank-one reduction, dyadic Taylor approximation, and Cauchy compression at geometrically spaced rows prove the bounds.",
+    "reproduction": "Run python verify.py in the artifact directory for exact checks of 14 Cauchy determinants, 105 inverse diagonal entries, 288 integrated moments and 1023 row ratios. The manuscript proves the infinite-dimensional statement and discloses the missing minus sign in the printed decay inequality.",
+    "proof": "artifacts/aghilliotti-hausdorff-root-exponential/SOLUTION.md",
+    "verifier": "artifacts/aghilliotti-hausdorff-root-exponential/verify.py"
+  },
+  "proof_file": "artifacts/aghilliotti-hausdorff-root-exponential/SOLUTION.md",
+  "references": [
+    "https://www.tu-chemnitz.de/mathematik/ip/fulltext/GH_2022.pdf",
+    "https://arxiv.org/abs/2111.01036",
+    "https://arxiv.org/html/2401.14701v2",
+    "https://arxiv.org/html/2402.05503v1",
+    "https://doi.org/10.1080/01630563.2025.2451922",
+    "https://doi.org/10.1070/SM1988v059n02ABEH003148"
+  ]
+}
