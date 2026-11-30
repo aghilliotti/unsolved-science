@@ -4,9 +4,27 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (0)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (1)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+
+## Ready to submit
+
+### FORM-20728 · Solution: Characterize ring embeddings of skew lattices
+
+**Points if merged** · 500 (solution)
+
+Universal integer-span criterion for ring idempotent embeddings under both source joins, including primitive lattices and arbitrarily long skew chains.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20728-skew-lattice-ring-embedding?expand=1&title=%5BFORM-20728%5D+Solution%3A+Characterize+ring+embeddings+of+skew+lattices&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20728%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20728%2Faghilliotti-skew-lattice-ring-embedding.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4%2C+Python+3%2C+SymPy+1.14%0A%0A%23%23%23+Summary%0ALean+proves+the+integer-span+criterion+for+both+ring+joins+in+Problems+1.2%E2%80%931.3%2C+including+primitive+lattices+and+all+skew+chains.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Printed+p.+2.+The+manuscript+proves+the+finite-ring+bound+and+intrinsic+primitive+criterion%2C+citing+Leech+Ex.+2.4.1+and+Cvetko-Vah+Lemma+3.+SymPy+1.14+checks+six+cases+and+accepts+any+finite+table.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20728-skew-lattice-ring-embedding-form.md)
 
 ## Evidence review hold
+
+### FORM-21883 · Solution: Counterexample to the printed critical-survival asymptotic
+
+**Points if merged** · 500 (solution)
+
+Refutes Conjecture 1 under the printed criticality condition (4). A binary critical initial law has survival below every fixed inverse power along a subsequence. Later statements with stronger moments are outside scope.
+
+[Evidence review hold](FORM-21883-sparse-critical-survival-form.md)
 
 ### FORM-21125 · Solution: Exact Gabriel circle range counting with linear storage
 
@@ -394,31 +412,23 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
-### FORM-21883 · Solution: Counterexample to the printed critical-survival asymptotic
-
-**Points if merged** · 500 (solution)
-
-**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
-
-Refutes Conjecture 1 under the printed criticality condition (4). A binary critical initial law has survival below every fixed inverse power along a subsequence. Later statements with stronger moments are outside scope.
-
 ### ARXC-30163 · Solution: Prove Conjecture 6.3 with three voter classes
 
 **Points if merged** · 500 (solution)
 
 [PR #520](https://github.com/Okidoki9903/unsolved-science/pull/520) is a bounded-weight enumeration dead end. This result proves Conjecture 6.3 with three voter classes.
 
-**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46410324848).
 
 Proves Conjecture 6.3 with exactly three voter classes. For every r ≥ 5 and m ≥ 3 the constructed game has r shift-minimal winning types and shortest invariant trade of length m+1.
 
-### FORM-20728 · Solution: Characterize ring embeddings of skew lattices
+### FORM-21886 · Solution: Tikhonov regularization can have unbounded multiplicity
 
 **Points if merged** · 500 (solution)
 
-**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46410920495).
 
-Universal integer-span criterion for ring idempotent embeddings under both source joins, including primitive lattices and arbitrarily long skew chains.
+One compact scalar pseudomonotone VI has a unique solution, but at least two Tikhonov-regularized solutions for every 0<ε<1/1296 and at least J for every 0<ε<(10J+10)^−4.
 
 ### FORM-20646 · Solution: Nonseparability of fuzzy Gromov–Hausdorff spaces
 

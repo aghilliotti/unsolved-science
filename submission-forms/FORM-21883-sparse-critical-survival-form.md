@@ -1,3 +1,3 @@
 # [FORM-21883] Solution: Counterexample to the printed critical-survival asymptotic
 
-**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+**Evidence review hold.** Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.

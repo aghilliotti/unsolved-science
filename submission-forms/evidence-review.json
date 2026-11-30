@@ -160,6 +160,14 @@
     "submit/arxc-30163-invariant-trades-three-classes": {
       "head": "cb24980fa39d6b51ea2ac6ddf30905cccc933a0f",
       "basis": "Full Lean Conjecture 6.3 type theorem for all r and m gives exactly three voter classes, r valid shift-minimal winning types, divisibility by m+1 for every invariant trade and a matching witness. Independently audited manuscript and verified 54 full finite games."
+    },
+    "submit/form-21886-tikhonov-nonuniqueness": {
+      "head": "413b59cf8a156bdac5f5f40a5d8476f8ff17ee11",
+      "basis": "Both full exact continuum Lean statements were independently checked for the unique unregularized VI and arbitrarily many regularized solutions on the same compact interval. The distinct 2013 pseudomonotonicity answer is credited."
+    },
+    "submit/form-21883-sparse-critical-survival": {
+      "head": "8e865544f885f9df5f0b460d02e0d93d931fcad6",
+      "basis": "Unconditional pinned Lean counterexample to the printed survival asymptotic under the actual criticality equation and finite moments, 153 declarations. Stronger weighted subsequence remains documented in the written proof."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
