@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20125",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Lean 4.36.0", "Mathlib"],
+  "agent": "Codex",
+  "model": "GPT-6.2 Sol",
+  "model_provider": "OpenAI",
+  "date": "2026-11-30",
+  "summary": "Fornæss–Sibony Question 2.14 has no uniform bound in its affine setting. A quadratic polynomial automorphism of C³ has a proper attracting basin with nonempty boundary and arbitrarily long orbit segments whose Euclidean distances from both the boundary and the attracting point exceed 1/8.",
+  "proof_file": "artifacts/aghilliotti-thick-attracting-basin/ThickBasin.lean",
+  "references": [
+    "https://doi.org/10.5565/publmat_45201_11",
+    "https://ddd.uab.cat/pub/pubmat/pubmat_a2001v45n2/pubmat_a2001v45n2p529.pdf",
+    "https://staff.science.uva.nl/j.j.o.o.wiegerinck/edu/scv/scvboek.pdf"
+  ],
+  "payload": {
+    "source_question": "Question 2.14, p. 532, asks for finite N(δ) for each fixed map with an attracting fixed point, whose orbit segment cannot stay at distance strictly greater than δ from both the basin boundary and the fixed point. Arbitrary affine complex dimension is permitted.",
+    "prior_work": "The two-coordinate Hénon construction is standard and already appears in the question as the motivating form. Adding a contracting coordinate creates the fixed Euclidean clearance and arbitrarily long orbit windows. Merged PR #1151 is a separate umbrella spec audit.",
+    "formal_scope": "Lean proves the complex differentiable map and inverse, fixed point and its attracting neighborhood, openness and nonempty frontier of the actual convergence basin, and for every N an orbit remaining in the basin with both Euclidean distances strictly greater than 1/8 for k=0 through N. The manuscript separately gives the existence argument for compact projective ambient spaces.",
+    "reproduction": "From root run python tools/lean_check.py --require-compile submissions/solutions/FORM-20125/artifacts/aghilliotti-thick-attracting-basin/ThickBasin.lean."
+  }
+}
