@@ -12,6 +12,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-21914 · Solution: Every decimal permuted-square orbit from N ≥ 10 reaches 18
+
+[Copyable description](FORM-21914-permuted-square-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46485517646)
+
 ### FORM-20784 · Solution: Refute the adjoint identity over unrestricted inclines
 
 [Copyable description](FORM-20784-noncommutative-adjoint-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46484032210)
