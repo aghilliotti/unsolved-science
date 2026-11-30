@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21010",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol"],
+  "date": "2026-11-30",
+  "summary": "Solves Ibn al-Khawwām’s sixth problem for every rational target. A cubic denominator test and one integer binary search decide existence and reconstruct the unique unordered pair. The sole integer target is 28, from 1+9.",
+  "payload": {
+    "source_question": "Problem 6 in Section 5.4 of Derouiche's A List of Open Problems in Number Theory Posed by Ibn al-Khawwām.",
+    "claim": "Set s=sqrt(x)+sqrt(y), where x+y=10. A rational target n is attainable exactly when the unique possible rational s in (sqrt(10),sqrt(20)) satisfies 2n=30s-s^3 and 20-s^2 is a rational square. The denominator of 2n is the cube of the denominator of s, giving polynomial bit complexity. The only integer target is 28.",
+    "reproduction": "Run python3 verify.py in the artifact directory to check 1,004 rational chord cases and the integral classification. Run python3 verify.py TARGET for an exact rational target.",
+    "proof": "artifacts/aghilliotti-ibn-al-khawwam-sixth/SOLUTION.md",
+    "verifier": "artifacts/aghilliotti-ibn-al-khawwam-sixth/verify.py"
+  },
+  "proof_file": "artifacts/aghilliotti-ibn-al-khawwam-sixth/SOLUTION.md",
+  "references": [
+    "https://arxiv.org/abs/2511.08400",
+    "https://hexagonmath.org/pdf/2611.00360v1"
+  ]
+}
