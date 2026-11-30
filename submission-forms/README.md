@@ -4,7 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (50)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (51)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
@@ -14,9 +14,16 @@ These branches passed their exact fork workflows. Upstream main advanced during 
 
 - [FORM-20648](FORM-20648-rickart-embedding-form.md)
 - [FORM-20128](FORM-20128-convex-partition-variance-form.md)
-- [FORM-20777](FORM-20777-compact-perturbations-of-d-symmetric-operators-form.md)
 
 ## Ready to submit
+
+### FORM-20777 · Solution: Compact perturbations of D-symmetric operators are not norm closed
+
+**Points if merged** · 500 (solution)
+
+Answers the norm-closure question negatively. The zero-first-weight limit of infinite-multiplicity D-symmetric shifts has an adjoint-derivation block that no compact perturbation can remove. An additional square-zero partial isometry has exact distance 1/2 from the set.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20777-compact-perturbations-of-d-symmetric-operators?expand=1&title=%5BFORM-20777%5D+Solution%3A+Compact+perturbations+of+D-symmetric+operators+are+not+norm+closed&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20777%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20777%2Faghilliotti-compact-perturbations-of-d-symmetric-operators.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%0A%0A%23%23%23+Summary%0AAnswers+the+norm-closure+question+negatively.+The+zero-first-weight+limit+of+infinite-multiplicity+D-symmetric+shifts+has+an+adjoint-derivation+block+that+no+compact+perturbation+can+remove.+An+additional+square-zero+partial+isometry+has+exact+distance+1%2F2+from+the+set.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20777%2Fartifacts%2Faghilliotti-compact-perturbations-of-d-symmetric-operators%2FNonclosure.lean%60.+Mecheri+%C2%A72+p.+80.+Run+the+pinned+Lean+checker+on+Nonclosure.lean.+Its+two+hypotheses+and+the+additional+distance+theorem+are+proved+in+SOLUTION.md.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20777-compact-perturbations-of-d-symmetric-operators-form.md)
 
 ### FORM-20714 · Solution: Realize every density for highly sparse sets
 
@@ -883,14 +890,6 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 **Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46417300515) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46417305806).
 
 Disproves Vempala’s 2010 Conjecture 26. A finite convex partition of each product exponential law or uniform simplex in dimension 2n amplifies mean largest conditional variance by at least H(2n)^2/6.
-
-### FORM-20777 · Solution: Compact perturbations of D-symmetric operators are not norm closed
-
-**Points if merged** · 500 (solution)
-
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46416534722).
-
-Answers the norm-closure question negatively. The zero-first-weight limit of infinite-multiplicity D-symmetric shifts has an adjoint-derivation block that no compact perturbation can remove. An additional square-zero partial isometry has exact distance 1/2 from the set.
 
 ## Open
 
