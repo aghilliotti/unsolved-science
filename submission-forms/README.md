@@ -4,7 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (48)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (49)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
@@ -12,13 +12,22 @@ Use the ready-to-submit table for current forms. Earlier links for held entries 
 
 These branches passed their exact fork workflows. Upstream main advanced during the readiness check. The pages preserve the verified copy and evidence for review.
 
-- [FORM-20658](FORM-20658-derivation-ranges-form.md)
 - [FORM-20648](FORM-20648-rickart-embedding-form.md)
 - [FORM-20128](FORM-20128-convex-partition-variance-form.md)
 - [FORM-20777](FORM-20777-compact-perturbations-of-d-symmetric-operators-form.md)
 - [FORM-20714](FORM-20714-sparse-complements-form.md)
 
 ## Ready to submit
+
+### FORM-20658 · Solution: Exact ranges for generalized finite operator pairs
+
+**Points if merged** · 500 (solution)
+
+[PR #2039](https://github.com/Okidoki9903/unsolved-science/pull/2039) is a merged specification audit proposing archival. It added the audit record. The stated derivation results are separate.
+
+Answers Mecheri's §4 questions. The algebra α(f) is self-adjoint only for f=0. A scalar family gives the exact distance to the derivation range and the joint range of the adjoint-related pair. Explicit infinite-dimensional examples disprove Question 4.2 and both implications between Question 4.3(1) and (3).
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20658-derivation-ranges?expand=1&title=%5BFORM-20658%5D+Solution%3A+Exact+ranges+for+generalized+finite+operator+pairs&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20658%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20658%2Faghilliotti-derivation-ranges.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AAnswers+Mecheri%27s+%C2%A74+questions.+The+algebra+%CE%B1%28f%29+is+self-adjoint+only+for+f%3D0.+A+scalar+family+gives+the+exact+distance+to+the+derivation+range+and+the+joint+range+of+the+adjoint-related+pair.+Explicit+infinite-dimensional+examples+disprove+Question+4.2+and+both+implications+between+Question+4.3%281%29+and+%283%29.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20658%2Fartifacts%2Faghilliotti-derivation-ranges%2FRangePair.lean%60.+Lean+checks+exact+Hilbert+operator+distances+and+joint+ranges.+Written+proof+classifies+%CE%B1%28f%29%2C+explains+normality%2C+and+specifies+the+generated-pair+bracket+convention.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20658-derivation-ranges-form.md)
 
 ### FORM-20489 · Solution: Six-point quasi-contraction with no fixed point
 
