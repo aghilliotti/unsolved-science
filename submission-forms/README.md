@@ -4,13 +4,23 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (47)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (48)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
 ## Ready to submit
+
+### FORM-22035 · Solution: A connected counterexample to the arbitrary-regular QAOA conjecture
+
+**Points if merged** · 500 (solution)
+
+Binkowski’s independently replayed Arb certificate places the relevant tree superlevel in 13,024 leaves. A separate replay verified the connected circuit bounds on all four boxes enclosing those leaves. [Tree certificate source](https://github.com/MarkAureli/wl-counterexample/tree/5f74aa9bbf605c6f1b569d9896f6c92a2420fd41)
+
+Refutes the arbitrary-regular large-loop conjecture at depth two even on connected graphs. An explicit finite connected bipartite 9-regular graph has optimized QAOA approximation ratio strictly below the tree optimum.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-22035-qaoa-large-loop-mixture?expand=1&title=%5BFORM-22035%5D+Solution%3A+A+connected+counterexample+to+the+arbitrary-regular+QAOA+conjecture&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-22035%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-22035%2Faghilliotti-qaoa-large-loop-mixture.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%2C+Python+3%2C+Python-FLINT+0.9.0+%2F+Arb%0A%0A%23%23%23+Summary%0ARefutes+the+arbitrary-regular+large-loop+conjecture+at+depth+two+even+on+connected+graphs.+An+explicit+finite+connected+bipartite+9-regular+graph+has+optimized+QAOA+approximation+ratio+strictly+below+the+tree+optimum.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ABinkowski+Thm.+8+certifies+the+tree+covering.+Run+%60python3+verify_connected.py+certificate.jsonl.gz%60+from+the+artifact+folder+as+in+SOLUTION.md.+Independent+Arb+box+replay+and+Lean+gap+check+passed.+The+cubic+question+remains+open.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-22035-qaoa-large-loop-mixture-form.md)
 
 ### ARXM-30185 · Solution: Separate three residual properties of discrete groups
 
@@ -455,10 +465,6 @@ Identifies the lagged conditional noise moments missing from Eq. (1.2) and neede
 - **ARXC-30020** · The written hardness proof was reviewed. Lean checks supporting statements, and the finite replay checks test instances. Full proof or exact verification of the stated equivalence is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/9b2f35b283dc0c27c19dd09e54221bd78b954c9b)
 - **ARXC-30062** · The written scheduling proof was reviewed. The checked artifacts cover supporting statements, with the full proof or exact verification of the stated theorem pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/5d7e1c5208b478df126a7cf689d627fad9eaf347)
 - **FORM-20509** · The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/52b3459eb930158c4c15fe7059f39b17a2b5a5af)
-
-### FORM-22035 · Solution: Refute the arbitrary-regular QAOA large-loop conjecture
-
-[Evidence review hold](FORM-22035-qaoa-large-loop-mixture-form.md)
 
 ### ARXC-30042 · Solution: Problem 17: prove all nine rook-walk diagonal recurrences
 

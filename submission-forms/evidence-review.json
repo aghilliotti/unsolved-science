@@ -244,6 +244,10 @@
     "submit/arxm-30178-gradient": {
       "head": "0a1e23fca16e4358790a4d22d101384915e06fcd",
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
+    },
+    "submit/form-22035-qaoa-large-loop-mixture": {
+      "head": "9233f55f02daa0c691710100b1913c7e4b5b750e",
+      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
@@ -263,8 +267,7 @@
     "FORM-20299": "Lean checks the order-one patch model, kernel bounds and coefficient obstruction. The record claims all positive orders. The general claim and the formal link from the order-one model to the published definition need further verification.",
     "FORM-21250": "The manuscript proves the proposed uniform obstruction by recoloring. The Lean lemma assumes the all-graph recoloring implication and checks the arithmetic consequences. Exact verification of that implication is pending.",
     "FORM-20778": "The written proof places the symbol in the rational-pole plus VMOA class. Lean verifies a fixed Hardy-space obstruction, with exact evidence of VMOA membership pending. An earlier published construction already implies a negative answer without that class restriction.",
-    "ARXC-30042": "The same nine recurrences in Chen–Kauers Problem 17 are claimed in an open upstream submission. [Upstream PR #2111](https://github.com/Okidoki9903/unsolved-science/pull/2111)",
-    "FORM-22035": "The connected strengthening passed independent local replay and awaits checks on the updated fork head. The earlier proof remains available below."
+    "ARXC-30042": "The same nine recurrences in Chen–Kauers Problem 17 are claimed in an open upstream submission. [Upstream PR #2111](https://github.com/Okidoki9903/unsolved-science/pull/2111)"
   },
   "unlisted_heads": {
     "ARXC-30020": "9b2f35b283dc0c27c19dd09e54221bd78b954c9b",
