@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20781",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol", "Lean 4.36.0", "Python 3", "C++20"],
+  "summary": "Answers Han–Li §5. The maximum order-index across unital noncommutative inclines is exactly n(n−1) for n≥2. Lean checks both the universal bound and an attaining incline.",
+  "date": "2026-11-30",
+  "references": [
+    "https://doi.org/10.1016/j.laa.2006.02.044",
+    "https://citeseerx.ist.psu.edu/document?doi=3ab8cd8ac5e04e1de1c830edef9cc4ded6b55700&repid=rep1&type=pdf",
+    "https://github.com/Okidoki9903/unsolved-science/pull/1145"
+  ],
+  "artifact_file": "artifacts/aghilliotti-sharp-noncommutative-order-index/SOLUTION.md",
+  "proof_file": "artifacts/aghilliotti-sharp-noncommutative-order-index/Proof.lean"
+}
