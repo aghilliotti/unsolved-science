@@ -237,10 +237,6 @@
       "head": "3a95a3934d2d3991b5d2edeb4acbb62cd7cc226c",
       "basis": "Peer-reviewed exact Q1 counterexample with the prescribed chromatic sequence, exact finite replay and supplementary Lean. Distinct Q2 remains outside scope."
     },
-    "submit/form-20301-unbounded-biclique-exponent": {
-      "head": "4f0907978de89bd3a7b99d60261290f26fe5ad2d",
-      "basis": "Peer-reviewed complete fixed-exponent refutation for Marx’s printed question. Written primary, finite-field exact replay and supporting Lean. Prior constructions credited."
-    },
     "submit/form-22035-qaoa-large-loop-mixture": {
       "head": "6a5fb602812c9dbb0abeb1e55ec299817d796725",
       "basis": "Independent source, angle convention, and exact arithmetic checks passed. Supplying one explicit finite disconnected witness refutes the literal arbitrary-regular large-loop bound. Binkowski’s uniform theorem is a cited input."
@@ -257,10 +253,6 @@
       "head": "f23f05fd08e57bf94872635bad49e2bb8fc4b5b7",
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     },
-    "submit/form-21747-endpoint-nsc": {
-      "head": "a9ed5fffbd1ebf615409dbdd1dc5d095e6cb4647",
-      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
-    },
     "submit/form-20376-poisson-complement-norm": {
       "head": "2f0948d81c667a7f9488f5f071c59a9303acd103",
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
@@ -272,11 +264,13 @@
     "FORM-20733": "[PR #2009](https://github.com/Okidoki9903/unsolved-science/pull/2009) gives an overlapping periodic counterexample. Review of the full article and its exact hypotheses is pending.",
     "ARXC-30020": "The written hardness proof was reviewed. Lean checks supporting statements, and the finite replay checks test instances. Full proof or exact verification of the stated equivalence is pending.",
     "ARXC-30062": "The written scheduling proof was reviewed. The checked artifacts cover supporting statements, with the full proof or exact verification of the stated theorem pending.",
-    "FORM-20509": "The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending."
+    "FORM-20509": "The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending.",
+    "FORM-20301": "The written result was independently reviewed. Lean checks the blowup and the exact script checks finite examples. Acceptance needs full verification of the claimed all-parameter construction.",
+    "FORM-21747": "Lean proves the closed infinite-dimensional subspace in Question 5.6. The record also asserts complementedness, which is covered by the written strengthening. The record needs the narrower formal scope."
   },
   "unlisted_heads": {
-    "ARXC-30020": "45bea4b8eff19b278367357bb0c06f7905b10e4b",
-    "ARXC-30062": "6119c0b85ebd5a50d85464820c600f57054e5ace",
+    "ARXC-30020": "9b2f35b283dc0c27c19dd09e54221bd78b954c9b",
+    "ARXC-30062": "5d7e1c5208b478df126a7cf689d627fad9eaf347",
     "FORM-20509": "52b3459eb930158c4c15fe7059f39b17a2b5a5af"
   }
 }

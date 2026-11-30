@@ -4,7 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (65)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (63)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
@@ -30,14 +30,6 @@ For every 1<p<∞ and every Poisson radius, the Lᵖ norm of I−Pᵣ is exactly
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20376-poisson-complement-norm?expand=1&title=%5BFORM-20376%5D+Solution%3A+Exact+Lp+Poisson+complement+norms+at+every+radius&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20376%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20376%2Faghilliotti-poisson-complement-norm.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36.0%2C+Mathlib%0A%0A%23%23%23+Summary%0AFor+every+1%3Cp%3C%E2%88%9E+and+every+Poisson+radius%2C+the+L%E1%B5%96+norm+of+I%E2%88%92P%E1%B5%A3+is+exactly+C%E2%82%9A.+The+manuscript+also+proves+the+Hardy+compact-approximation+equality+asked+after+Problem+5.5.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Named+source+question+addressed+in+its+domain.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20376%2Fartifacts%2Faghilliotti-poisson-complement-norm%2FKernelBounds.lean%60.+Lean+proves+the+exact+L%E1%B5%96+norm+equality+with+the+mean+complement%2C+identified+with+C%E2%82%9A+in+Eq.+%281.5%29.+The+Hardy+comparison+is+written.+%231803+audits+the+distinct+zero-mode+Hardy+norm.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20376-poisson-complement-norm-form.md)
 
-### FORM-21747 · Solution: A non-sequentially-cancelable subspace at the endpoint
-
-**Points if merged** · 500 (solution)
-
-Answers Question 5.6 affirmatively. Every infinite-dimensional closed subspace of class A_D contains a closed complemented copy of c0 and a sequence tending to 1 on which each of its nonzero functions is eventually nonvanishing.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21747-endpoint-nsc?expand=1&title=%5BFORM-21747%5D+Solution%3A+A+non-sequentially-cancelable+subspace+at+the+endpoint&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21747%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21747%2Faghilliotti-endpoint-nsc.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AAnswers+Question+5.6+affirmatively.+Every+infinite-dimensional+closed+subspace+of+class+A_D+contains+a+closed+complemented+copy+of+c0+and+a+sequence+tending+to+1+on+which+each+of+its+nonzero+functions+is+eventually+nonvanishing.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21747%2Fartifacts%2Faghilliotti-endpoint-nsc%2FNSC.lean%60.+Question+5.6.+Lean+derives+the+required+closed+infinite-dimensional+subspace+from+the+local+equicontinuity+in+the+source%E2%80%99s+Theorem+5.5%282%29.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21747-endpoint-nsc-form.md)
-
 ### ARXM-30117 · Solution: No bounded bilateral orbit for an overcomplete rectangular Gabor frame
 
 **Points if merged** · 500 (solution)
@@ -55,14 +47,6 @@ No overcomplete rectangular Gabor frame on complex L²(ℝ) can be ordered as a 
 Ebanks’s Problem 3.7 and Conjecture 3.8 follow from a classification of additive maps linked by unequal opposite powers over every characteristic-zero field, together with the published sign and equal-power cases.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20163-opposite-power-additive-maps?expand=1&title=%5BFORM-20163%5D+Solution%3A+Ebanks+Problem+3.7+and+Conjecture+3.8+on+opposite+powers&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20163%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20163%2Faghilliotti-opposite-power-additive-maps.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%0A%0A%23%23%23+Summary%0AEbanks%E2%80%99s+Problem+3.7+and+Conjecture+3.8+follow+from+a+classification+of+additive+maps+linked+by+unequal+opposite+powers+over+every+characteristic-zero+field%2C+together+with+the+published+sign+and+equal-power+cases.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20163%2Fartifacts%2Faghilliotti-opposite-power-additive-maps%2FDerivations.lean%60.+Lean+proves+the+exact+unequal-power+classification.+Written+proof+credits+Halter%E2%80%93Koch+and+Ebanks+for+equal+powers+and+other+sign+cases.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20163-opposite-power-additive-maps-form.md)
-
-### FORM-20301 · Solution: Unbounded exponent for balanced bicliques
-
-**Points if merged** · 500 (solution)
-
-Answers Marx's fixed-exponent biclique question on p. 4 negatively. For each s at least 2, an algebraic construction gives a fixed k and arbitrarily large K(k,k+1)-free bipartite graphs with at least c(s) times n^s copies of K(k,k). Includes a general proof, exact finite replay, and supplemental Lean for the blowup.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20301-unbounded-biclique-exponent?expand=1&title=%5BFORM-20301%5D+Solution%3A+Unbounded+exponent+for+balanced+bicliques&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20301%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20301%2Faghilliotti-unbounded-biclique-exponent.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Python+3%0A%0A%23%23%23+Summary%0AAnswers+Marx%27s+fixed-exponent+biclique+question+on+p.+4+negatively.+For+each+s+at+least+2%2C+an+algebraic+construction+gives+a+fixed+k+and+arbitrarily+large+K%28k%2Ck%2B1%29-free+bipartite+graphs+with+at+least+c%28s%29+times+n%5Es+copies+of+K%28k%2Ck%29.+Includes+a+general+proof%2C+exact+finite+replay%2C+and+supplemental+Lean+for+the+blowup.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AMarx%27s+fixed-exponent+question+on+p.+4.+The+general+finite-field+proof+credits+Bukh+and+Chen%E2%80%93Liu%E2%80%93Yang%E2%80%93Ye.+Run+python3+verify.py+for+the+exact+finite+example.+Supplemental+Lean+checks+the+blowup+step.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20301-unbounded-biclique-exponent-form.md)
 
 ### FORM-20489 · Solution: Six-point quasi-contraction with no fixed point
 
@@ -606,9 +590,17 @@ Solves Chen and Kauers’s Problem 17 by proving all nine conjectured rook-diago
 
 ## Evidence review hold
 
-- **ARXC-30020** · The written hardness proof was reviewed. Lean checks supporting statements, and the finite replay checks test instances. Full proof or exact verification of the stated equivalence is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/45bea4b8eff19b278367357bb0c06f7905b10e4b)
-- **ARXC-30062** · The written scheduling proof was reviewed. The checked artifacts cover supporting statements, with the full proof or exact verification of the stated theorem pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/6119c0b85ebd5a50d85464820c600f57054e5ace)
+- **ARXC-30020** · The written hardness proof was reviewed. Lean checks supporting statements, and the finite replay checks test instances. Full proof or exact verification of the stated equivalence is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/9b2f35b283dc0c27c19dd09e54221bd78b954c9b)
+- **ARXC-30062** · The written scheduling proof was reviewed. The checked artifacts cover supporting statements, with the full proof or exact verification of the stated theorem pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/5d7e1c5208b478df126a7cf689d627fad9eaf347)
 - **FORM-20509** · The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/52b3459eb930158c4c15fe7059f39b17a2b5a5af)
+
+### FORM-21747 · Solution: A non-sequentially-cancelable subspace at the endpoint
+
+[Evidence review hold](FORM-21747-endpoint-nsc-form.md)
+
+### FORM-20301 · Solution: Unbounded exponent for balanced bicliques
+
+[Evidence review hold](FORM-20301-unbounded-biclique-exponent-form.md)
 
 ### FORM-20733 · Solution: Disprove the lagged Borel–Cantelli implication for m ≥ 3
 
