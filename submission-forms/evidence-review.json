@@ -152,6 +152,10 @@
     "submit/form-20646-fuzzy-gh-density-and-nonseparability": {
       "head": "4bc76f11670409d63f17d8ee1f5027656fe5f1ab",
       "basis": "Full pinned Lean checks the minimum t-norm nonseparability against arbitrary ambient fuzzy metric spaces and the separate finite-net density corollary, with the latter attributed to Gregori–Romaguera."
+    },
+    "submit/form-20728-skew-lattice-ring-embedding": {
+      "head": "1da9abb897ea792843008b6e57e0fca846164128",
+      "basis": "Lean proves the universal exact integer-span criterion for both ring joins, covering every skew lattice including all primitive lattices and skew chains; separate intrinsic primitive and finite size criteria proved in the reviewed manuscript."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",

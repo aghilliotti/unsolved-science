@@ -4,11 +4,21 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (36)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (37)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 ## Ready to submit
+
+### FORM-20646 · Solution: Nonseparability of fuzzy Gromov–Hausdorff spaces
+
+**Points if merged** · 500 (solution)
+
+[PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) is a Q2 spec audit. This result answers Q1 for the minimum t-norm and proves the attributed finite-net consequence in Q2.
+
+Q1 fails for the minimum t-norm even with arbitrary ambient fuzzy metric spaces. Q2 is the attributed Gregori–Romaguera finite-net corollary.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20646-fuzzy-gh-density-and-nonseparability?expand=1&title=%5BFORM-20646%5D+Solution%3A+Nonseparability+of+fuzzy+Gromov%E2%80%93Hausdorff+spaces&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20646%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20646%2Faghilliotti-fuzzy-gh-density-and-nonseparability.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AFor+the+minimum+t-norm%2C+Q1+has+a+negative+answer%3A+no+countable+family+approximates+all+compact+fuzzy+metric+spaces%2C+even+with+arbitrary+ambient+fuzzy+metric+spaces.+Q2+follows+from+the+attributed+finite-net+theorem.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20646%2Fartifacts%2Faghilliotti-fuzzy-gh-density-and-nonseparability%2FFuzzyGH.lean%60.+Lean+checks+both+statements.+Q2+uses+published+Gregori%E2%80%93Romaguera+finite+nets.+%231840+is+a+Q2+spec+audit.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20646-fuzzy-gh-density-and-nonseparability-form.md)
 
 ### FORM-20394 · Solution: Disprove the Dynamical Norm Conjecture
 
@@ -725,18 +735,6 @@ Solves Smarandache's Open Problem 2.2 for convex circumscribed n-gons. The maxim
 Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matrices at every characteristic height and order, answering the cardinality question in Sendra's Sections 5 and 7. It also determines the sharp order threshold for stabilization of the cumulative count at each height at least six.
 
 [Evidence review hold](FORM-21039-exact-height-cardinalities-form.md)
-
-## Fork verification pending
-
-### FORM-20646 · Solution: Nonseparability of fuzzy Gromov–Hausdorff spaces
-
-**Points if merged** · 500 (solution)
-
-[PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) is a Q2 spec audit. This result answers Q1 for the minimum t-norm and proves the attributed finite-net consequence in Q2.
-
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46406283341).
-
-Q1 fails for the minimum t-norm even with arbitrary ambient fuzzy metric spaces. Q2 is the attributed Gregori–Romaguera finite-net corollary.
 
 ## Open
 
