@@ -263,7 +263,8 @@
     "FORM-20308": "The exact Lean checks cover the triangular algebra and Koszul complex. The claimed global dimension, connected semi-grading, and growth still require complete problem-specific verification.",
     "FORM-20658": "The scalar operator norm and infinite-dimensional witnesses have exact Lean evidence. The full recorded classification and generated-pair closure criterion still require complete problem-specific verification.",
     "FORM-21879": "Lean checks the finite Haar assertion. The arbitrary-exponent classification in the recorded scope still requires complete problem-specific verification.",
-    "FORM-20728": "Lean checks the universal ring embedding criterion. The recorded primitive coset permutation theorem and finite bounds still require complete problem-specific verification."
+    "FORM-20728": "Lean checks the universal ring embedding criterion. The recorded primitive coset permutation theorem and finite bounds still require complete problem-specific verification.",
+    "ARXM-30096": "The repository already merged a solution for this catalog ID in [PR #788](https://github.com/Okidoki9903/unsolved-science/pull/788). It answers Question 7.7. The separate Problem 11.5 proof remains in the fork as research evidence."
   },
   "unlisted_heads": {
     "ARXC-30020": "9b2f35b283dc0c27c19dd09e54221bd78b954c9b",

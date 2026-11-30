@@ -102,7 +102,7 @@ One compact scalar pseudomonotone VI has a unique solution, but at least two Tik
 
 **Points if merged** · 500 (solution)
 
-[PR #792](https://github.com/Okidoki9903/unsolved-science/pull/792) audits the separate §12.1 zero-locus conjecture. This result answers the §12.2 limiting Cauchy law.
+[PR #792](https://github.com/Okidoki9903/unsolved-science/pull/792) is a merged specification audit with a counterexample to the separate §12.1 simple-root conjecture. This result answers the §12.2 limiting Cauchy law.
 
 Proves Oury’s §12.2 Cauchy zero law for every fixed positive integer order of the Nörlund polynomials. The CDF converges at every real cutoff, with uniform error O(p^(-1/2)) proved in writing.
 
@@ -484,6 +484,10 @@ Identifies the lagged conditional noise moments missing from Eq. (1.2) and neede
 - **ARXC-30062** · The written scheduling proof was reviewed. The checked artifacts cover supporting statements, with the full proof or exact verification of the stated theorem pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/5d7e1c5208b478df126a7cf689d627fad9eaf347)
 - **FORM-20509** · The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/52b3459eb930158c4c15fe7059f39b17a2b5a5af)
 
+### ARXM-30096 · Solution: Solve Problem 11.5 on the two-color centerpole number of F2
+
+[Evidence review hold](ARXM-30096-free-group-centerpoles-form.md)
+
 ### FORM-20658 · Solution: Exact ranges for generalized finite operator pairs
 
 [Evidence review hold](FORM-20658-derivation-ranges-form.md)
@@ -567,14 +571,6 @@ Disproves Chandra and Rosalsky’s lagged summability implication for every open
 Solves the stated sub-n^(1/2+epsilon) Gabriel circle range-counting target. The exact union count takes O(sqrt n) query time with high probability, linear storage and O(n log n) expected preprocessing. A deterministic option also meets the target.
 
 [Evidence review hold](FORM-21125-gabriel-union-counting-form.md)
-
-### ARXM-30096 · Solution: Solve Problem 11.5 on the two-color centerpole number of F2
-
-**Points if merged** · 500 (solution)
-
-Answers Banakh’s Problem 11.5: the two-color centerpole number of the rank-two free group is four. The centers 1, a, b and ab force arbitrarily distant odd closed reflection walks. For any three centers, a rank-two core graph involution bounds the vertices of all simple odd reflection cycles, giving a two-coloring outside a finite set.
-
-[Evidence review hold](ARXM-30096-free-group-centerpoles-form.md)
 
 ### FORM-21810 · Solution: Finite total mass characterizes measure-valued diffraction classes
 
