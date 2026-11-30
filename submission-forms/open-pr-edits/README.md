@@ -2,6 +2,8 @@
 
 Copy the Markdown from the replacement page. On the existing pull request, open the menu on the first description, choose **Edit**, paste, and save.
 
+You can also download [apply_descriptions.py](apply_descriptions.py) and run `python3 apply_descriptions.py --apply` in a shell where GitHub CLI is already signed in as `aghilliotti`. Running it without `--apply` previews each update. It checks the original description and head before writing, skips changed PRs, and reads back each saved body.
+
 | Open pull request | Description update | Replacement text |
 |---|---|---|
 | [#741](https://github.com/Okidoki9903/unsolved-science/pull/741) · [FORM-21566] Disprove Conjectures 3 and 4 on additive functions at shifted primes | Restore the truncated counterexample and its Lean reproduction command. | [Copy description](PR-741.md) |
