@@ -313,5 +313,10 @@
       "replacement": "09a5032375d194f14f07eb7d48659f35b0c80652",
       "basis": "The earlier written submission checked supporting statements only. The replacement checks the full optimizer theorem."
     }
+  },
+  "dot_base_checkpoint": {
+    "upstream_main_sha": "82dd7acb7e1ef3edb005567ecf5ba890182bf8f3",
+    "status": "revalidation_underway",
+    "reason": "Upstream PR #2416 changed the schema, CLI, contribution rules and verification workflow."
   }
 }

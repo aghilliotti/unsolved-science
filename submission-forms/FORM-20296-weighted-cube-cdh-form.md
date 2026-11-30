@@ -1,5 +1,7 @@
 # [FORM-20296] Solution: Weighted Hilbert cubes fail Lipschitz CDH
 
+**Current-base revalidation underway.** Upstream [PR #2416](https://github.com/Okidoki9903/unsolved-science/pull/2416) changed the submission rules and verification workflow at `82dd7acb`. Checks against `c863d427` are historical. The exact packets remain available while the team reruns the current checks.
+
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
 The upstream PR-event checks passed locally for fork head `69893598e8e0bbe233f1cd768fbb4ef531ef16b1` against `c863d427694e40e6b5414d61c59eab8ab6beb55d`, including the changed Lean proofs and Lean self-tests. Dot handles final review and opening. The additional hosted full-repository Lean scan is still running. [Fork Lean run](https://github.com/aghilliotti/unsolved-science/actions/runs/46481706708)

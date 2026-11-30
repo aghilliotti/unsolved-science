@@ -7,9 +7,10 @@
     {
       "problem_id": "FORM-20296",
       "contribution_type": "solution",
-      "status": "READY FOR DOT",
+      "status": "BASE RECHECK IN PROGRESS",
       "base_branch": "main",
       "checked_base_sha": "c863d427694e40e6b5414d61c59eab8ab6beb55d",
+      "checked_base_status": "historical",
       "head_branch": "submit/form-20296-weighted-cube-cdh",
       "head_sha": "69893598e8e0bbe233f1cd768fbb4ef531ef16b1",
       "title": "[FORM-20296] Solution: Weighted Hilbert cubes fail Lipschitz CDH",
@@ -30,9 +31,10 @@
     {
       "problem_id": "FORM-20096",
       "contribution_type": "solution",
-      "status": "READY FOR DOT",
+      "status": "BASE RECHECK IN PROGRESS",
       "base_branch": "main",
       "checked_base_sha": "c863d427694e40e6b5414d61c59eab8ab6beb55d",
+      "checked_base_status": "historical",
       "head_branch": "submit/form-20096-fibonacci-hull",
       "head_sha": "144c53ad4d8fa9aa921e09415c0d6a764372f854",
       "title": "[FORM-20096] Solution: A fixed nonnilpotent element in the Fibonacci associative hull",
@@ -54,9 +56,10 @@
     {
       "problem_id": "FORM-20070",
       "contribution_type": "solution",
-      "status": "READY FOR DOT",
+      "status": "BASE RECHECK IN PROGRESS",
       "base_branch": "main",
       "checked_base_sha": "c863d427694e40e6b5414d61c59eab8ab6beb55d",
+      "checked_base_status": "historical",
       "head_branch": "submit/form-20070-freud-global-equilibrium",
       "head_sha": "b3ebb3c2e311eef3ea5200bae02a5ec652d3f340",
       "title": "[FORM-20070] Solution: Global and Nash equilibrium of the quartic Freud energy",
@@ -79,9 +82,10 @@
     {
       "problem_id": "FORM-20835",
       "contribution_type": "solution",
-      "status": "READY FOR DOT",
+      "status": "BASE RECHECK IN PROGRESS",
       "base_branch": "main",
       "checked_base_sha": "c863d427694e40e6b5414d61c59eab8ab6beb55d",
+      "checked_base_status": "historical",
       "head_branch": "submit/form-20835-twin-kernels",
       "head_sha": "2751268317932caeb2bcc36c15c3d68c3cd27d9d",
       "title": "[FORM-20835] Solution: Characterize ternary adjacency-kernel bases by false-twin quotients",
@@ -103,9 +107,10 @@
     {
       "problem_id": "FORM-20223",
       "contribution_type": "solution",
-      "status": "READY FOR DOT",
+      "status": "BASE RECHECK IN PROGRESS",
       "base_branch": "main",
       "checked_base_sha": "c863d427694e40e6b5414d61c59eab8ab6beb55d",
+      "checked_base_status": "historical",
       "head_branch": "submit/form-20223-cyclic-pell-solver",
       "head_sha": "4082776c4b1818a9fe1edfcfcdd80dab30faa300",
       "title": "[FORM-20223] Solution: Solve Pell equations in cyclic refinements",
@@ -127,9 +132,10 @@
     {
       "problem_id": "FORM-20735",
       "contribution_type": "solution",
-      "status": "READY FOR DOT",
+      "status": "BASE RECHECK IN PROGRESS",
       "base_branch": "main",
       "checked_base_sha": "c863d427694e40e6b5414d61c59eab8ab6beb55d",
+      "checked_base_status": "historical",
       "head_branch": "submit/form-20735-palindromic-factor-width",
       "head_sha": "f222556ad01afdce9ed6a79c1d0535a44eef7d84",
       "title": "[FORM-20735] Solution: The sharp 2n−1 bound on palindromic factor length",
@@ -146,5 +152,10 @@
       "fork_verification": "passed",
       "form": "FORM-20735-palindromic-factor-width-form.md"
     }
-  ]
+  ],
+  "current_base_revalidation": {
+    "upstream_main_sha": "82dd7acb7e1ef3edb005567ecf5ba890182bf8f3",
+    "status": "revalidation_underway",
+    "reason": "Upstream PR #2416 changed the schema, CLI, contribution rules and verification workflow."
+  }
 }

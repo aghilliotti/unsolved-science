@@ -1,5 +1,7 @@
 # [FORM-20070] Solution: Global and Nash equilibrium of the quartic Freud energy
 
+**Current-base revalidation underway.** Upstream [PR #2416](https://github.com/Okidoki9903/unsolved-science/pull/2416) changed the submission rules and verification workflow at `82dd7acb`. Checks against `c863d427` are historical. The exact packets remain available while the team reruns the current checks.
+
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
 The upstream PR-event checks passed locally for fork head `b3ebb3c2e311eef3ea5200bae02a5ec652d3f340` against `c863d427694e40e6b5414d61c59eab8ab6beb55d`, including the changed Lean proofs and Lean self-tests. Dot handles final review and opening. The additional hosted full-repository Lean scan is still running. [Fork Lean run](https://github.com/aghilliotti/unsolved-science/actions/runs/46477374191)

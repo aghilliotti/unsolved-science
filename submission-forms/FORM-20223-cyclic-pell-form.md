@@ -1,5 +1,7 @@
 # [FORM-20223] Solution: Solve Pell equations in cyclic refinements
 
+**Current-base revalidation underway.** Upstream [PR #2416](https://github.com/Okidoki9903/unsolved-science/pull/2416) changed the submission rules and verification workflow at `82dd7acb`. Checks against `c863d427` are historical. The exact packets remain available while the team reruns the current checks.
+
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
 Fork head `4082776c4b1818a9fe1edfcfcdd80dab30faa300` passed the merge replay against upstream `c863d427694e40e6b5414d61c59eab8ab6beb55d` at 2026-11-30 17:32 UTC.
