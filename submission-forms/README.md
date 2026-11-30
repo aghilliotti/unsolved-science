@@ -818,6 +818,22 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
+### FORM-20714 · Solution: Realize every density for highly sparse sets
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46415137818) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46415143152).
+
+Answers Chu's revised Question 2.1. For every nonempty highly sparse B and every α in [0,1], some A+B has asymptotic density α.
+
+### FORM-20722 · Solution: Characterize integral sum graphs by rational rank
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46415045907) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46415051064).
+
+Answers Ye and Wang, p. 4 Problems 1 and 2. A graph admits distinct integral sum labels exactly when some edge-witness choice makes each collision and nonedge form increase the rational edge-row rank.
+
 ### ARXC-30006 · Solution: Prove a uniform cutoff for Costas dot addition
 
 **Points if merged** · 500 (solution)

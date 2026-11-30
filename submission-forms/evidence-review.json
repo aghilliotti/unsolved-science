@@ -192,6 +192,10 @@
     "submit/form-20722-integral-sum-rank": {
       "head": "d5265c32eefd1ad03efd991af0439c810e103bb8",
       "basis": "Pinned Lean proves the complete integral row-span criterion as an equivalence, including finite hyperplane avoidance and clearing denominators. Exact replay and peer source/priority check pass; the separate written label-size bound is supplemental."
+    },
+    "submit/form-20714-sparse-complements": {
+      "head": "25c86a6d39b0ffb9109dab2da22e5f575584b912",
+      "basis": "The full literal revised Chu Question 2.1 general result is kernel-checked on Lean; independent manuscript and source scope review passed."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
