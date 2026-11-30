@@ -4,10 +4,23 @@ import hashlib
 import json
 import subprocess
 import sys
+from urllib.parse import quote
 
 UPSTREAM = "Okidoki9903/unsolved-science"
 FORK = "aghilliotti/unsolved-science"
 REVIEWED_FILES = "92c83310c67c737d9167a941ad06f217de563b4b"
+MIGRATED_DRAFT_BRANCH = "forms/open-pr-descriptions"
+LAYOUT_REPAIRS = {823, 975, 976, 979, 984, 1123, 1126, 1246, 1248, 1251, 1254, 1256, 1258}
+# Each migrated entry pins the repaired PR head and the SHA-256 digests of
+# both the original description and the reviewed replacement.
+MIGRATED = {
+    1258: ('981c3ab08b5ba5ad9745beae47477526a7d21aee', '5ee61fbf4caa621346effe22e30621b22097940a42ce7e4b1cf7f9d44abfc4a9', '2a5c0f06596a9a58c73cfd40212e7232a8dda5f29175754ae98dd78b93d91906'),
+    1256: ('2688a7afa486df382cbfc48153dadcd9b76861a6', '20e00af59df2c28f819848a0f7321d2b2fa538cf9fa2ecf849b3bde9240c9544', '39ddc0c79a3ea57fd80510f3b44633a1760c6bc44685fb0358179654d907d6a0'),
+    1254: ('7045c4f4b81f674d4bc595c9317b4020ff34cb41', 'db316c3b992ff1bdccbf3734e7ff94446a3c7c13b5588090d1a3ebc37b4037f5', '72a7021bcebe176bd50647a7db83bd43e86d59162b4c14948e66fa1bb7003913'),
+    1251: ('59598cc31bc458f7fa646974e977990bdc961d15', 'df191e0490f63605680a5f8d5f313379471fa7a7fea70026cb3efaee62e7cf2f', 'a85bfd6772dd45ed3028e86889a7a77ab2c17ba317f8766dbd154e4541d2fcdc'),
+    1248: ('919161e6c9cc06d4a47f46d49af4c894855a3b9e', '06e810d8170fb7d51c0dbc38e6589a128a4991f79eae18cfc2ca2a94b9d2516a', 'e9e359b5dfb6d7925f77b334425b9340f3fe4e7e571f4a0b9201dbd4f38b8550'),
+    1126: ('63525cedbf254ceb3762a83cfdcec984a084e478', 'b3a5d7014fedf035f51fa35bdcd0accf12b29d33b6319db55a560dfd479cc7b1', '14f1fe09906043679544447efed49a62e7782a4f0c90946471a63295116b5442'),
+}
 # Pull request number -> (reviewed head commit, digest of original description).
 REVIEWED = {
     1126: ('946fbdcbc400cb983c2c019f756c96966f3bf3c4', 'b3a5d7014fedf035f51fa35bdcd0accf12b29d33b6319db55a560dfd479cc7b1'),
@@ -45,30 +58,51 @@ def sha(body):
     return hashlib.sha256(canonical(body).encode("utf-8")).hexdigest()
 
 
-def read_replacement(number):
-    path = f"repos/{FORK}/contents/submission-forms/open-pr-edits/PR-{number}.md?ref={REVIEWED_FILES}"
+def read_replacement(number, digest=None):
+    revision = quote(MIGRATED_DRAFT_BRANCH, safe="") if digest else REVIEWED_FILES
+    path = f"repos/{FORK}/contents/submission-forms/open-pr-edits/PR-{number}.md?ref={revision}"
     text = api(path, raw=True)
     prefix, begin, remainder = text.partition("\n~~~~markdown\n")
     body, end, trailing = remainder.rpartition("\n~~~~")
     if not begin or not end or trailing.strip() or "@aghilliotti" not in body:
         raise ValueError(f"Invalid Markdown copy block for #{number}")
-    return body + "\n"
+    replacement = body + "\n"
+    if digest and sha(replacement) != digest:
+        raise ValueError(f"Reviewed draft digest changed for #{number}")
+    return replacement
 
 
-def process(number, head, original_digest, apply):
+def process(number, head, original_digest, apply, replacement_digest=None):
     route = f"repos/{UPSTREAM}/pulls/{number}"
-    replacement = read_replacement(number)
+    replacement = read_replacement(number, replacement_digest)
     pr = api(route)
     if pr["user"]["login"] != "aghilliotti" or pr["state"] != "open":
         return "skipped (author or state changed)"
+    if pr["head"]["sha"] != head:
+        return "skipped (head changed since review)"
+    if replacement_digest:
+        if (pr["head"]["repo"]["full_name"] != FORK or pr["base"]["ref"] != "main"
+                or pr["base"]["repo"]["full_name"] != UPSTREAM):
+            return "skipped (fork or target changed)"
+        files = api(f"{route}/files?per_page=100")
+        if (not files or len(files) != pr["changed_files"]
+                or any(not row.get("filename") for row in files)):
+            return "skipped (the live comparison is incomplete)"
+        paths = (row[key] for row in files
+                 for key in ("filename", "previous_filename") if key in row)
+        if any(not path.startswith("submissions/")
+               or any(part in ("", ".", "..") for part in path.split("/")) for path in paths):
+            return "skipped (the live comparison changes files outside submissions/)"
     if canonical(pr["body"]) == canonical(replacement):
         return "already correct"
-    if pr["head"]["sha"] != head or sha(pr["body"]) != original_digest:
-        return "skipped (head or description changed since review)"
+    if sha(pr["body"]) != original_digest:
+        return "skipped (description changed since review)"
     if not apply:
         return "ready to update"
     api(route, payload={"body": replacement})
-    if canonical(api(route)["body"]) != canonical(replacement):
+    saved = api(route)
+    if (canonical(saved["body"]) != canonical(replacement) or saved["head"]["sha"] != head
+            or saved["title"] != pr["title"]):
         raise RuntimeError(f"GitHub read-back differed for #{number}")
     return "updated and verified"
 
@@ -76,11 +110,19 @@ def process(number, head, original_digest, apply):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--apply", action="store_true", help="write the reviewed descriptions")
+    parser.add_argument("numbers", nargs="*", type=int, metavar="PR")
     args = parser.parse_args()
     if args.apply and api("user")["login"].casefold() != "aghilliotti":
         raise RuntimeError("Use the GitHub CLI account that owns these pull requests.")
-    for number, (head, original_digest) in REVIEWED.items():
-        print(f"#{number} {process(number, head, original_digest, args.apply)}", flush=True)
+    reviewed = {**REVIEWED, **MIGRATED}
+    if unknown := set(args.numbers) - (reviewed.keys() | LAYOUT_REPAIRS):
+        parser.error(f"Unknown PR numbers: {sorted(unknown)}")
+    for number in args.numbers or sorted(reviewed.keys() | LAYOUT_REPAIRS):
+        if number in LAYOUT_REPAIRS and number not in MIGRATED:
+            print(f"#{number} skipped (waiting for a reviewed submission-only head)", flush=True)
+            continue
+        head, original_digest, *replacement = reviewed[number]
+        print(f"#{number} {process(number, head, original_digest, args.apply, *replacement)}", flush=True)
 
 
 if __name__ == "__main__":
