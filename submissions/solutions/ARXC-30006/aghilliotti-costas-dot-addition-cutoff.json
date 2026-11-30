@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "ARXC-30006",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Python 3",
+    "Lean 4"
+  ],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "All five Costas dot-addition constructions in Drakakis's Section 3.2.2 fail over fields of size at least 2^100. This answers the finite-cutoff question in Problem 11, uniformly over primitive elements, phases, and insertion offsets.",
+  "artifact_file": "artifacts/aghilliotti-costas-dot-addition-cutoff/SOLUTION.md",
+  "payload": {
+    "source_scope": "Drakakis, Open problems in Costas arrays, arXiv:1102.5727v1, Section 5.2 Problem 11 explicitly asks whether every Section 3.2.2 dot-addition construction stops above a finite order. The five stated methods are G0, G1, W0, Rickard Welch and Rickard Golomb. Largest successful orders are outside the proved scope.",
+    "method": "A new dot creates the same integer displacement as an old pair. Intervals control representatives in cyclic coordinates, and their simultaneous satisfiability follows from Fourier completion and the Fu–Wan character-sum estimates. The same explicit field-size cutoff works for all five methods.",
+    "verification": "The all-parameter argument is in SOLUTION.md and was independently reviewed. verify.py checks 3115 Welch and 3613 Golomb candidates by exact finite-field arithmetic against an independent direct repeated-difference test, and replays the cutoff's exact arithmetic. Supplementary CollisionIdentities.lean checks the general field identities and integer interval estimates. Lean also verifies the dyadic cutoff inequality for every exponent b >= 100."
+  },
+  "references": [
+    "https://arxiv.org/pdf/1102.5727#page=11",
+    "https://arxiv.org/pdf/1303.3650#page=15",
+    "https://doi.org/10.3934/amc.2011.5.69",
+    "https://www.academia.edu/24718390/Searching_for_Costas_arrays_using_periodicity_properties",
+    "https://github.com/Okidoki9903/unsolved-science/pull/659"
+  ]
+}
