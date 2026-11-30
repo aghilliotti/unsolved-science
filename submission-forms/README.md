@@ -4,11 +4,19 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (46)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (47)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 ## Ready to submit
+
+### FORM-20722 · Solution: Characterize integral sum graphs by rational rank
+
+**Points if merged** · 500 (solution)
+
+Answers Ye and Wang, p. 4 Problems 1 and 2. A graph admits distinct integral sum labels exactly when some edge-witness choice makes each collision and nonedge form increase the rational edge-row rank.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20722-integral-sum-rank?expand=1&title=%5BFORM-20722%5D+Solution%3A+Characterize+integral+sum+graphs+by+rational+rank&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20722%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20722%2Faghilliotti-integral-sum-rank.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%2C+Python+3%0A%0A%23%23%23+Summary%0AAnswers+Ye+and+Wang%2C+p.+4+Problems+1+and+2.+A+graph+admits+distinct+integral+sum+labels+exactly+when+some+edge-witness+choice+makes+each+collision+and+nonedge+form+increase+the+rational+edge-row+rank.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20722%2Fartifacts%2Faghilliotti-integral-sum-rank%2FIntegralSum.lean%60.+The+2017+exclusive-label+method+is+credited.+The+separate+label-size+bound+is+written-only.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20722-integral-sum-rank-form.md)
 
 ### FORM-20308 · Solution: A non-Noetherian semi-graded Artin–Schelter regular algebra
 
@@ -832,11 +840,21 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
+### FORM-20128 · Solution: Refute the convex-partition variance bound in Conjecture 26
+
+**Points if merged** · 500 (solution)
+
+[PR #1803](https://github.com/Okidoki9903/unsolved-science/pull/1803) audits Theorems 15–16 on log-concave diameter isoperimetry. This result disproves the distinct Conjecture 26.
+
+**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46417300515) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46417305806).
+
+Disproves Vempala’s 2010 Conjecture 26. A finite convex partition of each product exponential law or uniform simplex in dimension 2n amplifies mean largest conditional variance by at least H(2n)^2/6.
+
 ### FORM-20777 · Solution: Compact perturbations of D-symmetric operators are not norm closed
 
 **Points if merged** · 500 (solution)
 
-**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46416528912) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46416534722).
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46416534722).
 
 Answers the norm-closure question negatively. The zero-first-weight limit of infinite-multiplicity D-symmetric shifts has an adjoint-derivation block that no compact perturbation can remove. An additional square-zero partial isometry has exact distance 1/2 from the set.
 
@@ -844,7 +862,7 @@ Answers the norm-closure question negatively. The zero-first-weight limit of inf
 
 **Points if merged** · 500 (solution)
 
-**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46416455940) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46416460619).
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46416460619).
 
 Six points and two-element images refute §2 at coefficient 4/5. Lean proves the exact five-term all-pairs Hausdorff statement fails.
 
@@ -855,14 +873,6 @@ Six points and two-element images refute §2 at coefficient 4/5. Lean proves the
 **Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46415143152).
 
 Answers Chu's revised Question 2.1. For every nonempty highly sparse B and every α in [0,1], some A+B has asymptotic density α.
-
-### FORM-20722 · Solution: Characterize integral sum graphs by rational rank
-
-**Points if merged** · 500 (solution)
-
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46415051064).
-
-Answers Ye and Wang, p. 4 Problems 1 and 2. A graph admits distinct integral sum labels exactly when some edge-witness choice makes each collision and nonedge form increase the rational edge-row rank.
 
 ## Open
 
