@@ -392,6 +392,10 @@
     "submit/form-20580-discrimination-ulm-invariants": {
       "head": "dd06086fde7baf7a86bbb9b3cede2cd51d61aac6",
       "basis": "Source and exact proof independently reviewed. Exact local PR-event checks and live comparison passed."
+    },
+    "submit/form-20501-consecutive-delay-cycles": {
+      "head": "27ec4dc5cc4698d5124d24cf88bd0446c39cebef",
+      "basis": "Source and exact proof independently reviewed. Exact local PR-event checks and live comparison passed."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",

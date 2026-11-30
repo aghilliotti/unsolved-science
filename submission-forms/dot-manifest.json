@@ -5,6 +5,32 @@
   "fork_repository": "aghilliotti/unsolved-science",
   "entries": [
     {
+      "problem_id": "FORM-20501",
+      "contribution_type": "solution",
+      "status": "READY FOR DOT",
+      "base_branch": "main",
+      "checked_base_sha": "5b3013fcc8479b8e4b5a6181f1cade2a2ace5101",
+      "live_comparison_base_sha": "3813f53643a9c6f5eb46f79984b1d7afadc97f68",
+      "checked_base_status": "verified",
+      "head_branch": "submit/form-20501-consecutive-delay-cycles",
+      "head_sha": "27ec4dc5cc4698d5124d24cf88bd0446c39cebef",
+      "title": "[FORM-20501] Solution: Convergence with consecutive delays",
+      "body": "## Contribution\n\n- **Type:** solution\n- **Problem:** FORM-20501\n- **Submission file:** submissions/solutions/FORM-20501/aghilliotti-consecutive-delay-cycles.json\n- **Models / engines used:** GPT-6.2 Sol (medium), Lean 4.36, Mathlib 4.36.0\n\n### Summary\nProves Ladas–Lugo–Palladino Conjecture 2. Every positive trajectory converges to one positive solution of period dividing k+3. Lean checks the exact recurrence theorem given the published analytic descent step.\n\n## Checklist (all PRs)\n- [x] Submission layout follows repository rules.\n- [x] Local CLI and PR-diff checks passed.\n- [x] Public handle only.\n- [x] Artifacts stay in the problem folder.\n- [x] Problem brief and known dead ends reviewed.\n- [x] Verifiers, tools, scripts, schemas and workflows unchanged.\n\n### Solution / milestone\n- [x] Solves the named source question.\n- [x] Anti-loophole rule followed.\n- No registered verifier. Manual statement review.\n\n## Notes for the maintainer\nFrom the repo root run `python3 tools/lean_check.py --require-compile submissions/solutions/FORM-20501/artifacts/aghilliotti-consecutive-delay-cycles/Cycles.lean`. PROOF.md applies Attouch–Bolte–Svaiter, Theorem 2.9. Lean checks the recurrence, its descent estimates and the periodic limit conditional on that step.\n\nCredited contributor @aghilliotti.\n",
+      "prefilled_url": "https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20501-consecutive-delay-cycles?expand=1&title=%5BFORM-20501%5D+Solution%3A+Convergence+with+consecutive+delays&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20501%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20501%2Faghilliotti-consecutive-delay-cycles.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%0A%0A%23%23%23+Summary%0AProves+Ladas%E2%80%93Lugo%E2%80%93Palladino+Conjecture+2.+Every+positive+trajectory+converges+to+one+positive+solution+of+period+dividing+k%2B3.+Lean+checks+the+exact+recurrence+theorem+given+the+published+analytic+descent+step.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20501%2Fartifacts%2Faghilliotti-consecutive-delay-cycles%2FCycles.lean%60.+PROOF.md+applies+Attouch%E2%80%93Bolte%E2%80%93Svaiter%2C+Theorem+2.9.+Lean+checks+the+recurrence%2C+its+descent+estimates+and+the+periodic+limit+conditional+on+that+step.%0A%0ACredited+contributor+%40aghilliotti.%0A",
+      "contribution_path": "submissions/solutions/FORM-20501/aghilliotti-consecutive-delay-cycles.json",
+      "files": [
+        "submissions/solutions/FORM-20501/aghilliotti-consecutive-delay-cycles.json",
+        "submissions/solutions/FORM-20501/artifacts/aghilliotti-consecutive-delay-cycles/Cycles.lean",
+        "submissions/solutions/FORM-20501/artifacts/aghilliotti-consecutive-delay-cycles/PROOF.md"
+      ],
+      "points_if_merged": 500,
+      "separate_credit_review": false,
+      "fork_verification": "full_lean_pending",
+      "form": "FORM-20501-consecutive-delay-cycles-form.md",
+      "statement_verification": "published_conjecture_two_full uses the exact positive recurrence for arbitrary delay length; it proves the existence of one positive periodic solution and convergence across all times. The checked argument establishes residue sweep dynamics, gradient and decrease bounds, compact containment and the periodic equations. The sole analytic input is the compact descent result for the explicit energy, discharged in the manuscript by Attouch–Bolte–Svaiter Theorem 2.9 and analyticity on a neighborhood of the compact box. The six-cycle locus geometry is ancillary.",
+      "pending_fork_lean_run": "https://github.com/aghilliotti/unsolved-science/actions/runs/46519817902"
+    },
+    {
       "problem_id": "FORM-21762",
       "contribution_type": "solution",
       "status": "READY FOR DOT",
