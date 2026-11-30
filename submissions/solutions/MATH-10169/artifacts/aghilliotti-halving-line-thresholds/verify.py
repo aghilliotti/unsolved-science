@@ -1,4 +1,4 @@
-"""Verify all three integer witnesses using independent exact algorithms."""
+"""Verify the four integer witnesses using independent exact algorithms."""
 
 from pathlib import Path
 from crossings_verify import crossings
@@ -7,9 +7,10 @@ from exact import counts, side_masks
 
 
 EXPECTED = {
-    "n72_H221.txt": (72, 221, 382455),
-    "n84_H271.txt": (84, 271, 717528),
-    "n96_H320.txt": (96, 320, 1240748),
+    "n72_H223.txt": (72, 223, 381332),
+    "n84_H272.txt": (84, 272, 717574),
+    "n84_H271_C717251.txt": (84, 271, 717251),
+    "n96_H323.txt": (96, 323, 1242478),
 }
 
 
