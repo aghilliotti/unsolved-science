@@ -324,7 +324,7 @@
   },
   "dot_base_checkpoint": {
     "upstream_main_sha": "82dd7acb7e1ef3edb005567ecf5ba890182bf8f3",
-    "status": "revalidation_underway",
+    "status": "verified",
     "reason": "Upstream PR #2416 changed the schema, CLI, contribution rules and verification workflow."
   }
 }

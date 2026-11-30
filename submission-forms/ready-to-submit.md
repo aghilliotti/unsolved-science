@@ -1,7 +1,5 @@
 # Ready for Dot
 
-**Current-base revalidation underway.** Upstream [PR #2416](https://github.com/Okidoki9903/unsolved-science/pull/2416) changed the submission rules and verification workflow at `82dd7acb`. Checks against `c863d427` are historical. The exact packets remain available while the team reruns the current checks.
-
 Dot handles final review and opens upstream pull requests. Each contribution credits @aghilliotti. Each form has the exact title and description for review. Older entries under evidence review are listed in the main index.
 
 Each form is tied to a checked fork commit. Points depend on upstream review and merge. Lean artifacts and exact checkers cover the claims specified in their evidence.

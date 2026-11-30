@@ -104,10 +104,10 @@
     {
       "problem_id": "FORM-20070",
       "contribution_type": "solution",
-      "status": "BASE RECHECK IN PROGRESS",
+      "status": "READY FOR DOT",
       "base_branch": "main",
-      "checked_base_sha": "c863d427694e40e6b5414d61c59eab8ab6beb55d",
-      "checked_base_status": "historical",
+      "checked_base_sha": "82dd7acb7e1ef3edb005567ecf5ba890182bf8f3",
+      "checked_base_status": "verified",
       "head_branch": "submit/form-20070-freud-global-equilibrium",
       "head_sha": "b3ebb3c2e311eef3ea5200bae02a5ec652d3f340",
       "title": "[FORM-20070] Solution: Global and Nash equilibrium of the quartic Freud energy",
@@ -203,7 +203,7 @@
   ],
   "current_base_revalidation": {
     "upstream_main_sha": "82dd7acb7e1ef3edb005567ecf5ba890182bf8f3",
-    "status": "revalidation_underway",
+    "status": "verified",
     "reason": "Upstream PR #2416 changed the schema, CLI, contribution rules and verification workflow."
   }
 }
