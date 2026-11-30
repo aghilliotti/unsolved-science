@@ -180,6 +180,18 @@
     "submit/form-20299-vanishing-berezin-coefficients": {
       "head": "015e03f2da5aa95fc7915aac5ca2c95794af8d42",
       "basis": "Peer-reviewed Problem 8 disproof for every positive m; exact Lean kernel and coefficient obstruction with written analytic bridge."
+    },
+    "submit/arxc-30006-costas-dot-addition-cutoff": {
+      "head": "0ae104578282b2892a1819aba989b2abc7aa30b9",
+      "basis": "Peer-reviewed source Problem 11, all-field analytic proof using Fu–Wan theorems, exact checked finite candidates and supplementary Lean."
+    },
+    "submit/form-20308-triangular-sas": {
+      "head": "62977e1ab831e6e561ca8a01c47ff8c11110c6ae",
+      "basis": "Peer-reviewed triangular semi-graded algebra counterexample. Lean checks the algebra and exact cochain computation; the written argument verifies the grading, resolution and identification of Ext."
+    },
+    "submit/form-20722-integral-sum-rank": {
+      "head": "d5265c32eefd1ad03efd991af0439c810e103bb8",
+      "basis": "Pinned Lean proves the complete integral row-span criterion as an equivalence, including finite hyperplane avoidance and clearing denominators. Exact replay and peer source/priority check pass; the separate written label-size bound is supplemental."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",

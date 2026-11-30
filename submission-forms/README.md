@@ -4,11 +4,37 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (42)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (45)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 ## Ready to submit
+
+### FORM-20308 · Solution: A non-Noetherian semi-graded Artin–Schelter regular algebra
+
+**Points if merged** · 500 (solution)
+
+Disproves Lezama's §4.3 Problem 4 over every field. An indecomposable connected semi-graded Artin–Schelter regular algebra of GK and left global dimension two has a nonzero augmentation quotient, zero divisors, and an infinite strict chain of left ideals.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20308-triangular-sas?expand=1&title=%5BFORM-20308%5D+Solution%3A+A+non-Noetherian+semi-graded+Artin%E2%80%93Schelter+regular+algebra&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20308%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20308%2Faghilliotti-triangular-sas.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ADisproves+Lezama%27s+%C2%A74.3+Problem+4+over+every+field.+An+indecomposable+connected+semi-graded+Artin%E2%80%93Schelter+regular+algebra+of+GK+and+left+global+dimension+two+has+a+nonzero+augmentation+quotient%2C+zero+divisors%2C+and+an+infinite+strict+chain+of+left+ideals.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20308%2Fartifacts%2Faghilliotti-triangular-sas%2FSASCandidates.lean%60.+Pinned+Lean+checks+the+exact+triangular+algebra%2C+ideal+chain%2C+idempotents+and+dual+Koszul+exactness.+The+manuscript+proves+semi-grading%2C+growth+and+global+dimension.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20308-triangular-sas-form.md)
+
+### FORM-20299 · Solution: Vanishing Berezin transforms can have nonvanishing weighted coefficients
+
+**Points if merged** · 500 (solution)
+
+Answers Problem 8 negatively at every positive Sobolev order. Smooth integrable symbols can have boundary-vanishing Berezin transforms while every same-order coefficient representation fails the required weighted boundary condition.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20299-vanishing-berezin-coefficients?expand=1&title=%5BFORM-20299%5D+Solution%3A+Vanishing+Berezin+transforms+can+have+nonvanishing+weighted+coefficients&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20299%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20299%2Faghilliotti-vanishing-berezin-coefficients.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%0A%0A%23%23%23+Summary%0AAnswers+Problem+8+negatively+at+every+positive+Sobolev+order.+Smooth+integrable+symbols+can+have+boundary-vanishing+Berezin+transforms+while+every+same-order+coefficient+representation+fails+the+required+weighted+boundary+condition.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20299%2Fartifacts%2Faghilliotti-vanishing-berezin-coefficients%2FThinBergman.lean%60.+%C2%A76+Problem+8%2C+p.+162.+Written+proof+covers+every+positive+order.+Lean+checks+the+explicit+first-order+kernel+and+coefficient+obstruction.+Credits+Looi+Prop.+6.1+for+operator+compactness%2C+whose+exact+coefficient+question+remains+separate.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20299-vanishing-berezin-coefficients-form.md)
+
+### FORM-21157 · Solution: Geometric convergence for weak set contractions
+
+**Points if merged** · 500 (solution)
+
+[PR #1846](https://github.com/Okidoki9903/unsolved-science/pull/1846) audits single-valued Corollary 2.3. This result settles the bounded-set question in Problem 1.3.
+
+Problem 1.3 has an affirmative answer for nonempty closed bounded values. Its control class is exactly θ(t)≥c·min(t,1) for some c>0, which supplies geometric orbit convergence.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21157-weak-set-contraction?expand=1&title=%5BFORM-21157%5D+Solution%3A+Geometric+convergence+for+weak+set+contractions&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21157%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21157%2Faghilliotti-weak-set-contraction.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AProblem+1.3+has+an+affirmative+answer+for+nonempty+closed+bounded+values.+Its+control+class+is+exactly+%CE%B8%28t%29%E2%89%A5c%C2%B7min%28t%2C1%29+for+some+c%3E0%2C+which+supplies+geometric+orbit+convergence.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Named+source+question+addressed+in+the+stated+domain.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21157%2Fartifacts%2Faghilliotti-weak-set-contraction%2FBoundedHausdorff.lean%60.+Corollary+2.5+applies+after+the+new+control+minorant.+%231846+audits+Corollary+2.3.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21157-weak-set-contraction-form.md)
 
 ### FORM-20739 · Solution: Prove the partition power-product signs
 
@@ -792,23 +818,15 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
-### FORM-20299 · Solution: Vanishing Berezin transforms can have nonvanishing weighted coefficients
+### ARXC-30006 · Solution: Prove a uniform cutoff for Costas dot addition
 
 **Points if merged** · 500 (solution)
 
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46412880621).
+[PR #659](https://github.com/Okidoki9903/unsolved-science/pull/659) is a collection and classification spec audit. This result answers Drakakis’s finite-cutoff question in Problem 11.
 
-Answers Problem 8 negatively at every positive Sobolev order. Smooth integrable symbols can have boundary-vanishing Berezin transforms while every same-order coefficient representation fails the required weighted boundary condition.
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46414433102).
 
-### FORM-21157 · Solution: Geometric convergence for weak set contractions
-
-**Points if merged** · 500 (solution)
-
-[PR #1846](https://github.com/Okidoki9903/unsolved-science/pull/1846) audits single-valued Corollary 2.3. This result settles the bounded-set question in Problem 1.3.
-
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46412854393).
-
-Problem 1.3 has an affirmative answer for nonempty closed bounded values. Its control class is exactly θ(t)≥c·min(t,1) for some c>0, which supplies geometric orbit convergence.
+All five Costas dot-addition constructions in Drakakis's Section 3.2.2 fail over fields of size at least 2^100. This answers the finite-cutoff question in Problem 11, uniformly over primitive elements, phases, and insertion offsets.
 
 ## Open
 
