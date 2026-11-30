@@ -14,6 +14,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-21880 · Solution: Exact criteria for ordered Clifford lifting
+
+[Copyable description](FORM-21880-clifford-lifting-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46509517143)
+
 ### FORM-20031 · Solution: Nonunique regularly varying Daróczy solutions
 
 [Copyable description](FORM-20031-daroczy-regular-variation-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46508333848)

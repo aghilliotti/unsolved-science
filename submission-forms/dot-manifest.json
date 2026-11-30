@@ -5,6 +5,31 @@
   "fork_repository": "aghilliotti/unsolved-science",
   "entries": [
     {
+      "problem_id": "FORM-21880",
+      "contribution_type": "solution",
+      "status": "READY FOR DOT",
+      "base_branch": "main",
+      "checked_base_sha": "6a5cde34f0385f11950df97b248020067cdaca9d",
+      "checked_base_status": "verified",
+      "head_branch": "submit/form-21880-clifford-lifting",
+      "head_sha": "fbc73469fff92c4e724742b7e6853646d913a24f",
+      "title": "[FORM-21880] Solution: Exact criteria for ordered Clifford lifting",
+      "body": "## Contribution\n\n- **Type:** solution\n- **Problem:** FORM-21880\n- **Submission file:** submissions/solutions/FORM-21880/aghilliotti-clifford-lifting.json\n- **Models / engines used:** GPT-6.2 Sol (medium), Lean 4.36, Mathlib, SymPy\n\n### Summary\nFor §6.5, every dual part lifts a prescribed ordered Clifford factorization uniquely exactly when all pairwise grade-twisted Sylvester operators are invertible. A quotient and remainder recursion gives exact compatibility for arbitrary dual parts, including singular systems.\n\n## Checklist (all PRs)\n- [x] Submission layout follows repository rules.\n- [x] Local CLI and PR-diff checks passed.\n- [x] Public handle only.\n- [x] Artifacts stay in the problem folder.\n- [x] Problem brief and known dead ends reviewed.\n- [x] Verifiers, tools, scripts, schemas and workflows unchanged.\n\n### Solution / milestone\n- [x] Solves the named source question.\n- [x] Anti-loophole rule followed.\n- No registered verifier. Manual statement review.\n\n## Notes for the maintainer\nFrom the artifact directory run `python3 verify.py`. Ordered lifting only. Lean proves both exact criteria. The determinant and Clifford identification are written. From repository root run `python tools/lean_check.py --require-compile submissions/solutions/FORM-21880/artifacts/aghilliotti-clifford-lifting/Lift.lean`. The exact Python replay checks 56 systems. #1853 concerns alias FORM-21756 Theorem 3.\n\nCredited contributor @aghilliotti.\n",
+      "prefilled_url": "https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21880-clifford-lifting?expand=1&title=%5BFORM-21880%5D+Solution%3A+Exact+criteria+for+ordered+Clifford+lifting&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21880%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21880%2Faghilliotti-clifford-lifting.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%2C+SymPy%0A%0A%23%23%23+Summary%0AFor+%C2%A76.5%2C+every+dual+part+lifts+a+prescribed+ordered+Clifford+factorization+uniquely+exactly+when+all+pairwise+grade-twisted+Sylvester+operators+are+invertible.+A+quotient+and+remainder+recursion+gives+exact+compatibility+for+arbitrary+dual+parts%2C+including+singular+systems.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Ordered+lifting+only.+Lean+proves+both+exact+criteria.+The+determinant+and+Clifford+identification+are+written.+From+repository+root+run+%60python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21880%2Fartifacts%2Faghilliotti-clifford-lifting%2FLift.lean%60.+The+exact+Python+replay+checks+56+systems.+%231853+concerns+alias+FORM-21756+Theorem+3.%0A%0ACredited+contributor+%40aghilliotti.%0A",
+      "contribution_path": "submissions/solutions/FORM-21880/aghilliotti-clifford-lifting.json",
+      "files": [
+        "submissions/solutions/FORM-21880/aghilliotti-clifford-lifting.json",
+        "submissions/solutions/FORM-21880/artifacts/aghilliotti-clifford-lifting/Lift.lean",
+        "submissions/solutions/FORM-21880/artifacts/aghilliotti-clifford-lifting/SOLUTION.md",
+        "submissions/solutions/FORM-21880/artifacts/aghilliotti-clifford-lifting/verify.py"
+      ],
+      "points_if_merged": 500,
+      "separate_credit_review": false,
+      "fork_verification": "full_lean_pending",
+      "form": "FORM-21880-clifford-lifting-form.md",
+      "pending_fork_lean_run": "https://github.com/aghilliotti/unsolved-science/actions/runs/46509517143"
+    },
+    {
       "problem_id": "FORM-20031",
       "contribution_type": "solution",
       "status": "READY FOR DOT",
