@@ -14,6 +14,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-20959 · Solution: Euler Sombor extremizers at fixed domination
+
+[Copyable description](FORM-20959-sombor-extremizers-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46511826469)
+
 ### FORM-21137 · Solution: Rational gap masses do not force a polynomial Julia set
 
 [Copyable description](FORM-21137-rational-gap-julia-obstruction-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46511450671)

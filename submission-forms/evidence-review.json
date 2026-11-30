@@ -372,6 +372,10 @@
     "submit/form-21137-rational-gap-julia-obstruction": {
       "head": "8b5cd6374bb89fb3e1b033aa02830658220fdcf1",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-20959-sombor-extremizers": {
+      "head": "5967c17b32e7541afc6739854e1f9a80af15b06d",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",
