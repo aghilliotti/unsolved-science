@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21250",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol", "Lean 4.36.0", "Python 3"],
+  "summary": "Answers Question 1 in Section 5 negatively. For every r at least 64 the (4,r)-basic sequence satisfies the published necessary conditions but cannot occur. A local-lemma recoloring proves the universal obstruction. Exact rational checks and supplemental Lean verify the numeric criterion and sequence admissibility.",
+  "date": "2026-11-30",
+  "references": [
+    "https://combinatorialpress.com/um/vol76/",
+    "https://www.researchgate.net/publication/260050183_On_an_Open_Problem_in_Defective_Graph_Colourings",
+    "https://doi.org/10.1016/0012-365X(94)90260-7",
+    "https://doi.org/10.1365/s13291-022-00247-7"
+  ],
+  "artifact_file": "artifacts/aghilliotti-defective-chromatic-sequences/SOLUTION.md"
+}
