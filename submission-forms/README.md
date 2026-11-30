@@ -4,7 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (22)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (21)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
@@ -208,21 +208,15 @@ Identifies the lagged conditional noise moments missing from Eq. (1.2) and neede
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21572-spec-audit-lagged-noise-moments?expand=1&title=%5BFORM-21572%5D+Spec+audit%3A+Specify+the+lagged+noise+moments+needed+for+stability&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+spec_audit%0A-+%2A%2AProblem%3A%2A%2A+FORM-21572%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21572%2Faghilliotti-spec-audit-lagged-noise-moments.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AIdentifies+the+lagged+conditional+noise+moments+missing+from+Eq.+%281.2%29+and+needed+in+Appendix+A.3.+An+exact+counterexample+under+the+printed+marginal+moments+shows+why+the+specification+must+disambiguate+the+noise+law.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Spec+audit%0A-+%5Bx%5D+Spec+loophole+documented.%0A-+%5Bx%5D+Proposed+fix+supplied.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21572%2Fartifacts%2Faghilliotti-spec-audit-lagged-noise-moments%2FLiteralNoise.lean%60.+Eq.+%281.2%29+gives+marginal+moments.+Appendix+A.3+uses+conditional+moments+at+the+lag.+AUDIT.md+proposes+exact+replacement+hypotheses+and+supplies+a+deterministic-history+witness.+Run+the+repository+Lean+checker+on+LiteralNoise.lean+for+the+general+exact+counterexample+under+the+printed+conditions.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21572-spec-audit-lagged-noise-moments-form.md)
 
-### ARXC-30042 · Solution: Problem 17: prove all nine rook-walk diagonal recurrences
-
-**Points if merged** · 500 (solution)
-
-[PR #998](https://github.com/Okidoki9903/unsolved-science/pull/998) audits catalog taxonomy and proposes a benchmark. This result proves the original Problem 17 recurrence identities.
-
-Solves Chen and Kauers’s Problem 17 by proving all nine conjectured rook-diagonal recurrences in dimensions 4–12. A d-dimensional moment transition gives polynomial row certificates, checked against the original Mathematica coefficients in every dimension.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxc-30042-rook-diagonal-recurrences?expand=1&title=%5BARXC-30042%5D+Solution%3A+Problem+17%3A+prove+all+nine+rook-walk+diagonal+recurrences&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXC-30042%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXC-30042%2Faghilliotti-rook-diagonal-recurrences.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+exact%2C+C%2B%2B+prime-field+elimination%0A%0A%23%23%23+Summary%0ASolves+Chen+and+Kauers%E2%80%99s+Problem+17+by+proving+all+nine+conjectured+rook-diagonal+recurrences+in+dimensions+4%E2%80%9312.+A+d-dimensional+moment+transition+gives+polynomial+row+certificates%2C+checked+against+the+original+Mathematica+coefficients+in+every+dimension.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Checks+all+nine+polynomial+identities+and+n%3D0.+The+proof+gives+commands+for+original+Mathematica+comparison+and+prime-field+rank.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](ARXC-30042-rook-diagonal-recurrences-form.md)
-
 ## Evidence review hold
 
 - **ARXC-30020** · The written hardness proof was reviewed. Lean checks supporting statements, and the finite replay checks test instances. Full proof or exact verification of the stated equivalence is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/9b2f35b283dc0c27c19dd09e54221bd78b954c9b)
 - **ARXC-30062** · The written scheduling proof was reviewed. The checked artifacts cover supporting statements, with the full proof or exact verification of the stated theorem pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/5d7e1c5208b478df126a7cf689d627fad9eaf347)
 - **FORM-20509** · The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/52b3459eb930158c4c15fe7059f39b17a2b5a5af)
+
+### ARXC-30042 · Solution: Problem 17: prove all nine rook-walk diagonal recurrences
+
+[Evidence review hold](ARXC-30042-rook-diagonal-recurrences-form.md)
 
 ### FORM-20778 · Solution: A rational pole plus VMOA defeats the Hardy spectral test
 

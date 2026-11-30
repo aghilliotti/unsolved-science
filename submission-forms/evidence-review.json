@@ -13,10 +13,6 @@
       "head": "55583f33d06e0dfd70b382b8f30eced0e39322c6",
       "basis": "The Lean counterexample is an actual smooth polynomial on the plane and proves the fixed-point spectrum, strict radius decrease and infinitely many failed adjacent convergence-domain inclusions in Problem 2.4."
     },
-    "submit/arxc-30042-rook-diagonal-recurrences": {
-      "head": "11d0389bfa712680aa4554280fcdb80b83fc98cc",
-      "basis": "The nine complete recurrence identities hold for all indices by exact integer polynomial row certificates and degree bounds. Source coefficients and the initial index were checked independently."
-    },
     "submit/form-21168-primitive-tensor-counterexamples": {
       "head": "b253fa78cbcf37d4e293c9943dc262655775041b",
       "basis": "Lean proves the source-positive-support recurrence and all singleton degrees in the gap family, plus irreducibility and the successful and periodic singleton orbits of the full finite counterexample. This covers Q4.2 and Conjecture 4.5."
@@ -262,7 +258,8 @@
     "FORM-20050": "The written proof treats all parameters. The exact automaton checker verifies finite instances, with verification of the all-parameter language and lower-bound theorem pending.",
     "FORM-20299": "Lean checks the order-one patch model, kernel bounds and coefficient obstruction. The record claims all positive orders. The general claim and the formal link from the order-one model to the published definition need further verification.",
     "FORM-21250": "The manuscript proves the proposed uniform obstruction by recoloring. The Lean lemma assumes the all-graph recoloring implication and checks the arithmetic consequences. Exact verification of that implication is pending.",
-    "FORM-20778": "The written proof places the symbol in the rational-pole plus VMOA class. Lean verifies a fixed Hardy-space obstruction, with exact evidence of VMOA membership pending. An earlier published construction already implies a negative answer without that class restriction."
+    "FORM-20778": "The written proof places the symbol in the rational-pole plus VMOA class. Lean verifies a fixed Hardy-space obstruction, with exact evidence of VMOA membership pending. An earlier published construction already implies a negative answer without that class restriction.",
+    "ARXC-30042": "The same nine recurrences in Chen–Kauers Problem 17 are claimed in an open upstream submission. [Upstream PR #2111](https://github.com/Okidoki9903/unsolved-science/pull/2111)"
   },
   "unlisted_heads": {
     "ARXC-30020": "9b2f35b283dc0c27c19dd09e54221bd78b954c9b",
