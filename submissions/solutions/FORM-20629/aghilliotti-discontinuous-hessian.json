@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20629",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0",
+    "Mathlib v4.36.0"
+  ],
+  "agent": "Codex",
+  "summary": "Answers the finite-dimensional second-order existence question after equation (2). An everywhere twice Fréchet differentiable, globally strongly convex function on the real plane has no Hessian limit at the origin.",
+  "date": "2026-11-30",
+  "artifact_file": "artifacts/aghilliotti-discontinuous-hessian/SOLUTION.md",
+  "proof_file": "artifacts/aghilliotti-discontinuous-hessian/Counterexample.lean",
+  "references": [
+    "https://doi.org/10.1007/s10957-018-1323-4",
+    "https://math.colgate.edu/math323/dlantz/extras/notesC5.pdf"
+  ],
+  "payload": {
+    "source_question": "Zagrodny (2018), §2, the two-dimensional second-order existence question following equation (2).",
+    "result": "Adding 3x²+2x⁴+y² to x⁴sin(1/x) makes the function 2-strongly convex. The horizontal Hessian entry has subsequential limits 5 and 7 along the positive horizontal ray. A written radial variant has the same oscillation along every ray.",
+    "formal_scope": "Lean proves convexity and both Fréchet derivatives for the separable example, the scalar second-derivative lower bound, and nonexistence of the full Hessian limit. The written proof gives the radial variant.",
+    "theorems": [
+      "OscillatingHessian.h_second_lower",
+      "OscillatingHessian.counterexample",
+      "OscillatingHessian.no_hessian_limit"
+    ],
+    "reproduction": "Run python tools/lean_check.py --require-compile on Counterexample.lean.",
+    "prior_work": "The scalar oscillatory term is a classical real-analysis counterexample, documented in Lantz’s Chapter 5 notes. This construction imposes global strong convexity and gives the explicit planar and radial examples."
+  }
+}
