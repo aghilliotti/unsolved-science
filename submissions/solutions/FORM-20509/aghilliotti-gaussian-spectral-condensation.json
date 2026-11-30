@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20509",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Lean 4.36.0", "Mathlib 4.36.0"],
+  "date": "2026-11-30",
+  "summary": "Melnikov’s Gaussian spectral-condensation question has a positive answer in the source’s weighted Hilbert space. The limit’s absolutely continuous spectrum is the nonnegative axis, and every positive interval eventually contains arbitrarily many truncated eigenvalues.",
+  "proof_file": "artifacts/aghilliotti-gaussian-spectral-condensation/SOLUTION.md",
+  "payload": {
+    "source_scope": "Yuri B. Melnikov, Spectral analysis for a class of integral-difference operators, §4 and §5, pp. 241–248. This addresses the Gaussian-discrete-to-continuous question in the selfadjoint weighted space used in §4.",
+    "result": "Quadratic forms yield a strong resolvent limit. Localized oscillatory packets give essential spectrum [0,infinity) and diverging discrete eigenvalue counts on each positive interval. A kernel-conjugation argument gives a Mourre estimate and resolvent C² regularity, showing that the absolutely continuous part has full nonnegative spectral support, the singular continuous part vanishes, and positive eigenvalues are locally finite.",
+    "prior_work": "Melnikov’s near-zero concentration theorem is credited. Melnikov–Turuntaeva (2020), §3.4 Theorem 5, reprises that result, and §7 PR1 still singles out the absence of a positive lower bound for the Gaussian equilibrium. The proof uses the abstract Mourre theorem in Duerinckx–Shirley, Appendix A.",
+    "verification_scope": "The written proof verifies the Gaussian kernel mapping, strong resolvent limit, Weyl sequences, and abstract Mourre hypotheses. Lean checks the half-density Jacobian cancellation, signed log shell, Gaussian packet and flow estimates, uniform modulation bound and compact-operator algebra.",
+    "reproduce": "From repository root run python3 tools/lean_check.py --require-compile submissions/solutions/FORM-20509/artifacts/aghilliotti-gaussian-spectral-condensation/Kernel.lean."
+  },
+  "references": [
+    "https://doi.org/10.1155/S1026022604401022",
+    "https://pdfs.semanticscholar.org/1ec2/19abb508ee019a946e396c5514b64b22ce30.pdf",
+    "https://doi.org/10.1007/978-3-030-31531-3_25",
+    "https://mitia.duerinckx.web.ulb.be/publications-DS22.pdf"
+  ]
+}
