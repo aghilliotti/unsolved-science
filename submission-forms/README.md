@@ -4,11 +4,19 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (60)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (61)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 ## Ready to submit
+
+### FORM-20163 · Solution: Ebanks Problem 3.7 and Conjecture 3.8 on opposite powers
+
+**Points if merged** · 500 (solution)
+
+Ebanks’s Problem 3.7 and Conjecture 3.8 follow from a classification of additive maps linked by unequal opposite powers over every characteristic-zero field, together with the published sign and equal-power cases.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20163-opposite-power-additive-maps?expand=1&title=%5BFORM-20163%5D+Solution%3A+Ebanks+Problem+3.7+and+Conjecture+3.8+on+opposite+powers&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20163%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20163%2Faghilliotti-opposite-power-additive-maps.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%0A%0A%23%23%23+Summary%0AEbanks%E2%80%99s+Problem+3.7+and+Conjecture+3.8+follow+from+a+classification+of+additive+maps+linked+by+unequal+opposite+powers+over+every+characteristic-zero+field%2C+together+with+the+published+sign+and+equal-power+cases.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20163%2Fartifacts%2Faghilliotti-opposite-power-additive-maps%2FDerivations.lean%60.+Lean+proves+the+exact+unequal-power+classification.+Written+proof+credits+Halter%E2%80%93Koch+and+Ebanks+for+equal+powers+and+other+sign+cases.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20163-opposite-power-additive-maps-form.md)
 
 ### FORM-20301 · Solution: Unbounded exponent for balanced bicliques
 

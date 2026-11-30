@@ -248,6 +248,10 @@
     "submit/form-20180-cyclic-power-map-groups-reviewed": {
       "head": "42d36b69c84a3fd1fb086ef3c793546b15c67c6d",
       "basis": "Independently checked original finite/infinite cyclic group question, Pettet’s convention, CRT stabilizers and constant factors. Exact tests, isolated merge replay, and hosted Verify passed; no registered verifier."
+    },
+    "submit/form-20163-opposite-power-additive-maps": {
+      "head": "0360610f987e2aeaad8abf0bca4ae7d3fca24734",
+      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
