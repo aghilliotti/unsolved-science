@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21159",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0"
+  ],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "Lee's Problem 4 is affirmative. For every hyponormal block Toeplitz operator with finite self-commutator rank r, the smallest determinant degree among finite Blaschke–Potapov products in its Cowen set is exactly r.",
+  "proof_file": "artifacts/aghilliotti-minimum-potapov-degree/SOLUTION.md",
+  "artifact_file": "artifacts/aghilliotti-minimum-potapov-degree/FiniteDefect.lean",
+  "references": [
+    "https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1935-05.pdf#page=6",
+    "https://arxiv.org/pdf/1201.5976v2#page=46",
+    "https://dergipark.org.tr/en/download/article-file/5391031#page=10",
+    "https://arxiv.org/pdf/2605.02186v2#page=10",
+    "https://doi.org/10.1002/mana.70235",
+    "https://scholar.uoc.ac.in/items/9e054c5d-7c14-417f-959e-f46b238929de"
+  ],
+  "payload": {
+    "source_question": "Lee, Subnormal Toeplitz operators: A brief survey and open problems, printed p. 36, Problem 4. Does finite self-commutator rank for a hyponormal block Toeplitz operator guarantee a finite Blaschke–Potapov product in its Cowen set with determinant degree equal to that rank?",
+    "construction": "Use the shifted Hankel Gram identity to build a finite-dimensional unitary with a state space of dimension r. Its transfer function satisfies the Cowen condition and has determinant numerator degree at most r. The projection rank bound for every feasible finite inner symbol gives equality.",
+    "prior_scope": "Curto–Hwang–Lee's 2012 Conjecture 6.1 asks the same question. Abhinand et al. (2025), Lemmas 4.1 and 4.3, give the lower bound for a supplied factor. The first author's dissertation, which identifies the 2026 Wiley preprint as source [2], locates the scalar and block extensions in subnormality with a supplied product (Theorems 2.2.3 and 4.3.2) and explicitly leaves the full finite-rank-degree conjecture open at printed p. 78. The March 2026 journal restatement likewise leaves it open. The final Wiley abstract and September paper's citation corroborate the dissertation's separate topics. The subscriber final theorem statements were unavailable.",
+    "verification": "SOLUTION.md gives the complete proof. FiniteDefect.lean checks the finite-dimensional isometry extension, output recurrence and convergence, transfer energy identity, and polynomial determinant row degree bound. Hardy-space reduction and Blaschke–Potapov factorization are written."
+  }
+}
