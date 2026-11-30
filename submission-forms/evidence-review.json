@@ -260,6 +260,10 @@
     "submit/form-20735-palindromic-factor-width": {
       "head": "f222556ad01afdce9ed6a79c1d0535a44eef7d84",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-20223-cyclic-pell-solver": {
+      "head": "4082776c4b1818a9fe1edfcfcdd80dab30faa300",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",

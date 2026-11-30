@@ -76,6 +76,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Checked PR forms with full fork CI pending
 
+### FORM-20223 · Solution: Solve Pell equations in cyclic refinements
+
+[Copyable description](FORM-20223-cyclic-pell-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46475390819)
+
 ### FORM-20735 · Solution: The sharp 2n−1 bound on palindromic factor length
 
 [Copyable description](FORM-20735-palindromic-factor-width-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46472370885)
