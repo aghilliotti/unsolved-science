@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "ARXC-30163",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Lean 4.36.0", "Mathlib 4.36.0"],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "Proves Conjecture 6.3 with exactly three voter classes. For every r ≥ 5 and m ≥ 3 the constructed game has r shift-minimal winning types and shortest invariant trade of length m+1.",
+  "proof_file": "artifacts/aghilliotti-invariant-trades-three-classes/TradeThree.lean",
+  "artifact_file": "artifacts/aghilliotti-invariant-trades-three-classes/SOLUTION.md",
+  "payload": {
+    "theorem": "For S=r−1 and M=m+1, the explicit game with capacities (S+1,SM,M) has exactly r shift-minimal winning types, three strict voter classes, every invariant trade length divisible by M, and one of length M.",
+    "scope": "Lean verifies the full coalition-type assertion of Conjecture 6.3 for all r and m and the exact equality obstruction. The source §4.1 justifies the type model. The manuscript gives the attaining trade on individual voters. Ordinary trades are a separate question.",
+    "prior_work": "The case S=1 recovers Freixas, Freixas and Kurz's Lemma 6.1. Lemma 6.4 increases voter-class count for fixed row count; the result here holds with exactly three classes for arbitrary prescribed r. Repository dead end #520 concerns bounded-weight enumeration only."
+  },
+  "references": [
+    "https://arxiv.org/pdf/1603.00329v2#page=19",
+    "https://doi.org/10.1007/s11238-017-9606-z",
+    "https://github.com/Okidoki9903/unsolved-science/pull/520"
+  ]
+}
