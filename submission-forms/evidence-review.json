@@ -208,6 +208,18 @@
     "submit/form-20128-convex-partition-variance": {
       "head": "2200271e232ecd32ea0cdfd81c0f45bf341d333b",
       "basis": "Complete written Conjecture 26 disproof passes independent source, mathematics and prior review. Lean checks the explicit convex partition and generic moment/lower-bound components. Exact rational integration replay checks both distributions. Written proof is primary."
+    },
+    "submit/form-20648-rickart-embedding": {
+      "head": "b9136e89900ddd605183f7ec492da7d9fef7f224",
+      "basis": "Independently reviewed Rickart embedding. Full pinned Lean and current-main repo replay pass, with exact #1145 scope separately identified."
+    },
+    "submit/form-20658-derivation-ranges": {
+      "head": "6f3312f848a68ee7474f4671393f74e45c9dcae3",
+      "basis": "Independently reviewed proofs of sharp derivation ranges and the source’s specified rank-one classification. Lean certifies joint ranges and example directions; printed interpretation and additional claims are proved in the manuscript."
+    },
+    "submit/form-20272-free-neighbor-pairing-v2": {
+      "head": "d0da3ac135f83f013c8eac09ade0b9e9e30e3139",
+      "basis": "Independently verified Xu P3.1 constructive criterion via Gallai–Edmonds and flow. Exact comparisons and supporting Lean checked, and earlier Xu–Yu objective credited."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",

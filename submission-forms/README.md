@@ -8,6 +8,17 @@ Use the ready-to-submit table for current forms. Earlier links for held entries 
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
+## Review copies awaiting a current-base check
+
+These branches passed their exact fork workflows. Upstream main advanced during the readiness check. The pages preserve the verified copy and evidence for review.
+
+- [FORM-20658](FORM-20658-derivation-ranges-form.md)
+- [FORM-20648](FORM-20648-rickart-embedding-form.md)
+- [FORM-20128](FORM-20128-convex-partition-variance-form.md)
+- [FORM-20777](FORM-20777-compact-perturbations-of-d-symmetric-operators-form.md)
+- [FORM-20489](FORM-20489-small-quasi-contraction-form.md)
+- [FORM-20714](FORM-20714-sparse-complements-form.md)
+
 ## Ready to submit
 
 ### FORM-20722 · Solution: Characterize integral sum graphs by rational rank
