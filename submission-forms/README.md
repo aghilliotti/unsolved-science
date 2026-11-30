@@ -6,7 +6,7 @@ Use the ready-to-submit table for current forms. Earlier links for held entries 
 
 [Ready-to-submit table (54)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
-[Source audits (1)](ready-to-submit.md#source-audits)
+[Source audits (1)](ready-to-submit.md#source-audits) · [Presentation history](https://github.com/aghilliotti/unsolved-science/blob/forms/individual-submissions/submission-forms/presentation-history.jsonl)
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
