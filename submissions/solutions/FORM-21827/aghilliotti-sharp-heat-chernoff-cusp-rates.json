@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21827",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol"],
+  "date": "2026-11-30",
+  "summary": "Determines the exact fixed-time uniform convergence rate of the original heat Chernoff schemes for both cusp families studied by Katalova, Nikbakht and Remizov. It proves a nonconstant phase dependence for the normalized periodic error when lattice aliases dominate.",
+  "payload": {
+    "source_question": "The smoothness-to-convergence-rate question of Sections 2.2 and 4 for the original G and S schemes and initial conditions |sin x|^xi and exp(-|x|^xi).",
+    "claim": "For fixed positive heat time and positive non-even xi, each family has uniform error order n^(-min(p,(1+xi)/2)), where p=1 for G and p=2 for S. Positive even integer xi has exact order n^(-p). In the cusp-dominant regime the leading coefficient is a nonconstant periodic theta profile for the periodic family and a positive constant for the real-line family.",
+    "reproduction": "Run python3 verify.py in the artifact directory for exact checks of the symbol defects and an elementary cusp recurrence. The written Fourier-band proof establishes the rates and phase profile for all stated inputs.",
+    "proof": "artifacts/aghilliotti-sharp-heat-chernoff-cusp-rates/SOLUTION.md",
+    "verifier": "artifacts/aghilliotti-sharp-heat-chernoff-cusp-rates/verify.py"
+  },
+  "proof_file": "artifacts/aghilliotti-sharp-heat-chernoff-cusp-rates/SOLUTION.md",
+  "references": [
+    "https://arxiv.org/abs/2301.05284v5",
+    "https://doi.org/10.4213/mzm13292",
+    "https://doi.org/10.1007/s11856-024-2678-x",
+    "https://www.mathnet.ru/eng/present51968"
+  ]
+}
