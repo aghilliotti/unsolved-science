@@ -2,13 +2,13 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-The upstream PR-event checks passed locally for fork head `2cf2dadb9ca77e946205dcb106558f9166a5aba8` against upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`, including the changed Lean proofs and Lean self-tests.
-
-Official single-entry verification and comparison passed on upstream `3813f53643a9c6f5eb46f79984b1d7afadc97f68` at 2026-11-30 21:43 UTC. The additional hosted full-repository Lean scan is pending. [Fork Lean run](https://github.com/aghilliotti/unsolved-science/actions/runs/46516225604)
+The full upstream PR-event workflow passed locally for fork head `2cf2dadb9ca77e946205dcb106558f9166a5aba8` against upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`.
 
 **[Open the prefilled GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21762-banach-null-sequence-torus?expand=1&title=%5BFORM-21762%5D+Solution%3A+Real+%E2%84%93%E2%82%82+answers+Gabriyelyan%E2%80%99s+Problem+2.10+negatively&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21762%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21762%2Faghilliotti-banach-null-sequence-torus.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AReal+%E2%84%93%E2%82%82+does+not+embed+in+the+uniform+null-sequence+torus.+Gabriyelyan%E2%80%99s+2013+Corollary+1.29+and+the+sentence+after+Problem+7.12+identify+this+as+a+counterexample+to+his+2012+Problem+2.10.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21762%2Fartifacts%2Faghilliotti-banach-null-sequence-torus%2FTorus.lean%60.+Lean+checks+the+exact+%E2%84%93%E2%82%82+obstruction.+Cor.+1.29+is+a+published+input.+The+2012+full+text+was+inaccessible.+The+author+explicitly+links+the+implication+to+P2.10+in+his+2013+follow-up.%0A%0ACredited+contributor+%40aghilliotti.%0A)**
 
 [Open the short GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21762-banach-null-sequence-torus?expand=1&title=%5BFORM-21762%5D+Solution%3A+Real+%E2%84%93%E2%82%82+answers+Gabriyelyan%E2%80%99s+Problem+2.10+negatively) if you need to copy the description below. [Submission and evidence](https://github.com/aghilliotti/unsolved-science/blob/2cf2dadb9ca77e946205dcb106558f9166a5aba8/submissions/solutions/FORM-21762/aghilliotti-banach-null-sequence-torus.json)
+
+Official single-entry verification and comparison passed on upstream `bee93526cd9fc8a6041249a323e0425e60cda901` at 2026-11-30 22:21 UTC.
 
 ## Title
 

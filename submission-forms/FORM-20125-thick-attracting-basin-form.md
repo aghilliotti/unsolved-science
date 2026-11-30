@@ -2,15 +2,15 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-**Current-base revalidation underway.** Last checked on upstream `6a5cde34f0385f11950df97b248020067cdaca9d`. The exact head is being replayed on `3813f53643a9c6f5eb46f79984b1d7afadc97f68`.
-
-Fork head `92c209fc0e2162af123cb8836965b6b04864fb57` passed the merge replay against upstream `6a5cde34f0385f11950df97b248020067cdaca9d` at 2026-11-30 20:05 UTC.
+The full upstream PR-event workflow passed locally for fork head `92c209fc0e2162af123cb8836965b6b04864fb57` against upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`.
 
 [PR #1151](https://github.com/Okidoki9903/unsolved-science/pull/1151) audits the paper-level catalog entry. This result disproves the uniform bound in the affine setting of Question 2.14.
 
 **[Open the prefilled GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20125-thick-attracting-basin?expand=1&title=%5BFORM-20125%5D+Solution%3A+No+uniform+stopping+time+in+a+proper+affine+attracting+basin&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20125%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20125%2Faghilliotti-thick-attracting-basin.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AForn%C3%A6ss%E2%80%93Sibony+Question+2.14+has+no+uniform+bound+in+its+affine+setting.+A+quadratic+polynomial+automorphism+of+C%C2%B3+has+a+proper+attracting+basin+with+nonempty+boundary+and+arbitrarily+long+orbit+segments+whose+Euclidean+distances+from+both+the+boundary+and+the+attracting+point+exceed+1%2F8.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFor+Question+2.14+the+Lean+theorem+certifies+the+two+strict+Euclidean+distances+to+the+fixed+point+and+actual+basin+frontier+at+%CE%B4%3D1%2F8.+The+example+extends+the+source%27s+H%C3%A9non+form.+From+root+run+%60python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20125%2Fartifacts%2Faghilliotti-thick-attracting-basin%2FThickBasin.lean%60.%0A%0ACredited+contributor+%40aghilliotti.%0A)**
 
 [Open the short GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20125-thick-attracting-basin?expand=1&title=%5BFORM-20125%5D+Solution%3A+No+uniform+stopping+time+in+a+proper+affine+attracting+basin) if you need to copy the description below. [Submission and evidence](https://github.com/aghilliotti/unsolved-science/blob/92c209fc0e2162af123cb8836965b6b04864fb57/submissions/solutions/FORM-20125/aghilliotti-thick-attracting-basin.json)
+
+Official single-entry verification and comparison passed on upstream `bee93526cd9fc8a6041249a323e0425e60cda901` at 2026-11-30 22:21 UTC.
 
 ## Title
 

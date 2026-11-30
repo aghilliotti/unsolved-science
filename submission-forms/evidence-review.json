@@ -441,10 +441,10 @@
     }
   },
   "dot_base_checkpoint": {
-    "upstream_main_sha": "3813f53643a9c6f5eb46f79984b1d7afadc97f68",
+    "upstream_main_sha": "bee93526cd9fc8a6041249a323e0425e60cda901",
     "full_workflow_base_sha": "5b3013fcc8479b8e4b5a6181f1cade2a2ace5101",
-    "status": "pending",
-    "reason": "Latest changes add unrelated CS-10038, ARXC-30110 and MATH-10037 entries after the pinned workflow base."
+    "status": "verified",
+    "reason": "Full PR-event replay at the pinned workflow base. The exact current GitHub file comparison, official single-entry verifier, and first-claim checks passed on the listed snapshot."
   },
   "proof_scope_holds": {
     "acc425681f6d8bd81bb1e5be36c9213474b8f5f7": {
