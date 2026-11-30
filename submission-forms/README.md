@@ -4,7 +4,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (17)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (18)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -13,6 +13,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 
 ## Ready for Dot · additional fork Lean pending
+
+### FORM-21805 · Solution: Borel classification of the structurally stable saturation
+
+[Copyable description](FORM-21805-borel-stable-saturation-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46516711930)
 
 ### FORM-21762 · Solution: Real ℓ₂ answers Gabriyelyan’s Problem 2.10 negatively
 

@@ -388,6 +388,10 @@
     "submit/form-21762-banach-null-sequence-torus": {
       "head": "2cf2dadb9ca77e946205dcb106558f9166a5aba8",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-21805-borel-stable-saturation": {
+      "head": "e502c06d78fbc85a99433c3be398da736e8cc36e",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",
