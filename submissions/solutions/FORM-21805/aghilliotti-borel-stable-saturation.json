@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21805",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0",
+    "Mathlib"
+  ],
+  "agent": "Codex",
+  "model": "GPT-6.2 Sol",
+  "model_provider": "OpenAI",
+  "date": "2026-11-30",
+  "summary": "Foreman's Question 1.5 has an affirmative answer. For every fixed compact smooth manifold, the diffeomorphisms topologically conjugate to a structurally stable diffeomorphism form a Borel set, and equality on the natural numbers classifies them up to conjugacy by homeomorphisms.",
+  "proof_file": "artifacts/aghilliotti-borel-stable-saturation/SOLUTION.md",
+  "references": [
+    "https://escholarship.org/uc/item/7tr3d4rg",
+    "https://arxiv.org/abs/2305.00248v1",
+    "https://arxiv.org/abs/2206.09322v1",
+    "https://doi.org/10.1007/978-1-4612-4190-4",
+    "https://www.mit.edu/~demiller/1977_Miller_PAMS.pdf"
+  ],
+  "payload": {
+    "source_question": "Question 1.5 asks for Borel reducibility to equality of topological conjugacy on the entire smooth saturation of the structurally stable locus. Foreman–Gorodetski Section 4(3) asks for Borelness of that saturation.",
+    "prior_work": "Foreman–Gorodetski prove countability and a local classification on the stable locus itself. Combining their countability with the classical closed-subgroup quotient and Lusin–Souslin theorems proves Borelness and classification on the full smooth saturation.",
+    "formal_scope": "Lean proves the ambient-action classification on the finer domain using actual Borel spaces, conditional on Polishness of the stabilizer quotients. The manuscript applies the classical quotient theorem and verifies the diffeomorphism and homeomorphism topology and structural-stability hypotheses.",
+    "supplemental_lean": "artifacts/aghilliotti-borel-stable-saturation/StableSaturation.lean",
+    "reproduction": "From repository root run python tools/lean_check.py --require-compile submissions/solutions/FORM-21805/artifacts/aghilliotti-borel-stable-saturation/StableSaturation.lean."
+  }
+}
