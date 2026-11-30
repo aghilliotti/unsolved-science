@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "ARXC-30042",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Python exact integer arithmetic", "C++ prime-field elimination"],
+  "agent": "Codex",
+  "summary": "Solves Chen and Kauers’s Problem 17 by proving all nine conjectured rook-diagonal recurrences in dimensions 4–12. A d-dimensional moment transition gives polynomial row certificates, checked against the original Mathematica coefficients in every dimension.",
+  "date": "2026-11-30",
+  "payload": {
+    "source_question": "Problem 17 in Chen and Kauers, Some Open Problems Related to Creative Telescoping, section 9. Prove the rook-diagonal recurrences conjectured by Kauers and Zeilberger for dimensions 4 through 12.",
+    "scope": "All nine original recurrence equations for every n≥0. The earlier catalog audit in PR #998 addresses the catalog taxonomy and proposes separate benchmarks. The proof here is for the original numbered Problem 17.",
+    "theorem": "The exact original coefficient lists annihilate the rook-walk diagonal sequences. The polynomial degree bound proves each transition identity from exact evaluations, with the n=0 identity checked separately. The recurrences are also unique up to scale in the nine published order–degree classes.",
+    "verification": "Run python3 verify.py in the artifact directory. The standard-library checker verifies all nine polynomial row identities by the degree bound. compare_source.py checks the normalized lists against all nine source files using SymPy and pinned hashes. rank.cpp with rank_input.py verifies uniqueness modulo 4093."
+  },
+  "artifact_file": "artifacts/aghilliotti-rook-diagonal-recurrences/proof.md",
+  "references": [
+    "https://arxiv.org/abs/1609.03768",
+    "https://www.algebra.uni-linz.ac.at/people/mkauers/publications/chen16b.pdf#page=10",
+    "https://doi.org/10.1016/j.aam.2011.03.004",
+    "http://www.algebra.uni-linz.ac.at/people/mkauers/risc-stuff/walks/",
+    "https://sites.math.rutgers.edu/~zeilberg/mamarim/mamarimhtml/rooks.html",
+    "https://github.com/Okidoki9903/unsolved-science/pull/998"
+  ]
+}
