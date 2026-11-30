@@ -133,7 +133,7 @@ def current_main_hold(row):
 def required_workflows(row):
     workflows = ["verify-pr.yml"]
     files = row.get("files", [])
-    if SHOWCASE in files and any(path.endswith(".lean") for path in files):
+    if any(path.endswith(".lean") for path in files):
         workflows.append("lean-verify.yml")
     return workflows
 
