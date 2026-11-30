@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20301",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol", "Lean 4.36.0", "Python 3"],
+  "summary": "Answers Marx's fixed-exponent biclique question on p. 4 negatively. For each s at least 2, an algebraic construction gives a fixed k and arbitrarily large K(k,k+1)-free bipartite graphs with at least c(s) times n^s copies of K(k,k). Includes a general proof, exact finite replay, and supplemental Lean for the blowup.",
+  "date": "2026-11-30",
+  "references": [
+    "https://doi.org/10.4230/DagSemProc.07281.2",
+    "https://erikdemaine.org/papers/DagstuhlFPT2007Open/paper.pdf#page=4",
+    "https://doi.org/10.1112/blms/bdv062",
+    "https://doi.org/10.2307/2372655",
+    "https://arxiv.org/abs/2510.07997v3",
+    "https://arxiv.org/abs/2506.03418",
+    "https://arxiv.org/abs/2606.02855"
+  ],
+  "artifact_file": "artifacts/aghilliotti-unbounded-biclique-exponent/SOLUTION.md"
+}
