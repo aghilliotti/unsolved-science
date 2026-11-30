@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20726",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Lean 4.36.0"],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "Popov's Problem 7 has an affirmative answer for real 1 < p < infinity with p != 2, by a tensor Haar basis with an exact maximum sign norm on the first-coordinate subspace. At p=1 the classical obstruction applies.",
+  "proof_file": "artifacts/aghilliotti-equal-sign-constants/SOLUTION.md",
+  "artifact_file": "artifacts/aghilliotti-equal-sign-constants/EqualSigns.lean",
+  "references": [
+    "https://journals.pnu.edu.ua/index.php/cmp/article/download/3907/4480/8172#page=9",
+    "https://doi.org/10.15330/cmp.12.1.229-241",
+    "https://doi.org/10.1112/s0024609304003881"
+  ],
+  "payload": {
+    "source_question": "Popov, 2020, Section 3.5, Problem 7, printed p. 237. For 1 <= p < infinity with p != 2, does Lp([0,1]^2) admit an unconditional basis split into an x-only basis and other vectors, whose full sign constant equals the sign constant of the x-only subbasis?",
+    "construction": "For p>2, change two mean basis vectors of the tensor Haar bases on the x-halves. The new sign involution has exact norm equal to its large stretch parameter on the plane of means. Taylor-gap estimates and the limiting norm deficit for unbalanced means show no fluctuation sign can enlarge that norm. Apply duality when 1<p<2. The p=1 obstruction is classical.",
+    "prior_scope": "Popov's Theorem 8 derives Problem 7 from the separate nonseparable-basis problem. The new proof answers the separable Problem 7 directly. Pełczyński's nonatomic L1 result supplies the p=1 endpoint.",
+    "verification": "SOLUTION.md gives the full proof. EqualSigns.lean checks the sign involution, sharp mean bound, compact limiting gap and the quantitative two-cell comparison under the integrated Taylor-gap estimates. The Haar and duality arguments and derivation of the estimates are in the manuscript."
+  }
+}
