@@ -14,6 +14,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-22048 · Solution: Classify the most irregular connected graph at every order
+
+[Copyable description](FORM-22048-all-order-pineapple-irregularity-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46510674193)
+
 ### FORM-20711 · Solution: Conjecture 2: exceptional area grows superlinearly
 
 [Copyable description](FORM-20711-exceptional-area-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46509689585)
