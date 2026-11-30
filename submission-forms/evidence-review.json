@@ -388,6 +388,10 @@
     "submit/form-20069-betti-table-recognition": {
       "head": "ac452e86b6fcef7964fc5317ec6d7bcb6bdc79e9",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-20580-discrimination-ulm-invariants": {
+      "head": "dd06086fde7baf7a86bbb9b3cede2cd51d61aac6",
+      "basis": "Source and exact proof independently reviewed. Exact local PR-event checks and live comparison passed."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",
