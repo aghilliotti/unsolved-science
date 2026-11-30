@@ -14,6 +14,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-20031 · Solution: Nonunique regularly varying Daróczy solutions
+
+[Copyable description](FORM-20031-daroczy-regular-variation-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46508333848)
+
 ### FORM-20080 · Solution: Open Problem 4.8.1: exact reciprocal-delay basins
 
 [Copyable description](FORM-20080-reciprocal-delay-basins-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46507554988)

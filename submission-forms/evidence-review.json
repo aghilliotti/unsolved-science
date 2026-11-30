@@ -352,6 +352,10 @@
     "submit/form-20080-reciprocal-delay-basins": {
       "head": "7e60f24d8b1b09cea35deb4f31c8d7967739b6de",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-20031-daroczy-regular-variation": {
+      "head": "318ddb6247d09651dfe05efd228481df6d713c7b",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",
