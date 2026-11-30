@@ -392,6 +392,10 @@
     "submit/form-21805-borel-stable-saturation": {
       "head": "e502c06d78fbc85a99433c3be398da736e8cc36e",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-20415-line-completion-conjectures": {
+      "head": "73d25e56c54800b55e9d10b431d7211ace7e3130",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",

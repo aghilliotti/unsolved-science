@@ -4,7 +4,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (18)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (19)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -13,6 +13,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 
 ## Ready for Dot · additional fork Lean pending
+
+### FORM-20415 · Solution: Prove the beta partition formulas in the line-completion conjectures
+
+[Copyable description](FORM-20415-multipartite-line-completion-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46516602435)
 
 ### FORM-21805 · Solution: Borel classification of the structurally stable saturation
 
@@ -715,14 +719,6 @@ Solves Kostić’s Problem 1 by proving the Chatterjea fixed point theorem on co
 Answers Wickstead’s Problem 12 negatively. Any proposed Dedekind-complete universal extension of the convergent sequences would give two distinct lattice algebra extensions of the ordinary limit map to the real numbers.
 
 [Evidence review hold](FORM-20258-no-universal-dedekind-extension-form.md)
-
-### FORM-20415 · Solution: Prove the tripartite and multipartite line-completion conjectures
-
-**Points if merged** · 500 (solution)
-
-Proves Bagga and Beineke's eight displayed tripartite line-completion formulas and their proposed extensions to any number of parts of the theorems for all-even sizes and for equal odd sizes. The smaller side bounds the common edge count by a balanced Turán number. In the one exceptional tripartite pattern the sharp value is one less.
-
-[Evidence review hold](FORM-20415-multipartite-line-completion-form.md)
 
 ### FORM-20857 · Solution: Solve Question 15 on principal nil evolution algebras
 
