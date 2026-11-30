@@ -1,0 +1,86 @@
+# Recognizing ternary bases of graph adjacency kernels
+
+Problem 1.1 asks which simple graphs have a basis of their real adjacency kernel with coordinates in $\{-1,0,1\}$. A criterion in terms of the false-twin quotient and its class sizes gives exact recognition and a fixed-parameter algorithm in adjacency rank. There is also a $3^d\operatorname{poly}(n)$ algorithm for nullity $d$. All graphs of maximum degree at most two have such a basis. Recognition is NP-complete even for connected bipartite graphs of maximum degree three. [Priya and Sivakumar, Problem 1.1](https://arxiv.org/html/2611.08244v1), [Akbari, Cameron and Khosrovshahi, Question 1](https://webspace.maths.qmul.ac.uk/p.j.cameron/preprints/ranksign.pdf).
+
+## The false-twin quotient criterion
+
+Partition the vertices by equality of open neighborhoods. Two vertices in one class cannot be adjacent, because each has no self-loop. Between distinct classes all possible edges are present or none are present, by equality of neighborhoods and symmetry. Let $m_i$ be the class sizes, $Q$ the adjacency matrix on the classes, and $P$ the vertex-by-class membership matrix. The original adjacency matrix is $A=PQP^{\mathsf T}$. The class-sum map $L=P^{\mathsf T}$ is onto, so $\operatorname{rank} Q=\operatorname{rank} A$ and $\ker A=L^{-1}(\ker Q)$.
+
+**Criterion.** Form the integer box $-m_i\le z_i\le m_i$ on the quotient. The graph has a ternary adjacency-kernel basis if and only if the points of this box satisfying $Qz=0$ span $\ker_{\mathbb R}Q$ over the reals.
+
+Indeed, $L$ maps the ternary vectors in $\ker A$ onto exactly the indicated integer points. Their class sums are integral and bounded as claimed. Conversely, within class $i$ put the sign of $z_i$ on $|z_i|$ distinct vertices and zero on the others. The resulting ternary vector has class sums $z$ and belongs to $\ker A$. The kernel of $L$ is spanned by the ternary differences $e_v-e_{v_i}$, where $v_i$ is one representative of class $i$ and $v$ ranges over the other vertices of that class. Hence the full kernel is spanned by ternary vectors precisely when their images span the quotient kernel. The original source gives the blow-up, rank preservation and quotient size bound in §§2–3, and illustrates ternary bases in its special Construction C. We retain the full multiplicity profile and use it as a box in the integer kernel for every graph, including isolated vertices. [Akbari, Cameron and Khosrovshahi, Proposition 1, Theorem 3 and Construction C](https://webspace.maths.qmul.ac.uk/p.j.cameron/preprints/ranksign.pdf).
+
+To apply the criterion without enumerating ternary vectors, start with the empty list of integer points. Given their span $W$, find an integer basis of linear equations cutting out $W$ over the reals, by clearing denominators in a rational basis of its annihilator. For each equation $\lambda\cdot z=0$, solve the integer linear feasibility problem
+\[
+Qz=0,\qquad -m_i\le z_i\le m_i,\qquad \lambda\cdot z\ge1.
+\]
+Central symmetry gives a solution to one of these problems precisely when the box contains a kernel point outside $W$. Add one such point and repeat. After at most $k$ successful additions and at most $k(k+1)$ feasibility calls for $k$ classes, the procedure gives the exact span. Compare its dimension with the nullity of $Q$. All witness coordinates are bounded by $n$, and denominator clearing in an annihilator basis has polynomial bit cost by the determinant bounds for integer linear systems.
+
+There are at most $2^r$ classes when $r=\operatorname{rank} A$, because restriction to $r$ independent columns distinguishes all distinct rows and gives a binary $r$-tuple. Each feasibility problem has at most $2^r$ integer variables. The fixed-variable integer programming theorem therefore gives time $F(r)\operatorname{poly}(n)$ for a parameter-dependent computable function $F$. This algorithm uses the quotient adjacency and the class cardinalities, and adapts to many identical neighborhoods even when the original nullity is large. [Lenstra 1983](https://doi.org/10.1287/moor.8.4.538).
+
+For each fixed quotient $Q$, the criterion also gives a finite description of all admissible multiplicity profiles. Let $\mathcal G(Q)$ be the Graver basis, the conformally minimal nonzero integer vectors in $\ker Q$. Here $h$ is below $z$ in the conformal order when their signs agree whenever $h_i\ne 0$ and $|h_i|\le |z_i|$ for all $i$. Dickson's lemma gives finiteness by applying the usual componentwise order in each orthant. If a nonzero integer kernel vector is not minimal, subtract a strictly smaller nonzero one in that order. Both parts have the same sign pattern up to zeros and smaller $\ell^1$ norm. Induction decomposes every box point into Graver vectors that lie in the same box. [Graver decomposition in De Loera, Hemmecke, Onn and Weismantel](https://doi.org/10.1016/j.disopt.2006.06.006).
+
+It follows that the admissible multiplicities are exactly the union of the componentwise upper sets generated by
+\[
+\left(\max\bigl(1,\max_{g\in B}|g_i|\bigr)\right)_{i=1}^k ,
+\]
+where $B$ ranges over linearly independent subsets of $\mathcal G(Q)$ of size $\dim \ker Q$. When the dimension is zero the threshold is the all-one vector. The minimal elements of this finite list suffice. For example, take the six-cycle with one leaf attached to vertex $0$, numbered $0$ through $5$ around the cycle and $6$ at the leaf. Its integer kernel is generated by $(0,1,0,-1,0,1,-2)$. Every false-twin expansion of this fixed graph has a ternary basis precisely when the leaf class has size at least two. The single-leaf quotient itself is covered by the earlier unicyclic classification. [Sander and Sander 2007](https://doi.org/10.1080/09728600.2007.12088821).
+
+An explicit bound on the list follows from Eisenbrand, Hunkenschröder and Klein's Graver estimate. Retain $r$ independent rows of $Q$. The integer kernel and Graver basis stay the same, and the resulting $r$-row matrix has entries in $\{0,1\}$. Their Lemma 2 gives $\|g\|_1\le (2r+1)^r$ for every Graver vector when $r>0$. For $r=0$ the Graver vectors are signed coordinate vectors, so the same bound is $1$. Consequently each class can be truncated to $\min\{m_i,(2r+1)^r\}$ representatives. This gives an induced graph of at most $2^r(2r+1)^r$ vertices with the same answer to the recognition problem. It also gives a finite enumeration range for computing all profiles of any fixed quotient. In the supplied program the capped quotient can be tested by back-substitution on at most $(2(2r+1)^r+1)^{k-r}$ free-coordinate assignments. This is a separate fixed-parameter algorithm in $r$ that uses exact rational arithmetic. [Eisenbrand, Hunkenschröder and Klein, Lemma 2](https://doi.org/10.4230/LIPIcs.ICALP.2018.49).
+
+## Recognition for any graph
+
+Let $A$ have rank $r$ and nullity $d=n-r$. Select $r$ pivot columns and $r$ rows on which they form an invertible matrix $D$. Write $E$ for the other $d$ columns on those rows. Each $z\in\mathbb R^d$ extends uniquely to a kernel vector, with pivot coordinates $-D^{-1}Ez$. The selected rows span all rows. Put $P=\operatorname{adj}(D)E$ and $q=\det D$. A free-coordinate vector $z\in\{-1,0,1\}^d$ extends to a ternary vector exactly when every coordinate of $Pz$ belongs to $\{0,q,-q\}$.
+
+Accumulate the integer matrix $M=\sum zz^{\mathsf T}$ over those qualifying $z$. The criterion is $\det M\ne0$. Indeed, $w^{\mathsf T}Mw=\sum_z(w^{\mathsf T}z)^2$, so $M$ has full rank precisely when the qualifying vectors span $\mathbb R^d$. The coordinate extension identifies that span with the span of all ternary null vectors. Empty determinants are $1$, and an empty pivot set imposes no extra tests. Fraction-free Gaussian elimination and Hadamard's bound give polynomial bit complexity per candidate, including the polynomial-size entries of $P$ and the $O(d)$-bit entries of $M$. A certificate of a yes answer consists of $d$ independent ternary vectors annihilated by $A$, so recognition belongs to NP.
+
+## Exact-one systems
+
+A positive exact-one formula requires exactly one true variable in each clause of three distinct variables. This problem is NP-complete. Here is a direct reduction from graph three-colorability. For each graph vertex create three Boolean variables, one for each color, and require exactly one. For each edge $uv$ and color $c$, add the exact-one clause on $x_{u,c},x_{v,c}$ and a fresh Boolean variable. This clause can be satisfied precisely when the two endpoints do not both have color $c$.
+
+The hardness of exact-one satisfiability also appears in Schaefer's dichotomy. The reduction just given ensures every clause meets the distinct-variable convention needed here. [Schaefer 1978](https://doi.org/10.1145/800133.804350).
+
+For a formula on variables $i$ and clauses $j=(i_1,i_2,i_3)$, use real coordinates $t,\bar t,x_i,y_i,s_j,a_j,b_j$ with equations
+\[
+\begin{aligned}
+t+\bar t&=0,\
+x_i+y_i+\bar t&=0 &&\text{for each }i,\
+x_{i_1}+x_{i_2}+x_{i_3}+s_j+\bar t&=0 &&\text{for each }j,\
+s_j+a_j+t&=0 &&\text{for each }j,\
+s_j+b_j+\bar t&=0 &&\text{for each }j.
+\end{aligned}
+\]
+All coefficients are $0$ or $1$. The solution space has free coordinates $(t,x)$, because the displayed equations uniquely determine all other coordinates in their written order. The equations are independent, since the number of equations is the number of determined coordinates.
+
+For a ternary solution with $t\ne0$, change the sign of the whole solution if necessary to get $t=1$. Then the first two equations force $\bar t=-1$ and $x_i,y_i\in\{0,1\}$. The last two force $s_j\le0$ and $s_j\ge0$, respectively. Thus $s_j=0$ and the clause equation demands exactly one true variable. Conversely a satisfying assignment gives a ternary solution by taking $t=1$, $y_i=1-x_i$, $s_j=0$, $a_j=-1$, $b_j=1$ and $\bar t=-1$.
+
+For $t=0$, the solutions spanning that hyperplane are the lifts of the coordinate vectors $x=e_i$. Since the three variables of any clause are distinct, its sum of the entries of $e_i$ is either $0$ or $1$. Thus each of these lifts is ternary. The full solution space has a ternary basis exactly when there is one further ternary solution with $t\ne0$, which holds exactly when the formula is satisfiable.
+
+## Degree-three graph
+
+First reduce the degree of each clause row. Replace its five-term sum $p+q+r+s+\bar t=0$ by seven equations with six new coordinates:
+\[
+\begin{gathered}
+p+q+u=0,\qquad u+v=0,\qquad v+r+w=0,\qquad w+k=0,\\
+k+s+z=0,\qquad z+h=0,\qquad h+\bar t=0 .
+\end{gathered}
+\]
+Projection onto the old coordinates is a linear isomorphism of solution spaces. The six added coordinates are signed prefix sums in the order $p,q,r,s$. Every prefix has absolute value at most $1$ in the lifted coordinate vectors above and in the additional $t=1$ witness from a satisfying assignment. For $t=0$ at most one of $p,q,r$ equals $1$, then $s$ cancels the sum. For $t=1$ exactly one equals $1$ and $s=0$. Hence this row splitting preserves the ternary vectors used to build the basis. In the reverse direction projection preserves every ternary vector.
+
+Then reduce column degrees. For each coordinate with $f$ uses in the equations, replace it by a chain of $2f-1$ coordinates $v_1,\ldots,v_{2f-1}$ and impose $v_i+v_{i+1}=0$ between neighbors. Use the $j$-th odd-indexed coordinate in place of use $j$. Every odd coordinate equals $v_1$ and every even coordinate equals $-v_1$. Thus the transformation is again a linear isomorphism under projection, preserving ternary solutions in both directions. All new rows have degree two, and every variable has at most two chain incidences and one original incidence.
+
+Let $B$ be the final coefficient matrix. Its rows remain independent, because each step adds as many equations as coordinates and retains the dimension of the solution space. Take the simple bipartite graph with one vertex for each row and each column, joining them when the coefficient is one. Its adjacency matrix is
+\[
+A_G=\begin{pmatrix}0&B\\B^{\mathsf T}&0\end{pmatrix}.
+\]
+The rank of $B$ implies $\ker B^{\mathsf T}=0$, so $\ker A_G=\{0\}\times\ker B$. The graph therefore has a ternary adjacency-kernel basis exactly when the formula is satisfiable. The original incidence diagram is connected because $t,\bar t$ are joined through their row and each variable pair and clause gadget attaches to one of them. Row splitting and column chaining replace their vertices with connected gadgets keeping every original incidence, so the final graph is connected. Each row and column has at most three nonzero entries. The number of vertices and edges is linear in the formula length, establishing the polynomial reduction.
+
+Maximum degree two has a direct positive answer. Each component is a path or cycle. Paths are covered by the forest theorem. For a cycle, the kernel recurrence $x_{i+2}=-x_i$ repeats every four steps. If the cycle length is a multiple of four, free values $x_0,x_1$ give the ternary basis obtained by taking $(1,0)$ and $(0,1)$. Otherwise the cyclic constraints give the zero space. Extend each component basis by zero on the other components. [Jaume et al., forest results](https://arxiv.org/abs/1710.01639).
+
+## Earlier work and scope
+
+Sparsest-null-basis hardness concerns minimizing support in a real kernel basis. Ternary bases of graph incidence kernels concern a different matrix. Zero-sum flow hardness for adjacency kernels requires an individual vector without zero entries from other prescribed alphabets. The reduction here concerns the existence of a complete ternary basis of the adjacency kernel and gives the claimed degree bound. Problem 1.2 on binary row-space vectors is a separate question. [Gottlieb and Neylon, sparse null bases](https://arxiv.org/abs/1008.1498), [Akbari et al., incidence kernels](https://doi.org/10.1016/j.laa.2005.11.004), [Dehghan et al., zero-sum flow complexity](https://www.sciencedirect.com/science/article/abs/pii/S0020019016300941), [Jaume et al., ternary bases for forests](https://arxiv.org/abs/1710.01639).
+
+`TwinQuotient.lean` proves `false_twin_primitive_criterion` and `finite_primitives` for the real adjacency kernel of every finite simple graph. It also proves `false_twin_induced_cap`, with the generic primitive-vector coordinate bound as an input. `GraphNull.lean` proves the exact-one equivalence for the real adjacency kernel of the unsplit simple graph and checks the local clause and parity-chain identities. The manuscript proves the global degree-three construction, run-time bounds and profile enumeration, and applies the published Graver bound to the quotient. The equivalence between a spanning subset in a finite-dimensional vector space and existence of a basis contained in that subset applies directly to the Lean statements.
+
+Run `python verify.py` beside this manuscript to reproduce the graph construction and check all 16 formulas made from the four possible distinct positive clauses on four variables. The checker eliminates the full adjacency matrix over the rationals and separately tests all Boolean assignments. It compares pivot enumeration, direct ternary enumeration and the capped quotient test on all 76 labeled graphs of orders zero through four, and checks both sides of the six-cycle-plus-leaf cutoff. For another graph, run `python verify.py --graph input.json` with a JSON object containing its integer `order` and unordered edges listed as pairs of zero-based vertex indices in `edges`. Add `--twin-quotient` to use bounded integer pivot enumeration on the capped quotient.

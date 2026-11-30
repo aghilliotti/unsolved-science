@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20835",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0",
+    "Mathlib",
+    "Python"
+  ],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "False-twin multiplicities and the quotient Graver basis characterize ternary adjacency-kernel bases. At rank r an induced subgraph on at most 2^r(2r+1)^r vertices preserves the answer. Recognition is NP-complete even for connected bipartite graphs of maximum degree three.",
+  "proof_file": "artifacts/aghilliotti-ternary-kernels/TwinQuotient.lean",
+  "references": [
+    "https://arxiv.org/html/2611.08244v1",
+    "https://webspace.maths.qmul.ac.uk/p.j.cameron/preprints/ranksign.pdf",
+    "https://doi.org/10.1016/j.disopt.2006.06.006",
+    "https://doi.org/10.4230/LIPIcs.ICALP.2018.49",
+    "https://doi.org/10.1287/moor.8.4.538",
+    "https://doi.org/10.1080/09728600.2007.12088821",
+    "https://arxiv.org/abs/1710.01639",
+    "https://doi.org/10.1145/800133.804350",
+    "https://arxiv.org/abs/1008.1498",
+    "https://doi.org/10.1016/j.laa.2005.11.004",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0020019016300941"
+  ],
+  "payload": {
+    "source_question": "Priya and Sivakumar, Open Problems on the Null Space and Image Space of the Adjacency Matrix, Problem 1.1, repeating Akbari–Cameron–Khosrovshahi Question 1. For which finite simple graphs does the real adjacency kernel have a basis whose entries all belong to {-1,0,1}?",
+    "written_proof": "artifacts/aghilliotti-ternary-kernels/SOLUTION.md",
+    "formal_scope": "TwinQuotient verifies the exact false-twin and primitive criteria for actual finite SimpleGraph adjacency kernels, finiteness of the primitive list, and induced restriction under a bound on primitive coordinates. GraphNull checks exact-one equivalence for unsplit SimpleGraph adjacency kernels and the row and chain gadget identities. The manuscript proves the composed degree-three graph and runtime bounds and applies the published Graver estimate to the quotient.",
+    "prior_work": "Akbari–Cameron–Khosrovshahi established rank preservation and the size bound for the reduced graph. De Loera et al. give conformal decomposition, Eisenbrand et al. give the generic Graver estimate and Lenstra gives fixed-dimension ILP. The new results are the exact twin multiplicity characterization, graph truncation and maximum-degree complexity boundary for the source predicate.",
+    "scope": "This solves the ternary nullspace basis question. The binary row-space ACK conjecture in Problem 1.2 is separate."
+  }
+}
