@@ -4,7 +4,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (20)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (22)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -26,17 +26,9 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 [Copyable description](FORM-20609-spherical-common-quotient-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46505157451)
 
-### FORM-21575 · Solution: Exact rainbow three-term progression thresholds
-
-[Copyable description](FORM-21575-rainbow-three-term-threshold-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46504306449)
-
 ### FORM-21805 · Solution: Borel classification of the structurally stable saturation
 
 [Copyable description](FORM-21805-borel-stable-saturation-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46504369987)
-
-### FORM-20580 · Solution: Show Ulm invariants cannot determine discrimination
-
-[Copyable description](FORM-20580-discrimination-ulm-invariants-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46502368519)
 
 ## Recently submitted upstream
 
@@ -105,6 +97,22 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
 ## Ready for Dot
+
+### FORM-21575 · Solution: Exact rainbow three-term progression thresholds
+
+**Points if merged** · 500 (solution)
+
+Solves Problem 25 for every positive k. For k=8a+b the rainbow 3-AP threshold is 17a+(2,3,5,8,10,12,14,16)[b], except k=3 and 7 give 9 and 17.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21575-rainbow-threshold?expand=1&title=%5BFORM-21575%5D+Solution%3A+Exact+rainbow+three-term+progression+thresholds&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21575%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21575%2Faghilliotti-rainbow-three-term-threshold.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Python+3%2C+C%2B%2B20%2C+Lean+4%0A%0A%23%23%23+Summary%0ASolves+Problem+25+for+every+positive+k.+For+k%3D8a%2Bb+the+rainbow+3-AP+threshold+is+17a%2B%282%2C3%2C5%2C8%2C10%2C12%2C14%2C16%29%5Bb%5D%2C+except+k%3D3+and+7+give+9+and+17.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Prior+periodic+large-k+results+are+cited.+Lean+checks+all+upper+colorings%2C+tail+arithmetic+and+the+least+threshold.+Written+geometry+and+two+exact+C%2B%2B+exclusions+supply+its+lower-bound+inputs.+Run+%60python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21575%2Fartifacts%2Faghilliotti-rainbow-three-term-threshold%2FThreshold.lean%60.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21575-rainbow-three-term-threshold-form.md)
+
+### FORM-20580 · Solution: Show Ulm invariants cannot determine discrimination
+
+**Points if merged** · 500 (solution)
+
+Answers Fine–Rosenberger D2 negatively: for every prime, two reduced abelian p-groups have identical Ulm invariants and cardinality, but exactly one is discriminating. Gives an endomorphism criterion and an Ulm-tail criterion for countable torsion groups.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20580-discrimination-ulm-invariants?expand=1&title=%5BFORM-20580%5D+Solution%3A+Show+Ulm+invariants+cannot+determine+discrimination&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20580%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20580%2Faghilliotti-discrimination-ulm-invariants.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AAnswers+Fine%E2%80%93Rosenberger+D2+negatively%3A+for+every+prime%2C+two+reduced+abelian+p-groups+have+identical+Ulm+invariants+and+cardinality%2C+but+exactly+one+is+discriminating.+Gives+an+endomorphism+criterion+and+an+Ulm-tail+criterion+for+countable+torsion+groups.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20580%2Fartifacts%2Faghilliotti-discrimination-ulm-invariants%2FUlmDiscrimination.lean%60.+Corner+Thm.+6.1+supplies+the+host.+Lean+checks+the+p%3D2+obstruction%2C+padding+and+direct+sum.+Ulm+quotients+and+the+all-prime+comparison+are+written.+The+2014+chapter+was+inaccessible.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20580-discrimination-ulm-invariants-form.md)
 
 ### FORM-21276 · Solution: Permutation over all extensions
 
