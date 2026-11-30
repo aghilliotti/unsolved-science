@@ -4,7 +4,7 @@ Copy the Markdown from the replacement page. On the existing pull request, open 
 
 You can also download [apply_descriptions.py](apply_descriptions.py) and run `python3 apply_descriptions.py --apply` in a shell where GitHub CLI is already signed in as `aghilliotti`. Running it without `--apply` previews each update. It checks the original description and head before writing, skips changed PRs, and reads back each saved body.
 
-The [batch PR opener](open_ready.py) checks the verified branches and uses the complete Markdown directly. With GitHub CLI signed in as `aghilliotti`, run `python3 open_ready.py` to preview or `python3 open_ready.py --apply` to open one PR for each eligible branch. It skips existing PRs, overlapping claims, and branches whose required checks are still running. Lean verification is required for submissions that include Lean files. It reads back each saved title and description. To limit a run, add the problem IDs after the command.
+Bulk submission is paused while we check whether each artifact verifies the full claim in its problem brief. Discard earlier downloads of the batch opener and check the current forms index before opening any prepared pull request.
 
 | Open pull request | Description update | Replacement text |
 |---|---|---|

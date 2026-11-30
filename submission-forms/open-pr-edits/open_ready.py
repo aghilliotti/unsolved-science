@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""Review or open the prepared Unsolved Science PRs with your GitHub CLI account."""
-import argparse
+"""Bulk submission is paused for a verification-scope review."""
 from dataclasses import dataclass
 from datetime import datetime, timezone
 import hashlib
@@ -14,6 +13,7 @@ UPSTREAM = "Okidoki9903/unsolved-science"
 FORK = "aghilliotti/unsolved-science"
 OWNER = "aghilliotti"
 BASE = "b85742e2961a36d117d7f582c92b353e4e8127ad"
+PAUSED = "Bulk submission is paused for a verification-scope review. Discard earlier downloads of this helper."
 FORMS = "47f0863c0298b61854de6bd0ee94da0bf3b67f49"
 NEXT_FORMS = "a7b0aa0b56a7ba85feba017f7e087a544f9abbed"
 FEED = "web/data/verified.json"
@@ -641,28 +641,8 @@ def process(item, apply):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--apply", action="store_true", help="open the approved pull requests")
-    parser.add_argument("problem_ids", nargs="*", metavar="ID", help="subset of the reviewed IDs")
-    options = parser.parse_args()
-    ids = {item.pid for item in READY}
-    if invalid := set(options.problem_ids) - ids:
-        parser.error(f"unreviewed problem ID(s): {', '.join(sorted(invalid))}")
-    print("Apply enabled. Creating pull requests only." if options.apply else "Dry run. No pull requests will be created.", flush=True)
-    require(api("user")["login"] == OWNER, f"Authenticate GitHub CLI as @{OWNER}")
-    assert_main()
-    failed = False
-    for item in READY:
-        if options.problem_ids and item.pid not in options.problem_ids:
-            continue
-        try:
-            print(f"{item.pid} {process(item, options.apply)}", flush=True)
-        except (GitHubError, ValueError) as error:
-            print(f"{item.pid} ERROR {error}", file=sys.stderr, flush=True)
-            failed = True
-            if options.apply:
-                break
-    return int(failed)
+    print(PAUSED, file=sys.stderr)
+    return 1
 
 
 if __name__ == "__main__":
