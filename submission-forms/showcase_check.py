@@ -1,4 +1,5 @@
 """Validate one submission’s paths and replay repository checks."""
+from functools import lru_cache
 import json
 from pathlib import Path
 import subprocess
@@ -7,6 +8,12 @@ import tempfile
 
 SHOWCASE = "web/data/verified.json"
 SHOWCASE_TEST = "tests/test_verified_showcase.py"
+BASE_TESTS = {
+    SHOWCASE_TEST: "showcase_test",
+    "tests/test_zenodo_publish.py": "zenodo_packaging_test",
+    "tests/test_doi_registry.py": "doi_registry_test",
+    "tests/test_mathlib_prep.py": "mathlib_prep_test",
+}
 
 
 def run(cwd, *args):
@@ -14,6 +21,28 @@ def run(cwd, *args):
     if result.returncode:
         raise RuntimeError(f"{' '.join(args)} failed:\n{result.stdout}{result.stderr}")
     return result.stdout.strip()
+
+
+@lru_cache(maxsize=32)
+def base_test_paths(repo, base):
+    """Find the applicable test paths in the exact upstream snapshot."""
+    return run(repo, "git", "ls-tree", "-r", "--name-only", base, "--", *BASE_TESTS).splitlines()
+
+
+def complete_base_receipt(repo, base, head, files, audit):
+    """Require every locally replayed check applicable to the tested base."""
+    if (
+        audit.get("status") != "passed"
+        or audit.get("head") != head
+        or audit.get("base") != base
+        or audit.get("files") != sorted(files)
+        or audit.get("submission_files_only") is not True
+    ):
+        return False
+    tests = base_test_paths(repo, base)
+    if not all(audit.get(BASE_TESTS[path]) == "passed" for path in tests):
+        return False
+    return "tests/test_doi_registry.py" not in tests or audit.get("community_rebuild") == "passed"
 
 
 def validate_scope(submission, changes):
@@ -76,6 +105,10 @@ def verify_current_main(repo, main, head, submission, files):
                 raise ValueError("Current-main merge changes differ from the manifest")
             run(worktree, sys.executable, "scripts/verify_submissions.py", submission)
             run(worktree, sys.executable, "scripts/validate_problems.py")
-            run(worktree, sys.executable, SHOWCASE_TEST)
+            for test in BASE_TESTS:
+                if (worktree / test).is_file():
+                    run(worktree, sys.executable, test)
+            if (worktree / "tests/test_doi_registry.py").is_file():
+                run(worktree, sys.executable, "scripts/build_community.py", "--strict")
         finally:
             run(repo, "git", "worktree", "remove", "--force", str(worktree))
