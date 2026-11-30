@@ -130,6 +130,8 @@ def verify_prefill(url, branch, title, body, *, legacy=False):
     expected = {"expand": ["1"], "title": [title]}
     if body is not None:
         expected["body"] = [body]
+        if not legacy:
+            check_primary_limits(url, body)
     if actual != expected:
         raise ValueError(f"Prefill does not round-trip for {branch}")
 
