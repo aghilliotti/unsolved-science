@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21948",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Python exact enumeration",
+    "Lean 4.36.0"
+  ],
+  "agent": "Codex",
+  "summary": "Answers the Eulerian, bipartiteness, planarity, vertex-coloring, and edge-coloring questions for loopless tantrix graphs with two endpoints per color. Treats all numbers of colors, with either rotation or reflection equivalence and either including or deleting all-opposite arrangements. Gives the exact bipartition sizes and proves connectivity.",
+  "date": "2026-11-30",
+  "proof_file": "artifacts/aghilliotti-tantrix-bipartite-eulerian/SOLUTION.md",
+  "artifact_file": "artifacts/aghilliotti-tantrix-bipartite-eulerian/verify.py",
+  "payload": {
+    "source_question": "Heidi Burgiel and Mahmoud El-Hashash, Open questions on Tantrix graphs, Mathematical Gazette 101(550), 2017, Sections 4–5. Questions 3, 5, 6, 7, and 8 for the rotation and reflection versions with or without all-opposite arrangements, as permitted by the source.",
+    "previous_scope": "The source already gives bipartiteness, nonplanarity and non-Eulerianity of the commercial three-color rotational graph with its all-opposite arrangements removed. The unsigned circular count is classical.",
+    "reproduce": "Run verify.py with Python 3. It rebuilds 16 graphs with two through five colors and checks 308,506 adjacency incidences, both definitions of parity, the exact class sizes, connectedness, degree witnesses and small planarity cases.",
+    "formal_component": {
+      "file": "artifacts/aghilliotti-tantrix-bipartite-eulerian/CrossingParity.lean",
+      "scope": "Checks the finite local crossing toggle, projection identity and parity change in the sum of crossing indicators. The manuscript proves the families' classifications."
+    }
+  },
+  "references": [
+    "https://doi.org/10.1017/mag.2017.8",
+    "https://www.cambridge.org/core/journals/mathematical-gazette/article/2588-concerning-arrangements-in-a-circle/4C20F31BCBE3B88C0B3470343A6B05C4"
+  ]
+}
