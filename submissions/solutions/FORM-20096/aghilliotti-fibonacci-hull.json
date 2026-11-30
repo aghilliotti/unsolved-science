@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20096",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Python exact", "Lean 4.36.0"],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "A fixed nonnilpotent element answers Zelmanov’s Problem 6 negatively in characteristic two for the intended generators from his cited construction. The literal 2007 formula instead yields a nilpotent hull.",
+  "proof_file": "artifacts/aghilliotti-fibonacci-hull/SOLUTION.md",
+  "artifact_file": "artifacts/aghilliotti-fibonacci-hull/verify.py",
+  "references": [
+    "https://koreascience.or.kr/article/JAKO200703534291413.pdf#page=6",
+    "https://doi.org/10.4171/JEMS/114",
+    "https://doi.org/10.5802/jolt.576",
+    "https://doi.org/10.4171/GGD/112",
+    "https://arxiv.org/abs/2410.08832v1"
+  ],
+  "payload": {
+    "source_question": "Zelmanov, Some open problems in the theory of infinite dimensional algebras, Question 6, printed p.1190: Is the associative hull of the two derivations a nil algebra? Theorem 1 cites [49], whose published Example 1 gives the intended Fibonacci generator formula. Petrogradsky (2024), Conjecture 6(2), explicitly asks for this hull to be nonnil in characteristic two.",
+    "construction": "For the intended generators take the single word polynomial v1+v2+v2²v1v2. Exact highest-variable blocks of its quotient operator give a Fibonacci commutator recurrence for selected resolvent entries. Their degrees diverge because evaluation at 1 has a nonzero period-three orbit.",
+    "prior_scope": "The literal formula in the 2007 display uses a common factor for both tails and instead implies that the hull has nilpotent multiplication. The proof distinguishes that display from [49] Example 1 and later explicit definitions. The intended hull is shown nonnil in characteristic two, leaving higher prime characteristics and the 2024 associated graded Conjecture 6(1) outside the claim.",
+    "verification": "SOLUTION.md proves the exact generator and quotient identification, highest-variable block rule at all depths, resolvent recurrence and failure of every nilpotence exponent. verify.py is a standalone finite matrix certificate derived from the operators. FibonacciCycle.lean checks the compressed cycle and unbounded degree given the proven transfer recurrence and initial values."
+  }
+}
