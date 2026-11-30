@@ -283,7 +283,7 @@
     },
     "submit/form-20784-incline-adjoint": {
       "head": "fe84fac94bda73d925779867544a3b0f40ee9a04",
-      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks and both hosted fork workflows passed."
     },
     "submit/form-21914-permuted-square": {
       "head": "3598a8a493dbf353afab85873d069aa4c9588f50",
