@@ -34,6 +34,18 @@ For the pinned published coefficients, each of the following 16 pairs has $F_{ij
 
 Because $1/2$ is outside each of the coefficient rings in the statement, at least one term from each disjoint pair must be omitted in any decomposition over one of those rings. At least 16 terms must be discarded or changed after any common isotropy, even if arbitrary replacements are allowed. Integral rank-48 schemes with at most 32 terms in common with the transformed published scheme remain open.
 
+## Sharpness within the orbit
+
+The later canonical representative attains 32 integral terms. One can obtain it from the original coefficients by the cyclic shift $(U,V,Z)\mapsto(V,Z,U)$ followed by the common change of basis given by
+
+$$
+A=\begin{pmatrix}0&0&0&2\\0&-2&0&0\\1&1&1&-1\\1&1&-1&1\end{pmatrix},\quad
+B=\begin{pmatrix}0&1&1&0\\0&-1&-1&-1\\-1&0&1&1\\-1&0&0&1\end{pmatrix},\quad
+C=\begin{pmatrix}1&1&0&0\\0&-1&0&1\\0&0&-1&-1\\1&0&1&0\end{pmatrix}.
+$$
+
+The checker tests these matrices for invertibility, compares all 48 transformed summands up to the rescalings of their factors, and checks every entry of each of the 48 canonical summands for integrality. The maximum number of integral summands obtainable by a single isotropy is therefore exactly 32. [Canonical representative, §2.2](https://arxiv.org/html/2609.12027v2#S2.SS2)
+
 ## Reproduction
 
 From this artifact directory, run `python check.py`. The checker verifies the 16 disjoint half-integral traces from the included certificate. Each row in `trace-witnesses.json` stores the 16 entries of $4X_i$ in row-major order.
@@ -44,12 +56,15 @@ To reproduce the certificate from the original coefficients, run the following f
 source_dir="$(mktemp -d)"
 revision=a539243938203fd1d2104a820930e8902df4aad7
 for mode in L R P; do
-  filename="4x4x4_48_rational_$mode.sms"
-  curl --fail --silent --show-error --location \
-    "https://raw.githubusercontent.com/jgdumas/plinopt/$revision/data/$filename" \
-    --output "$source_dir/$filename" || exit 1
+  for variant in rational canonical; do
+    filename="4x4x4_48_${variant}_$mode.sms"
+    curl --fail --silent --show-error --location \
+      "https://raw.githubusercontent.com/jgdumas/plinopt/$revision/data/$filename" \
+      --output "$source_dir/$filename" || exit 1
+  done
 done
-python check.py --source-dir "$source_dir" --payload "$source_dir/decomposition.json"
+python check.py --source-dir "$source_dir" --canonical-dir "$source_dir" \
+  --payload "$source_dir/decomposition.json"
 ~~~
 
 Run `python verifiers/cs-0001-matmul-rank/verify.py "$source_dir/decomposition.json"` from the Unsolved Science repository root for the separate verifier. Each row of L and R and each column of P represents one term's input and output coefficients, respectively, flattened in row-major order. [Pinned PLinOpt data](https://github.com/jgdumas/plinopt/tree/a539243938203fd1d2104a820930e8902df4aad7/data) · [Publication, §5 and Appendix A](https://arxiv.org/html/2506.13242v7)
