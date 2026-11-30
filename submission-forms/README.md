@@ -4,11 +4,19 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (26)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (27)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 ## Ready to submit
+
+### FORM-20986 · Solution: The sixth-power zeta-tail floor for every index
+
+**Points if merged** · 500 (solution)
+
+Proves Xu–Zhang–Chen’s sixth-power reciprocal zeta-tail floor formula for every positive index. The uncorrected polynomial first stabilizes at 782.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20986-sixth-power-zeta-tail?expand=1&title=%5BFORM-20986%5D+Solution%3A+The+sixth-power+zeta-tail+floor+for+every+index&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20986%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20986%2Faghilliotti-sixth-power-zeta-tail.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0AProves+Xu%E2%80%93Zhang%E2%80%93Chen%E2%80%99s+sixth-power+reciprocal+zeta-tail+floor+formula+for+every+positive+index.+The+uncorrected+polynomial+first+stabilizes+at+782.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20986%2Fartifacts%2Faghilliotti-sixth-power-zeta-tail%2FZetaSix.lean%60.+Remark+4.2+eq.+%284.19%29%2C+all+positive+n+at+s%3D6.+Lean+checks+the+literal+real+series%2C+rational+enclosure%2C+812+finite+cases+and+sharp+threshold+782.+Hwang%E2%80%93Song+and+Knyszewski+receive+credit+for+the+earlier+eventual+formulas.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20986-sixth-power-zeta-tail-form.md)
 
 ### FORM-20090 · Solution: Two extensions of a six-arc with fixed Segre exponent
 
@@ -54,7 +62,7 @@ An exact principal-block description of the separating dual cones and their homo
 
 Solves Bandura and Skaskiv’s Problem 12. A set determines every entire function’s directional L-index for every positive continuous weight exactly when its union of direction lines is dense.
 
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20199-directional-index-testing-sets?expand=1&title=%5BFORM-20199%5D+Solution%3A+Characterize+testing+sets+for+the+directional+index&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20199%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20199%2Faghilliotti-directional-index-testing-sets.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ABandura-Skaskiv+Problem+12.+Universal+exact+sampling+of+the+directional+L-index+holds+exactly+when+the+tested+direction+lines+have+dense+union.+A+missed+open+set+allows+a+positive+continuous+weight+with+sampled+index+zero+and+global+index+one.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20199%2Fartifacts%2Faghilliotti-directional-index-testing-sets%2FDirectionalIndex.lean%60.+Lean+checks+exact+equality+of+finite+bounds+using+the+actual+slice+derivatives+and+the+finite+index+gap.+The+2008+sufficiency+is+credited.+%231803+audits+separate+Problem+6.+Manual+statement+review+applies.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20199-directional-index-testing-sets-form.md)
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20199-directional-index-testing-sets?expand=1&title=%5BFORM-20199%5D+Solution%3A+Characterize+testing+sets+for+the+directional+index&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20199%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20199%2Faghilliotti-directional-index-testing-sets.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ABandura-Skaskiv+Problem+12.+Universal+exact+sampling+of+the+directional+L-index+holds+exactly+when+the+tested+direction+lines+have+dense+union.+A+missed+open+set+allows+a+positive+continuous+weight+with+sampled+index+zero+and+global+index+one.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20199%2Fartifacts%2Faghilliotti-directional-index-testing-sets%2FDirectionalIndex.lean%60.+Lean+checks+the+slice+derivatives+and+sharp+0-versus-1+gap.+Credits+2008+sufficiency.+%231803+audits+Problem+6.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20199-directional-index-testing-sets-form.md)
 
 ### FORM-21959 · Solution: Sharp fractional-integral ratio conditions
 
@@ -642,9 +650,9 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 **Points if merged** · 500 (solution)
 
-**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46400343338) · Lean checks.
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46400349579).
 
-Gives sharp exponents for Nchama’s Open Problem 1 in the stated positive-power domain, both with and without the lower-envelope condition. An exact linear witness refutes the earlier Kashuri–Liko theorem.
+For α,β>0, Nchama's Open Problem 1 holds for all f≥x−a iff λ≤p and I^λ≤I. For unrestricted positive f it holds iff λ=p and I≤1. Here p=(α+β)/β and I=(b-a)^(α+β+1)/(α+β+1).
 
 ### FORM-20215 · Solution: Disprove both noncommutative LFED assertions
 
@@ -655,14 +663,6 @@ Gives sharp exponents for Nchama’s Open Problem 1 in the stated positive-power
 **Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46400046075).
 
 Disproves both clauses of the characteristic-zero LFED conjecture. On 2-by-2 rational Laurent matrices, the Euler derivation and identity minus dilation share a constant-term kernel that fails the Mathieu property.
-
-### FORM-20986 · Solution: The sixth-power zeta-tail floor for every index
-
-**Points if merged** · 500 (solution)
-
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46399556828).
-
-Proves Xu–Zhang–Chen’s sixth-power reciprocal zeta-tail floor formula for every positive index. The uncorrected polynomial first stabilizes at 782.
 
 ## Open
 
