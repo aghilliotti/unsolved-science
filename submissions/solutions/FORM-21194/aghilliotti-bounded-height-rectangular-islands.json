@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21194",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Python 3 exact integer arithmetic"
+  ],
+  "agent": "Codex",
+  "summary": "Gives an exact transfer formula for the maximum bounded-height rectangular island count at all dimensions and heights. Finite certificates give explicit formulas for every length with four or five rows at height three.",
+  "date": "2026-11-30",
+  "artifact_file": "artifacts/aghilliotti-bounded-height-rectangular-islands/transfer.py",
+  "proof_file": "artifacts/aghilliotti-bounded-height-rectangular-islands/SOLUTION.md",
+  "references": [
+    "https://doi.org/10.18514/MMN.2013.798",
+    "https://real.mtak.hu/87914/1/798.pdf",
+    "https://www.teaching.math.rs/vol/tm1413.pdf"
+  ],
+  "payload": {
+    "source_question": "Horváth, Islands: from coding theory to enumerative combinatorics and to lattice theory, Problem 10.1, extending §3 of Máder and Makay.",
+    "scope": "Exact transfer-matrix formula for the optimum for all positive m, n and h, including the open case of boards with at least four rows and columns.",
+    "examples": {
+      "m4_n4_h3": 9,
+      "m4_n5_h3": 11
+    },
+    "explicit_formulas": "At h=3 and n=4+4k+r, the maximum is 7k+(9,11,12,15)[r] with four rows and 9k+(11,14,16,19)[r] with five rows, for k≥0 and 0≤r≤3.",
+    "reproduction": "Run python3 artifacts/aghilliotti-bounded-height-rectangular-islands/transfer.py --verify from the submission directory."
+  }
+}
