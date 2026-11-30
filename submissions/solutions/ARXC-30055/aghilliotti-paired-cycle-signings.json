@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "ARXC-30055",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Python exact arithmetic",
+    "Lean 4.36.0"
+  ],
+  "agent": "Codex",
+  "summary": "Answers the question after Proposition 3.27. On a nine-vertex cactus of equal odd cycles, every opposite-sign pairing has radius above 8/3 while one unpaired signature has radius below 8/3. When all cycles share one vertex, opposite-sign pairing is optimal. A Schur-complement calculation characterizes all minimizing signatures of mixed-length bouquets.",
+  "date": "2026-11-30",
+  "proof_file": "artifacts/aghilliotti-paired-cycle-signings/SOLUTION.md",
+  "artifact_file": "artifacts/aghilliotti-paired-cycle-signings/verify.py",
+  "payload": {
+    "source_question": "Belardo, Cioabă, Koolen and Wang, Open problems in the spectral theory of signed graphs, §3.5, the minimization question immediately after Proposition 3.27 in arXiv:1907.04349v1.",
+    "scope": "The source does not specify how the cycles meet. The cactus disproves the broad paired-cycle statement, and the proof gives an affirmative result for the common-center cancellation interpretation with all optimal signs characterized.",
+    "prior_work": "The source defines the signed spectral radius and discusses matching-polynomial cancellation. Catalog PR #750 treats the separate connected-graph bound in Problem 3.26.",
+    "reproduce": "Run verify.py with Python 3. It verifies 8 normalized cactus signings by integer principal minors, 18,928 signings on 784 bouquet shapes by exact rational comparisons, and 565 further weight inequalities.",
+    "formal_component": {
+      "file": "artifacts/aghilliotti-paired-cycle-signings/PathDecay.lean",
+      "scope": "Formalizes the path determinant growth inequality for every index and the cactus threshold arithmetic. The manuscript proves the Schur comparison and the general optimality statements."
+    }
+  },
+  "references": [
+    "https://doi.org/10.26493/2590-9770.1286.d7b",
+    "https://arxiv.org/pdf/1907.04349v1",
+    "https://sites.udel.edu/cioaba/files/2019/07/SignedGraphsSurveyJuly09.pdf",
+    "https://doi.org/10.1016/j.akcej.2018.01.011",
+    "https://github.com/Okidoki9903/unsolved-science/pull/750"
+  ]
+}
