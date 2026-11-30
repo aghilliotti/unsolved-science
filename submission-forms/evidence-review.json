@@ -97,10 +97,6 @@
       "head": "cb38684bac260135086975bac07e459e43cc003f",
       "basis": "Full Lean counterexample for original printed Problem 7.1; manuscript proves additional slope and interior differentiability criterion. Independent exact source, proof and novelty check."
     },
-    "submit/form-20985-bochner-tube-infinity": {
-      "head": "f199d90aabca41e958168d6e12bd57f61dc693e3",
-      "basis": "Exact tube construction and infinite envelope fiber for both traits of Open Question 2.3, with supporting Lean geometric certificate and independently reviewed full analytic proof."
-    },
     "submit/form-20090-two-segre-arc-extensions": {
       "head": "3fcb69f6438de1837ba567cd873bc1ebac868e25",
       "basis": "Full exact finite-field verification of two distinct 33-arcs with same fixed exponent-four type and shared six-arc in PG(3,32); independently verified source and witness."
@@ -181,10 +177,6 @@
       "head": "015e03f2da5aa95fc7915aac5ca2c95794af8d42",
       "basis": "Peer-reviewed Problem 8 disproof for every positive m; exact Lean kernel and coefficient obstruction with written analytic bridge."
     },
-    "submit/arxc-30006-costas-dot-addition-cutoff": {
-      "head": "0ae104578282b2892a1819aba989b2abc7aa30b9",
-      "basis": "Peer-reviewed source Problem 11, all-field analytic proof using Fu–Wan theorems, exact checked finite candidates and supplementary Lean."
-    },
     "submit/form-20308-triangular-sas": {
       "head": "62977e1ab831e6e561ca8a01c47ff8c11110c6ae",
       "basis": "Peer-reviewed triangular semi-graded algebra counterexample. Lean checks the algebra and exact cochain computation; the written argument verifies the grading, resolution and identification of Ext."
@@ -220,10 +212,6 @@
     "submit/form-21245-elliptic-uniqueness": {
       "head": "a55c3d1513f192bae1b3389996211060fea3c3c0",
       "basis": "Peer-verified explicit variable-coupling solid-torus counterexample. Exact rational Fourier and transverse identities and repository checks passed on the primary written proof."
-    },
-    "submit/form-21832-conifold-cohomology": {
-      "head": "a435f2c1483830ff46253964796b6d69e3868e39",
-      "basis": "Independently reviewed full Q22 cohomology-rank formula; exact supporting Lean and current repository replay pass, with earlier dissertation model and examples credited."
     },
     "submit/form-20778-hardy-spectral-boundary": {
       "head": "be1a2823eabc35c4a92a25a322756395687380d2",
@@ -267,7 +255,10 @@
     "FORM-20509": "The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending.",
     "FORM-20301": "The written result was independently reviewed. Lean checks the blowup and the exact script checks finite examples. Acceptance needs full verification of the claimed all-parameter construction.",
     "FORM-21747": "Lean proves the closed infinite-dimensional subspace in Question 5.6. The record also asserts complementedness, which is covered by the written strengthening. The record needs the narrower formal scope.",
-    "FORM-20272": "The written all-graph Gallai–Edmonds and flow proof was independently reviewed. Lean covers five supporting lemmas and the exact replay covers finite cases. Full exact verification of the equivalence is pending."
+    "FORM-20272": "The written all-graph Gallai–Edmonds and flow proof was independently reviewed. Lean covers five supporting lemmas and the exact replay covers finite cases. Full exact verification of the equivalence is pending.",
+    "FORM-21832": "The manuscript gives the general rank formula. The checked artifacts cover supporting calculations; exact verification of the actual Čech comparison and both connecting maps is pending.",
+    "FORM-20985": "The manuscript gives the general envelope construction. Lean checks auxiliary lemmas; full verification of its extension and projection identities is pending.",
+    "ARXC-30006": "The manuscript gives the all-field cutoff proof. The checked artifacts cover auxiliary inequalities and finite cases; full exact verification of the uniform character sums and collision counts is pending."
   },
   "unlisted_heads": {
     "ARXC-30020": "9b2f35b283dc0c27c19dd09e54221bd78b954c9b",

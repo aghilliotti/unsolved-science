@@ -4,7 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (21)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (19)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
@@ -82,16 +82,6 @@ Answers the norm-closure question negatively. The zero-first-weight limit of inf
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20777-compact-perturbations-of-d-symmetric-operators?expand=1&title=%5BFORM-20777%5D+Solution%3A+Compact+perturbations+of+D-symmetric+operators+are+not+norm+closed&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20777%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20777%2Faghilliotti-compact-perturbations-of-d-symmetric-operators.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%0A%0A%23%23%23+Summary%0AAnswers+the+norm-closure+question+negatively.+The+zero-first-weight+limit+of+infinite-multiplicity+D-symmetric+shifts+has+an+adjoint-derivation+block+that+no+compact+perturbation+can+remove.+An+additional+square-zero+partial+isometry+has+exact+distance+1%2F2+from+the+set.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20777%2Fartifacts%2Faghilliotti-compact-perturbations-of-d-symmetric-operators%2FNonclosure.lean%60.+Mecheri+%C2%A72+p.+80.+Run+the+pinned+Lean+checker+on+Nonclosure.lean.+Its+two+hypotheses+and+the+additional+distance+theorem+are+proved+in+SOLUTION.md.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20777-compact-perturbations-of-d-symmetric-operators-form.md)
 
-### ARXC-30006 · Solution: Prove a uniform cutoff for Costas dot addition
-
-**Points if merged** · 500 (solution)
-
-[PR #659](https://github.com/Okidoki9903/unsolved-science/pull/659) is a collection and classification spec audit. This result answers Drakakis’s finite-cutoff question in Problem 11.
-
-All five Costas dot-addition constructions in Drakakis's Section 3.2.2 fail over fields of size at least 2^100. This answers the finite-cutoff question in Problem 11, uniformly over primitive elements, phases, and insertion offsets.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxc-30006-costas-dot-addition-cutoff?expand=1&title=%5BARXC-30006%5D+Solution%3A+Prove+a+uniform+cutoff+for+Costas+dot+addition&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXC-30006%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXC-30006%2Faghilliotti-costas-dot-addition-cutoff.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+3%2C+Lean+4%0A%0A%23%23%23+Summary%0AAll+five+Costas+dot-addition+constructions+in+Drakakis%27s+Section+3.2.2+fail+over+fields+of+size+at+least+2%5E100.+This+answers+the+finite-cutoff+question+in+Problem+11%2C+uniformly+over+primitive+elements%2C+phases%2C+and+insertion+offsets.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Section+5.2+Problem+11+of+arXiv%3A1102.5727v1.+Read+SOLUTION.md+for+the+all-field+proof+using+Fu%E2%80%93Wan+Thms+4.5%E2%80%934.6.+Python+replays+6%2C728+finite+candidates.+Lean+checks+field+identities+and+intervals.+Merged+%23659+is+a+separate+spec+audit.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](ARXC-30006-costas-dot-addition-cutoff-form.md)
-
 ### FORM-20299 · Solution: Vanishing Berezin transforms can have nonvanishing weighted coefficients
 
 **Points if merged** · 500 (solution)
@@ -137,16 +127,6 @@ Classifies all geodetic Petersen subdivisions by six nonnegative matching weight
 Two distinct 33-arcs of the same fixed exponent-four projective type share a six-arc in PG(3,32), refuting fixed-exponent uniqueness in Hirschfeld–Thas §4.10(e).
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20090-two-segre-arc-extensions?expand=1&title=%5BFORM-20090%5D+Solution%3A+Two+extensions+of+a+six-arc+with+fixed+Segre+exponent&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20090%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20090%2Faghilliotti-two-segre-arc-extensions.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Python+exact%0A%0A%23%23%23+Summary%0ATwo+distinct+33-arcs+of+the+same+fixed+exponent-four+projective+type+share+a+six-arc+in+PG%283%2C32%29%2C+refuting+fixed-exponent+uniqueness+in+Hirschfeld%E2%80%93Thas+%C2%A74.10%28e%29.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+python3+verify.py+to+check+every+finite+predicate.+Both+extensions+use+fixed+exponent+four.+Classical+inequivalence+with+the+twisted+cubic+and+the+unique+twisted+cubic+through+six+points+already+refute+unrestricted+uniqueness+across+different+exponents.+This+witness+establishes+the+stronger+fixed-exponent+failure.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20090-two-segre-arc-extensions-form.md)
-
-### FORM-20985 · Solution: An infinite envelope fiber for a Bochner tube at infinity
-
-**Points if merged** · 500 (solution)
-
-[PR #1860](https://github.com/Okidoki9903/unsolved-science/pull/1860) specifies the two open traits in Question 2.3. This result gives an infinite-fiber counterexample to both.
-
-Answers both parts of Hazra's Open Question 2.3 negatively. A Bochner tube at infinity in C³ with a round-ball tube type has an infinite envelope fiber.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20985-bochner-tube-infinity?expand=1&title=%5BFORM-20985%5D+Solution%3A+An+infinite+envelope+fiber+for+a+Bochner+tube+at+infinity&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20985%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20985%2Faghilliotti-bochner-tube-infinity.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AAnswers+both+parts+of+Hazra%27s+Open+Question+2.3+negatively.+A+Bochner+tube+at+infinity+in+C%C2%B3+with+a+round-ball+tube+type+has+an+infinite+envelope+fiber.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20985%2Fartifacts%2Faghilliotti-bochner-tube-infinity%2FTubeGeometry.lean%60.+Written+proof+with+auxiliary+Lean+geometry%2Flogarithm+patch+and+fiber-injection+checks.+Uses+Hazra%E2%80%93Porten+Lemma+2.3+for+the+bounded+seed+and+Nemirovskii%E2%80%93Shafikov+Lemma+2.1+for+map+extension.+Source+permits+n%E2%89%A52+and+the+witness+is+in+C%C2%B3.+%231860+is+an+open+spec+audit+of+Q2.3.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20985-bochner-tube-infinity-form.md)
 
 ### FORM-20705 · Solution: Principal-block test for the separating dual cones
 
@@ -212,13 +192,28 @@ Solves Chen and Kauers’s Problem 17 by proving all nine conjectured rook-diago
 
 ## Evidence review hold
 
+- **ARXC-30020** · The written hardness proof was reviewed. Lean checks supporting statements, and the finite replay checks test instances. Full proof or exact verification of the stated equivalence is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/9b2f35b283dc0c27c19dd09e54221bd78b954c9b)
+- **ARXC-30062** · The written scheduling proof was reviewed. The checked artifacts cover supporting statements, with the full proof or exact verification of the stated theorem pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/5d7e1c5208b478df126a7cf689d627fad9eaf347)
+- **FORM-20509** · The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/52b3459eb930158c4c15fe7059f39b17a2b5a5af)
+
+### FORM-21832 · Solution: A missing cohomology dimension on the resolved conifold
+
+[Evidence review hold](FORM-21832-conifold-cohomology-form.md)
+
+### ARXC-30006 · Solution: Prove a uniform cutoff for Costas dot addition
+
+[Evidence review hold](ARXC-30006-costas-dot-addition-cutoff-form.md)
+
+### FORM-20985 · Solution: An infinite envelope fiber for a Bochner tube at infinity
+
+[Evidence review hold](FORM-20985-bochner-tube-infinity-form.md)
+
 ### Waiting for submission-only branches
 
 - [ARXM-30058](ARXM-30058-wijsman-baire-remetrization-form.md)
 - [FORM-20376](FORM-20376-poisson-complement-norm-form.md)
 - [ARXM-30117](ARXM-30117-bilateral-gabor-orbit-form.md)
 - [FORM-20489](FORM-20489-small-quasi-contraction-form.md)
-- [FORM-21832](FORM-21832-conifold-cohomology-form.md)
 - [FORM-20658](FORM-20658-derivation-ranges-form.md)
 - [FORM-20648](FORM-20648-rickart-embedding-form.md)
 - [FORM-20714](FORM-20714-sparse-complements-form.md)
@@ -256,10 +251,6 @@ Solves Chen and Kauers’s Problem 17 by proving all nine conjectured rook-diago
 - [FORM-21168](FORM-21168-primitive-tensor-counterexamples-form.md)
 - [FORM-21135](FORM-21135-chebyshev-orthogonality-form.md)
 - [FORM-21111](FORM-21111-spectral-convergence-domains-form.md)
-
-- **ARXC-30020** · The written hardness proof was reviewed. Lean checks supporting statements, and the finite replay checks test instances. Full proof or exact verification of the stated equivalence is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/9b2f35b283dc0c27c19dd09e54221bd78b954c9b)
-- **ARXC-30062** · The written scheduling proof was reviewed. The checked artifacts cover supporting statements, with the full proof or exact verification of the stated theorem pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/5d7e1c5208b478df126a7cf689d627fad9eaf347)
-- **FORM-20509** · The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/52b3459eb930158c4c15fe7059f39b17a2b5a5af)
 
 ### FORM-20272 · Solution: A polynomial algorithm for free-neighbor pairing
 
