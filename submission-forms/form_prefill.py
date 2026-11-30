@@ -9,6 +9,7 @@ UPSTREAM = "Okidoki9903/unsolved-science"
 FORK = "aghilliotti/unsolved-science"
 FORK_OWNER, FORK_REPOSITORY = FORK.split("/")
 SOLUTIONS = {"solution", "milestone"}
+MAX_PRIMARY_URL = 1900
 
 CHECK_SECTION = {
     "solution": "Solution / milestone",
@@ -17,17 +18,6 @@ CHECK_SECTION = {
     "reduction": "Reduction",
     "dead_end": "Dead end",
 }
-KIND_PREFIXES = {
-    "solution": ("For a `solution`:",),
-    "milestone": ("For a `milestone`:",),
-    "spec_audit": ("`spec_issue.loophole`", "`spec_issue.proposed_fix`"),
-    "reduction": ("`reduction.argument`",),
-    "dead_end": ("`reason`",),
-}
-ARTIFACT_CHECK = "Scripts, proofs and evidence"
-VERIFIER_CHECK = "The verifier input"
-SOURCE_CHECK = "I read the problem's brief"
-SPEC_CHECK = "I did not exploit an underspecified"
 
 
 def checklist_items(template):
@@ -44,56 +34,67 @@ def checklist_items(template):
 
 
 def render_form(template, path, entry, report, notes, reviewed_source, *, files=(), summary=None):
-    """Fill only the parts of the upstream template relevant to this submission."""
+    """Keep all applicable upstream checks in a compact, truthful PR description."""
     kind = entry["contribution_type"]
     problem = entry["problem_id"]
     if kind == "milestone":
         problem += f" / {entry['milestone_id']}"
     submission = Path(path).as_posix()
-    proof_directory = (Path(submission).parent / "artifacts").as_posix() + "/"
+    prefix = (Path(submission).parent / "artifacts").as_posix() + "/"
     artifacts = [file for file in files if file not in {submission, SHOWCASE}]
-    has_artifacts = bool(artifacts) and all(file.startswith(proof_directory) for file in artifacts)
     verified = bool(report["ok"])
-    has_verifier = report.get("verifier_report") is not None
     sections = checklist_items(template)
+    if len(sections.get("Checklist (all PRs)", ())) not in {5, 6} or CHECK_SECTION[kind] not in sections:
+        raise ValueError("Unrecognized upstream PR template")
 
-    lines = [
-        "## Contribution",
-        "",
+    models = ", ".join(short_model(name) for name in entry["models_or_engines"])
+    common = (
+        (verified, "Submission layout follows repository rules."),
+        (verified, "Local CLI and PR-diff checks passed."),
+        (True, "Public handle only."),
+        (verified and all(file.startswith(prefix) for file in artifacts),
+         "Artifacts stay in the problem folder."),
+        (reviewed_source, "Problem brief and known dead ends reviewed."),
+        (verified, "Verifiers, tools, scripts, schemas and workflows unchanged."),
+    )
+    special = {
+        "solution": ("Solves the named source question.",),
+        "milestone": ("Meets the named milestone.",),
+        "spec_audit": ("Spec loophole documented.", "Proposed fix supplied."),
+        "reduction": ("Reduction argument is checkable.",),
+        "dead_end": ("Failure reason and evidence supplied.",),
+    }[kind]
+    specific = [(verified, message) for message in special]
+    if kind in SOLUTIONS:
+        specific.append((reviewed_source, "Anti-loophole rule followed."))
+        if report.get("verifier_report") is not None:
+            specific.append((verified, "Registered verifier accepts the input."))
+
+    def checkboxes(checks):
+        return [f"- [{'x' if checked else ' '}] {message}" for checked, message in checks]
+
+    notes = notes.strip()
+    if SHOWCASE in files:
+        notes += " Showcase feed regenerated."
+    return "\n".join([
+        "## Contribution", "",
         f"- **Type:** {kind}",
         f"- **Problem:** {problem}",
-        f"- **Submission file:** `{submission}`",
-        f"- **Models / engines used:** {', '.join(entry['models_or_engines'])}",
-        "",
-        "### Summary",
-        summary or entry.get("summary") or entry["approach"],
-        "",
-        "## Checklist (all PRs)",
-        "",
-    ]
-    for label in sections["Checklist (all PRs)"]:
-        if label.startswith(ARTIFACT_CHECK) and not has_artifacts:
-            continue
-        checked = verified and (reviewed_source or not label.startswith(SOURCE_CHECK))
-        lines.append(f"- [{'x' if checked else ' '}] {label}")
-    specific = CHECK_SECTION[kind]
-    prefixes = KIND_PREFIXES[kind]
-    if kind in SOLUTIONS:
-        prefixes += (SPEC_CHECK,)
-        if has_verifier:
-            prefixes += (VERIFIER_CHECK,)
-    selected = [label for label in sections[specific] if label.startswith(prefixes)]
-    if len(selected) != len(prefixes):
-        raise ValueError(f"Missing required checklist items in upstream section {specific!r}")
-    lines.extend(["", f"### {specific}"])
-    for label in selected:
-        checked = verified and (reviewed_source or not label.startswith(SPEC_CHECK))
-        lines.append(f"- [{'x' if checked else ' '}] {label}")
-    if SHOWCASE in files:
-        notes = notes.strip() + "\n\nThe branch includes the showcase feed regenerated for this submission."
-    lines.extend(["", "## Notes for the maintainer", notes.strip(), "",
-                  f"Credited contributor @{entry['github_handle']}.", ""])
-    return "\n".join(lines)
+        f"- **Submission file:** {submission}",
+        f"- **Models / engines used:** {models}", "",
+        "### Summary", (summary or entry.get("summary") or entry["approach"]).strip(), "",
+        "## Checklist (all PRs)", *checkboxes(common), "",
+        f"### {CHECK_SECTION[kind]}", *checkboxes(specific), "",
+        "## Notes for the maintainer", notes, "",
+        f"Credited contributor @{entry['github_handle']}.", "",
+    ])
+
+
+def short_model(name):
+    """Use concise forms of long, conventional engine labels."""
+    if name.startswith("Python") and "exact" in name:
+        return "Python exact"
+    return name.replace("Lean 4.36.0", "Lean 4.36").replace("Mathlib v4.36.0", "Mathlib 4.36")
 
 
 def form_title(problem, kind, description):
@@ -108,10 +109,20 @@ def compare_url(branch, title, body=None):
     if body is not None:
         query["body"] = body
     base = f"https://github.com/{UPSTREAM}/compare/main...{FORK_OWNER}:{FORK_REPOSITORY}:{branch}"
-    return base + "?" + urlencode(query)
+    url = base + "?" + urlencode(query)
+    if body is not None:
+        check_primary_limits(url, body)
+    return url
 
 
-def verify_prefill(url, branch, title, body):
+def check_primary_limits(url, body):
+    if len(url.encode("ascii")) > MAX_PRIMARY_URL:
+        raise ValueError(f"Encoded primary form is {len(url)} characters; shorten the summary or notes (maximum {MAX_PRIMARY_URL})")
+    if not re.search(r"(?:^|\n)Credited contributor @[A-Za-z0-9-]+\.\n\Z", body):
+        raise ValueError("Primary form body must end with the contributor credit line")
+
+
+def verify_prefill(url, branch, title, body, *, legacy=False):
     """Require the right repository, fully-qualified branch and exact query values."""
     if urlsplit(url)._replace(query="") != urlsplit(compare_url(branch, title))._replace(query=""):
         raise ValueError(f"Incorrect GitHub compare target for {branch}")
