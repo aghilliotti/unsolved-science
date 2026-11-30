@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20080",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Lean 4.36.0"],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "For Kulenović and Ladas's Open Problem 4.8.1, a geometric-error series gives the phase-specific basin of every prescribed periodic solution of the two-delay reciprocal recurrence. The construction parametrizes the entire basin by one freely chosen normalized history per delay residue class.",
+  "proof_file": "artifacts/aghilliotti-reciprocal-delay-basins/SOLUTION.md",
+  "artifact_file": "artifacts/aghilliotti-reciprocal-delay-basins/ReciprocalBasin.lean",
+  "references": [
+    "https://ndl.ethernet.edu.et/bitstream/123456789/42468/1/47.Mustafa%20R.S.%20Kulenovic%2C.pdf#page=79",
+    "https://doi.org/10.1155/2007/13737",
+    "https://doi.org/10.1080/10236190290032507",
+    "https://doi.org/10.4171/ZAA/1127",
+    "https://github.com/Okidoki9903/unsolved-science/pull/1993"
+  ],
+  "payload": {
+    "source_question": "Open Problem 4.8.1, printed p. 64, asks for the set of all positive initial histories converging to any prescribed prime periodic solution of Eq. (4.22).",
+    "construction": "Separate the delay gcd residue classes. In the odd-delay case a reciprocal parity change converts the recurrence into alternating arithmetic and harmonic means, and the weighted history telescopes by the explicit harmonic defect. The limiting history scale specifies the basin graph. For opposite reduced delay parities a two-channel contraction yields the equilibrium for every history.",
+    "prior_scope": "Stević 2007 Theorem B gives qualitative convergence in an overlapping odd-lag case. Theorem 2.4 gives a related parity result under further hypotheses. Stević 2002 considers positive coefficients at all consecutive slots. Berg 2002 answers other problems from the book. Merged #1993 is a spec audit recommending archive of the generic monograph card. Acceptance of this explicitly numbered source question under that open card remains a maintainer decision.",
+    "verification": "SOLUTION.md proves the complete basin statement. Lean verifies the arbitrary coprime normalized dynamics, both parity limits, exact series, phase and rescaling. Python checks 1290 finite path windows, 720 exact recurrence and series identities, and six interval trajectories."
+  }
+}
