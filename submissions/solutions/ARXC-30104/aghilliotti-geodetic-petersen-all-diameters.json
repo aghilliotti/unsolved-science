@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "ARXC-30104",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Python 3"],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "Classifies all geodetic Petersen subdivisions by six nonnegative matching weights. At every diameter d ≥ 2 there are binomial(d+3,5) fixed-core assignments, resolving Frasser §3.B.1 and the Petersen case of §3.A.",
+  "proof_file": "artifacts/aghilliotti-geodetic-petersen-all-diameters/SOLUTION.md",
+  "artifact_file": "artifacts/aghilliotti-geodetic-petersen-all-diameters/verify.py",
+  "payload": {
+    "source_scope": "Frasser, arXiv:2202.10663v1, §§3.A and 3.B.1. The general count in §3.B.1 uses distinct positive length assignments on a fixed labeled Petersen core. Frasser–Vostrov (2020), §4 Tables 3–8 and Remark 4 explicitly distinguish this count from nonisomorphic types. The same-ID open spec audit #1333 at 5156fe6fab0fcc0ca9ba44777a690485ed5803cf is credited for the equivalence clarification.",
+    "result": "Every allowed graph has unique nonnegative integer weights on the six Petersen perfect matchings, adding the two incident matching weights to one on each segment. The diameter is two plus the sum of the six weights. Burnside's lemma also yields the companion unlabeled count, including twelve types at diameter eight versus the proposed eleven.",
+    "verification": "Written proof reduces arbitrary positive integer segment lengths to the complete finite search over ten branch-root spanning trees. Dependency-free Python enumerates all 2,000 possible trees, prunes only necessary conditions, independently identifies the 19 remaining assignments, and uses exact rational elimination to rule out all 18 noncanonical assignments. A second Python implementation uses cycle-basis parity and a different root order. The unbounded reduction and the parametrization, diameter, and orbit-count deductions are proved in the manuscript. No Lean proof is claimed."
+  },
+  "references": [
+    "https://arxiv.org/abs/2202.10663v1",
+    "https://www.mililink.com/upload/article/107744499ijgta_v3i1_13-44.pdf",
+    "https://dml.cz/bitstream/handle/10338.dmlcz/136134/MathSlov_27-1977-1_9.pdf",
+    "https://doi.org/10.37236/13950",
+    "https://github.com/Okidoki9903/unsolved-science/pull/1333"
+  ]
+}
