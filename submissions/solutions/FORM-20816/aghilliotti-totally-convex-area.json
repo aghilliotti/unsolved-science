@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20816",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol", "Lean 4.36.0"],
+  "summary": "Answers the printed §8 question negatively. A compact hypersurface without intrinsic conjugate points contains every ambient shortest path between its points, yet a smooth competitor isotopic relative to the boundary can have arbitrarily smaller area. The ambient manifold is complete.",
+  "date": "2026-11-30",
+  "payload": {
+    "theorem_scope": "Burago–Chen–Lu–Qiu, Some open problems of geometric origin, §8, pp. 1251–1252, DOI 10.4171/GGD/1020. The older unique-geodesic disk question has additional hypotheses.",
+    "manuscript": "artifacts/aghilliotti-totally-convex-area/SOLUTION.md",
+    "auxiliary_lean": "artifacts/aghilliotti-totally-convex-area/CollarArea.lean",
+    "verification_scope": "Exact real chart proof of the smooth cusp cutoff, convexity, positive radius, product path length, scalar Jacobi field exclusion and competitor collar area. Surface, cusp and ambient manifold identification and the smooth relative-boundary isotopy are proved in the manuscript using standard Riemannian formulas."
+  }
+}
