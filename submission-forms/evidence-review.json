@@ -272,6 +272,10 @@
     "submit/form-20096-fibonacci-hull": {
       "head": "144c53ad4d8fa9aa921e09415c0d6a764372f854",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-20296-weighted-cube-cdh": {
+      "head": "69893598e8e0bbe233f1cd768fbb4ef531ef16b1",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",

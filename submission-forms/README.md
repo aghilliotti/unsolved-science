@@ -12,6 +12,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-20296 · Solution: Weighted Hilbert cubes fail Lipschitz CDH
+
+[Copyable description](FORM-20296-weighted-cube-cdh-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46481706708)
+
 ### FORM-20096 · Solution: A fixed nonnilpotent element in the Fibonacci associative hull
 
 [Copyable description](FORM-20096-fibonacci-hull-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46479281697)
