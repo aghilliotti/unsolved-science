@@ -14,7 +14,7 @@ FORK = "aghilliotti/unsolved-science"
 OWNER = "aghilliotti"
 BASE = "b85742e2961a36d117d7f582c92b353e4e8127ad"
 FORMS = "47f0863c0298b61854de6bd0ee94da0bf3b67f49"
-NEXT_FORMS = "f7bc2dc383ce3f9203bb393314163e283dceee7b"
+NEXT_FORMS = "c1573f8199cc0889b38b33ea4ea3a3c74b5b3acb"
 FEED = "web/data/verified.json"
 
 @dataclass(frozen=True)
@@ -160,6 +160,18 @@ READY = (
     Submission("FORM-21145", "pairwise-clustering-optimality",
                "755d334ce550e150c233f147b4e1766e11eabc69", ('BinaryHessian.lean', 'independent_check.py', 'proof.md', 'verify_metric.py'),
                includes_feed=True, forms_revision=NEXT_FORMS),
+    Submission("FORM-21022", "exact-parking-moments",
+               "cf778b66a021659f92b3cd524624d108e2d0e292", ('SOLUTION.md', 'verify.py'),
+               branch_override='submit/form-21022-exact-parking-moments-source-checked', includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-21202", "subgroup-exponent-classification",
+               "11e57532079cf3cdb72dc03cc041c9da868b26f2", ('ExponentCount.lean', 'SOLUTION.md'),
+               forms_revision=NEXT_FORMS),
+    Submission("FORM-20629", "discontinuous-hessian",
+               "d93ecf0fc2f0c1db9d7ab4bf665f1ab7f28a32ec", ('Counterexample.lean', 'SOLUTION.md'),
+               forms_revision=NEXT_FORMS),
+    Submission("FORM-21147", "sensor-capacity-transition",
+               "ace3d15244f4edf489752ec556fecc96387509f9", ('SensorExponent.lean', 'proof.md'),
+               forms_revision=NEXT_FORMS),
 )
 
 # Reviewed distinct questions or a catalog-only audit. A changed head requires review.
