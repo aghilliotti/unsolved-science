@@ -2,13 +2,23 @@
 
 Each primary link fills in one upstream pull request’s title and description. Use the short link and copy block if needed. The submission record credits **@aghilliotti**. The site awards points after upstream review and merge.
 
-Submission forms are on hold while evidence is reviewed against each problem's verification criteria. Earlier direct links are stale. Use only forms listed on the current ready-to-submit page.
+Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (14)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (15)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 ## Ready to submit
+
+### FORM-20522 · Solution: Weakly convergent increasing nets force cone normality
+
+**Points if merged** · 500 (solution)
+
+[PR #1809](https://github.com/Okidoki9903/unsolved-science/pull/1809) audits the separate Problem 2.5. This result answers Open Problem 6.2 on normal cones and weakly convergent increasing nets.
+
+Answers Glück's Open Problem 6.2. Lean constructs a norm-one increasing net converging weakly to zero in every ordered Banach space with a nonnormal cone.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20522-normality-from-weak-nets?expand=1&title=%5BFORM-20522%5D+Solution%3A+Weakly+convergent+increasing+nets+force+cone+normality&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20522%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20522%2Faghilliotti-normality-from-weak-nets.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AAnswers+Gl%C3%BCck%27s+Open+Problem+6.2.+Lean+constructs+a+norm-one+increasing+net+converging+weakly+to+zero+in+every+ordered+Banach+space+with+a+nonnormal+cone.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20522%2Fartifacts%2Faghilliotti-normality-from-weak-nets%2FWeakNets.lean%60.+The+final+theorem+uses+Mathlib%27s+weak+topology+and+includes+the+norm-bounded+variant.+Upstream+%231809+audits+the+distinct+Problem+2.5.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20522-normality-from-weak-nets-form.md)
 
 ### FORM-21202 · Solution: Classify finite groups satisfying the subgroup-exponent bound
 
@@ -534,7 +544,7 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 **Points if merged** · 500 (solution)
 
-**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46393848748) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46393854497).
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46393854497).
 
 Solves Protasov's Problem 7. In the Cartesian product of m complete graphs of order n, every orientation admits a directed geodesic of length min(m,n−1), and an explicit modular-color orientation admits no longer one.
 

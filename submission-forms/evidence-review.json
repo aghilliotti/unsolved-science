@@ -72,7 +72,12 @@
     "submit/form-20740-hamming-directed-diameter": {
       "head": "106d0df678a1e03b8a55e8271c77dc276741c913",
       "basis": "Full Lean HammingDiameter.problem_seven proves exact directed diameter and geodesicity for arbitrary source parameters; independent source, novelty, and theorem review."
+    },
+    "submit/form-20522-normality-from-weak-nets": {
+      "head": "37098097ddd3313ec37dcd14074f11c9f62e8c5e",
+      "basis": "Full exact Lean proof for source Open Problem 6.2 in the weak topology of ordered Banach spaces; includes the norm-bounded variant and independent source and theorem check."
     }
   },
-  "notice": "Submission forms are on hold while evidence is reviewed against each problem's verification criteria. Earlier direct links are stale. Use only forms listed on the current ready-to-submit page."
+  "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
+  "upstream_creation_note": "The latest automated attempt to create an upstream PR returned HTTP 403. The forms can be opened directly in GitHub."
 }
