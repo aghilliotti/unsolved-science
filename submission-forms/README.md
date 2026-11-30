@@ -14,6 +14,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-21762 · Solution: Real ℓ₂ answers Gabriyelyan’s Problem 2.10 negatively
+
+[Copyable description](FORM-21762-banach-null-sequence-torus-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46516225604)
+
 ### FORM-21880 · Solution: Exact criteria for ordered Clifford lifting
 
 [Copyable description](FORM-21880-clifford-lifting-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46516155553)
