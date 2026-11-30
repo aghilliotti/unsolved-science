@@ -307,7 +307,7 @@
     },
     "submit/form-21845-w1-radial-deformation": {
       "head": "9259b1dbddadcaefd9c30cf6e796048c46bd83b6",
-      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     },
     "submit/form-20726-equal-sign-constants": {
       "head": "2ef75e9d9fae1521b649537ebc6deed9a344ad24",

@@ -6,7 +6,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (13)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (14)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -31,10 +31,6 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 ### FORM-20726 · Solution: Popov Problem 7 equal unconditional sign constants
 
 [Copyable description](FORM-20726-equal-sign-constants-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46496034215)
-
-### FORM-21845 · Solution: A nontrivial analytic deformation of the resolved conifold
-
-[Copyable description](FORM-21845-w1-radial-deformation-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46492350989)
 
 ## Recently submitted upstream
 
@@ -103,6 +99,14 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
 ## Ready for Dot
+
+### FORM-21845 · Solution: A nontrivial analytic deformation of the resolved conifold
+
+**Points if merged** · 500 (solution)
+
+Question 10 has an affirmative answer under Definition 6. An explicit holomorphic submersion is globally smoothly trivial over the disc. Its central fiber is the resolved conifold W1, and bounded holomorphic functions distinguish every noncentral fiber from W1.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21845-w1-radial-deformation?expand=1&title=%5BFORM-21845%5D+Solution%3A+A+nontrivial+analytic+deformation+of+the+resolved+conifold&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21845%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21845%2Faghilliotti-w1-radial-deformation.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AQuestion+10+has+an+affirmative+answer+under+Definition+6.+An+explicit+holomorphic+submersion+is+globally+smoothly+trivial+over+the+disc.+Its+central+fiber+is+the+resolved+conifold+W1%2C+and+bounded+holomorphic+functions+distinguish+every+noncentral+fiber+from+W1.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AExtends+Buchweitz%E2%80%93Flenner+Ex.+3.4.20+from+the+plane+to+W1+under+Def.+6.+Written+atlas+proof+and+Lean+checks.+From+root+run+python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21845%2Fartifacts%2Faghilliotti-w1-radial-deformation%2FAtlasRadial.lean.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21845-w1-radial-deformation-form.md)
 
 ### FORM-20781 · Solution: Compute the sharp order-index across noncommutative inclines
 
@@ -218,10 +222,10 @@ False-twin multiplicities and the quotient Graver basis characterize ternary adj
 
 ## Evidence review hold
 
-- **FORM-20124** · [Merged upstream PR #1003](https://github.com/Okidoki9903/unsolved-science/pull/1003) already proves the same order-27 threshold for Holtz–Schneider Problem 3a(i) under catalog alias ARXM-30020. The independently checked FORM-20124 branch remains available as research evidence. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/7a3b63a1ce9592b1bc209ec160d3e31d8fd1a56a)
 - **ARXC-30020** · The written hardness proof was reviewed. Lean checks supporting statements, and the finite replay checks test instances. Full proof or exact verification of the stated equivalence is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/9b2f35b283dc0c27c19dd09e54221bd78b954c9b)
 - **FORM-20509** · The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/52b3459eb930158c4c15fe7059f39b17a2b5a5af)
 - **ARXM-30168** · [Upstream PR #2631](https://github.com/Okidoki9903/unsolved-science/pull/2631) addresses the same length-25 threshold in Jelisiejew’s Problem XXXV. Independent fork evidence is available. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/56e3992b944462e1ca965b4d6c40599d1fbdd8db)
+- **FORM-20124** · [Merged upstream PR #1003](https://github.com/Okidoki9903/unsolved-science/pull/1003) already proves the same order-27 threshold for Holtz–Schneider Problem 3a(i) under catalog alias ARXM-30020. The independently checked FORM-20124 branch remains available as research evidence. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/7a3b63a1ce9592b1bc209ec160d3e31d8fd1a56a)
 
 ### FORM-21168 · Solution: Counterexamples on local primitive degrees and irreducible tensors
 
