@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21276",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0",
+    "Python 3 exact polynomial arithmetic"
+  ],
+  "date": "2026-11-30",
+  "summary": "For an n-variable polynomial of degree at most D, the first (D+1)^(2n)+1 extension degrees suffice to test balance over every finite extension, via characteristic-polynomial identities over the base field. In two variables, the balanced polynomials are exactly the first coordinates of finite surjective radicial maps of the plane defined over the original field.",
+  "proof_file": "artifacts/aghilliotti-all-extension-permutation/RESEARCH.md",
+  "payload": {
+    "source_scope": "Niederreiter’s all-finite-extensions question as stated in Zhang, Finite Fields and Their Applications 9 (2003), 150–156. Multivariate permutation means every output has the same fibre size. The Zhang and Xiong restricted bivariate results, Wan–Zhang Betti bound, and Daigle’s polynomial-pencil theorem are credited.",
+    "result": "For m=1,...,(D+1)^(2n)+1 and Q=q^m, take the multiplication matrix M for f in F_q[X_1,...,X_n]/(X_1^Q-X_1,...,X_n^Q-X_n). Balance over every finite extension is equivalent to det(TI-M)=T^(Q^n)-T^(Q^(n-1)) for each of those m. For n=2 the equivalent structural criterion is that there are a polynomial g over F_q and e>=0 with F_q[X^(p^e),Y^(p^e)] contained in F_q[f,g].",
+    "verification_scope": "The written proof supplies source identification, the geometric trace and splitting bridges, the curve classification, and the companion descent. Pinned Lean verifies signed-power truncation, exact fibre variance, root multiplicity, the bounded split-matrix criterion with those premises, and balance from Frobenius recovery. Python replays three exact base-field determinant examples.",
+    "reproduction": "python submissions/solutions/FORM-21276/artifacts/aghilliotti-all-extension-permutation/verify_examples.py && python tools/lean_check.py submissions/solutions/FORM-21276/artifacts/aghilliotti-all-extension-permutation/ExtensionTest.lean"
+  },
+  "references": [
+    "https://doi.org/10.1016/S1071-5797(02)00008-4",
+    "https://portal.mardi4nfdi.de/wiki/On_an_open_problem_of_Niederreiter",
+    "https://www.globethesis.com/?t=2120360242963908",
+    "https://arxiv.org/pdf/2501.12623v1#page=4",
+    "https://ir.library.osaka-u.ac.jp/repo/ouka/all/57683/ojm52_01_139.pdf#page=6",
+    "https://doi.org/10.1080/00927870701864163",
+    "https://doi.org/10.1016/0022-4049(96)00123-5",
+    "https://doi.org/10.1090/S0002-9939-96-03377-1"
+  ]
+}
