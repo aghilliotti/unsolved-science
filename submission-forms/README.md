@@ -12,6 +12,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-20781 · Solution: Compute the sharp order-index across noncommutative inclines
+
+[Copyable description](FORM-20781-sharp-noncommutative-order-index-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46489948037)
+
 ### FORM-20925 · Solution: The four F-smooth primitive triples are complete
 
 [Copyable description](FORM-20925-f-smooth-triples-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46488623229)
