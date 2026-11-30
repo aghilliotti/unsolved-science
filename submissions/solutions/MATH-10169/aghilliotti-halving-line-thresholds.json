@@ -3,19 +3,25 @@
   "problem_id": "MATH-10169",
   "contribution_type": "reduction",
   "github_handle": "aghilliotti",
-  "models_or_engines": ["Codex", "Python integer arithmetic", "C++17 line-sweep search"],
+  "models_or_engines": [
+    "Codex",
+    "Python integer arithmetic",
+    "C++17 line-sweep search"
+  ],
   "summary": "Integer point sets with 72, 84 and 96 points have 221, 271 and 320 halving lines, respectively. Each exceeds the October 2026 published lower bound by five. Combining the verified halving bounds with public crossing constructions gives three explicit joint-feasibility targets whose infeasibility would refute the conjecture.",
   "date": "2026-11-30",
   "artifact_file": "artifacts/aghilliotti-halving-line-thresholds/README.md",
   "reduction": {
     "target": "Joint feasibility of crossing and halving thresholds at n = 72, 84 or 96",
-    "argument": "If every crossing-minimizing set maximizes halving lines, then any such minimizer has at most the crossing count of a public point set and at least the halving count of an independent integer witness. The resulting pairs of crossing upper and halving lower thresholds are (380902, 221) for n=72, (717253, 271) for n=84 and (1238567, 320) for n=96. Infeasibility at one of these sizes would refute the conjecture. The accompanying coordinate files and independent exact counters verify the halving lower bounds. The linked rcn-records coordinate files certify the crossing upper bounds."
+    "argument": "If every crossing-minimizing set maximizes halving lines, then any such minimizer has at most the crossing count of a public point set and at least the halving count of an independent integer witness. The resulting pairs of crossing upper and halving lower thresholds are (380902, 221) for n=72, (717253, 271) for n=84 and (1238544, 320) for n=96. Infeasibility at one of these sizes would refute the conjecture. The accompanying coordinate files and independent exact counters verify the halving lower bounds. The linked rcn-records coordinate files certify the 72- and 84-point crossing upper bounds, and Özdemir's Zenodo archive certifies the 96-point crossing upper bound."
   },
   "references": [
     "https://doi.org/10.3390/axioms15100771",
     "https://github.com/rhyschappell/rcn-records/tree/c711665081d6cb320af57da2b2bb9d769f5c05e3/records",
     "https://github.com/daniel-munro/leaps-in-bounds/tree/b6fe21897d32d850bd845f30088614eb1cc083a8/certificates/rectilinear-crossing",
     "https://par.nsf.gov/servlets/purl/10196126",
-    "https://arxiv.org/abs/1009.4736"
+    "https://arxiv.org/abs/1009.4736",
+    "https://doi.org/10.5281/zenodo.23677013",
+    "https://doi.org/10.5281/zenodo.23673452"
   ]
 }
