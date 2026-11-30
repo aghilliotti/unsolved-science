@@ -4,7 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (64)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (63)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
@@ -119,14 +119,6 @@ A rational-pole plus VMOA symbol refutes the printed sufficiency in Aleman’s P
 Answers Question 22 for rank-two bundles with c1=0 on the resolved conifold. Splitting type two has exactly the h¹(End E) values 6, 7, 9 and 10, excluding the numerically admissible value 8 in the whole rank-two class. With rank and Chern class unrestricted, split bundles realize every nonnegative value.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21832-conifold-cohomology?expand=1&title=%5BFORM-21832%5D+Solution%3A+A+missing+cohomology+dimension+on+the+resolved+conifold&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21832%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21832%2Faghilliotti-conifold-cohomology.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%2C+Python+3%0A%0A%23%23%23+Summary%0AAnswers+Question+22+for+rank-two+bundles+with+c1%3D0+on+the+resolved+conifold.+Splitting+type+two+has+exactly+the+h%C2%B9%28End+E%29+values+6%2C+7%2C+9+and+10%2C+excluding+the+numerically+admissible+value+8+in+the+whole+rank-two+class.+With+rank+and+Chern+class+unrestricted%2C+split+bundles+realize+every+nonnegative+value.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify_cech.py%60.+Question+22%2C+p.+423.+Lean+proves+the+full+finite+rank+formula.+The+manuscript+gives+its+geometric+reduction+and+credits+K%C3%B6ppe%E2%80%99s+four+prior+examples.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21832-conifold-cohomology-form.md)
-
-### FORM-20272 · Solution: A polynomial algorithm for free-neighbor pairing
-
-**Points if merged** · 500 (solution)
-
-Answers Baogang Xu's Problem 3.1 affirmatively. Gallai–Edmonds decomposition and an integral capacitated flow compute r(G) over all maximum matchings in polynomial time and recover a matching and disjoint pairs attaining the value. Includes a general proof, a standalone solver, an exact independent exhaustive comparator, and supplementary Lean lemmas.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20272-free-neighbor-pairing-v2?expand=1&title=%5BFORM-20272%5D+Solution%3A+A+polynomial+algorithm+for+free-neighbor+pairing&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20272%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20272%2Faghilliotti-free-neighbor-pairing.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Python+3%0A%0A%23%23%23+Summary%0AAnswers+Baogang+Xu%27s+Problem+3.1+affirmatively.+Gallai%E2%80%93Edmonds+decomposition+and+an+integral+capacitated+flow+compute+r%28G%29+over+all+maximum+matchings+in+polynomial+time+and+recover+a+matching+and+disjoint+pairs+attaining+the+value.+Includes+a+general+proof%2C+a+standalone+solver%2C+an+exact+independent+exhaustive+comparator%2C+and+supplementary+Lean+lemmas.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AXu%27s+Problem+3.1.+The+manuscript+credits+Xu%E2%80%93Yu%27s+earlier+existential+objective+and+proves+the+flow+equivalence.+Run+python3+verify.py.+Lean+checks+supporting+lemmas.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20272-free-neighbor-pairing-form.md)
 
 ### FORM-21245 · Solution: Disprove Dirichlet uniqueness with positive variable couplings
 
@@ -603,6 +595,10 @@ Solves Chen and Kauers’s Problem 17 by proving all nine conjectured rook-diago
 - **ARXC-30020** · The written hardness proof was reviewed. Lean checks supporting statements, and the finite replay checks test instances. Full proof or exact verification of the stated equivalence is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/9b2f35b283dc0c27c19dd09e54221bd78b954c9b)
 - **ARXC-30062** · The written scheduling proof was reviewed. The checked artifacts cover supporting statements, with the full proof or exact verification of the stated theorem pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/5d7e1c5208b478df126a7cf689d627fad9eaf347)
 - **FORM-20509** · The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/52b3459eb930158c4c15fe7059f39b17a2b5a5af)
+
+### FORM-20272 · Solution: A polynomial algorithm for free-neighbor pairing
+
+[Evidence review hold](FORM-20272-free-neighbor-pairing-form.md)
 
 ### FORM-21747 · Solution: A non-sequentially-cancelable subspace at the endpoint
 

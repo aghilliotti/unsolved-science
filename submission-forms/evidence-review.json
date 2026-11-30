@@ -217,10 +217,6 @@
       "head": "6f3312f848a68ee7474f4671393f74e45c9dcae3",
       "basis": "Independently reviewed proofs of sharp derivation ranges and the source’s specified rank-one classification. Lean certifies joint ranges and example directions; printed interpretation and additional claims are proved in the manuscript."
     },
-    "submit/form-20272-free-neighbor-pairing-v2": {
-      "head": "d0da3ac135f83f013c8eac09ade0b9e9e30e3139",
-      "basis": "Independently verified Xu P3.1 constructive criterion via Gallai–Edmonds and flow. Exact comparisons and supporting Lean checked, and earlier Xu–Yu objective credited."
-    },
     "submit/form-21245-elliptic-uniqueness": {
       "head": "a55c3d1513f192bae1b3389996211060fea3c3c0",
       "basis": "Peer-verified explicit variable-coupling solid-torus counterexample. Exact rational Fourier and transverse identities and repository checks passed on the primary written proof."
@@ -270,7 +266,8 @@
     "ARXC-30062": "The written scheduling proof was reviewed. The checked artifacts cover supporting statements, with the full proof or exact verification of the stated theorem pending.",
     "FORM-20509": "The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending.",
     "FORM-20301": "The written result was independently reviewed. Lean checks the blowup and the exact script checks finite examples. Acceptance needs full verification of the claimed all-parameter construction.",
-    "FORM-21747": "Lean proves the closed infinite-dimensional subspace in Question 5.6. The record also asserts complementedness, which is covered by the written strengthening. The record needs the narrower formal scope."
+    "FORM-21747": "Lean proves the closed infinite-dimensional subspace in Question 5.6. The record also asserts complementedness, which is covered by the written strengthening. The record needs the narrower formal scope.",
+    "FORM-20272": "The written all-graph Gallai–Edmonds and flow proof was independently reviewed. Lean covers five supporting lemmas and the exact replay covers finite cases. Full exact verification of the equivalence is pending."
   },
   "unlisted_heads": {
     "ARXC-30020": "9b2f35b283dc0c27c19dd09e54221bd78b954c9b",
