@@ -304,6 +304,10 @@
     "submit/form-20781-sharp-order-index": {
       "head": "89dbeb59a194a2c1e06ee62d639306cf53f7281a",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-21845-w1-radial-deformation": {
+      "head": "9259b1dbddadcaefd9c30cf6e796048c46bd83b6",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",

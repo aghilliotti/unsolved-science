@@ -12,6 +12,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-21845 · Solution: A nontrivial analytic deformation of the resolved conifold
+
+[Copyable description](FORM-21845-w1-radial-deformation-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46492350989)
+
 ### FORM-20781 · Solution: Compute the sharp order-index across noncommutative inclines
 
 [Copyable description](FORM-20781-sharp-noncommutative-order-index-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46489948037)
