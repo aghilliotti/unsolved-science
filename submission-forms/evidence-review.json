@@ -240,6 +240,10 @@
     "submit/form-20191-cubic-connected-set-reduction": {
       "head": "29c0b0e3eff26b083f6d9a3674a36258ab56761f",
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
+    },
+    "submit/form-21771-sign-l2": {
+      "head": "d71bddc2b6cfebad1b0dfc34a0d4bcaf63c67aa1",
+      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
