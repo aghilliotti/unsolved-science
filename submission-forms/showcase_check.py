@@ -14,6 +14,7 @@ BASE_TESTS = {
     "tests/test_doi_registry.py": "doi_registry_test",
     "tests/test_mathlib_prep.py": "mathlib_prep_test",
     "tests/test_empirical_track.py": "empirical_track_test",
+    "tests/test_model_benchmark.py": "model_benchmark_test",
 }
 
 
