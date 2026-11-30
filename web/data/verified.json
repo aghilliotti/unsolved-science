@@ -2,10 +2,10 @@
   "updated_at": "2026-11-30",
   "note": "Machine-verified breakthroughs only: Lean 4 proofs (compiled, no sorry, standard axioms) and results accepted by a registered verifier. Spec audits, reductions and dead ends are excluded.",
   "counts": {
-    "lean4": 28,
+    "lean4": 29,
     "machine": 5,
-    "total": 33,
-    "problems": 31
+    "total": 34,
+    "problems": 32
   },
   "entries": [
     {
@@ -479,6 +479,24 @@
       "problem_path": "/problems/#CS-10004",
       "handle_url": "https://github.com/NOELOO6",
       "milestone_id": "CS-10004.M1"
+    },
+    {
+      "problem_id": "FORM-21147",
+      "title": "Noisy Data Aggregation with Independent Sensors:Insights and Open Problems",
+      "domain": "Formal Sciences",
+      "field": "Computer Science",
+      "subfield": "Distributed & Parallel Computing",
+      "contribution_type": "solution",
+      "kind": "lean4",
+      "handle": "aghilliotti",
+      "date": "2026-11-30",
+      "summary": "Disproves the proposed first-order transition in Murayama and Davis’s ideal Bernoulli model. Under their increasing capacity law the global error infimum occurs as individual rates vanish for every interior noise value. The exact fixed-capacity comparison has a continuous threshold.",
+      "submission_path": "submissions/solutions/FORM-21147/aghilliotti-sensor-capacity-transition.json",
+      "submission_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-21147/aghilliotti-sensor-capacity-transition.json",
+      "proof_path": "submissions/solutions/FORM-21147/artifacts/aghilliotti-sensor-capacity-transition/SensorExponent.lean",
+      "proof_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-21147/artifacts/aghilliotti-sensor-capacity-transition/SensorExponent.lean",
+      "problem_path": "/problems/#FORM-21147",
+      "handle_url": "https://github.com/aghilliotti"
     },
     {
       "problem_id": "FORM-21605",

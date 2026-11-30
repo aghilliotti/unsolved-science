@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21147",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Lean 4.36"],
+  "agent": "Codex",
+  "summary": "Disproves the proposed first-order transition in Murayama and Davis’s ideal Bernoulli model. Under their increasing capacity law the global error infimum occurs as individual rates vanish for every interior noise value. The exact fixed-capacity comparison has a continuous threshold.",
+  "date": "2026-11-30",
+  "payload": {
+    "source_question": "Murayama and Davis, Noisy Data Aggregation with Independent Sensors, Section V and Figure 6. Does the optimal rate have a first-order noise transition under RL = CL^gamma?",
+    "scope": "Analyzes the paper's independent Bernoulli reconstruction and ideal binary rate-distortion model with arbitrarily small positive rates. The manuscript treats positive growth exponents below one and gives the exact fixed-capacity comparison.",
+    "theorem": "For every C>0, 0<gamma<1 and 0<p<1/2, the majority error tends to zero as L tends to infinity under R=CL^(gamma−1). Every sequence approaching the infimum has R→0. The fixed-R large-deviation objective also diverges as R→0. Under gamma=0 the exact threshold is p=(1−1/sqrt(3))/2 and the limiting optimal rate is continuous there.",
+    "verification": "The proof uses exact binomial upper and lower bounds and a positive power series for the rate. SensorExponent.lean checks the weighted power bound and the logarithmic and scaled exponent estimates."
+  },
+  "artifact_file": "artifacts/aghilliotti-sensor-capacity-transition/proof.md",
+  "proof_file": "artifacts/aghilliotti-sensor-capacity-transition/SensorExponent.lean",
+  "references": [
+    "https://doi.org/10.9717/JMIS.2016.3.2.21",
+    "https://www.jmis.org/journal/jmis/jmis-3-2/pdf/jmis-3-2-21.pdf#page=5",
+    "https://arxiv.org/abs/0812.2726"
+  ]
+}
