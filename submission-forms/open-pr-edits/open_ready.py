@@ -14,7 +14,7 @@ FORK = "aghilliotti/unsolved-science"
 OWNER = "aghilliotti"
 BASE = "b85742e2961a36d117d7f582c92b353e4e8127ad"
 FORMS = "47f0863c0298b61854de6bd0ee94da0bf3b67f49"
-NEXT_FORMS = "3cc3ca317e7511cd83a8d762b1fb65123b71f3f6"
+NEXT_FORMS = "343c32a9c3a49fdb2807c76eca98247b05d6e109"
 FEED = "web/data/verified.json"
 
 @dataclass(frozen=True)
@@ -190,6 +190,18 @@ READY = (
     Submission("FORM-20733", "lagged-borel-cantelli",
                "26c462b0b40b7d34622e9dccbd0b51d56220176a", ('LaggedSummability.lean', 'SOLUTION.md'),
                forms_revision=NEXT_FORMS),
+    Submission("FORM-21871", "anisotropic-walk-recurrence",
+               "fe3bafeddf103cc2d8b49f544228e8d3f3a1717a", ('SOLUTION.md', 'verify.py'),
+               branch_override='submit/form-21871-anisotropic-walk-recurrence-prior-checked', includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("ARXC-30055", "paired-cycle-signings",
+               "b02ee5d0e0e8db4def6a11d9d76f9eaa2f24d60f", ('PathDecay.lean', 'SOLUTION.md', 'verify.py'),
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-21168", "primitive-tensor-counterexamples",
+               "b253fa78cbcf37d4e293c9943dc262655775041b", ('PrimitiveTensor.lean', 'README.md', 'proof.md', 'verify.py'),
+               forms_revision=NEXT_FORMS),
+    Submission("FORM-21936", "supersingular-zeta-fibers",
+               "2a013cf5c5e32068055c20886d1c0639c0676626", ('SOLUTION.md', 'verify.py'),
+               branch_override='submit/form-21936-supersingular-zeta-fibers-reviewed', includes_feed=False, forms_revision=NEXT_FORMS),
 )
 
 # Reviewed distinct questions or a catalog-only audit. A changed head requires review.
@@ -200,6 +212,10 @@ DISTINCT = {
     "FORM-21183": {668: "fe5717f107e886fdb7f432897703ef1b64039508"},
 }
 DISTINCT_WHILE_OPEN = {
+    "ARXC-30055": {
+        750: ("20180dbe3937aefe9e8139462e0500cf2392a4f4",
+              "[ARXC-30055] Solution: Lean 4 refutation of signed spectral radius problem (B_m, m >= 29)"),
+    },
     "ARXC-30114": {
         992: ("88e2511b33b64294b47ed00f502b3b01f53e9e62",
               "[ARXC-30114] Spec audit: truncated abstract, misfiled taxonomy, "
