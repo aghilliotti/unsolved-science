@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21871",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol"],
+  "date": "2026-11-30",
+  "summary": "Gives a necessary and sufficient recurrence criterion for the full row-anisotropic planar walk in Question 1 and disproves the suggested converse to the paper's sufficient test.",
+  "payload": {
+    "source_question": "Csáki and Földes, Question 1 in Section 2.",
+    "claim": "Writing A(r) for the sum of (1-2p_j)/(2p_j) over |j|<=r, recurrence holds exactly when the sum of 1/sqrt(r A(r)) diverges, with finitely many zero-denominator terms omitted. Log-squared row conductances are recurrent even though the source's sufficient series converges.",
+    "reproduction": "Run python3 verify.py in the artifact directory for 10 exact independent finite cylinder Fourier comparisons and 792 rational strip-energy comparisons. The proof supplies the infinite-volume argument and the counterexample.",
+    "proof": "artifacts/aghilliotti-anisotropic-walk-recurrence/SOLUTION.md",
+    "verifier": "artifacts/aghilliotti-anisotropic-walk-recurrence/verify.py"
+  },
+  "proof_file": "artifacts/aghilliotti-anisotropic-walk-recurrence/SOLUTION.md",
+  "references": [
+    "https://doi.org/10.3390/e26121082",
+    "https://www.mdpi.com/1099-4300/26/12/1082",
+    "https://perso.math.u-pem.fr/bremont.julien/julien_fichiers/Fichiers/mamith.pdf",
+    "https://alea.math.cnrs.fr/articles/v14/14-36.pdf"
+  ]
+}
