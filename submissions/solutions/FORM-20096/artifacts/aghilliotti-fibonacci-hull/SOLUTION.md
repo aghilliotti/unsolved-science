@@ -12,13 +12,13 @@ is not nilpotent. These are the Fibonacci generators in the formulation of Shest
 
 ## A quotient and its finite matrices
 
-Both generators preserve the ideal $(t_0)$, since they annihilate $t_0$. Modulo this ideal they act as $\partial_1,v_2$ on the surviving variables. Renumber the variables beginning at zero. The quotient operators become $x=\partial_0$ and $y=v_1$, respectively. It suffices to prove that
+Both generators preserve the ideal $(t_0)$ by the Leibniz rule, since they annihilate $t_0$. In the quotient put $s_i=\overline{t}_{i+1}$ for each $i\ge0$. All terms of $v_1$ beyond $\partial_1$ contain $t_0$, so its quotient operator is $x=\partial_{s_0}$. The quotient operator of $v_2$ is $y=\partial_{s_1}+s_0\partial_{s_2}+s_0s_1\partial_{s_3}+\cdots$. From here on, write $t_i$ for the quotient variable $s_i$. It suffices to prove that
 $$
  u=x+y+y^2xy
 $$
 is not nilpotent on that quotient. All coefficients of these actions are in $\mathbb F_2$, and extension of scalars preserves a nonzero power.
 
-The subalgebra $R_N=k[t_0,\ldots,t_{N-1}]/(t_i^2)$ is stable under $x,y$. Its multilinear monomials form a basis labeled by binary masks, with bit $i$ meaning the presence of $t_i$. Every term in the result of applying $x$ or $y$ to a monomial removes one bit and inserts only lower bits, so both operators strictly lower the numeric mask order. Consequently $u|_{R_N}$ is nilpotent and its resolvent over $k[T]$ is the finite sum $\sum_{j\ge0}T^j(u|_{R_N})^j$.
+The subalgebra $R_N=k[t_0,\ldots,t_{N-1}]/(t_i^2)$ is stable under $x,y$. Derivatives with index at least $N$ vanish on $R_N$, and each surviving derivative term has a coefficient in $R_N$. Its multilinear monomials form a basis labeled by binary masks, with bit $i$ meaning the presence of $t_i$. Every term in the result of applying $x$ or $y$ to a monomial removes one bit and inserts only lower bits, so both operators strictly lower the numeric mask order. Consequently $u|_{R_N}$ is nilpotent and its resolvent over $k[T]$ is the finite sum $\sum_{j\ge0}T^j(u|_{R_N})^j$.
 
 Fix four low variables $t_0,\ldots,t_3$. Every matrix block below acts on their 16 monomials. Set $B=u|_{R_4}$ and let $D$ be the off-diagonal block of $u|_{R_5}$ from the $t_4$-present column to the $t_4$-absent row. Both are calculated by the derivative action in at most five variables. Define a third matrix $C$ by the following columns, with all other columns zero:
 $$
@@ -44,6 +44,19 @@ All the following inputs can optionally include $t_{N-1}$, and this optional fac
 Here $q/t_i$ denotes deletion of a variable from a square-free monomial. In the third rule, classify $xy$ by the derivative index $j$ of the rightmost $y$. At $j=1$ it deletes $t_0,t_1$. At $j\ge2$ it deletes $t_j$, inserts $t_1,\ldots,t_{j-2}$, and requires that $t_0,\ldots,t_{j-2}$ have been absent before $y$. The only inputs to $Mxy$ are therefore masks 3 and 4, with the optional factor. Then the leftmost $y$ acts on each surviving term by $\partial_1$ only. For $Myxy$ the intervening $y$ must also be $\partial_1$, since other terms insert $t_0$ and $M$ kills those terms. The required $xy$ output is $t_1$ times the optional factor, giving just masks 6 and 8. For the final rule use $y^2=t_0 v_3$: expand $y=\partial_1+t_0v_2$, use $\partial_1^2=t_0^2=0$, and observe $[\partial_1,v_2]=v_3$. After $xM$, $v_3$ acts by $\partial_3$ only, because $t_2$ is present. These arguments also rule out any other inputs.
 
 Thus the off-diagonal block applies $C$ to the four low variables, takes the high bits of indices $4,\ldots,N-2$ from all-zero to all-one, and preserves bit $N-1$. The rule includes $N=5$, when the first high-bit range is empty.
+
+### Block proof used by the Lean file
+
+The square-free monomial basis gives $R_{N+1}=R_N\oplus t_NR_N$. Write $P_N$ for multiplication by every variable of $R_N$ and $D_N$ for multiplication by all except the last. With $L(A)=\left(\begin{smallmatrix}0&0\\A&0\end{smallmatrix}\right)$, their recursion is $P_{N+1}=L(P_N)$ and $D_{N+1}=\operatorname{diag}(P_N,P_N)$. The ordinary derivative extends diagonally once $N\ge1$. The upper-right block of the Fibonacci derivative is precisely $D_N$ because the new term differentiates $t_N$ and applies $D_N$ to its coefficient.
+
+Using these recursions, the six products
+$$
+P_ND_N,\quad D_NP_N,\quad P_NxD_N,\quad D_NxP_N,\quad
+P_NyxD_N,\quad D_NyxP_N
+$$
+are zero for $N\ge4$. For example, $P_{N+1}xD_{N+1}$ has only possible block $P_NxP_N$, which vanishes because $x$ is diagonal and $P_N$ is strictly lower-block. The last two products reduce to $P_ND_NxP_N$ and $P_NyxP_N$. Expanding the latter reduces it to a product with $P_{N-1}D_{N-1}=0$.
+
+Let $E_N=P_N+P_Nyxy+yP_Nxy+y^2xP_N$. The six vanishing products leave $T_{N+1}=\operatorname{diag}(E_N,E_N)$ and $E_{N+1}=L(E_N)$. The exact finite verifier computes $E_4=C$. This proves the same transition rule by recursive block algebra, directly from the derivative matrices.
 
 ## Resolvent recurrence
 
@@ -77,4 +90,6 @@ Zelmanov's Theorem 1 explicitly cites [49], the then-forthcoming *Some examples 
 
 ## Reproduction
 
-Run `python verify.py` with Python 3.11 or newer. It derives the initial blocks directly from the monomial action, checks the three nonzero matrices and verifies the exact repeated pair over $\mathbb F_2$. `FibonacciCycle.lean` checks the compressed finite cycle and the divergent polynomial degree for every depth, given the initial factors and the recurrence. The derivation of that recurrence from the derivative operators and the quotient argument are written above.
+Run `python3 verify.py` in the artifact directory. It computes the exact derivative-derived matrices, checks the recursively specialized resolvent against an independent finite inverse, and verifies all five equalities and nonzero tests grouped as `FiniteSeedCheck`.
+
+From the repository root, run `python3 tools/lean_check.py --require-compile submissions/solutions/FORM-20096/artifacts/aghilliotti-fibonacci-hull/FibonacciCycle.lean` in the pinned repository Lean environment. The theorem `FibonacciActual.actual_fibonacci_counterexample` takes only `FiniteSeedCheck` and proves that for every exponent there is an actual finite derivative matrix with nonzero power. The all-depth transition, resolvent, cycle, and degree obstruction are checked in Lean. The identification with square-free polynomial monomials, lifting from the quotient, and extension to every characteristic-two field are given in the written proof.

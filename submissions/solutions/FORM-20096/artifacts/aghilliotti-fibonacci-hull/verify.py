@@ -72,6 +72,31 @@ def inverse_id_plus_strict_lowering(B):
     return H
 
 
+def product_multiplier(number_of_variables):
+    full = (1 << number_of_variables) - 1
+    return [1 << full] + [0] * full
+
+
+def extreme_transition(number_of_variables):
+    size = 1 << number_of_variables
+    x = [1 << (column - 1) if column & 1 else 0 for column in range(size)]
+    y = pivot(number_of_variables, 1)
+    p = product_multiplier(number_of_variables)
+    return add(p, mul(p, mul(y, mul(x, y))),
+               mul(y, mul(p, mul(x, y))), mul(y, mul(y, mul(x, p))))
+
+
+def resolvent_at_one(number_of_variables):
+    """Evaluate the recursive resolvent from FibonacciCycle.lean at one."""
+    if not number_of_variables:
+        return [1]
+    h = resolvent_at_one(number_of_variables - 1)
+    _, transition = top_split(u(number_of_variables))
+    off = mul(h, mul(transition, h))
+    return h + [z | (diagonal << len(h))
+                for z, diagonal in zip(off, h, strict=True)]
+
+
 def comm(left, right):
     return add(mul(left, right), mul(right, left))
 
@@ -100,7 +125,9 @@ def main():
                     1 << (top | prefix | row) for row in indices(column)
                 )
         assert upper == expected
+    assert extreme_transition(4) == C
     H = inverse_id_plus_strict_lowering(B)
+    assert resolvent_at_one(4) == H
     first = mul(C, H)
     second = mul(C, mul(H, mul(D, H)))
     third = comm(first, second)
@@ -111,6 +138,7 @@ def main():
     assert compress(second) == ((1, 1, 1), (0, 0, 0), (0, 1, 1))
     assert compress(third) == ((0, 0, 0), (1, 1, 1), (1, 0, 1))
     print("PASS: derivative-derived initial blocks and highest-bit rule through 10 variables")
+    print("PASS: all five FiniteSeedCheck statements for the Lean derivative witness")
     print("PASS: exact repeating nonzero cycle in 16 and 3 dimensions over F_2")
 
 
