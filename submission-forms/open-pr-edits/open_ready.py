@@ -15,7 +15,7 @@ FORK = "aghilliotti/unsolved-science"
 OWNER = "aghilliotti"
 BASE = "b85742e2961a36d117d7f582c92b353e4e8127ad"
 FORMS = "47f0863c0298b61854de6bd0ee94da0bf3b67f49"
-NEXT_FORMS = "726d0b5c47d4c5a637610c189815cf99e8927c39"
+NEXT_FORMS = "a7b0aa0b56a7ba85feba017f7e087a544f9abbed"
 FEED = "web/data/verified.json"
 
 @dataclass(frozen=True)
@@ -239,6 +239,12 @@ READY = (
     Submission("FORM-21935", "positive-weight-orbital-stability",
                "7aec4761b258b3f4336e02dec0551b60ca7b46e5", ('OrbitalStability.lean', 'SOLUTION.md'),
                forms_revision=NEXT_FORMS),
+    Submission("FORM-21841", "kobayashi-flat-boundary",
+               "c90ae3f9d33ae77052e4c25870ca3c14a1bb08a4", ('SOLUTION.md',),
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-20500", "analytic-universal-dimension",
+               "51a7e6d8de811d54c85b9f7dd254f73c813c8a2b", ('PROOF.md', 'Universal.lean'),
+               forms_revision=NEXT_FORMS),
 )
 
 # Reviewed distinct questions or a catalog-only audit. A changed head requires review.
@@ -249,10 +255,72 @@ DISTINCT = {
     "FORM-21183": {668: "fe5717f107e886fdb7f432897703ef1b64039508"},
 }
 DISTINCT_WHILE_OPEN = {
+    # These audits pin a different printed question, a known theorem, or an
+    # unsolved specification without a coincident contribution.
+    "FORM-21940": {
+        1860: ("f7b2dd44e58b91fee08dd375fbc82e40cec90d28",
+               "15 formal-science contributions (FORM-20985 through MATH-10098)"),
+    },
+    "FORM-21941": {
+        1860: ("f7b2dd44e58b91fee08dd375fbc82e40cec90d28",
+               "15 formal-science contributions (FORM-20985 through MATH-10098)"),
+    },
+    "FORM-21841": {
+        1858: ("430e8d744d55beed173504f66d1e8b7d9010c362",
+               "15 formal-science contributions (FORM-20783 through FORM-21853)"),
+    },
     "FORM-21844": {
         1680: ("f433a79583374f327f13a694c80a6bccff5daf22",
                "[Spec audit] 2 source-verified audits (FORM-21844 Hilbert matrix spectrum, "
                "SOC-20819 finite-fuel singular control)"),
+    },
+    "FORM-21707": {
+        1853: ("bc32ff6ea2f4c527977e28d815b1f461dad89212",
+               "15 formal-science contributions (FORM-21685 through FORM-21807)"),
+    },
+    "FORM-21599": {
+        1850: ("8052b83c7a1360e9ea33b8daa378c5b46e640fba",
+               "15 formal-science contributions (FORM-21535 through FORM-21610)"),
+    },
+    "FORM-21168": {
+        1846: ("95aad68688ac04bb585dc23c9cc3952a1238ab38",
+               "15 formal-science contributions (FORM-21153 through FORM-21390)"),
+    },
+    "FORM-21194": {
+        1846: ("95aad68688ac04bb585dc23c9cc3952a1238ab38",
+               "15 formal-science contributions (FORM-21153 through FORM-21390)"),
+    },
+    "FORM-21046": {
+        1842: ("2146a7883e0a777775689134b834f8a31a763b14",
+               "15 formal-science contributions (FORM-21027 through FORM-21149)"),
+    },
+    "FORM-21120": {
+        1842: ("2146a7883e0a777775689134b834f8a31a763b14",
+               "15 formal-science contributions (FORM-21027 through FORM-21149)"),
+    },
+    "FORM-21135": {
+        1842: ("2146a7883e0a777775689134b834f8a31a763b14",
+               "15 formal-science contributions (FORM-21027 through FORM-21149)"),
+    },
+    "FORM-20857": {
+        1841: ("a8edbebe45a8a154d7aae249b2fa71cc07e25887",
+               "15 formal-science contributions (FORM-20821 through FORM-21025)"),
+    },
+    "FORM-21010": {
+        1841: ("a8edbebe45a8a154d7aae249b2fa71cc07e25887",
+               "15 formal-science contributions (FORM-20821 through FORM-21025)"),
+    },
+    "FORM-21012": {
+        1841: ("a8edbebe45a8a154d7aae249b2fa71cc07e25887",
+               "15 formal-science contributions (FORM-20821 through FORM-21025)"),
+    },
+    "FORM-21022": {
+        1841: ("a8edbebe45a8a154d7aae249b2fa71cc07e25887",
+               "15 formal-science contributions (FORM-20821 through FORM-21025)"),
+    },
+    "FORM-20258": {
+        1803: ("a26bca4cf4e03e170ada404dd20df732ba5dce03",
+               "15 formal-science contributions (FORM-20064 through FORM-20394)"),
     },
     "ARXC-30147": {
         1451: ("26fbf340c2c83a316913d46ee59ed7c661cb05e7",
@@ -286,6 +354,8 @@ DISTINCT_WHILE_OPEN = {
                "(distal homeomorphism groups are pointwise left bounded)"),
     },
     "ARXC-30100": {
+        1436: ("9b533f1ea6a44fe27f1d0cf3add6196c78952f0e",
+               "[ARXC-30100] Solution: Solves Open Problem 43 (Section 5.14, Optimal Derivation Bounds for Length-Preservin..."),
         1335: ("2cc8e01210134b56c7b0721545b59110e55939b0",
                "[ARXC-30100] Solution: Lean 4 proof of sharp Turan-number bound t_r(n) "
                "for oriented adjacent swaps (Open Problem 43)"),
