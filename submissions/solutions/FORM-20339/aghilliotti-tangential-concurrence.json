@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20339",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Lean 4.36", "Python exact rational arithmetic"],
+  "agent": "Codex",
+  "summary": "Solves Smarandache's Open Problem 2.2 for convex circumscribed n-gons. The maximum number of concurrent distinct diagonals and allowed contact chords is n for even n and n−2 for odd n. A projective normalization gives the upper bound, and rational contact sets attain it at every order n≥4.",
+  "date": "2026-11-30",
+  "payload": {
+    "source_question": "Open Problem 2.2 in Florentin Smarandache, Eight Solved and Eight Open Problems in Elementary Geometry, page 2.",
+    "scope": "Finite concurrence of distinct lines for convex n-gons circumscribed about a circle. The same fixed-n maxima transfer to ellipses by the affine equivalence in PR #715.",
+    "theorem": "The exact maximum is n for even n and n−2 for odd n, for every n≥4.",
+    "verification": "Lean verifies the projective and combinatorial steps. The written proof supplies the geometric incidence bridge and attaining construction. Run python3 verify.py in the artifact directory for exact supports and concurrence counts through n=64, or provide any requested n≥4 on the command line."
+  },
+  "artifact_file": "artifacts/aghilliotti-tangential-concurrence/proof.md",
+  "proof_file": "artifacts/aghilliotti-tangential-concurrence/Concurrence.lean",
+  "references": [
+    "https://fs.unm.edu/EightOpenProblemsGeometry.pdf",
+    "https://arxiv.org/pdf/1003.2153v4#page=2",
+    "https://github.com/Okidoki9903/unsolved-science/pull/715"
+  ]
+}
