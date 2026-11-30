@@ -4,13 +4,23 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (60)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (61)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits) · [Presentation history](https://github.com/aghilliotti/unsolved-science/blob/forms/individual-submissions/submission-forms/presentation-history.jsonl)
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
 ## Ready to submit
+
+### FORM-20789 · Solution: Ill-conditioned non-bursty DFT erasures
+
+**Points if merged** · 500 (solution)
+
+[PR #621](https://github.com/Okidoki9903/unsolved-science/pull/621) is a merged specification audit proposing contiguous-burst benchmarks. This result answers §4’s separate non-bursty existence question with a single mask for every coefficient permutation.
+
+Answers the existence question for poorly conditioned non-bursty erasure patterns in Ferreira, Santos and Afreixo, EUSIPCO 2004 §4. For every odd K≥3 and N=2K, a single common mask retains K samples with maximum cyclic erased run three. The first channel remains injective, but the two-channel Fourier frame bound ratio is at least K² for every coefficient permutation.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20789-nonburst-fourier-interleaver?expand=1&title=%5BFORM-20789%5D+Solution%3A+Ill-conditioned+non-bursty+DFT+erasures&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20789%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20789%2Faghilliotti-nonburst-fourier-interleaver.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AAnswers+the+existence+question+for+poorly+conditioned+non-bursty+erasure+patterns+in+Ferreira%2C+Santos+and+Afreixo%2C+EUSIPCO+2004+%C2%A74.+For+every+odd+K%E2%89%A53+and+N%3D2K%2C+a+single+common+mask+retains+K+samples+with+maximum+cyclic+erased+run+three.+The+first+channel+remains+injective%2C+but+the+two-channel+Fourier+frame+bound+ratio+is+at+least+K%C2%B2+for+every+coefficient+permutation.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20789%2Fartifacts%2Faghilliotti-nonburst-fourier-interleaver%2FErasure.lean%60.+Lean+certifies+the+%C2%A74+mask%2C+injectivity%2C+and+K%C2%B2+frame+ratio.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20789-nonburst-fourier-interleaver-form.md)
 
 ### FORM-21075 · Solution: Abobala’s cyclic MH games of orders eight and nine have no forcing winner
 

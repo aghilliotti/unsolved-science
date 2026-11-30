@@ -244,6 +244,10 @@
     "submit/form-21793-kannan": {
       "head": "dcd0bd6c2696fe8bd02d1602973730561d601453",
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
+    },
+    "submit/form-20789-nonburst-fourier-interleaver": {
+      "head": "516f092dbb9b07fbb4cb68c8feb3a304c18e330c",
+      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
