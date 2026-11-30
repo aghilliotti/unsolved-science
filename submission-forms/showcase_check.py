@@ -13,6 +13,7 @@ BASE_TESTS = {
     "tests/test_zenodo_publish.py": "zenodo_packaging_test",
     "tests/test_doi_registry.py": "doi_registry_test",
     "tests/test_mathlib_prep.py": "mathlib_prep_test",
+    "tests/test_empirical_track.py": "empirical_track_test",
 }
 
 
