@@ -12,6 +12,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-20486 · Solution: Padic affine counterexample to Problem 7
+
+[Copyable description](FORM-20486-padic-affine-class-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46485865271)
+
 ### FORM-21914 · Solution: Every decimal permuted-square orbit from N ≥ 10 reaches 18
 
 [Copyable description](FORM-21914-permuted-square-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46485517646)
