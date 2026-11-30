@@ -16,6 +16,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-20821 · Solution: Faithful finite-type criterion for tau-Prüfer rings
+
+[Copyable description](FORM-20821-tau-prufer-criteria-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46496540039)
+
 ### FORM-20399 · Solution: Classify monotone support counts of nonnegative matrix powers
 
 [Copyable description](FORM-20399-monotone-support-counts-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46497475984)
