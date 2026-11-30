@@ -368,7 +368,7 @@
     "ARXC-30163": "[PR #2162](https://github.com/Okidoki9903/unsolved-science/pull/2162) also resolves the same Conjecture 6.3. The checked fork evidence remains available.",
     "ARXM-30168": "[Upstream PR #2631](https://github.com/Okidoki9903/unsolved-science/pull/2631) addresses the same length-25 threshold in Jelisiejew’s Problem XXXV. Independent fork evidence is available.",
     "FORM-20124": "[Merged upstream PR #1003](https://github.com/Okidoki9903/unsolved-science/pull/1003) already proves the same order-27 threshold for Holtz–Schneider Problem 3a(i) under catalog alias ARXM-30020. The independently checked FORM-20124 branch remains available as research evidence.",
-    "FORM-20473": "**Held for catalog placement.** The independently reviewed proof settles the remaining c≥4 cases of Alex–Gutman’s edge-Mostar Conjecture 4.2. FORM-20473 names the published vertex-index result, and [merged PR #941](https://github.com/Okidoki9903/unsolved-science/pull/941) asks for a separate edge-index entry. An edge-specific ID or a maintainer ruling on the current ID is pending."
+    "FORM-20473": "**Held for catalog placement.** The independently reviewed proof settles the remaining c≥4 cases of Alex–Gutman’s edge-Mostar Conjecture 4.2. FORM-20473 names the published vertex-index result, and [merged PR #941](https://github.com/Okidoki9903/unsolved-science/pull/941) asks for a separate edge-index entry. We are holding this result from the submission queue until an edge-specific entry or maintainer guidance clarifies credit eligibility."
   },
   "unlisted_heads": {
     "ARXC-30020": "9b2f35b283dc0c27c19dd09e54221bd78b954c9b",
