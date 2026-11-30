@@ -1,4 +1,4 @@
-"""Check the three integer witnesses by two exact methods for each metric."""
+"""Check the integer witnesses by two exact methods for each metric."""
 
 from pathlib import Path
 
@@ -8,6 +8,8 @@ from exact import counts, side_masks
 
 
 EXPECTED = {
+    "n72_H223_C380901_patch.txt": (72, 223, 380901),
+    "n72_H223_C380901_sweep.txt": (72, 223, 380901),
     "n72_H220_C380901.txt": (72, 220, 380901),
     "n84_H273_C717249.txt": (84, 273, 717249),
     "n96_H323_C1238528.txt": (96, 323, 1238528),
@@ -23,7 +25,7 @@ def main():
         if direct != expected or independent != expected:
             raise SystemExit(f"{file}: {direct=} {independent=} {expected=}")
         n, halving, crossing = direct
-        print(f"{n} points, {halving} halving lines, {crossing} crossing pairs")
+        print(f"{file}: {n} points, {halving} halving lines, {crossing} crossing pairs")
 
 
 if __name__ == "__main__":
