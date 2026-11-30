@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20050",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Python 3"],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "Improves the explicit lower exponent for Open Problem 6 from 1/75 to 1/12. A binary regular expression of width 12k+64 first omits a word of length (3k+4)2^(k-1)+2.",
+  "proof_file": "artifacts/aghilliotti-binary-regexp-shortest-omission/SOLUTION.md",
+  "artifact_file": "artifacts/aghilliotti-binary-regexp-shortest-omission/verify.py",
+  "payload": {
+    "source_scope": "Ellul, Krawetz, Shallit and Wang, Regular Expressions: New Results and Open Problems, corrected 2005 edition, §5 Open Problem 6, which asks for a closed form or better upper and lower bounds on the longest shortest excluded word as a function of alphabetic width. Same-ID open spec audit #1060 at ca0dd5396f280f9f07b141c93e68fcaac711c984 proposes separate conversion benchmarks.",
+    "new_lower_bound": "For every k≥1, the expression uses only ordinary binary union, concatenation, Kleene star and epsilon. The proof characterizes all excluded words by a prefix-coded modular counter and gives the exact shortest exclusion and literal syntax-tree count. Duplicate unions pad the width to any n≥76.",
+    "upper_bound_attribution": "Martynova–Okhotin's Corollary 1, arXiv:2504.20555, supplies the existing upper bound 2^(n/2+O(sqrt(n log n))) via DFA determinization. The new claim is the improvement of the lower exponent, not a closed form or an improved upper.",
+    "verification": "An all-parameter written proof establishes both directions of the complement characterization. A dependency-free Python script independently expands the expression tree, compiles a Thompson epsilon-NFA and searches subsets for the first rejected binary word. It checks the exact width and the complete shortest word for k=1 through 8. No formal Lean proof is claimed."
+  },
+  "references": [
+    "https://cs.uwaterloo.ca/~shallit/Papers/re3.pdf#page=28",
+    "https://jalc.de/issues/2005/issue_10_4/abs-407.pdf",
+    "https://arxiv.org/abs/2504.20555",
+    "https://arxiv.org/abs/1609.03460",
+    "https://doi.org/10.1016/j.tcs.2026.116259",
+    "https://github.com/Okidoki9903/unsolved-science/pull/1060"
+  ]
+}
