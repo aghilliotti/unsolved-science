@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21731",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol"],
+  "date": "2026-11-30",
+  "summary": "Disproves Murase and Ohta's general assertion about simultaneous geometric convergence by constructing a computable real y between 2 and 3 whose powers are incompatible with powers of 2 in every Hausdorff group topology coarser than Euclidean.",
+  "payload": {
+    "source_question": "Murase and Ohta (1999), Remark 2, pp. 8–9, asking whether every two distinct complex bases of modulus greater than one admit simultaneous convergence to zero in a metrizable group topology coarser than Euclidean.",
+    "claim": "For a computable y in (2,3), there are increasing k_j and n_j with 2^(k_j)-y^(n_j) tending to 1 in Euclidean topology. The difference would also tend to 0 in any topology as requested, contradicting Hausdorff uniqueness. Bad second bases form a residual set. Separately, the named Hattori pair 2 and 3 admits an affirmative answer via Skresanov's prior theorem.",
+    "reproduction": "Use the nested rational intervals in the manuscript. Each interval test compares rational powers exactly and the density of the displayed roots proves termination and convergence.",
+    "proof": "artifacts/aghilliotti-incompatible-geometric-convergence/SOLUTION.md"
+  },
+  "proof_file": "artifacts/aghilliotti-incompatible-geometric-convergence/SOLUTION.md",
+  "references": [
+    "https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1107-2.pdf",
+    "https://dml.cz/handle/10338.dmlcz/132233",
+    "https://arxiv.org/abs/1911.11963",
+    "https://web.science.upjs.sk/jozefdobos/wp-content/uploads/2012/02/1996a.pdf"
+  ]
+}
