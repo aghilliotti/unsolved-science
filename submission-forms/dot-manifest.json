@@ -225,9 +225,8 @@
       ],
       "points_if_merged": 500,
       "separate_credit_review": true,
-      "fork_verification": "full_lean_pending",
-      "form": "FORM-20080-reciprocal-delay-basins-form.md",
-      "pending_fork_lean_run": "https://github.com/aghilliotti/unsolved-science/actions/runs/46507554988"
+      "fork_verification": "passed",
+      "form": "FORM-20080-reciprocal-delay-basins-form.md"
     },
     {
       "problem_id": "FORM-20609",

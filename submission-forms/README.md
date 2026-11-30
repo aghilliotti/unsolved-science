@@ -4,7 +4,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (25)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (26)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -41,10 +41,6 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 ### FORM-21880 · Solution: Exact criteria for ordered Clifford lifting
 
 [Copyable description](FORM-21880-clifford-lifting-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46509517143)
-
-### FORM-20080 · Solution: Open Problem 4.8.1: exact reciprocal-delay basins
-
-[Copyable description](FORM-20080-reciprocal-delay-basins-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46507554988)
 
 ## Recently submitted upstream
 
@@ -113,6 +109,18 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
 ## Ready for Dot
+
+### FORM-20080 · Solution: Open Problem 4.8.1: exact reciprocal-delay basins
+
+**Points if merged** · 500 (solution)
+
+Credit requires maintainer review of the named open problem under this catalog ID.
+
+[PR #1993](https://github.com/Okidoki9903/unsolved-science/pull/1993) audits the monograph-level entry and recommends archiving it. The catalog remains open, and this result answers Kulenović–Ladas Open Problem 4.8.1 on printed p. 64.
+
+For Kulenović and Ladas's Open Problem 4.8.1, a geometric-error series gives the phase-specific basin of every prescribed periodic solution of the two-delay reciprocal recurrence. The construction parametrizes the entire basin by one freely chosen normalized history per delay residue class.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20080-reciprocal-delay-basins?expand=1&title=%5BFORM-20080%5D+Solution%3A+Open+Problem+4.8.1%3A+exact+reciprocal-delay+basins&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20080%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20080%2Faghilliotti-reciprocal-delay-basins.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AFor+Kulenovi%C4%87+and+Ladas%27s+Open+Problem+4.8.1%2C+a+geometric-error+series+gives+the+phase-specific+basin+of+every+prescribed+periodic+solution+of+the+two-delay+reciprocal+recurrence.+The+construction+parametrizes+the+entire+basin+by+one+freely+chosen+normalized+history+per+delay+residue+class.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+From+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20080%2Fartifacts%2Faghilliotti-reciprocal-delay-basins%2FReciprocalBasin.lean%60.+Lean+checks+normalized+limits+and+basin+scaling.+Merged+spec+audit+%231993+recommends+archiving+the+card.+Scope+is+printed+Open+Problem+4.8.1.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20080-reciprocal-delay-basins-form.md)
 
 ### FORM-20031 · Solution: Nonunique regularly varying Daróczy solutions
 
