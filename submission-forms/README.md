@@ -4,351 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (37)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
-
-[Source audits (1)](ready-to-submit.md#source-audits)
-
-## Ready to submit
-
-### FORM-20646 · Solution: Nonseparability of fuzzy Gromov–Hausdorff spaces
-
-**Points if merged** · 500 (solution)
-
-[PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) is a Q2 spec audit. This result answers Q1 for the minimum t-norm and proves the attributed finite-net consequence in Q2.
-
-Q1 fails for the minimum t-norm even with arbitrary ambient fuzzy metric spaces. Q2 is the attributed Gregori–Romaguera finite-net corollary.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20646-fuzzy-gh-density-and-nonseparability?expand=1&title=%5BFORM-20646%5D+Solution%3A+Nonseparability+of+fuzzy+Gromov%E2%80%93Hausdorff+spaces&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20646%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20646%2Faghilliotti-fuzzy-gh-density-and-nonseparability.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AFor+the+minimum+t-norm%2C+Q1+has+a+negative+answer%3A+no+countable+family+approximates+all+compact+fuzzy+metric+spaces%2C+even+with+arbitrary+ambient+fuzzy+metric+spaces.+Q2+follows+from+the+attributed+finite-net+theorem.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20646%2Fartifacts%2Faghilliotti-fuzzy-gh-density-and-nonseparability%2FFuzzyGH.lean%60.+Lean+checks+both+statements.+Q2+uses+published+Gregori%E2%80%93Romaguera+finite+nets.+%231840+is+a+Q2+spec+audit.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20646-fuzzy-gh-density-and-nonseparability-form.md)
-
-### FORM-20394 · Solution: Disprove the Dynamical Norm Conjecture
-
-**Points if merged** · 500 (solution)
-
-[PR #1803](https://github.com/Okidoki9903/unsolved-science/pull/1803) audits Problem 9. This result gives a counterexample to the distinct Dynamical Norm Conjecture in Problem 13.
-
-Disproves Akiyama's Dynamical Norm Conjecture, Problem 13. A non-simple Parry number with minimal preperiod 3 and period 15 has absolute algebraic norm 236 and the conjectured digit difference 472.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20394-dynamical-norm?expand=1&title=%5BFORM-20394%5D+Solution%3A+Disprove+the+Dynamical+Norm+Conjecture&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20394%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20394%2Faghilliotti-dynamical-norm.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+exact%0A%0A%23%23%23+Summary%0ADisproves+Akiyama%27s+Dynamical+Norm+Conjecture%2C+Problem+13.+A+non-simple+Parry+number+with+minimal+preperiod+3+and+period+15+has+absolute+algebraic+norm+236+and+the+conjectured+digit+difference+472.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+verify.py%60+in+the+artifact+directory.+%5BProblem+13%2C+printed+p.+8%5D%28https%3A%2F%2Fwww.numdam.org%2Fitem%2F10.5802%2Facirm.2.pdf%23page%3D7%29.+%231803+audits+Problem+9.+Integer%2C+rational+and+finite-field+checks+verify+the+witness.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20394-dynamical-norm-form.md)
-
-### FORM-21908 · Solution: The Cauchy limit for Nörlund polynomial zeros
-
-**Points if merged** · 500 (solution)
-
-[PR #792](https://github.com/Okidoki9903/unsolved-science/pull/792) audits the separate §12.1 zero-locus conjecture. This result answers the §12.2 limiting Cauchy law.
-
-Proves Oury’s §12.2 Cauchy zero law for every fixed positive integer order of the Nörlund polynomials. The CDF converges at every real cutoff, with uniform error O(p^(-1/2)) proved in writing.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21908-norlund-cauchy-zero-law?expand=1&title=%5BFORM-21908%5D+Solution%3A+The+Cauchy+limit+for+N%C3%B6rlund+polynomial+zeros&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21908%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21908%2Faghilliotti-norlund-cauchy-zero-law.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AProves+Oury%E2%80%99s+%C2%A712.2+Cauchy+zero+law+for+every+fixed+positive+integer+order+of+the+N%C3%B6rlund+polynomials.+The+CDF+converges+at+every+real+cutoff%2C+with+uniform+error+O%28p%5E%28-1%2F2%29%29+proved+in+writing.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21908%2Fartifacts%2Faghilliotti-norlund-cauchy-zero-law%2FRootGrid.lean%60.+Oury+%C2%A712.2+p43.+Lean+checks+exact+Cauchy+CDF+limit+for+the+source+finite-difference+roots%2C+conditional+on+published+KTV+Prop.+2.5+degree%2C+line+and+simplicity+facts+mapped+in+manuscript.+L%C3%B3pez%E2%80%93Temme+credited.+%23792+treats+%C2%A712.1+instead.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21908-norlund-cauchy-zero-law-form.md)
-
-### FORM-20050 · Solution: Improve binary regular expression omission bound
-
-**Points if merged** · 500 (solution)
-
-[PR #1060](https://github.com/Okidoki9903/unsolved-science/pull/1060) is a spec audit of the separate B1 conversion question. This result improves the lower exponent in Open Problem 6.
-
-Improves the explicit lower exponent for Open Problem 6 from 1/75 to 1/12. A binary regular expression of width 12k+64 first omits a word of length (3k+4)2^(k-1)+2.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20050-binary-regexp-shortest-omission?expand=1&title=%5BFORM-20050%5D+Solution%3A+Improve+binary+regular+expression+omission+bound&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20050%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20050%2Faghilliotti-binary-regexp-shortest-omission.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+3%0A%0A%23%23%23+Summary%0AImproves+the+explicit+lower+exponent+for+Open+Problem+6+from+1%2F75+to+1%2F12.+A+binary+regular+expression+of+width+12k%2B64+first+omits+a+word+of+length+%283k%2B4%292%5E%28k-1%29%2B2.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Open+Problem+6+asks+for+improved+bounds.+New+lower+proof+handles+all+k%2C+with+exact+Thompson+BFS+checks+for+k%3D1%E2%80%938.+Martynova%E2%80%93Okhotin+supply+the+existing+upper+bound.+%231060+is+a+separate+open+conversion+spec+audit.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20050-binary-regexp-shortest-omission-form.md)
-
-### FORM-20304 · Solution: A gap in both Hölder extension spectra
-
-**Points if merged** · 500 (solution)
-
-Disproves both metric-space interval assertions in Problem 5.5. The separate Banach-space question remains open.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20304-holder-spectrum?expand=1&title=%5BFORM-20304%5D+Solution%3A+A+gap+in+both+H%C3%B6lder+extension+spectra&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20304%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20304%2Faghilliotti-holder-spectrum.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0ADisproves+both+interval+assertions+in+Problem+5.5+for+metric+spaces.+At+C%3D101%2F100%2C+the+four-point+subset+%7B0%2C1%2C2%2C4%7D+of+the+line+and+a+circle+yield+two+extension+spectra+that+contain+one+small+exponent+and+1+but+omit+1%2F2.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20304%2Fartifacts%2Faghilliotti-holder-spectrum%2FHolderSpectrum.lean%60.+Lean+quantifies+over+all+partial+maps+at+the+included+exponents.+The+separate+Banach-space+case+remains+open.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20304-holder-spectrum-form.md)
-
-### FORM-20978 · Solution: Square integrability of the Euclidean fractional walk kernel
-
-**Points if merged** · 500 (solution)
-
-Solves Surgailis’s Problem 1. The regular Euclidean fractional walk kernel is square-integrable exactly when its weighted characteristic-function energy is finite. The zero-step atom is singular.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20978-spatial-fractional-kernel?expand=1&title=%5BFORM-20978%5D+Solution%3A+Square+integrability+of+the+Euclidean+fractional+walk+kernel&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20978%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20978%2Faghilliotti-spatial-fractional-kernel.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0ASolves+Surgailis%E2%80%99s+Problem+1.+The+regular+Euclidean+fractional+walk+kernel+is+square-integrable+exactly+when+its+weighted+characteristic-function+energy+is+finite.+The+zero-step+atom+is+singular.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20978%2Fartifacts%2Faghilliotti-spatial-fractional-kernel%2FEuclideanAbel.lean%60.+Surgailis+%C2%A72+Problem+1.+Lean+checks+the+Abel+series%2C+L%C2%B2+criterion+and+singular+atom.+Credits+lattice+prior+work.+Written+proof+adds+sharp+drift+thresholds.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20978-spatial-fractional-kernel-form.md)
-
-### FORM-20430 · Solution: Closure of Seddik's adjoint norm comparison
-
-**Points if merged** · 500 (solution)
-
-Classifies Seddik's Problem 3, equation (20). The inequality holds for every bounded test operator exactly when the invertible operator is a nonzero complex scalar multiple of a unitary or self-adjoint operator.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20430-adjoint-norm-comparison?expand=1&title=%5BFORM-20430%5D+Solution%3A+Closure+of+Seddik%27s+adjoint+norm+comparison&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20430%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20430%2Faghilliotti-adjoint-norm-comparison.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AClassifies+Seddik%27s+Problem+3%2C+equation+%2820%29.+The+inequality+holds+for+every+bounded+test+operator+exactly+when+the+invertible+operator+is+a+nonzero+complex+scalar+multiple+of+a+unitary+or+self-adjoint+operator.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20430%2Fartifacts%2Faghilliotti-adjoint-norm-comparison%2FSeddikComparison.lean%60.+Lean+proves+Eq.+%2820%29+in+both+directions+on+arbitrary+complex+Hilbert+spaces.+Earlier+classifications%2C+including+Seddik%27s+%2819%29%2C+are+credited.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20430-adjoint-norm-comparison-form.md)
-
-### ARXC-30104 · Solution: Classify geodetic Petersen subdivisions
-
-**Points if merged** · 500 (solution)
-
-[PR #1333](https://github.com/Okidoki9903/unsolved-science/pull/1333) audits the exact counting conventions. This result proves the §3.B.1 labelled formula and the Petersen case of §3.A.
-
-Classifies all geodetic Petersen subdivisions by six nonnegative matching weights. At every diameter d ≥ 2 there are binomial(d+3,5) fixed-core assignments, resolving Frasser §3.B.1 and the Petersen case of §3.A.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxc-30104-geodetic-petersen-all-diameters?expand=1&title=%5BARXC-30104%5D+Solution%3A+Classify+geodetic+Petersen+subdivisions&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXC-30104%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXC-30104%2Faghilliotti-geodetic-petersen-all-diameters.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+3%0A%0A%23%23%23+Summary%0AClassifies+all+geodetic+Petersen+subdivisions+by+six+nonnegative+matching+weights.+At+every+diameter+d+%E2%89%A5+2+there+are+binomial%28d%2B3%2C5%29+fixed-core+assignments%2C+resolving+Frasser+%C2%A73.B.1+and+the+Petersen+case+of+%C2%A73.A.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Open+audit+%231333+clarifies+the+fixed-core+count.+Two+exact+tree+checks+exclude+all+18+noncanonical+profiles.+The+manuscript+proves+the+reduction+and+all+diameters%2C+with+12+unlabeled+types+at+d%3D8.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](ARXC-30104-geodetic-petersen-all-diameters-form.md)
-
-### FORM-20539 · Solution: Sharp conditions for the power integral inequality
-
-**Points if merged** · 500 (solution)
-
-For α,β>0, Nchama's Open Problem 1 holds for all f≥x−a iff λ≤p and I^λ≤I. For unrestricted positive f it holds iff λ=p and I≤1. Here p=(α+β)/β and I=(b-a)^(α+β+1)/(α+β+1).
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20539-sharp-power-integral-conditions?expand=1&title=%5BFORM-20539%5D+Solution%3A+Sharp+conditions+for+the+power+integral+inequality&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20539%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20539%2Faghilliotti-sharp-power-integral-conditions.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AFor+%CE%B1%2C%CE%B2%3E0%2C+Nchama%27s+Open+Problem+1+holds+for+all+f%E2%89%A5x%E2%88%92a+iff+%CE%BB%E2%89%A4p+and+I%5E%CE%BB%E2%89%A4I.+For+unrestricted+positive+f+it+holds+iff+%CE%BB%3Dp+and+I%E2%89%A41.+Here+p%3D%28%CE%B1%2B%CE%B2%29%2F%CE%B2+and+I%3D%28b-a%29%5E%28%CE%B1%2B%CE%B2%2B1%29%2F%28%CE%B1%2B%CE%B2%2B1%29.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Named+source+question+addressed+in+the+stated+domain.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20539%2Fartifacts%2Faghilliotti-sharp-power-integral-conditions%2FSharpIntegral.lean%60.+Credits+Chai-Zhao-Du.+Refutes+Kashuri-Liko+%282016%29+with+12%3C16.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20539-sharp-power-integral-conditions-form.md)
-
-### FORM-20215 · Solution: Disprove both noncommutative LFED assertions
-
-**Points if merged** · 500 (solution)
-
-[PR #1803](https://github.com/Okidoki9903/unsolved-science/pull/1803) specifies Conjecture 1.5 for ordinary and E-derivations. This result disproves both clauses.
-
-Disproves both clauses of the characteristic-zero LFED conjecture. On 2-by-2 rational Laurent matrices, the Euler derivation and identity minus dilation share a constant-term kernel that fails the Mathieu property.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20215-laurent-lfed?expand=1&title=%5BFORM-20215%5D+Solution%3A+Disprove+both+noncommutative+LFED+assertions&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20215%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20215%2Faghilliotti-laurent-lfed.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0ADisproves+both+clauses+of+the+characteristic-zero+LFED+conjecture.+On+2-by-2+rational+Laurent+matrices%2C+the+Euler+derivation+and+identity+minus+dilation+share+a+constant-term+kernel+that+fails+the+Mathieu+property.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20215%2Fartifacts%2Faghilliotti-laurent-lfed%2FLaurentImage.lean%60.+Lean+verifies+both+map-class+disproofs.+The+fixture+adapts+Liu%27s+Theorem+3.1+from+the+scalar+trace+to+the+matrix-valued+kernel.+%231803+audits+Conjecture+1.5.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20215-laurent-lfed-form.md)
-
-### FORM-20986 · Solution: The sixth-power zeta-tail floor for every index
-
-**Points if merged** · 500 (solution)
-
-Proves Xu–Zhang–Chen’s sixth-power reciprocal zeta-tail floor formula for every positive index. The uncorrected polynomial first stabilizes at 782.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20986-sixth-power-zeta-tail?expand=1&title=%5BFORM-20986%5D+Solution%3A+The+sixth-power+zeta-tail+floor+for+every+index&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20986%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20986%2Faghilliotti-sixth-power-zeta-tail.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0AProves+Xu%E2%80%93Zhang%E2%80%93Chen%E2%80%99s+sixth-power+reciprocal+zeta-tail+floor+formula+for+every+positive+index.+The+uncorrected+polynomial+first+stabilizes+at+782.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20986%2Fartifacts%2Faghilliotti-sixth-power-zeta-tail%2FZetaSix.lean%60.+Remark+4.2+eq.+%284.19%29%2C+all+positive+n+at+s%3D6.+Lean+checks+the+literal+real+series%2C+rational+enclosure%2C+812+finite+cases+and+sharp+threshold+782.+Hwang%E2%80%93Song+and+Knyszewski+receive+credit+for+the+earlier+eventual+formulas.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20986-sixth-power-zeta-tail-form.md)
-
-### FORM-20090 · Solution: Two extensions of a six-arc with fixed Segre exponent
-
-**Points if merged** · 500 (solution)
-
-Two distinct 33-arcs of the same fixed exponent-four projective type share a six-arc in PG(3,32), refuting fixed-exponent uniqueness in Hirschfeld–Thas §4.10(e).
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20090-two-segre-arc-extensions?expand=1&title=%5BFORM-20090%5D+Solution%3A+Two+extensions+of+a+six-arc+with+fixed+Segre+exponent&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20090%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20090%2Faghilliotti-two-segre-arc-extensions.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Python+exact%0A%0A%23%23%23+Summary%0ATwo+distinct+33-arcs+of+the+same+fixed+exponent-four+projective+type+share+a+six-arc+in+PG%283%2C32%29%2C+refuting+fixed-exponent+uniqueness+in+Hirschfeld%E2%80%93Thas+%C2%A74.10%28e%29.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+python3+verify.py+to+check+every+finite+predicate.+Both+extensions+use+fixed+exponent+four.+Classical+inequivalence+with+the+twisted+cubic+and+the+unique+twisted+cubic+through+six+points+already+refute+unrestricted+uniqueness+across+different+exponents.+This+witness+establishes+the+stronger+fixed-exponent+failure.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20090-two-segre-arc-extensions-form.md)
-
-### FORM-20985 · Solution: An infinite envelope fiber for a Bochner tube at infinity
-
-**Points if merged** · 500 (solution)
-
-[PR #1860](https://github.com/Okidoki9903/unsolved-science/pull/1860) specifies the two open traits in Question 2.3. This result gives an infinite-fiber counterexample to both.
-
-Answers both parts of Hazra's Open Question 2.3 negatively. A Bochner tube at infinity in C³ with a round-ball tube type has an infinite envelope fiber.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20985-bochner-tube-infinity?expand=1&title=%5BFORM-20985%5D+Solution%3A+An+infinite+envelope+fiber+for+a+Bochner+tube+at+infinity&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20985%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20985%2Faghilliotti-bochner-tube-infinity.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AAnswers+both+parts+of+Hazra%27s+Open+Question+2.3+negatively.+A+Bochner+tube+at+infinity+in+C%C2%B3+with+a+round-ball+tube+type+has+an+infinite+envelope+fiber.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20985%2Fartifacts%2Faghilliotti-bochner-tube-infinity%2FTubeGeometry.lean%60.+Written+proof+with+auxiliary+Lean+geometry%2Flogarithm+patch+and+fiber-injection+checks.+Uses+Hazra%E2%80%93Porten+Lemma+2.3+for+the+bounded+seed+and+Nemirovskii%E2%80%93Shafikov+Lemma+2.1+for+map+extension.+Source+permits+n%E2%89%A52+and+the+witness+is+in+C%C2%B3.+%231860+is+an+open+spec+audit+of+Q2.3.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20985-bochner-tube-infinity-form.md)
-
-### FORM-20133 · Solution: Disprove the fuzzy partition integer-ratio conjecture
-
-**Points if merged** · 500 (solution)
-
-Disproves Problem 7.1. A continuous normal generating kernel satisfies integral symmetry (5) and gives a generalized uniform fuzzy partition with nonintegral bandwidth-to-shift ratio 3/2.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20133-fuzzy-partition?expand=1&title=%5BFORM-20133%5D+Solution%3A+Disprove+the+fuzzy+partition+integer-ratio+conjecture&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20133%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20133%2Faghilliotti-noninteger-fuzzy-partition.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0ADisproves+Problem+7.1.+A+continuous+normal+generating+kernel+satisfies+integral+symmetry+%285%29+and+gives+a+generalized+uniform+fuzzy+partition+with+nonintegral+bandwidth-to-shift+ratio+3%2F2.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20133%2Fartifacts%2Faghilliotti-noninteger-fuzzy-partition%2FCounterexample.lean%60.+Lean+verifies+the+full+h%2Fr%3D3%2F2+counterexample.+The+manuscript+restores+the+integer-ratio+iff+under+interior+differentiability+and+a+nonzero+right+derivative+at+zero.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20133-noninteger-fuzzy-partition-form.md)
-
-### FORM-20705 · Solution: Principal-block test for the separating dual cones
-
-**Points if merged** · 500 (solution)
-
-[PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) audits the separate primal membership test in Problem 1. This result answers Problems 2 and 3 on the dual and moments.
-
-An exact principal-block description of the separating dual cones and their homogeneous moment interpretation.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20705-toric-dual-block-test?expand=1&title=%5BFORM-20705%5D+Solution%3A+Principal-block+test+for+the+separating+dual+cones&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20705%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20705%2Faghilliotti-toric-dual-block-test.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0AAn+exact+principal-block+description+of+the+separating+dual+cones+and+their+homogeneous+moment+interpretation.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20705%2Fartifacts%2Faghilliotti-toric-dual-block-test%2FCylinder.lean%60.+Source+%C2%A73.2+Open+Problems+2%E2%80%933.+Lean+checks+the+full+PSD+plus+toric-core+atom+equivalence+for+finite+cylinders.+The+manuscript+derives+the+dual+test+and+sharp+atom+count.+Exact+Python+replays+the+ternary+sextic+example.+%231840+audits+distinct+Problem+1.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20705-toric-dual-block-test-form.md)
-
-### FORM-20199 · Solution: Characterize testing sets for the directional index
-
-**Points if merged** · 500 (solution)
-
-[PR #1803](https://github.com/Okidoki9903/unsolved-science/pull/1803) audits the separate Problem 6. This result gives the sharp testing-set criterion in Problem 12.
-
-Solves Bandura and Skaskiv’s Problem 12. A set determines every entire function’s directional L-index for every positive continuous weight exactly when its union of direction lines is dense.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20199-directional-index-testing-sets?expand=1&title=%5BFORM-20199%5D+Solution%3A+Characterize+testing+sets+for+the+directional+index&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20199%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20199%2Faghilliotti-directional-index-testing-sets.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ABandura-Skaskiv+Problem+12.+Universal+exact+sampling+of+the+directional+L-index+holds+exactly+when+the+tested+direction+lines+have+dense+union.+A+missed+open+set+allows+a+positive+continuous+weight+with+sampled+index+zero+and+global+index+one.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20199%2Fartifacts%2Faghilliotti-directional-index-testing-sets%2FDirectionalIndex.lean%60.+Lean+checks+the+slice+derivatives+and+sharp+0-versus-1+gap.+Credits+2008+sufficiency.+%231803+audits+Problem+6.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20199-directional-index-testing-sets-form.md)
-
-### FORM-21959 · Solution: Sharp fractional-integral ratio conditions
-
-**Points if merged** · 500 (solution)
-
-For α>0 and μ>−1, Dahmani–Metakkel El Ard (28) holds for every positive continuous f and every t>0 iff d=0 or both μ=0 and dδ≥0, where d=β−γ. An exact example refutes the 2012 proposed answer.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21959-fractional-integral-ratio-conditions?expand=1&title=%5BFORM-21959%5D+Solution%3A+Sharp+fractional-integral+ratio+conditions&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21959%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21959%2Faghilliotti-fractional-integral-ratio-sharp.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AFor+%CE%B1%3E0+and+%CE%BC%3E%E2%88%921%2C+Dahmani%E2%80%93Metakkel+El+Ard+%2828%29+holds+for+every+positive+continuous+f+and+every+t%3E0+iff+d%3D0+or+both+%CE%BC%3D0+and+d%CE%B4%E2%89%A50%2C+where+d%3D%CE%B2%E2%88%92%CE%B3.+An+exact+example+refutes+the+2012+proposed+answer.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21959%2Fartifacts%2Faghilliotti-fractional-integral-ratio-sharp%2FFractional.lean%60.+Source+%C2%A74+p.45.+Lean+checks+continuous+ramp+necessity+and+the+exact+2012+counterexample.+The+manuscript+identifies+the+kernel+and+proves+sufficiency.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21959-fractional-integral-ratio-sharp-form.md)
-
-### FORM-20702 · Solution: Characterize hole-cyclically orientable graphs by incidence bipartiteness
-
-**Points if merged** · 500 (solution)
-
-[PR #1857](https://github.com/Okidoki9903/unsolved-science/pull/1857) audits the separate printed p. 13 edge-color multiplicity question. This result answers the p. 9 orientation-free characterization.
-
-Answers Beisegel's GROW 2024 p. 9 Problem 1. A graph is hole-cyclically orientable exactly when its undirected incidence graph joined at chordless-cycle corners is bipartite.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20702-hole-cyclic-incidence-characterization?expand=1&title=%5BFORM-20702%5D+Solution%3A+Characterize+hole-cyclically+orientable+graphs+by+incidence+bipartiteness&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20702%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20702%2Faghilliotti-hole-cyclic-incidence-characterization.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%2C+Python+3%0A%0A%23%23%23+Summary%0AAnswers+Beisegel%27s+GROW+2024+p.+9+Problem+1.+A+graph+is+hole-cyclically+orientable+exactly+when+its+undirected+incidence+graph+joined+at+chordless-cycle+corners+is+bipartite.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20702%2Fartifacts%2Faghilliotti-hole-cyclic-incidence-characterization%2FIncidence.lean%60+from+the+repo+root.+The+manuscript+gives+polynomial+recognition.+Linear+recognition+stays+open.+Prior+%231857+audits+p.+13+edge-color+multiplicities.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20702-hole-cyclic-incidence-characterization-form.md)
-
-### FORM-20092 · Solution: Disprove weak Picard remetrization on a compact square
-
-**Points if merged** · 500 (solution)
-
-Disproves Open question 2D. A continuous map of the compact square has its fixed set as the intersection of its iterated images, yet no topologically equivalent scalar metric makes its successive orbit steps contract geometrically.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20092-compact-remetrization?expand=1&title=%5BFORM-20092%5D+Solution%3A+Disprove+weak+Picard+remetrization+on+a+compact+square&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20092%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20092%2Faghilliotti-compact-weak-picard-counterexample.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0ADisproves+Open+question+2D.+A+continuous+map+of+the+compact+square+has+its+fixed+set+as+the+intersection+of+its+iterated+images%2C+yet+no+topologically+equivalent+scalar+metric+makes+its+successive+orbit+steps+contract+geometrically.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile%60+on+the+bundled+ReMetric.lean.+%60WeakPicard2D.counterexample%60+proves+the+full+negative+answer+to+Open+question+2D+%28p.+19%29%2C+keeping+the+specified+cone+K.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20092-compact-weak-picard-counterexample-form.md)
-
-### FORM-20522 · Solution: Weakly convergent increasing nets force cone normality
-
-**Points if merged** · 500 (solution)
-
-[PR #1809](https://github.com/Okidoki9903/unsolved-science/pull/1809) audits the separate Problem 2.5. This result answers Open Problem 6.2 on normal cones and weakly convergent increasing nets.
-
-Answers Glück's Open Problem 6.2. Lean constructs a norm-one increasing net converging weakly to zero in every ordered Banach space with a nonnormal cone.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20522-normality-from-weak-nets?expand=1&title=%5BFORM-20522%5D+Solution%3A+Weakly+convergent+increasing+nets+force+cone+normality&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20522%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20522%2Faghilliotti-normality-from-weak-nets.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AAnswers+Gl%C3%BCck%27s+Open+Problem+6.2.+Lean+constructs+a+norm-one+increasing+net+converging+weakly+to+zero+in+every+ordered+Banach+space+with+a+nonnormal+cone.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20522%2Fartifacts%2Faghilliotti-normality-from-weak-nets%2FWeakNets.lean%60.+The+final+theorem+uses+Mathlib%27s+weak+topology+and+includes+the+norm-bounded+variant.+Upstream+%231809+audits+the+distinct+Problem+2.5.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20522-normality-from-weak-nets-form.md)
-
-### FORM-20740 · Solution: Determine the directed geodesic diameter of Hamming graphs
-
-**Points if merged** · 500 (solution)
-
-Solves Protasov's Problem 7. In the Cartesian product of m complete graphs of order n, every orientation admits a directed geodesic of length min(m,n−1), and an explicit modular-color orientation admits no longer one.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20740-hamming-directed-diameter?expand=1&title=%5BFORM-20740%5D+Solution%3A+Determine+the+directed+geodesic+diameter+of+Hamming+graphs&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20740%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20740%2Faghilliotti-hamming-directed-diameter.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ASolves+Protasov%27s+Problem+7.+In+the+Cartesian+product+of+m+complete+graphs+of+order+n%2C+every+orientation+admits+a+directed+geodesic+of+length+min%28m%2Cn%E2%88%921%29%2C+and+an+explicit+modular-color+orientation+admits+no+longer+one.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20740%2Fartifacts%2Faghilliotti-hamming-directed-diameter%2FHammingDiameter.lean%60.+Lean+checks+the+exact+shortest-path+lower+bound+and+sharp+orientation.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20740-hamming-directed-diameter-form.md)
-
-### FORM-21901 · Solution: Empty tangent-bundle resolvent in a compact CAT(0) space
-
-**Points if merged** · 500 (solution)
-
-[PR #1860](https://github.com/Okidoki9903/unsolved-science/pull/1860) distinguishes the known A/B counterexamples and special Approach C settings and poses the remaining C question. This result disproves surjectivity for Approach C.
-
-Answers Question 1, Approach C, negatively. In a compact CAT(0) space made by gluing Euclidean pages, three monotone tangent vectors force an empty resolvent at the origin in every maximal extension.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21901-cat0-tangent-minty-counterexample?expand=1&title=%5BFORM-21901%5D+Solution%3A+Empty+tangent-bundle+resolvent+in+a+compact+CAT%280%29+space&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21901%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21901%2Faghilliotti-cat0-tangent-minty-counterexample.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%0A%0A%23%23%23+Summary%0AAnswers+Question+1%2C+Approach+C%2C+negatively.+In+a+compact+CAT%280%29+space+made+by+gluing+Euclidean+pages%2C+three+monotone+tangent+vectors+force+an+empty+resolvent+at+the+origin+in+every+maximal+extension.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21901%2Fartifacts%2Faghilliotti-cat0-tangent-minty-counterexample%2FCoordinates.lean%60.+Written+geometry+with+exact+Lean+coordinate+certificate.+Question+1%2C+Approach+C.+Related+%231860+is+a+source+audit.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21901-cat0-tangent-minty-counterexample-form.md)
-
-### FORM-21076 · Solution: Refute reconstruction from coprime power subgroups
-
-**Points if merged** · 500 (solution)
-
-Disproves Shtawzen’s Conjecture 1. Two nonisomorphic groups of order 294 have isomorphic actual square subgroups and isomorphic actual cube subgroups.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21076-monic-group-power-subgroups?expand=1&title=%5BFORM-21076%5D+Solution%3A+Refute+reconstruction+from+coprime+power+subgroups&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21076%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21076%2Faghilliotti-monic-group-power-subgroups.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0ADisproves+Shtawzen%E2%80%99s+Conjecture+1.+Two+nonisomorphic+groups+of+order+294+have+isomorphic+actual+square+subgroups+and+isomorphic+actual+cube+subgroups.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+python3+verify.py+in+the+artifact+directory.+Lean+checks+actual+power+images+and+both+isomorphisms%2C+and+disproves+ambient+isomorphism.+Conjecture+1+only.+Gardam+is+credited+in+the+proof.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21076-monic-group-power-subgroups-form.md)
-
-### FORM-21202 · Solution: Classify finite groups satisfying the subgroup-exponent bound
-
-**Points if merged** · 500 (solution)
-
-Solves Tărnăuceanu’s Problems 1 and 2. The finite groups meeting the subgroup-exponent bound are exactly the cyclic groups of deficient or perfect order, and this class is closed under subgroups and quotients.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21202-subgroup-exponent-classification?expand=1&title=%5BFORM-21202%5D+Solution%3A+Classify+finite+groups+satisfying+the+subgroup-exponent+bound&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21202%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21202%2Faghilliotti-subgroup-exponent-classification.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ASolves+T%C4%83rn%C4%83uceanu%E2%80%99s+Problems+1+and+2.+The+finite+groups+meeting+the+subgroup-exponent+bound+are+exactly+the+cyclic+groups+of+deficient+or+perfect+order%2C+and+this+class+is+closed+under+subgroups+and+quotients.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21202%2Fartifacts%2Faghilliotti-subgroup-exponent-classification%2FExponentCount.lean%60.+Lean+proves+the+classification+and+closure+under+subgroups+and+quotients.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21202-subgroup-exponent-classification-form.md)
-
-### FORM-21935 · Solution: Sharp residual stability for double-averaged orbital maps
-
-**Points if merged** · 500 (solution)
-
-Solves Filomat §4 for positive second weights. Sharp original-equation residual bounds hold for both strongly decreasing quadratic and weighted weak convex orbital maps. Uniqueness gives well-posedness.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21935-positive-weight-orbital-stability?expand=1&title=%5BFORM-21935%5D+Solution%3A+Sharp+residual+stability+for+double-averaged+orbital+maps&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21935%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21935%2Faghilliotti-positive-weight-orbital-stability.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ASolves+Filomat+%C2%A74+for+positive+second+weights.+Sharp+original-equation+residual+bounds+hold+for+both+strongly+decreasing+quadratic+and+weighted+weak+convex+orbital+maps.+Uniqueness+gives+well-posedness.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21935%2Fartifacts%2Faghilliotti-positive-weight-orbital-stability%2FOrbitalStability.lean%60.+Lean+checks+both+sharp+bounds+and+well-posedness.+Published+averaged-equation+results+are+credited+in+the+proof.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21935-positive-weight-orbital-stability-form.md)
-
-### FORM-20586 · Solution: Gaussian zeros violate the upper-density bound
-
-**Points if merged** · 500 (solution)
-
-[PR #1809](https://github.com/Okidoki9903/unsolved-science/pull/1809) audits Problem 2.4 and lists Problem 4.12 as a distinct open question. This result disproves the inequality in Problem 4.12.
-
-Lean disproves Gröchenig's Problem 4.12. An explicit bounded Gaussian shift series has upper zero density at least 2 and upper coefficient sign-change density at most 3/2.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20586-separated-gaussian-zero-density?expand=1&title=%5BFORM-20586%5D+Solution%3A+Gaussian+zeros+violate+the+upper-density+bound&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20586%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20586%2Faghilliotti-separated-gaussian-zero-density.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ALean+disproves+Gr%C3%B6chenig%27s+Problem+4.12.+An+explicit+bounded+Gaussian+shift+series+has+upper+zero+density+at+least+2+and+upper+coefficient+sign-change+density+at+most+3%2F2.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20586%2Fartifacts%2Faghilliotti-separated-gaussian-zero-density%2FGaussianDensity.lean%60.+Lean+checks+the+recorded+density+reversal.+The+sharper+densities+are+written.+PR+%231809+audits+P2.4.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20586-separated-gaussian-zero-density-form.md)
-
-### FORM-20794 · Solution: Dreidel first-ruin moment ratio counterexample
-
-**Points if merged** · 500 (solution)
-
-Refutes Banderier's Dreidel Conjecture 3. Under the printed first-ruin rules, two players starting with three tokens give E[T]^2/Var(T) = 1374778084/1023145823, distinct from 2/3.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20794-dreidel-first-ruin-ratio-exact?expand=1&title=%5BFORM-20794%5D+Solution%3A+Dreidel+first-ruin+moment+ratio+counterexample&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20794%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20794%2Faghilliotti-dreidel-first-ruin-ratio.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0ARefutes+Banderier%27s+Dreidel+Conjecture+3.+Under+the+printed+first-ruin+rules%2C+two+players+starting+with+three+tokens+give+E%5BT%5D%5E2%2FVar%28T%29+%3D+1374778084%2F1023145823%2C+distinct+from+2%2F3.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+python3+check.py+from+the+artifact+directory+to+replay+both+exact+finite+moment+systems.+Item+6%2C+V2%2C+Conjecture+3.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20794-dreidel-first-ruin-ratio-form.md)
-
-### FORM-20733 · Solution: Disprove the lagged Borel–Cantelli implication for m ≥ 3
-
-**Points if merged** · 500 (solution)
-
-Disproves Chandra and Rosalsky’s lagged summability implication for every open lag m ≥ 3. Lean verifies measurable events whose lagged product series converges and whose two marginal series both diverge.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20733-lagged-borel-cantelli?expand=1&title=%5BFORM-20733%5D+Solution%3A+Disprove+the+lagged+Borel%E2%80%93Cantelli+implication+for+m+%E2%89%A5+3&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20733%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20733%2Faghilliotti-lagged-borel-cantelli.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ADisproves+Chandra+and+Rosalsky%E2%80%99s+lagged+summability+implication+for+every+open+lag+m+%E2%89%A5+3.+Lean+verifies+measurable+events+whose+lagged+product+series+converges+and+whose+two+marginal+series+both+diverge.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20733%2Fartifacts%2Faghilliotti-lagged-borel-cantelli%2FLaggedSummability.lean%60.+Lean+verifies+measurable+interval+events+with+summable+lag+products+and+both+divergent+marginal+series.+The+exact+question+is+in+the+DOI-linked+abstract.+The+article+body+was+unavailable.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20733-lagged-borel-cantelli-form.md)
-
-### FORM-20701 · Solution: Super edge-magic labels for Swita’s even-square cycle books
-
-**Points if merged** · 500 (solution)
-
-[PR #957](https://github.com/Okidoki9903/unsolved-science/pull/957) treats Problem 2 on odd-square obstructions. This result answers Problem 1 on even-square labels.
-
-Solves Swita et al.'s Problem 1. Every mixed cycle book with 2r square pages and b triangular pages has a super edge-magic total labeling when r,b are positive. The explicit magic constant is 11r+3b+6.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20701-even-cycle-book-labels?expand=1&title=%5BFORM-20701%5D+Solution%3A+Super+edge-magic+labels+for+Swita%E2%80%99s+even-square+cycle+books&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20701%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20701%2Faghilliotti-even-cycle-book-labels.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%2C+Python+3%0A%0A%23%23%23+Summary%0ASolves+Swita+et+al.%27s+Problem+1.+Every+mixed+cycle+book+with+2r+square+pages+and+b+triangular+pages+has+a+super+edge-magic+total+labeling+when+r%2Cb+are+positive.+The+explicit+magic+constant+is+11r%2B3b%2B6.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+python3+verify.py+in+the+artifact+directory.+Lean+book_super_edge_magic+proves+both+label+bijections+and+all+totals+on+the+actual+source+graph.+PR+%23957+treats+odd-square+Problem+2.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20701-even-cycle-book-labels-form.md)
-
-### FORM-20127 · Solution: Characterize Helly circle split composition
-
-**Points if merged** · 500 (solution)
-
-Answers Durán–Grippo–Safe Problem 8. Split composition preserves Helly circle graphs exactly when the two marker neighborhoods have no opposing adjacent and nonadjacent pairs.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20127-helly-circle-split-tree-verified?expand=1&title=%5BFORM-20127%5D+Solution%3A+Characterize+Helly+circle+split+composition&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20127%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20127%2Faghilliotti-helly-circle-split-tree.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0AAnswers+Dur%C3%A1n%E2%80%93Grippo%E2%80%93Safe+Problem+8.+Split+composition+preserves+Helly+circle+graphs+exactly+when+the+two+marker+neighborhoods+have+no+opposing+adjacent+and+nonadjacent+pairs.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20127%2Fartifacts%2Faghilliotti-helly-circle-split-tree%2FSplitComposition.lean.+It+checks+the+full+arbitrary-graph+diamond+criterion.+The+written+proof+uses+the+published+Bouchet+and+Daligault%E2%80%93Gon%C3%A7alves%E2%80%93Rao+bridges.+The+tree+corollary+is+supplemental.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20127-helly-circle-split-tree-form.md)
-
-### FORM-21572 · Spec audit: Specify the lagged noise moments needed for stability
-
-**Points if merged** · 50 (spec audit)
-
-Identifies the lagged conditional noise moments missing from Eq. (1.2) and needed in Appendix A.3. An exact counterexample under the printed marginal moments shows why the specification must disambiguate the noise law.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21572-spec-audit-lagged-noise-moments?expand=1&title=%5BFORM-21572%5D+Spec+audit%3A+Specify+the+lagged+noise+moments+needed+for+stability&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+spec_audit%0A-+%2A%2AProblem%3A%2A%2A+FORM-21572%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21572%2Faghilliotti-spec-audit-lagged-noise-moments.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AIdentifies+the+lagged+conditional+noise+moments+missing+from+Eq.+%281.2%29+and+needed+in+Appendix+A.3.+An+exact+counterexample+under+the+printed+marginal+moments+shows+why+the+specification+must+disambiguate+the+noise+law.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Spec+audit%0A-+%5Bx%5D+Spec+loophole+documented.%0A-+%5Bx%5D+Proposed+fix+supplied.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21572%2Fartifacts%2Faghilliotti-spec-audit-lagged-noise-moments%2FLiteralNoise.lean%60.+Eq.+%281.2%29+gives+marginal+moments.+Appendix+A.3+uses+conditional+moments+at+the+lag.+AUDIT.md+proposes+exact+replacement+hypotheses+and+supplies+a+deterministic-history+witness.+Run+the+repository+Lean+checker+on+LiteralNoise.lean+for+the+general+exact+counterexample+under+the+printed+conditions.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21572-spec-audit-lagged-noise-moments-form.md)
-
-### FORM-21786 · Solution: Determine the carries and base divisibility of symmetric palintiples
-
-**Points if merged** · 500 (solution)
-
-[PR #721](https://github.com/Okidoki9903/unsolved-science/pull/721) is an audit of the source and separates the 1089 theorem. This result proves the symmetric-carry questions.
-
-Resolves Holt’s two symmetric-carry questions: every symmetric palintiple has base divisible by the multiplier plus one and all carries equal zero or the multiplier minus one.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21786-symmetric-palintiple-carries?expand=1&title=%5BFORM-21786%5D+Solution%3A+Determine+the+carries+and+base+divisibility+of+symmetric+palintiples&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21786%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21786%2Faghilliotti-symmetric-palintiple-carries.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AResolves+Holt%E2%80%99s+two+symmetric-carry+questions%3A+every+symmetric+palintiple+has+base+divisible+by+the+multiplier+plus+one+and+all+carries+equal+zero+or+the+multiplier+minus+one.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21786%2Fartifacts%2Faghilliotti-symmetric-palintiple-carries%2FSymmetricCarries.lean%60.+Lean+finite_symmetric_palintiple+derives+carry+bounds+and+checks+reflected+indexing+for+the+full+source+claims.+Merged+%23721+is+the+prior+spec+audit+and+distinguishes+the+1089+theorem.%0A%0ARepository+checks+passed.+This+problem+has+no+registered+verifier.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21786-symmetric-palintiple-carries-form.md)
-
-### FORM-20603 · Solution: Nielsen beta Problem 1 at every derivative order
-
-**Points if merged** · 500 (solution)
-
-Answers Nielsen beta Problem 1 for every derivative order. The ratio x beta^(n+1)(x)/beta^(n)(x) is neither increasing nor decreasing on x>0. Lean proves that the gap below -(n+1) is strictly positive and that it is bounded above by 2(n+1)min(x,1/x).
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20603-nielsen-beta-ratio-shape-reviewed?expand=1&title=%5BFORM-20603%5D+Solution%3A+Nielsen+beta+Problem+1+at+every+derivative+order&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20603%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20603%2Faghilliotti-nielsen-beta-ratio-shape.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%0A%0A%23%23%23+Summary%0AAnswers+Nielsen+beta+Problem+1+for+every+derivative+order.+The+ratio+x+beta%5E%28n%2B1%29%28x%29%2Fbeta%5E%28n%29%28x%29+is+neither+increasing+nor+decreasing+on+x%3E0.+Lean+proves+that+the+gap+below+-%28n%2B1%29+is+strictly+positive+and+that+it+is+bounded+above+by+2%28n%2B1%29min%28x%2C1%2Fx%29.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20603%2Fartifacts%2Faghilliotti-nielsen-beta-ratio-shape%2FNielsen.lean%60.+Source+%C2%A72%289%29.+Theorem+3+treats+n%3D1.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20603-nielsen-beta-ratio-shape-form.md)
-
-### FORM-21075 · Solution: Abobala’s cyclic MH games of orders eight and nine have no forcing winner
-
-**Points if merged** · 500 (solution)
-
-Refutes Abobala's assertion that C8 is an MH group and settles the undecided C9 game. Neither group has a forcing winner. Also resolves all four named order-eight examples and classifies all groups through order ten.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21075-mh-group-small-orders-reviewed?expand=1&title=%5BFORM-21075%5D+Solution%3A+Abobala%E2%80%99s+cyclic+MH+games+of+orders+eight+and+nine+have+no+forcing+winner&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21075%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21075%2Faghilliotti-mh-group-small-orders.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Python+exact%2C+C%2B%2B20+exact+enumeration%0A%0A%23%23%23+Summary%0ARefutes+Abobala%27s+assertion+that+C8+is+an+MH+group+and+settles+the+undecided+C9+game.+Neither+group+has+a+forcing+winner.+Also+resolves+all+four+named+order-eight+examples+and+classifies+all+groups+through+order+ten.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+verify.py%60+and+the+independent+C%2B%2B20+census+in+the+artifact+directory.+Lean+checks+the+quantified+recurrence+and+named+order-eight+and+order-nine+games.+Both+tie+rules+agree.+The+general+unbounded+Problems+1+and+2+remain+open.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21075-mh-group-small-orders-form.md)
-
-### FORM-21168 · Solution: Counterexamples on local primitive degrees and irreducible tensors
-
-**Points if merged** · 500 (solution)
-
-[PR #1846](https://github.com/Okidoki9903/unsolved-science/pull/1846) specifies maximum primitive degree Question 4.1. This result settles local-degree Question 4.2 and Conjecture 4.5.
-
-Disproves Yuan, He and You's Question 4.2 and Conjecture 4.5. Primitive order-three tensors have arbitrarily large gaps in their local degree sets, and an irreducible tensor can have a successful singleton and a periodic singleton.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21168-primitive-tensor-counterexamples?expand=1&title=%5BFORM-21168%5D+Solution%3A+Counterexamples+on+local+primitive+degrees+and+irreducible+tensors&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21168%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21168%2Faghilliotti-primitive-tensor-counterexamples.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0ADisproves+Yuan%2C+He+and+You%27s+Question+4.2+and+Conjecture+4.5.+Primitive+order-three+tensors+have+arbitrarily+large+gaps+in+their+local+degree+sets%2C+and+an+irreducible+tensor+can+have+a+successful+singleton+and+a+periodic+singleton.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AThe+manuscript+gives+both+exact+constructions%2C+the+extension+to+arbitrary+order%2C+and+the+classification+of+successful+singleton+counts.+Run+python3+verify.py+from+the+artifact+directory.+Its+README+gives+the+pinned+Lean+command+for+the+parametric+gap+proof+and+the+irreducible+three-dimensional+counterexample.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21168-primitive-tensor-counterexamples-form.md)
-
-### FORM-21135 · Solution: Chebyshev polynomials with no compact orthogonality measure in Problem 5.3
-
-**Points if merged** · 500 (solution)
-
-[PR #1842](https://github.com/Okidoki9903/unsolved-science/pull/1842) specifies Markov-exponent Problem 4.4. This result answers Chebyshev orthogonality Problem 5.3.
-
-Answers Problem 5.3 negatively. An explicit coefficient norm has unique monic Chebyshev polynomials in every degree, yet no compactly supported probability measure makes even the positive-degree minimizers pairwise orthogonal.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21135-chebyshev-orthogonality?expand=1&title=%5BFORM-21135%5D+Solution%3A+Chebyshev+polynomials+with+no+compact+orthogonality+measure+in+Problem+5.3&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21135%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21135%2Faghilliotti-chebyshev-orthogonality.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36%0A%0A%23%23%23+Summary%0AAnswers+Problem+5.3+negatively.+An+explicit+coefficient+norm+has+unique+monic+Chebyshev+polynomials+in+every+degree%2C+yet+no+compactly+supported+probability+measure+makes+even+the+positive-degree+minimizers+pairwise+orthogonal.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21135%2Fartifacts%2Faghilliotti-chebyshev-orthogonality%2FCounterexample.lean%60.+Lean+checks+the+norm%2C+unique+minimizers%2C+and+failure+of+orthogonality+for+every+compact+probability+measure.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21135-chebyshev-orthogonality-form.md)
-
-### FORM-21111 · Solution: Planar polynomial disproves eventual spectral convergence domain inclusion in Problem 2.4
-
-**Points if merged** · 500 (solution)
-
-Answers Berinde–Mărușter–Rus Problem 2.4 negatively. A planar polynomial has a fixed point with strictly decreasing spectral radii of the iterate derivatives, while a point on a two-cycle belongs to every odd convergence domain and to no even one.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21111-spectral-convergence-domains?expand=1&title=%5BFORM-21111%5D+Solution%3A+Planar+polynomial+disproves+eventual+spectral+convergence+domain+inclusion+in+Problem+2.4&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21111%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21111%2Faghilliotti-spectral-convergence-domains.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0AAnswers+Berinde%E2%80%93M%C4%83ru%C8%99ter%E2%80%93Rus+Problem+2.4+negatively.+A+planar+polynomial+has+a+fixed+point+with+strictly+decreasing+spectral+radii+of+the+iterate+derivatives%2C+while+a+point+on+a+two-cycle+belongs+to+every+odd+convergence+domain+and+to+no+even+one.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Python+checks+16+exact+odd-even+pairs.+Lean+proves+the+counterexample+for+every+iterate.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21111-spectral-convergence-domains-form.md)
-
-### ARXC-30042 · Solution: Problem 17: prove all nine rook-walk diagonal recurrences
-
-**Points if merged** · 500 (solution)
-
-[PR #998](https://github.com/Okidoki9903/unsolved-science/pull/998) audits catalog taxonomy and proposes a benchmark. This result proves the original Problem 17 recurrence identities.
-
-Solves Chen and Kauers’s Problem 17 by proving all nine conjectured rook-diagonal recurrences in dimensions 4–12. A d-dimensional moment transition gives polynomial row certificates, checked against the original Mathematica coefficients in every dimension.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxc-30042-rook-diagonal-recurrences?expand=1&title=%5BARXC-30042%5D+Solution%3A+Problem+17%3A+prove+all+nine+rook-walk+diagonal+recurrences&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXC-30042%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXC-30042%2Faghilliotti-rook-diagonal-recurrences.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+exact%2C+C%2B%2B+prime-field+elimination%0A%0A%23%23%23+Summary%0ASolves+Chen+and+Kauers%E2%80%99s+Problem+17+by+proving+all+nine+conjectured+rook-diagonal+recurrences+in+dimensions+4%E2%80%9312.+A+d-dimensional+moment+transition+gives+polynomial+row+certificates%2C+checked+against+the+original+Mathematica+coefficients+in+every+dimension.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Checks+all+nine+polynomial+identities+and+n%3D0.+The+proof+gives+commands+for+original+Mathematica+comparison+and+prime-field+rank.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](ARXC-30042-rook-diagonal-recurrences-form.md)
+[Ready-to-submit table (0)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 ## Evidence review hold
 
@@ -735,6 +391,374 @@ Solves Smarandache's Open Problem 2.2 for convex circumscribed n-gons. The maxim
 Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matrices at every characteristic height and order, answering the cardinality question in Sendra's Sections 5 and 7. It also determines the sharp order threshold for stabilization of the cumulative count at each height at least six.
 
 [Evidence review hold](FORM-21039-exact-height-cardinalities-form.md)
+
+## Fork verification pending
+
+### FORM-21883 · Solution: Counterexample to the printed critical-survival asymptotic
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Refutes Conjecture 1 under the printed criticality condition (4). A binary critical initial law has survival below every fixed inverse power along a subsequence. Later statements with stronger moments are outside scope.
+
+### ARXC-30163 · Solution: Prove Conjecture 6.3 with three voter classes
+
+**Points if merged** · 500 (solution)
+
+[PR #520](https://github.com/Okidoki9903/unsolved-science/pull/520) is a bounded-weight enumeration dead end. This result proves Conjecture 6.3 with three voter classes.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Proves Conjecture 6.3 with exactly three voter classes. For every r ≥ 5 and m ≥ 3 the constructed game has r shift-minimal winning types and shortest invariant trade of length m+1.
+
+### FORM-20728 · Solution: Characterize ring embeddings of skew lattices
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Universal integer-span criterion for ring idempotent embeddings under both source joins, including primitive lattices and arbitrarily long skew chains.
+
+### FORM-20646 · Solution: Nonseparability of fuzzy Gromov–Hausdorff spaces
+
+**Points if merged** · 500 (solution)
+
+[PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) is a Q2 spec audit. This result answers Q1 for the minimum t-norm and proves the attributed finite-net consequence in Q2.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Q1 fails for the minimum t-norm even with arbitrary ambient fuzzy metric spaces. Q2 is the attributed Gregori–Romaguera finite-net corollary.
+
+### FORM-20394 · Solution: Disprove the Dynamical Norm Conjecture
+
+**Points if merged** · 500 (solution)
+
+[PR #1803](https://github.com/Okidoki9903/unsolved-science/pull/1803) audits Problem 9. This result gives a counterexample to the distinct Dynamical Norm Conjecture in Problem 13.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Disproves Akiyama's Dynamical Norm Conjecture, Problem 13. A non-simple Parry number with minimal preperiod 3 and period 15 has absolute algebraic norm 236 and the conjectured digit difference 472.
+
+### FORM-21908 · Solution: The Cauchy limit for Nörlund polynomial zeros
+
+**Points if merged** · 500 (solution)
+
+[PR #792](https://github.com/Okidoki9903/unsolved-science/pull/792) audits the separate §12.1 zero-locus conjecture. This result answers the §12.2 limiting Cauchy law.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Proves Oury’s §12.2 Cauchy zero law for every fixed positive integer order of the Nörlund polynomials. The CDF converges at every real cutoff, with uniform error O(p^(-1/2)) proved in writing.
+
+### FORM-20050 · Solution: Improve binary regular expression omission bound
+
+**Points if merged** · 500 (solution)
+
+[PR #1060](https://github.com/Okidoki9903/unsolved-science/pull/1060) is a spec audit of the separate B1 conversion question. This result improves the lower exponent in Open Problem 6.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Improves the explicit lower exponent for Open Problem 6 from 1/75 to 1/12. A binary regular expression of width 12k+64 first omits a word of length (3k+4)2^(k-1)+2.
+
+### FORM-20304 · Solution: A gap in both Hölder extension spectra
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Disproves both metric-space interval assertions in Problem 5.5. The separate Banach-space question remains open.
+
+### FORM-20978 · Solution: Square integrability of the Euclidean fractional walk kernel
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Solves Surgailis’s Problem 1. The regular Euclidean fractional walk kernel is square-integrable exactly when its weighted characteristic-function energy is finite. The zero-step atom is singular.
+
+### FORM-20430 · Solution: Closure of Seddik's adjoint norm comparison
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Classifies Seddik's Problem 3, equation (20). The inequality holds for every bounded test operator exactly when the invertible operator is a nonzero complex scalar multiple of a unitary or self-adjoint operator.
+
+### ARXC-30104 · Solution: Classify geodetic Petersen subdivisions
+
+**Points if merged** · 500 (solution)
+
+[PR #1333](https://github.com/Okidoki9903/unsolved-science/pull/1333) audits the exact counting conventions. This result proves the §3.B.1 labelled formula and the Petersen case of §3.A.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Classifies all geodetic Petersen subdivisions by six nonnegative matching weights. At every diameter d ≥ 2 there are binomial(d+3,5) fixed-core assignments, resolving Frasser §3.B.1 and the Petersen case of §3.A.
+
+### FORM-20539 · Solution: Sharp conditions for the power integral inequality
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+For α,β>0, Nchama's Open Problem 1 holds for all f≥x−a iff λ≤p and I^λ≤I. For unrestricted positive f it holds iff λ=p and I≤1. Here p=(α+β)/β and I=(b-a)^(α+β+1)/(α+β+1).
+
+### FORM-20215 · Solution: Disprove both noncommutative LFED assertions
+
+**Points if merged** · 500 (solution)
+
+[PR #1803](https://github.com/Okidoki9903/unsolved-science/pull/1803) specifies Conjecture 1.5 for ordinary and E-derivations. This result disproves both clauses.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Disproves both clauses of the characteristic-zero LFED conjecture. On 2-by-2 rational Laurent matrices, the Euler derivation and identity minus dilation share a constant-term kernel that fails the Mathieu property.
+
+### FORM-20986 · Solution: The sixth-power zeta-tail floor for every index
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Proves Xu–Zhang–Chen’s sixth-power reciprocal zeta-tail floor formula for every positive index. The uncorrected polynomial first stabilizes at 782.
+
+### FORM-20090 · Solution: Two extensions of a six-arc with fixed Segre exponent
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Two distinct 33-arcs of the same fixed exponent-four projective type share a six-arc in PG(3,32), refuting fixed-exponent uniqueness in Hirschfeld–Thas §4.10(e).
+
+### FORM-20985 · Solution: An infinite envelope fiber for a Bochner tube at infinity
+
+**Points if merged** · 500 (solution)
+
+[PR #1860](https://github.com/Okidoki9903/unsolved-science/pull/1860) specifies the two open traits in Question 2.3. This result gives an infinite-fiber counterexample to both.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Answers both parts of Hazra's Open Question 2.3 negatively. A Bochner tube at infinity in C³ with a round-ball tube type has an infinite envelope fiber.
+
+### FORM-20133 · Solution: Disprove the fuzzy partition integer-ratio conjecture
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Disproves Problem 7.1. A continuous normal generating kernel satisfies integral symmetry (5) and gives a generalized uniform fuzzy partition with nonintegral bandwidth-to-shift ratio 3/2.
+
+### FORM-20705 · Solution: Principal-block test for the separating dual cones
+
+**Points if merged** · 500 (solution)
+
+[PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) audits the separate primal membership test in Problem 1. This result answers Problems 2 and 3 on the dual and moments.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+An exact principal-block description of the separating dual cones and their homogeneous moment interpretation.
+
+### FORM-20199 · Solution: Characterize testing sets for the directional index
+
+**Points if merged** · 500 (solution)
+
+[PR #1803](https://github.com/Okidoki9903/unsolved-science/pull/1803) audits the separate Problem 6. This result gives the sharp testing-set criterion in Problem 12.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Solves Bandura and Skaskiv’s Problem 12. A set determines every entire function’s directional L-index for every positive continuous weight exactly when its union of direction lines is dense.
+
+### FORM-21959 · Solution: Sharp fractional-integral ratio conditions
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+For α>0 and μ>−1, Dahmani–Metakkel El Ard (28) holds for every positive continuous f and every t>0 iff d=0 or both μ=0 and dδ≥0, where d=β−γ. An exact example refutes the 2012 proposed answer.
+
+### FORM-20702 · Solution: Characterize hole-cyclically orientable graphs by incidence bipartiteness
+
+**Points if merged** · 500 (solution)
+
+[PR #1857](https://github.com/Okidoki9903/unsolved-science/pull/1857) audits the separate printed p. 13 edge-color multiplicity question. This result answers the p. 9 orientation-free characterization.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Answers Beisegel's GROW 2024 p. 9 Problem 1. A graph is hole-cyclically orientable exactly when its undirected incidence graph joined at chordless-cycle corners is bipartite.
+
+### FORM-20092 · Solution: Disprove weak Picard remetrization on a compact square
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Disproves Open question 2D. A continuous map of the compact square has its fixed set as the intersection of its iterated images, yet no topologically equivalent scalar metric makes its successive orbit steps contract geometrically.
+
+### FORM-20522 · Solution: Weakly convergent increasing nets force cone normality
+
+**Points if merged** · 500 (solution)
+
+[PR #1809](https://github.com/Okidoki9903/unsolved-science/pull/1809) audits the separate Problem 2.5. This result answers Open Problem 6.2 on normal cones and weakly convergent increasing nets.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Answers Glück's Open Problem 6.2. Lean constructs a norm-one increasing net converging weakly to zero in every ordered Banach space with a nonnormal cone.
+
+### FORM-20740 · Solution: Determine the directed geodesic diameter of Hamming graphs
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Solves Protasov's Problem 7. In the Cartesian product of m complete graphs of order n, every orientation admits a directed geodesic of length min(m,n−1), and an explicit modular-color orientation admits no longer one.
+
+### FORM-21901 · Solution: Empty tangent-bundle resolvent in a compact CAT(0) space
+
+**Points if merged** · 500 (solution)
+
+[PR #1860](https://github.com/Okidoki9903/unsolved-science/pull/1860) distinguishes the known A/B counterexamples and special Approach C settings and poses the remaining C question. This result disproves surjectivity for Approach C.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Answers Question 1, Approach C, negatively. In a compact CAT(0) space made by gluing Euclidean pages, three monotone tangent vectors force an empty resolvent at the origin in every maximal extension.
+
+### FORM-21076 · Solution: Refute reconstruction from coprime power subgroups
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Disproves Shtawzen’s Conjecture 1. Two nonisomorphic groups of order 294 have isomorphic actual square subgroups and isomorphic actual cube subgroups.
+
+### FORM-21202 · Solution: Classify finite groups satisfying the subgroup-exponent bound
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Solves Tărnăuceanu’s Problems 1 and 2. The finite groups meeting the subgroup-exponent bound are exactly the cyclic groups of deficient or perfect order, and this class is closed under subgroups and quotients.
+
+### FORM-21935 · Solution: Sharp residual stability for double-averaged orbital maps
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Solves Filomat §4 for positive second weights. Sharp original-equation residual bounds hold for both strongly decreasing quadratic and weighted weak convex orbital maps. Uniqueness gives well-posedness.
+
+### FORM-20586 · Solution: Gaussian zeros violate the upper-density bound
+
+**Points if merged** · 500 (solution)
+
+[PR #1809](https://github.com/Okidoki9903/unsolved-science/pull/1809) audits Problem 2.4 and lists Problem 4.12 as a distinct open question. This result disproves the inequality in Problem 4.12.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Lean disproves Gröchenig's Problem 4.12. An explicit bounded Gaussian shift series has upper zero density at least 2 and upper coefficient sign-change density at most 3/2.
+
+### FORM-20794 · Solution: Dreidel first-ruin moment ratio counterexample
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Refutes Banderier's Dreidel Conjecture 3. Under the printed first-ruin rules, two players starting with three tokens give E[T]^2/Var(T) = 1374778084/1023145823, distinct from 2/3.
+
+### FORM-20733 · Solution: Disprove the lagged Borel–Cantelli implication for m ≥ 3
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Disproves Chandra and Rosalsky’s lagged summability implication for every open lag m ≥ 3. Lean verifies measurable events whose lagged product series converges and whose two marginal series both diverge.
+
+### FORM-20701 · Solution: Super edge-magic labels for Swita’s even-square cycle books
+
+**Points if merged** · 500 (solution)
+
+[PR #957](https://github.com/Okidoki9903/unsolved-science/pull/957) treats Problem 2 on odd-square obstructions. This result answers Problem 1 on even-square labels.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Solves Swita et al.'s Problem 1. Every mixed cycle book with 2r square pages and b triangular pages has a super edge-magic total labeling when r,b are positive. The explicit magic constant is 11r+3b+6.
+
+### FORM-20127 · Solution: Characterize Helly circle split composition
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Answers Durán–Grippo–Safe Problem 8. Split composition preserves Helly circle graphs exactly when the two marker neighborhoods have no opposing adjacent and nonadjacent pairs.
+
+### FORM-21572 · Spec audit: Specify the lagged noise moments needed for stability
+
+**Points if merged** · 50 (spec audit)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Identifies the lagged conditional noise moments missing from Eq. (1.2) and needed in Appendix A.3. An exact counterexample under the printed marginal moments shows why the specification must disambiguate the noise law.
+
+### FORM-21786 · Solution: Determine the carries and base divisibility of symmetric palintiples
+
+**Points if merged** · 500 (solution)
+
+[PR #721](https://github.com/Okidoki9903/unsolved-science/pull/721) is an audit of the source and separates the 1089 theorem. This result proves the symmetric-carry questions.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Resolves Holt’s two symmetric-carry questions: every symmetric palintiple has base divisible by the multiplier plus one and all carries equal zero or the multiplier minus one.
+
+### FORM-20603 · Solution: Nielsen beta Problem 1 at every derivative order
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Answers Nielsen beta Problem 1 for every derivative order. The ratio x beta^(n+1)(x)/beta^(n)(x) is neither increasing nor decreasing on x>0. Lean proves that the gap below -(n+1) is strictly positive and that it is bounded above by 2(n+1)min(x,1/x).
+
+### FORM-21075 · Solution: Abobala’s cyclic MH games of orders eight and nine have no forcing winner
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Refutes Abobala's assertion that C8 is an MH group and settles the undecided C9 game. Neither group has a forcing winner. Also resolves all four named order-eight examples and classifies all groups through order ten.
+
+### FORM-21168 · Solution: Counterexamples on local primitive degrees and irreducible tensors
+
+**Points if merged** · 500 (solution)
+
+[PR #1846](https://github.com/Okidoki9903/unsolved-science/pull/1846) specifies maximum primitive degree Question 4.1. This result settles local-degree Question 4.2 and Conjecture 4.5.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Disproves Yuan, He and You's Question 4.2 and Conjecture 4.5. Primitive order-three tensors have arbitrarily large gaps in their local degree sets, and an irreducible tensor can have a successful singleton and a periodic singleton.
+
+### FORM-21135 · Solution: Chebyshev polynomials with no compact orthogonality measure in Problem 5.3
+
+**Points if merged** · 500 (solution)
+
+[PR #1842](https://github.com/Okidoki9903/unsolved-science/pull/1842) specifies Markov-exponent Problem 4.4. This result answers Chebyshev orthogonality Problem 5.3.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Answers Problem 5.3 negatively. An explicit coefficient norm has unique monic Chebyshev polynomials in every degree, yet no compactly supported probability measure makes even the positive-degree minimizers pairwise orthogonal.
+
+### FORM-21111 · Solution: Planar polynomial disproves eventual spectral convergence domain inclusion in Problem 2.4
+
+**Points if merged** · 500 (solution)
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Answers Berinde–Mărușter–Rus Problem 2.4 negatively. A planar polynomial has a fixed point with strictly decreasing spectral radii of the iterate derivatives, while a point on a two-cycle belongs to every odd convergence domain and to no even one.
+
+### ARXC-30042 · Solution: Problem 17: prove all nine rook-walk diagonal recurrences
+
+**Points if merged** · 500 (solution)
+
+[PR #998](https://github.com/Okidoki9903/unsolved-science/pull/998) audits catalog taxonomy and proposes a benchmark. This result proves the original Problem 17 recurrence identities.
+
+**Fork verification needs repair.** This exact branch needs a fresh check on current upstream main.
+
+Solves Chen and Kauers’s Problem 17 by proving all nine conjectured rook-diagonal recurrences in dimensions 4–12. A d-dimensional moment transition gives polynomial row certificates, checked against the original Mathematica coefficients in every dimension.
 
 ## Open
 
