@@ -7,9 +7,10 @@ import sys
 
 UPSTREAM = "Okidoki9903/unsolved-science"
 FORK = "aghilliotti/unsolved-science"
-REVIEWED_FILES = "7b5ed4aec326a61b7b16017848de5f5f0314cc97"
+REVIEWED_FILES = "92c83310c67c737d9167a941ad06f217de563b4b"
 # Pull request number -> (reviewed head commit, digest of original description).
 REVIEWED = {
+    1126: ('946fbdcbc400cb983c2c019f756c96966f3bf3c4', 'b3a5d7014fedf035f51fa35bdcd0accf12b29d33b6319db55a560dfd479cc7b1'),
     1258: ('8ace6dc57e48a949d084d4ccaa7f1aeb56522993', '5ee61fbf4caa621346effe22e30621b22097940a42ce7e4b1cf7f9d44abfc4a9'),
     1123: ('e10371755639638d09f1c1d637d5b498444ec5c2', '9c5008ff4e472f3cb945ed1e23a3e5d6d60e3398df0b7e402a24d9211821e8a0'),
     741: ('15503ad7a4d719bb910af20a0c2d06f13cee8985', '0e8d7e58f37f1c0e19eb032a0a9ccb2319f0bd664f37b308c3ec31a8f80c7a58'),
