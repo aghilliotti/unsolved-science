@@ -1,10 +1,8 @@
 # [FORM-20835] Solution: Characterize ternary adjacency-kernel bases by false-twin quotients
 
-**Current-base revalidation underway.** Upstream [PR #2416](https://github.com/Okidoki9903/unsolved-science/pull/2416) changed the submission rules and verification workflow at `82dd7acb`. Checks against `c863d427` are historical. The exact packets remain available while the team reruns the current checks.
-
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-Fork head `2751268317932caeb2bcc36c15c3d68c3cd27d9d` passed the merge replay against upstream `c863d427694e40e6b5414d61c59eab8ab6beb55d` at 2026-11-30 17:41 UTC.
+Fork head `2751268317932caeb2bcc36c15c3d68c3cd27d9d` passed the merge replay against upstream `82dd7acb7e1ef3edb005567ecf5ba890182bf8f3` at 2026-11-30 18:32 UTC.
 
 [PR #2262](https://github.com/Okidoki9903/unsolved-science/pull/2262) answers the row-space Problem 1.2 under the same catalog ID. This result answers the adjacency-kernel Problem 1.1. Separate credit is subject to the repository’s whole-ID rule.
 
