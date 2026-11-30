@@ -48,6 +48,10 @@
     "submit/form-20794-dreidel-first-ruin-ratio-exact": {
       "head": "39b94fa5e992d35c9352c4abb349a3aa63f6d61b",
       "basis": "An exact rational absorbing-state computation covers every reachable state of the printed first-ruin game with two players and three tokens. It yields a counterexample to the universal ratio conjecture. The Lean finite matrix certificate supports the written first-step moment derivation."
+    },
+    "submit/form-20586-separated-gaussian-zero-density": {
+      "head": "71b4439fb80bb2c2dbf3c4303921ec8bd1cc0ddf",
+      "basis": "Lean witnesses a bounded Gaussian coefficient sequence, its resulting zeros, and strict upper Beurling-density reversal with rigorous constants, resolving P4.12. Sharper densities are stated in the separate written supplement."
     }
   },
   "notice": "Submission forms are on hold while evidence is reviewed against each problem's verification criteria. Earlier direct links are stale. Use only forms listed on the current ready-to-submit page."
