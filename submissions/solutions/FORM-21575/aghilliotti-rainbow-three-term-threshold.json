@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21575",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": [
+    "GPT-6.2 Sol",
+    "Python 3",
+    "C++20"
+  ],
+  "summary": "Solves Problem 25 for every positive k. For k=8a+b the rainbow 3-AP threshold is 17a+(2,3,5,8,10,12,14,16)[b], except k=3 and 7 give 9 and 17.",
+  "date": "2026-11-30",
+  "references": [
+    "https://doi.org/10.1016/0012-365X(92)90616-N",
+    "https://arxiv.org/abs/1605.06570v2",
+    "https://math.colgate.edu/~integers/a12int2005/a12int2005.pdf",
+    "https://doi.org/10.37236/1754"
+  ],
+  "artifact_file": "artifacts/aghilliotti-rainbow-three-term-threshold/SOLUTION.md"
+}
