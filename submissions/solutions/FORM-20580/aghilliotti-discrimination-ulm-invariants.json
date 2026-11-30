@@ -8,13 +8,13 @@
     "GPT-6.2 Sol",
     "Lean 4.36.0"
   ],
-  "summary": "Answers Fine–Rosenberger D2 negatively: for every prime, two reduced abelian p-groups have identical Ulm invariants and cardinality, but exactly one is discriminating. Gives an endomorphism criterion and an Ulm-tail criterion for countable torsion groups.",
+  "summary": "Answers Fine–Rosenberger D2 negatively. Two reduced abelian 2-groups have equal Ulm invariants at every ordinal and opposite discrimination properties.",
   "date": "2026-11-30",
-  "proof_file": "artifacts/aghilliotti-discrimination-ulm-invariants/SOLUTION.md",
+  "proof_file": "artifacts/aghilliotti-discrimination-ulm-invariants/UlmDiscrimination.lean",
   "payload": {
-    "theorem_scope": "Fine–Rosenberger, Question D2, printed p.85, unrestricted abelian groups. Counterexample even for reduced p-groups of length omega+1. Both groups also have the same Szmielew invariants.",
+    "theorem_scope": "Fine–Rosenberger, Question D2, printed p.85. Counterexample using two reduced abelian 2-groups of length omega+1.",
+    "theorem": "UlmDiscrimination.d2_ordinal_counterexample_from_corner",
     "manuscript": "artifacts/aghilliotti-discrimination-ulm-invariants/SOLUTION.md",
-    "auxiliary_lean": "artifacts/aghilliotti-discrimination-ulm-invariants/UlmDiscrimination.lean",
-    "verification_scope": "The manuscript gives the all-prime proof using Corner's published realization theorem. The auxiliary Lean file checks the p=2 scalar obstruction in the actual padded group and discrimination of its countable direct sum, the coordinatewise first Ulm subgroup, and infinite vector-space rank under countable repetition. The realization, all-prime argument and Ulm quotient identifications are written."
+    "verification_scope": "Lean proves that both concrete groups are 2-primary, proves the power filtration vanishes at omega+1, compares actual Ulm quotient ranks at all ordinals, and proves the square-discrimination contrast. Published Corner Theorem 6.1 supplies the host premises. Published Baumslag–Myasnikov–Remeslennikov Proposition 1 identifies the square predicate with discrimination."
   }
 }
