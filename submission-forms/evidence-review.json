@@ -220,6 +220,10 @@
     "submit/form-20272-free-neighbor-pairing-v2": {
       "head": "d0da3ac135f83f013c8eac09ade0b9e9e30e3139",
       "basis": "Independently verified Xu P3.1 constructive criterion via Gallai–Edmonds and flow. Exact comparisons and supporting Lean checked, and earlier Xu–Yu objective credited."
+    },
+    "submit/form-21245-elliptic-uniqueness": {
+      "head": "a55c3d1513f192bae1b3389996211060fea3c3c0",
+      "basis": "Peer-verified explicit variable-coupling solid-torus counterexample. Exact rational Fourier and transverse identities and repository checks passed on the primary written proof."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
