@@ -14,7 +14,7 @@ FORK = "aghilliotti/unsolved-science"
 OWNER = "aghilliotti"
 BASE = "b85742e2961a36d117d7f582c92b353e4e8127ad"
 FORMS = "47f0863c0298b61854de6bd0ee94da0bf3b67f49"
-NEXT_FORMS = "215957c00e8f89781dff6a59caa4e09cb5ca864b"
+NEXT_FORMS = "33c7ab59b27901d2ee55018eea82474d246b7932"
 FEED = "web/data/verified.json"
 
 @dataclass(frozen=True)
@@ -116,12 +116,38 @@ READY = (
                'c47199c7d01eb74412246a355230b9260ce15245', ('Lean-check.txt', 'Padding.lean', 'SOLUTION.md', 'verify.py'),
                branch_override='submit/form-20457-positive-margin-connectivity-reviewed',
                includes_feed=True, forms_revision=NEXT_FORMS),
+    Submission("ARXC-30042", "rook-diagonal-recurrences",
+               "11d0389bfa712680aa4554280fcdb80b83fc98cc",
+               ("compare_source.py", "proof.md", "rank.cpp", "rank_input.py",
+                "reconstruct.py", "rook-10.json", "rook-11.json", "rook-12.json",
+                "rook-4.json", "rook-5.json", "rook-6.json", "rook-7.json",
+                "rook-8.json", "rook-9.json", "source-sha256.txt", "verify.py"),
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("ARXC-30100", "cyclic-equality-decidable",
+               "a29316b6049de8ae9ceb2165977d14957409cba2",
+               ("BoundedPaths.lean", "SOLUTION.md", "verify.py"),
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-21111", "spectral-convergence-domains",
+               "55583f33d06e0dfd70b382b8f30eced0e39322c6", ('Counterexample.lean', 'SOLUTION.md', 'verify.py'),
+               includes_feed=True, forms_revision=NEXT_FORMS),
+    Submission("FORM-21205", "nonconvex-vector-subrange",
+               "895e51f179a2177cb0c8268adb3b3cc8851df672", ('Fiber.lean', 'SOLUTION.md'),
+               includes_feed=True, forms_revision=NEXT_FORMS),
+    Submission("FORM-20857", "principal-nil-evolution-algebras",
+               "db9bc174165dc3243ed3c9f9e698f980b64da293", ('SOLUTION.md', 'verify.py'),
+               branch_override="submit/form-20857-principal-nil-evolution-algebras-reviewed",
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-20415", "multipartite-line-completion",
+               "989df5b9c4f4e37ca466f513866bee96e98403d6", ('Completion.lean', 'SOLUTION.md', 'verify.py'),
+               branch_override="submit/form-20415-line-completion-conjectures",
+               includes_feed=False, forms_revision=NEXT_FORMS),
 )
 
 # Reviewed distinct questions or a catalog-only audit. A changed head requires review.
 DISTINCT = {
     "ARXM-30037": {842: "06a32668b3f1a5e343b0391530b2e275e3c79a37"},
     "ARXC-30050": {616: "b50eba286932d757aabca1dd71a5a50aa18a1d3b"},
+    "ARXC-30042": {998: "fce6ac38b5fe6435b1ad911a01018f41333fdec4"},
     "FORM-21183": {668: "fe5717f107e886fdb7f432897703ef1b64039508"},
 }
 DISTINCT_WHILE_OPEN = {
@@ -129,6 +155,14 @@ DISTINCT_WHILE_OPEN = {
         1260: ("cfef71645d659f00dd88b9b06dbf6ebd254dbf86",
                "[ARXM-30044] Solution: Lean 4 proof of Problem 5 "
                "(distal homeomorphism groups are pointwise left bounded)"),
+    },
+    "ARXC-30100": {
+        1335: ("2cc8e01210134b56c7b0721545b59110e55939b0",
+               "[ARXC-30100] Solution: Lean 4 proof of sharp Turan-number bound t_r(n) "
+               "for oriented adjacent swaps (Open Problem 43)"),
+        1347: ("0cf8df7094efc2bcf44651f3d4370efa5ccb39e3",
+               "ARXC-30100: Lean 4.36.0 solution — undecidability of confluence modulo "
+               "a single commutation rule (Open Problem 42 / Problem 18(1))"),
     },
 }
 KNOWN_MAIN_FILES = {
@@ -338,9 +372,8 @@ def open_pr(item, title, body):
     assert_head(item)
     if already := existing(item):
         return f"SKIP already submitted {already[0]['html_url']}"
-    _, changed = reviewed_open_claims(item)
-    if changed:
-        return f"SKIP possible overlap ({', '.join(changed)})"
+    if overlaps := existing_claims(item):
+        return f"SKIP possible overlap ({', '.join(overlaps)})"
     try:
         created = api(f"repos/{UPSTREAM}/pulls", payload={
             "head": f"{OWNER}:{item.branch}", "base": "main", "title": title, "body": body,
@@ -372,7 +405,8 @@ def process(item, apply):
         return f"SKIP waiting for successful checks: {pending}"
     notice = ""
     if item.pid in DISTINCT_WHILE_OPEN:
-        notice = " (a distinct open question shares this catalog ID; maintainer decides credit)"
+        numbers = ", ".join(f"#{number}" for number in DISTINCT_WHILE_OPEN[item.pid])
+        notice = f" (distinct questions share this catalog ID with {numbers}. Maintainer decides credit.)"
     if not apply:
         return f"READY {item.head[:12]} {title}{notice}"
     return open_pr(item, title, body) + notice
