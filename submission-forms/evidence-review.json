@@ -1,5 +1,10 @@
 {
   "require_individual_clearance": true,
-  "cleared_heads": {},
+  "cleared_heads": {
+    "submit/form-21135-chebyshev-orthogonality": {
+      "head": "68eb000162b1e146a8a8e705dde9d4fc960c9a56",
+      "basis": "Lean proves all norm axioms, unique monic minimizers in every degree and the compact-probability orthogonality impossibility in the recorded Problem 5.3 answer."
+    }
+  },
   "notice": "Submission forms are on hold while evidence is reviewed against each problem's verification criteria. Earlier direct links are stale. Use only forms listed on the current ready-to-submit page."
 }
