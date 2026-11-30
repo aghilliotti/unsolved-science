@@ -4,7 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (62)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (58)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits) · [Presentation history](https://github.com/aghilliotti/unsolved-science/blob/forms/individual-submissions/submission-forms/presentation-history.jsonl)
 
@@ -17,6 +17,8 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 ### FORM-20835 · Solution: Characterize ternary adjacency-kernel bases by false-twin quotients
 
 **Points if merged** · 500 (solution)
+
+[PR #2262](https://github.com/Okidoki9903/unsolved-science/pull/2262) answers the row-space Problem 1.2 under the same catalog ID. This result answers the adjacency-kernel Problem 1.1. Separate credit is subject to the repository’s whole-ID rule.
 
 [PR #1841](https://github.com/Okidoki9903/unsolved-science/pull/1841) specifies Problem 1.2 on the adjacency row space. This result answers the separate Problem 1.1 on ternary bases of the adjacency kernel.
 
@@ -148,16 +150,6 @@ Answers the explicit small-order constant question in Davis v4, Open Problems it
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21863-inverse-binomial-small-order?expand=1&title=%5BFORM-21863%5D+Solution%3A+An+explicit+constant+for+small-order+inverse-binomial+moments&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21863%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21863%2Faghilliotti-inverse-binomial-small-order.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AAnswers+the+explicit+small-order+constant+question+in+Davis+v4%2C+Open+Problems+item+3.+For+integers+1%E2%89%A4n%E2%89%A43+and+m%E2%89%A5n%C2%B2%2C+the+absolute+error+in+Theorem+7+is+at+most+30+n%E2%81%B4%2Fm%C2%B2.+Lean+checks+the+normalized+Gamma+moments.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21863%2Fartifacts%2Faghilliotti-inverse-binomial-small-order%2FDavisMoments.lean%60.+Davis+v4%2C+pp.+19+and+27.+%60InverseBinomial.davis_small_order%60+checks+the+explicit+C+for+the+printed+Gamma+moments.+The+source+defines+B+for+n%E2%89%A54.+%23721+audits+the+critical+window.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21863-inverse-binomial-small-order-form.md)
 
-### FORM-22035 · Solution: A connected counterexample to the arbitrary-regular QAOA conjecture
-
-**Points if merged** · 500 (solution)
-
-Binkowski’s independently replayed Arb certificate places the relevant tree superlevel in 13,024 leaves. A separate replay verified the connected circuit bounds on all four boxes enclosing those leaves. [Tree certificate source](https://github.com/MarkAureli/wl-counterexample/tree/5f74aa9bbf605c6f1b569d9896f6c92a2420fd41)
-
-Refutes the arbitrary-regular large-loop conjecture at depth two even on connected graphs. An explicit finite connected bipartite 9-regular graph has optimized QAOA approximation ratio strictly below the tree optimum.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-22035-qaoa-large-loop-mixture?expand=1&title=%5BFORM-22035%5D+Solution%3A+A+connected+counterexample+to+the+arbitrary-regular+QAOA+conjecture&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-22035%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-22035%2Faghilliotti-qaoa-large-loop-mixture.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%2C+Python+3%2C+Python-FLINT+0.9.0+%2F+Arb%0A%0A%23%23%23+Summary%0ARefutes+the+arbitrary-regular+large-loop+conjecture+at+depth+two+even+on+connected+graphs.+An+explicit+finite+connected+bipartite+9-regular+graph+has+optimized+QAOA+approximation+ratio+strictly+below+the+tree+optimum.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ABinkowski+Thm.+8+certifies+the+tree+covering.+Run+%60python3+verify_connected.py+certificate.jsonl.gz%60+from+the+artifact+folder+as+in+SOLUTION.md.+Independent+Arb+box+replay+and+Lean+gap+check+passed.+The+cubic+question+remains+open.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-22035-qaoa-large-loop-mixture-form.md)
-
 ### ARXM-30185 · Solution: Separate three residual properties of discrete groups
 
 **Points if merged** · 500 (solution)
@@ -187,16 +179,6 @@ Answers the gradient-type dimension question after the §2 conjecture. Gradient 
 Problem 1.3 has an affirmative answer for nonempty closed bounded values. Its control class is exactly θ(t)≥c·min(t,1) for some c>0, which supplies geometric orbit convergence.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21157-weak-set-contraction?expand=1&title=%5BFORM-21157%5D+Solution%3A+Geometric+convergence+for+weak+set+contractions&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21157%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21157%2Faghilliotti-weak-set-contraction.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AProblem+1.3+has+an+affirmative+answer+for+nonempty+closed+bounded+values.+Its+control+class+is+exactly+%CE%B8%28t%29%E2%89%A5c%C2%B7min%28t%2C1%29+for+some+c%3E0%2C+which+supplies+geometric+orbit+convergence.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Named+source+question+addressed+in+the+stated+domain.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21157%2Fartifacts%2Faghilliotti-weak-set-contraction%2FBoundedHausdorff.lean%60.+Corollary+2.5+applies+after+the+new+control+minorant.+%231846+audits+Corollary+2.3.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21157-weak-set-contraction-form.md)
-
-### FORM-21168 · Solution: Counterexamples on local primitive degrees and irreducible tensors
-
-**Points if merged** · 500 (solution)
-
-[PR #1846](https://github.com/Okidoki9903/unsolved-science/pull/1846) specifies maximum primitive degree Question 4.1. This result settles local-degree Question 4.2 and Conjecture 4.5.
-
-Disproves Yuan, He and You's Question 4.2 and Conjecture 4.5. Primitive order-three tensors have arbitrarily large gaps in their local degree sets, and an irreducible tensor can have a successful singleton and a periodic singleton.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21168-primitive-tensor-counterexamples?expand=1&title=%5BFORM-21168%5D+Solution%3A+Counterexamples+on+local+primitive+degrees+and+irreducible+tensors&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21168%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21168%2Faghilliotti-primitive-tensor-counterexamples.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0ADisproves+Yuan%2C+He+and+You%27s+Question+4.2+and+Conjecture+4.5.+Primitive+order-three+tensors+have+arbitrarily+large+gaps+in+their+local+degree+sets%2C+and+an+irreducible+tensor+can+have+a+successful+singleton+and+a+periodic+singleton.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AThe+manuscript+gives+both+exact+constructions%2C+the+extension+to+arbitrary+order%2C+and+the+classification+of+successful+singleton+counts.+Run+python3+verify.py+from+the+artifact+directory.+Its+README+gives+the+pinned+Lean+command+for+the+parametric+gap+proof+and+the+irreducible+three-dimensional+counterexample.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21168-primitive-tensor-counterexamples-form.md)
 
 ### FORM-21786 · Solution: Determine the carries and base divisibility of symmetric palintiples
 
@@ -426,16 +408,6 @@ Disproves Problem 7.1. A continuous normal generating kernel satisfies integral 
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20133-fuzzy-partition?expand=1&title=%5BFORM-20133%5D+Solution%3A+Disprove+the+fuzzy+partition+integer-ratio+conjecture&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20133%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20133%2Faghilliotti-noninteger-fuzzy-partition.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0ADisproves+Problem+7.1.+A+continuous+normal+generating+kernel+satisfies+integral+symmetry+%285%29+and+gives+a+generalized+uniform+fuzzy+partition+with+nonintegral+bandwidth-to-shift+ratio+3%2F2.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20133%2Fartifacts%2Faghilliotti-noninteger-fuzzy-partition%2FCounterexample.lean%60.+Lean+verifies+the+full+h%2Fr%3D3%2F2+counterexample.+The+manuscript+restores+the+integer-ratio+iff+under+interior+differentiability+and+a+nonzero+right+derivative+at+zero.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20133-noninteger-fuzzy-partition-form.md)
 
-### ARXC-30163 · Solution: Prove Conjecture 6.3 with three voter classes
-
-**Points if merged** · 500 (solution)
-
-[PR #520](https://github.com/Okidoki9903/unsolved-science/pull/520) is a bounded-weight enumeration dead end. This result proves Conjecture 6.3 with three voter classes.
-
-Proves Conjecture 6.3 with exactly three voter classes. For every r ≥ 5 and m ≥ 3 the constructed game has r shift-minimal winning types and shortest invariant trade of length m+1.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxc-30163-invariant-trades-three-classes?expand=1&title=%5BARXC-30163%5D+Solution%3A+Prove+Conjecture+6.3+with+three+voter+classes&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXC-30163%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXC-30163%2Faghilliotti-invariant-trades-three-classes.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%0A%0A%23%23%23+Summary%0AProves+Conjecture+6.3+with+exactly+three+voter+classes.+For+every+r+%E2%89%A5+5+and+m+%E2%89%A5+3+the+constructed+game+has+r+shift-minimal+winning+types+and+shortest+invariant+trade+of+length+m%2B1.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FARXC-30163%2Fartifacts%2Faghilliotti-invariant-trades-three-classes%2FTradeThree.lean%60.+Lemma+6.1+is+the+two-row+case.+This+proves+invariant+trades+only.+%23520+covers+bounded-weight+enumeration.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](ARXC-30163-invariant-trades-three-classes-form.md)
-
 ### FORM-21747 · Solution: A non-sequentially-cancelable subspace at the endpoint
 
 **Points if merged** · 500 (solution)
@@ -526,16 +498,6 @@ Disproves Akiyama's Dynamical Norm Conjecture, Problem 13. A non-simple Parry nu
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20394-dynamical-norm?expand=1&title=%5BFORM-20394%5D+Solution%3A+Disprove+the+Dynamical+Norm+Conjecture&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20394%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20394%2Faghilliotti-dynamical-norm.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+exact%0A%0A%23%23%23+Summary%0ADisproves+Akiyama%27s+Dynamical+Norm+Conjecture%2C+Problem+13.+A+non-simple+Parry+number+with+minimal+preperiod+3+and+period+15+has+absolute+algebraic+norm+236+and+the+conjectured+digit+difference+472.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+verify.py%60+in+the+artifact+directory.+%5BProblem+13%2C+printed+p.+8%5D%28https%3A%2F%2Fwww.numdam.org%2Fitem%2F10.5802%2Facirm.2.pdf%23page%3D7%29.+%231803+audits+Problem+9.+Integer%2C+rational+and+finite-field+checks+verify+the+witness.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20394-dynamical-norm-form.md)
 
-### ARXC-30104 · Solution: Classify geodetic Petersen subdivisions
-
-**Points if merged** · 500 (solution)
-
-[PR #1333](https://github.com/Okidoki9903/unsolved-science/pull/1333) audits the exact counting conventions. This result proves the §3.B.1 labelled formula and the Petersen case of §3.A.
-
-Classifies all geodetic Petersen subdivisions by six nonnegative matching weights. At every diameter d ≥ 2 there are binomial(d+3,5) fixed-core assignments, resolving Frasser §3.B.1 and the Petersen case of §3.A.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxc-30104-geodetic-petersen-all-diameters?expand=1&title=%5BARXC-30104%5D+Solution%3A+Classify+geodetic+Petersen+subdivisions&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXC-30104%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXC-30104%2Faghilliotti-geodetic-petersen-all-diameters.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+3%0A%0A%23%23%23+Summary%0AClassifies+all+geodetic+Petersen+subdivisions+by+six+nonnegative+matching+weights.+At+every+diameter+d+%E2%89%A5+2+there+are+binomial%28d%2B3%2C5%29+fixed-core+assignments%2C+resolving+Frasser+%C2%A73.B.1+and+the+Petersen+case+of+%C2%A73.A.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Open+audit+%231333+clarifies+the+fixed-core+count.+Two+exact+tree+checks+exclude+all+18+noncanonical+profiles.+The+manuscript+proves+the+reduction+and+all+diameters%2C+with+12+unlabeled+types+at+d%3D8.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](ARXC-30104-geodetic-petersen-all-diameters-form.md)
-
 ### FORM-20090 · Solution: Two extensions of a six-arc with fixed Segre exponent
 
 **Points if merged** · 500 (solution)
@@ -601,6 +563,22 @@ Identifies the lagged conditional noise moments missing from Eq. (1.2) and neede
 - **ARXC-30020** · The written hardness proof was reviewed. Lean checks supporting statements, and the finite replay checks test instances. Full proof or exact verification of the stated equivalence is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/9b2f35b283dc0c27c19dd09e54221bd78b954c9b)
 - **ARXC-30062** · The written scheduling proof was reviewed. The checked artifacts cover supporting statements, with the full proof or exact verification of the stated theorem pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/5d7e1c5208b478df126a7cf689d627fad9eaf347)
 - **FORM-20509** · The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/52b3459eb930158c4c15fe7059f39b17a2b5a5af)
+
+### FORM-22035 · Solution: A connected counterexample to the arbitrary-regular QAOA conjecture
+
+[Evidence review hold](FORM-22035-qaoa-large-loop-mixture-form.md)
+
+### FORM-21168 · Solution: Counterexamples on local primitive degrees and irreducible tensors
+
+[Evidence review hold](FORM-21168-primitive-tensor-counterexamples-form.md)
+
+### ARXC-30163 · Solution: Prove Conjecture 6.3 with three voter classes
+
+[Evidence review hold](ARXC-30163-invariant-trades-three-classes-form.md)
+
+### ARXC-30104 · Solution: Classify geodetic Petersen subdivisions
+
+[Evidence review hold](ARXC-30104-geodetic-petersen-all-diameters-form.md)
 
 ### ARXM-30096 · Solution: Solve Problem 11.5 on the two-color centerpole number of F2
 

@@ -13,10 +13,6 @@
       "head": "c67b8590e642d2660866205cfde57353df699fc5",
       "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
-    "submit/form-21168-primitive-tensor-counterexamples": {
-      "head": "ed93564a9fde0f939dbc2f4656b828c9d3bab78c",
-      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
-    },
     "submit/form-20603-nielsen-beta-ratio-shape-reviewed": {
       "head": "ad9b7e1dceaa929b7436e8e7a73b9c46d24ba785",
       "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
@@ -109,10 +105,6 @@
       "head": "676ef20703f1e239b1f161b801e04cb7fd44e69a",
       "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
-    "submit/arxc-30104-geodetic-petersen-all-diameters": {
-      "head": "021bd81c27184d32cf83ec6e3528242781df04cb",
-      "basis": "Exact all-diameter labelled classification via unrestricted written reduction and two independent finite rational profile enumerators, with independently checked sufficiency and orbit count. Exact source §3.B.1 and Petersen case §3.A."
-    },
     "submit/form-20430-adjoint-norm-comparison": {
       "head": "0dbe3d5aaeeb464563c8d4eb4dd0e9c2702ca8fa",
       "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
@@ -136,10 +128,6 @@
     "submit/form-20646-fuzzy-gh-density-and-nonseparability": {
       "head": "fc5679348f5383775546db0637e3bde4ee851922",
       "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
-    },
-    "submit/arxc-30163-invariant-trades-three-classes": {
-      "head": "c5574f8cf1d5390eb3b17502f0e5a8782f1f1676",
-      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     },
     "submit/form-21886-tikhonov-nonuniqueness": {
       "head": "4a2695a26bfc05356d019f55ae2cc46d1c5c1ebd",
@@ -229,10 +217,6 @@
       "head": "0a1e23fca16e4358790a4d22d101384915e06fcd",
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     },
-    "submit/form-22035-qaoa-large-loop-mixture": {
-      "head": "9233f55f02daa0c691710100b1913c7e4b5b750e",
-      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
-    },
     "submit/form-21863-inverse-binomial-small-order": {
       "head": "4f6f15b6a5091b41b029464300637178f4e618ad",
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
@@ -280,7 +264,11 @@
     "FORM-20658": "The scalar operator norm and infinite-dimensional witnesses have exact Lean evidence. The full recorded classification and generated-pair closure criterion still require complete problem-specific verification.",
     "FORM-21879": "Lean checks the finite Haar assertion. The arbitrary-exponent classification in the recorded scope still requires complete problem-specific verification.",
     "FORM-20728": "Lean checks the universal ring embedding criterion. The recorded primitive coset permutation theorem and finite bounds still require complete problem-specific verification.",
-    "ARXM-30096": "The repository already merged a solution for this catalog ID in [PR #788](https://github.com/Okidoki9903/unsolved-science/pull/788). It answers Question 7.7. The separate Problem 11.5 proof remains in the fork as research evidence."
+    "ARXM-30096": "The repository already merged a solution for this catalog ID in [PR #788](https://github.com/Okidoki9903/unsolved-science/pull/788). It answers Question 7.7. The separate Problem 11.5 proof remains in the fork as research evidence.",
+    "FORM-21168": "[PR #2284](https://github.com/Okidoki9903/unsolved-science/pull/2284) also addresses Question 4.2 and Conjecture 4.5. The checked fork evidence remains available.",
+    "FORM-22035": "The depth-two unrestricted conjecture already has a connected K9,9 counterexample in [arXiv:2609.27703v2](https://arxiv.org/abs/2609.27703v2), cited by [PR #2183](https://github.com/Okidoki9903/unsolved-science/pull/2183). The checked alternative construction remains available.",
+    "ARXC-30104": "[PR #2124](https://github.com/Okidoki9903/unsolved-science/pull/2124) includes an overlapping all-diameter Petersen classification and count. Scope and priority are under review.",
+    "ARXC-30163": "[PR #2162](https://github.com/Okidoki9903/unsolved-science/pull/2162) also resolves the same Conjecture 6.3. The checked fork evidence remains available."
   },
   "unlisted_heads": {
     "ARXC-30020": "9b2f35b283dc0c27c19dd09e54221bd78b954c9b",
