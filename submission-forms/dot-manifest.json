@@ -26,6 +26,7 @@
       "separate_credit_review": false,
       "fork_verification": "full_lean_pending",
       "form": "FORM-21762-banach-null-sequence-torus-form.md",
+      "statement_verification": "real_l2_not_embeddable excludes every additive-group embedding of the actual real Hilbert space in the sup-metric torus. The source author explicitly states this suffices for the negative answer to Problem 2.10 (2013 Cor 1.29 and discussion of P7.12). Wider written classification is ancillary.",
       "pending_fork_lean_run": "https://github.com/aghilliotti/unsolved-science/actions/runs/46516225604"
     },
     {
@@ -51,6 +52,7 @@
       "separate_credit_review": false,
       "fork_verification": "full_lean_pending",
       "form": "FORM-21880-clifford-lifting-form.md",
+      "statement_verification": "compatible_iff and universal_lift_iff prove the two exact §6.5 criteria for the given ordered coefficient system in every degree. The Clifford grade twist instantiates the source coefficient system; the record points directly to Lift.lean.",
       "pending_fork_lean_run": "https://github.com/aghilliotti/unsolved-science/actions/runs/46516155553"
     },
     {
@@ -75,6 +77,7 @@
       "separate_credit_review": false,
       "fork_verification": "full_lean_pending",
       "form": "FORM-21756-split-quaternion-zero-norm-form.md",
+      "statement_verification": "zero_norm_factorization_iff proves both directions for arbitrary degree and quadratic_obstruction verifies the counterexample. Split quaternions use their standard real 2 by 2 matrix model.",
       "pending_fork_lean_run": "https://github.com/aghilliotti/unsolved-science/actions/runs/46513881987"
     },
     {
@@ -98,7 +101,8 @@
       "points_if_merged": 500,
       "separate_credit_review": false,
       "fork_verification": "passed",
-      "form": "FORM-20711-exceptional-area-form.md"
+      "form": "FORM-20711-exceptional-area-form.md",
+      "statement_verification": "The source allows sparse Dirichlet series. The formal two-term, two-variable example verifies the gap condition and forces exceptional area exceeding the proposed linear bound."
     },
     {
       "problem_id": "FORM-20031",
@@ -121,7 +125,8 @@
       "points_if_merged": 500,
       "separate_credit_review": false,
       "fork_verification": "passed",
-      "form": "FORM-20031-daroczy-regular-variation-form.md"
+      "form": "FORM-20031-daroczy-regular-variation-form.md",
+      "statement_verification": "daroczy_regular_variation_nonunique proves existence, the exact recurrence on positive reals, regular variation and failure of the reciprocal classification."
     },
     {
       "problem_id": "FORM-20080",
@@ -145,7 +150,8 @@
       "points_if_merged": 500,
       "separate_credit_review": true,
       "fork_verification": "passed",
-      "form": "FORM-20080-reciprocal-delay-basins-form.md"
+      "form": "FORM-20080-reciprocal-delay-basins-form.md",
+      "statement_verification": "Lean proves normalized convergence, the phase limits and scaling for the coprime recurrence. Splitting by the gcd interleaves independent residue sequences in the original recurrence."
     },
     {
       "problem_id": "FORM-20609",
@@ -168,7 +174,8 @@
       "points_if_merged": 500,
       "separate_credit_review": false,
       "fork_verification": "passed",
-      "form": "FORM-20609-spherical-common-quotient-form.md"
+      "form": "FORM-20609-spherical-common-quotient-form.md",
+      "statement_verification": "The checked group-order and eigenweight obstruction combines with the covering-space criterion for a free common quotient and the published lens period theorem. This addresses a manifold quotient; a common orbifold quotient does exist."
     },
     {
       "problem_id": "FORM-20125",
@@ -191,7 +198,8 @@
       "points_if_merged": 500,
       "separate_credit_review": false,
       "fork_verification": "passed",
-      "form": "FORM-20125-thick-attracting-basin-form.md"
+      "form": "FORM-20125-thick-attracting-basin-form.md",
+      "statement_verification": "question_2_14 uses a holomorphic automorphism with a proper attracting basin and proves the two Euclidean distance inequalities for every prescribed finite orbit length."
     },
     {
       "problem_id": "FORM-21845",
@@ -214,7 +222,8 @@
       "points_if_merged": 500,
       "separate_credit_review": false,
       "fork_verification": "passed",
-      "form": "FORM-21845-w1-radial-deformation-form.md"
+      "form": "FORM-21845-w1-radial-deformation-form.md",
+      "statement_verification": "The source asks for a holomorphic submersion with locally smooth trivializations. The checked explicit charts cover the given open family in disc times W1; radial inverses and bounded holomorphic separation glue by the usual atlas definitions."
     },
     {
       "problem_id": "FORM-20781",
@@ -239,7 +248,8 @@
       "points_if_merged": 500,
       "separate_credit_review": false,
       "fork_verification": "passed",
-      "form": "FORM-20781-sharp-noncommutative-order-index-form.md"
+      "form": "FORM-20781-sharp-noncommutative-order-index-form.md",
+      "statement_verification": "sharp_noncommutative_order_index proves the universal bound and a realizing semiring for every admissible order, with the single-element case handled separately."
     },
     {
       "problem_id": "FORM-20925",
@@ -263,7 +273,8 @@
       "points_if_merged": 500,
       "separate_credit_review": false,
       "fork_verification": "passed",
-      "form": "FORM-20925-f-smooth-triples-form.md"
+      "form": "FORM-20925-f-smooth-triples-form.md",
+      "statement_verification": "source_problem quantifies all primitive positive triples for the exact rational operator and characterizes precisely the four solutions."
     },
     {
       "problem_id": "FORM-20486",
@@ -286,7 +297,8 @@
       "points_if_merged": 500,
       "separate_credit_review": false,
       "fork_verification": "passed",
-      "form": "FORM-20486-padic-affine-class-form.md"
+      "form": "FORM-20486-padic-affine-class-form.md",
+      "statement_verification": "leiderman_morris_problem_7 constructs the actual affine topological group, proves the specified compact-subgroup property and excludes membership under the three class operations."
     },
     {
       "problem_id": "FORM-21914",
@@ -309,7 +321,8 @@
       "points_if_merged": 500,
       "separate_credit_review": false,
       "fork_verification": "passed",
-      "form": "FORM-21914-permuted-square-form.md"
+      "form": "FORM-21914-permuted-square-form.md",
+      "statement_verification": "fortes_conjectures proves the actual decimal iterated map reaches 18 for every input at least ten, with uniqueness and fixed-point corollaries."
     },
     {
       "problem_id": "FORM-20784",
@@ -333,7 +346,8 @@
       "points_if_merged": 500,
       "separate_credit_review": false,
       "fork_verification": "passed",
-      "form": "FORM-20784-noncommutative-adjoint-form.md"
+      "form": "FORM-20784-noncommutative-adjoint-form.md",
+      "statement_verification": "The checked three-by-three counterexample includes the incline axioms, ordered minors and diagonal condition. No general converse is needed for the source yes/no question."
     },
     {
       "problem_id": "FORM-20296",
@@ -356,7 +370,8 @@
       "points_if_merged": 500,
       "separate_credit_review": false,
       "fork_verification": "passed",
-      "form": "FORM-20296-weighted-cube-cdh-form.md"
+      "form": "FORM-20296-weighted-cube-cdh-form.md",
+      "statement_verification": "question_29_metric verifies countability, density and the counterexample for every positive nonincreasing null-sequence maximum metric."
     },
     {
       "problem_id": "FORM-20070",
@@ -381,7 +396,8 @@
       "points_if_merged": 500,
       "separate_credit_review": false,
       "fork_verification": "passed",
-      "form": "FORM-20070-freud-global-equilibrium-form.md"
+      "form": "FORM-20070-freud-global-equilibrium-form.md",
+      "statement_verification": "The formal energy and one-particle descent results use the published lowering coefficient, root positions and equilibrium equations for the stated weight. Only global and one-particle Nash equilibria are claimed."
     },
     {
       "problem_id": "FORM-20835",
@@ -406,7 +422,8 @@
       "points_if_merged": 500,
       "separate_credit_review": true,
       "fork_verification": "passed",
-      "form": "FORM-20835-ternary-kernels-form.md"
+      "form": "FORM-20835-ternary-kernels-form.md",
+      "statement_verification": "The actual adjacency-matrix criterion on false-twin classes is an iff. For a fixed graph the integer candidate box and all conformal competitors are finite. The published Graver bound provides a uniform size bound."
     }
   ],
   "proof_scope_holds": [
