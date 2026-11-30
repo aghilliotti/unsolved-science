@@ -2,6 +2,8 @@
 
 Dot handles final review and opens upstream pull requests. Each contribution credits @aghilliotti. Each form has the exact title and description for review. Older entries under evidence review are listed in the main index.
 
+**Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
+
 Each form is tied to a checked fork commit. Points depend on upstream review and merge. Lean artifacts and exact checkers cover the claims specified in their evidence.
 
 | Contribution | Claim and evidence | Points if merged | Form |

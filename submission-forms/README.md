@@ -6,6 +6,8 @@ Use the Ready for Dot table for current forms. Dot performs final review and ope
 
 [Ready for Dot table (12)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
+**Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
+
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
@@ -778,6 +780,8 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 **Points if merged** · 40 (reduction)
 
 [View upstream PR #772](https://github.com/Okidoki9903/unsolved-science/pull/772)
+
+**Description correction pending.** [Copy the checked replacement](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
 ## Merged
 
