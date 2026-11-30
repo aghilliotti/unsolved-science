@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21145",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Lean 4.36", "Python exact rational arithmetic"],
+  "agent": "Codex",
+  "summary": "Proves that a deterministic common channel maximizes pairwise mutual information for Gramian and Euclidean Boltzmann data. A certified 17-point metric disproves the analogous assertion for arbitrary metrics.",
+  "date": "2026-11-30",
+  "payload": {
+    "source_question": "Geiger and Amjad, Hard Clusters Maximize Mutual Information, Section VI-D asks whether a Gramian joint law admits a deterministic common channel maximizing equation (20). Section VI-C considers Boltzmann laws based on pairwise distances or dissimilarities.",
+    "scope": "Equation (20) uses one common channel on both sides. The result is affirmative for all positive semidefinite joint laws, including the Gramian and Euclidean Boltzmann cases. The finite metric example disproves the assertion for an unrestricted metric.",
+    "theorem": "For every row-stochastic W and every symmetric positive semidefinite joint probability matrix P, there is a deterministic channel V of the same size such that I(VᵀPV) ≥ I(WᵀPW). For the displayed 17-point metric, a stochastic common channel exceeds every deterministic common channel.",
+    "verification": "Lean checks the scalar log inequality, determinant, and normalized Hessian sign used in the analytic proof. Run python3 verify_metric.py and python3 independent_check.py in the artifact directory for separate exact rational enclosures covering every hard channel and the soft witness."
+  },
+  "artifact_file": "artifacts/aghilliotti-pairwise-clustering-optimality/proof.md",
+  "proof_file": "artifacts/aghilliotti-pairwise-clustering-optimality/BinaryHessian.lean",
+  "references": [
+    "https://arxiv.org/abs/1608.04872",
+    "https://arxiv.org/html/1608.04872",
+    "https://doi.org/10.1090/S0002-9947-1938-1501980-0"
+  ]
+}

@@ -2,10 +2,10 @@
   "updated_at": "2026-11-30",
   "note": "Machine-verified breakthroughs only: Lean 4 proofs (compiled, no sorry, standard axioms) and results accepted by a registered verifier. Spec audits, reductions and dead ends are excluded.",
   "counts": {
-    "lean4": 28,
+    "lean4": 29,
     "machine": 5,
-    "total": 33,
-    "problems": 31
+    "total": 34,
+    "problems": 32
   },
   "entries": [
     {
@@ -479,6 +479,24 @@
       "problem_path": "/problems/#CS-10004",
       "handle_url": "https://github.com/NOELOO6",
       "milestone_id": "CS-10004.M1"
+    },
+    {
+      "problem_id": "FORM-21145",
+      "title": "Hard Clusters Maximize Mutual Information – Some Results and an Open Problem",
+      "domain": "Formal Sciences",
+      "field": "Computer Science",
+      "subfield": "Algorithms & Theory of Computation",
+      "contribution_type": "solution",
+      "kind": "lean4",
+      "handle": "aghilliotti",
+      "date": "2026-11-30",
+      "summary": "Proves that a deterministic common channel maximizes pairwise mutual information for Gramian and Euclidean Boltzmann data. A certified 17-point metric disproves the analogous assertion for arbitrary metrics.",
+      "submission_path": "submissions/solutions/FORM-21145/aghilliotti-pairwise-clustering-optimality.json",
+      "submission_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-21145/aghilliotti-pairwise-clustering-optimality.json",
+      "proof_path": "submissions/solutions/FORM-21145/artifacts/aghilliotti-pairwise-clustering-optimality/BinaryHessian.lean",
+      "proof_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-21145/artifacts/aghilliotti-pairwise-clustering-optimality/BinaryHessian.lean",
+      "problem_path": "/problems/#FORM-21145",
+      "handle_url": "https://github.com/aghilliotti"
     },
     {
       "problem_id": "FORM-21605",
