@@ -14,6 +14,7 @@ FORK = "aghilliotti/unsolved-science"
 OWNER = "aghilliotti"
 BASE = "b85742e2961a36d117d7f582c92b353e4e8127ad"
 FORMS = "47f0863c0298b61854de6bd0ee94da0bf3b67f49"
+NEXT_FORMS = "2b37b95f8df8eef1fd6ee72b6245b080416237cf"
 FEED = "web/data/verified.json"
 
 @dataclass(frozen=True)
@@ -21,11 +22,10 @@ class Submission:
     pid: str
     slug: str
     head: str
-    catalog_run: int
-    lean_run: int
     artifacts: tuple
     branch_override: str = ""
     includes_feed: bool = True
+    forms_revision: str = FORMS
 
     @property
     def branch(self):
@@ -50,36 +50,60 @@ class Submission:
 
 READY = (
     Submission("ARXM-30037", "ffs3-indecomposable",
-               "20054c072d0b1fc58d45972dc6b64d5dc3957674", 46360515836, 46360519144,
+               "20054c072d0b1fc58d45972dc6b64d5dc3957674",
                ("Certificate.lean", "proof.md", "verify.py")),
     Submission("FORM-20408", "torus-prime-gap",
-               "e10371755639638d09f1c1d637d5b498444ec5c2", 46360516284, 46360519814,
+               "e10371755639638d09f1c1d637d5b498444ec5c2",
                ("SOLUTION.md", "Spectrum.lean", "Verification.txt", "verify_spectrum.py")),
     Submission("ARXC-30050", "p-gadget-minima",
-               "8ace6dc57e48a949d084d4ccaa7f1aeb56522993", 46360516455, 46360519934,
+               "8ace6dc57e48a949d084d4ccaa7f1aeb56522993",
                ("BipartiteCompression.lean", "PortVertexBound.lean",
                 "PrintedFourPortException.lean", "proof.md")),
     Submission("FORM-20656", "infinite-packing-spectrum",
-               "2af9a83fff96c887fd6f4a08069fccf311d3102d", 46360525399, 46360528780,
+               "2af9a83fff96c887fd6f4a08069fccf311d3102d",
                ("PackingSpectrum.lean", "proof.txt")),
     Submission("FORM-20756", "dirichlet-sharp-constant",
-               "e46c340248726cfd227780b605025de2ffead4ac", 46360525666, 46360528748,
+               "e46c340248726cfd227780b605025de2ffead4ac",
                ("Counterexample.lean", "Lean-check.txt", "SOLUTION.md")),
     Submission("FORM-21183", "fermat-conjectures-21-24",
-               "df1954141579f9df89bd7e83e72392507baf13bd", 46360525580, 46360528966,
+               "df1954141579f9df89bd7e83e72392507baf13bd",
                ("Lean-check.txt", "SOLUTION.md", "ShiftedFermat.lean"),
                "submit/form-21183-classify-fermat-conjectures"),
     Submission("FORM-20436", "local-multiset-dimension-bicyclic",
-               "72ec20b429ce09bc950a21767434cea7ac840573", 46361649470, 46361653129,
+               "72ec20b429ce09bc950a21767434cea7ac840573",
                ("PROOF.md", "PairCollision.lean", "audit_pair_test.py", "verify.py"),
                includes_feed=False),
     Submission("FORM-21192", "chorded-odd-cycle-peg-solitaire",
-               "fbc77ab5bb11f519688274bb3d2db7d8d7e5623d", 46361609875, 46361613368,
+               "fbc77ab5bb11f519688274bb3d2db7d8d7e5623d",
                ("ExactSearch.lean", "PROOF.md", "meet.cpp", "verify.py"),
                includes_feed=False),
     Submission("FORM-21178", "p4-l-nesting",
-               "f65c0b35d60944a4da03c9fe1b6f2a87e1cb4d96", 46361592470, 46361596192,
+               "f65c0b35d60944a4da03c9fe1b6f2a87e1cb4d96",
                ("P4Nesting.lean", "blocks.json", "proof.txt", "verification.csv", "verify.py")),
+    Submission('FORM-21039', 'exact-height-cardinalities',
+               '4b554526e9584255457f3b5b72f1fff36cda1516', ('SOLUTION.md', 'verify.py'),
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission('FORM-20339', 'tangential-concurrence',
+               '292c65dc1b844f6ed167809cc4652029f92666df', ('Concurrence.lean', 'proof.md', 'verify.py'),
+               forms_revision=NEXT_FORMS),
+    Submission('FORM-21120', 'sharp-matching-complement-bounds',
+               '0496532636245d8def722ff642b0c31fa8125ffe', ('PROOF.md', 'WitnessCounts.lean', 'verify.py'),
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission('FORM-21801', 'planar-quasiconvex-nelder-mead',
+               'f98a0d46c2d3cb22396788c795009235499e564d', ('SOLUTION.md', 'verify.py'),
+               branch_override='submit/form-21801-planar-quasiconvex-nelder-mead-reviewed', includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission('FORM-21194', 'bounded-height-rectangular-islands',
+               '720902b797e9b40ca23f230f2f7d2af058b8f917', ('SOLUTION.md', 'transfer.py'),
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission('FORM-21076', 'monic-group-power-subgroups',
+               'f05fafe74b192ca9eab368551b8274ba273fe12c', ('Lean-check.txt', 'Model.lean', 'SOLUTION.md', 'verify.py'),
+               forms_revision=NEXT_FORMS),
+    Submission('ARXM-30044', 'right-omega-narrow',
+               'f2a19fa3befccba5a89ee7c1004f419425cfe7aa', ('CountableCovers.lean', 'SOLUTION.md'),
+               forms_revision=NEXT_FORMS),
+    Submission('FORM-21238', 'label-induced-coloring-equalities',
+               '960f9ce0f1a159137ee4d63588bf26ea85c09bc5', ('ColoringIdentities.lean', 'PROOF.md', 'verify.py'),
+               includes_feed=False, forms_revision=NEXT_FORMS),
 )
 
 # Reviewed distinct questions or a catalog-only audit. A changed head requires review.
@@ -143,7 +167,7 @@ def copy_block(page, heading, language):
 
 
 def form_text(item):
-    page = api(f"repos/{FORK}/contents/{item.form}", params={"ref": FORMS}, raw=True)
+    page = api(f"repos/{FORK}/contents/{item.form}", params={"ref": item.forms_revision}, raw=True)
     title = copy_block(page, "Title", "text").rstrip("\n")
     body = copy_block(page, "Description", "markdown")
     require(title.startswith(f"[{item.pid}] Solution: ") and "\n" not in title
@@ -191,9 +215,21 @@ def assert_compare(item):
             == (item.pid, "solution", OWNER), "Submission record does not match the reviewed contribution")
 
 
+def required_workflows(item):
+    workflows = ["verify-pr.yml"]
+    if any(file.endswith(".lean") for file in item.files):
+        workflows.append("lean-verify.yml")
+    return workflows
+
+
 def pending_check(item):
-    for run_id, workflow in ((item.catalog_run, "verify-pr.yml"), (item.lean_run, "lean-verify.yml")):
-        run = api(f"repos/{FORK}/actions/runs/{run_id}")
+    for workflow in required_workflows(item):
+        latest = api(f"repos/{FORK}/actions/workflows/{workflow}/runs", params={
+            "head_sha": item.head, "branch": item.branch, "per_page": 1,
+        })["workflow_runs"]
+        if not latest:
+            return f"{workflow} has no run for the reviewed commit"
+        run = latest[0]
         require(run["head_sha"] == item.head and run["head_branch"] == item.branch
                 and run["path"] == f".github/workflows/{workflow}",
                 f"Wrong exact head for {workflow} check")
