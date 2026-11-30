@@ -2,7 +2,7 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-The upstream PR-event checks passed locally for fork head `75a268726ebe5044dc0d69ea85580ecd3cf9cafd` against `6a5cde34f0385f11950df97b248020067cdaca9d`, including the changed Lean proofs and Lean self-tests. Dot handles final review and opening. The additional hosted full-repository Lean scan is still running. [Fork Lean run](https://github.com/aghilliotti/unsolved-science/actions/runs/46500751257)
+Fork head `75a268726ebe5044dc0d69ea85580ecd3cf9cafd` passed the merge replay against upstream `6a5cde34f0385f11950df97b248020067cdaca9d` at 2026-11-30 20:00 UTC.
 
 Credit requires maintainer review of the named subsection under this catalog ID.
 

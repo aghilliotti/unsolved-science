@@ -6,7 +6,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (18)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (19)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -35,10 +35,6 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 ### FORM-20580 · Solution: Show Ulm invariants cannot determine discrimination
 
 [Copyable description](FORM-20580-discrimination-ulm-invariants-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46502368519)
-
-### FORM-21159 · Solution: Lee Problem 4: exact minimum Potapov degree
-
-[Copyable description](FORM-21159-minimum-potapov-degree-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46500751257)
 
 ### FORM-20125 · Solution: No uniform stopping time in a proper affine attracting basin
 
@@ -111,6 +107,18 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
 ## Ready for Dot
+
+### FORM-21159 · Solution: Lee Problem 4: exact minimum Potapov degree
+
+**Points if merged** · 500 (solution)
+
+Credit requires maintainer review of the named subsection under this catalog ID.
+
+[PR #2045](https://github.com/Okidoki9903/unsolved-science/pull/2045) recommends archiving the survey-level entry. The catalog remains open, and this result proves the rank formula in Lee’s printed Problem 4 on p. 36.
+
+Lee's Problem 4 is affirmative. For every hyponormal block Toeplitz operator with finite self-commutator rank r, the smallest determinant degree among finite Blaschke–Potapov products in its Cowen set is exactly r.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21159-minimum-potapov-degree?expand=1&title=%5BFORM-21159%5D+Solution%3A+Lee+Problem+4%3A+exact+minimum+Potapov+degree&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21159%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21159%2Faghilliotti-minimum-potapov-degree.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0ALee%27s+Problem+4+is+affirmative.+For+every+hyponormal+block+Toeplitz+operator+with+finite+self-commutator+rank+r%2C+the+smallest+determinant+degree+among+finite+Blaschke%E2%80%93Potapov+products+in+its+Cowen+set+is+exactly+r.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21159%2Fartifacts%2Faghilliotti-minimum-potapov-degree%2FFiniteDefect.lean%60.+Printed+p.+36%2C+Problem+4.+Lean+checks+the+realization%2C+transfer+recursion+and+degree+bound.+SOLUTION.md+proves+the+Hardy-space+steps.+The+dissertation+distinguishes+the+August+result.+Final+Wiley+theorems+were+unavailable.+%232045+is+a+spec+audit.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21159-minimum-potapov-degree-form.md)
 
 ### FORM-20399 · Solution: Classify monotone support counts of nonnegative matrix powers
 
@@ -272,11 +280,11 @@ False-twin multiplicities and the quotient Graver basis characterize ternary adj
 
 ## Evidence review hold
 
-- **FORM-20473** · **Held for catalog placement.** The independently reviewed proof settles the remaining c≥4 cases of Alex–Gutman’s edge-Mostar Conjecture 4.2. FORM-20473 names the published vertex-index result, and [merged PR #941](https://github.com/Okidoki9903/unsolved-science/pull/941) asks for a separate edge-index entry. We are holding this result from the submission queue until an edge-specific entry or maintainer guidance clarifies credit eligibility. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/06fa7e09a35eec09811558103f86d182ae89f399)
 - **ARXC-30020** · The written hardness proof was reviewed. Lean checks supporting statements, and the finite replay checks test instances. Full proof or exact verification of the stated equivalence is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/9b2f35b283dc0c27c19dd09e54221bd78b954c9b)
 - **FORM-20509** · The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/52b3459eb930158c4c15fe7059f39b17a2b5a5af)
 - **ARXM-30168** · [Upstream PR #2631](https://github.com/Okidoki9903/unsolved-science/pull/2631) addresses the same length-25 threshold in Jelisiejew’s Problem XXXV. Independent fork evidence is available. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/56e3992b944462e1ca965b4d6c40599d1fbdd8db)
 - **FORM-20124** · [Merged upstream PR #1003](https://github.com/Okidoki9903/unsolved-science/pull/1003) already proves the same order-27 threshold for Holtz–Schneider Problem 3a(i) under catalog alias ARXM-30020. The independently checked FORM-20124 branch remains available as research evidence. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/7a3b63a1ce9592b1bc209ec160d3e31d8fd1a56a)
+- **FORM-20473** · **Held for catalog placement.** The independently reviewed proof settles the remaining c≥4 cases of Alex–Gutman’s edge-Mostar Conjecture 4.2. FORM-20473 names the published vertex-index result, and [merged PR #941](https://github.com/Okidoki9903/unsolved-science/pull/941) asks for a separate edge-index entry. We are holding this result from the submission queue until an edge-specific entry or maintainer guidance clarifies credit eligibility. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/06fa7e09a35eec09811558103f86d182ae89f399)
 
 ### FORM-21168 · Solution: Counterexamples on local primitive degrees and irreducible tensors
 
