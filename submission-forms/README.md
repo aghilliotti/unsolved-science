@@ -358,6 +358,16 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
+### FORM-20701 · Solution: Super edge-magic labels for Swita’s even-square cycle books
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46377344575) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46377349847).
+
+Solves Swita et al.'s Problem 1. Every mixed cycle book with 2r square pages and b triangular pages has a super edge-magic total labeling when r,b are positive. The explicit magic constant is 11r+3b+6.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20701-even-cycle-book-labels?expand=1&title=%5BFORM-20701%5D+Solution%3A+Super+edge-magic+labels+for+Swita%E2%80%99s+even-square+cycle+books&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20701%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20701%2Faghilliotti-even-cycle-book-labels.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%2C+Python+3%0A%0A%23%23%23+Summary%0ASolves+Swita+et+al.%27s+Problem+1.+Every+mixed+cycle+book+with+2r+square+pages+and+b+triangular+pages+has+a+super+edge-magic+total+labeling+when+r%2Cb+are+positive.+The+explicit+magic+constant+is+11r%2B3b%2B6.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Swita+et+al.+%C2%A75+Problem+1.+Formula+and+proof+are+in+PROOF.md.+Lean+checks+the+construction+for+general+parameters.+The+independent+Python+replay+checks+6%2C403+graphs.+Open+PR+%23957+concerns+Problem+2.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20701-even-cycle-book-labels-form.md)
+
 ### FORM-21786 · Solution: Determine the carries and base divisibility of symmetric palintiples
 
 **Points if merged** · 500 (solution)
