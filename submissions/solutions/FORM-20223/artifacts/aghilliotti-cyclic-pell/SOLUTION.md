@@ -1,0 +1,62 @@
+# An exact Pell solver for every integral cyclic refinement
+
+Basheer, Ahmad and Ali's Open Problem 20 asks for an algorithm in the integral $n$-cyclic refined ring. The algorithm below terminates for every $n\ge1$ and every pair of coefficients $D,C$ in the printed ring. It decides existence and returns a finite parameterization of all pairs satisfying $x^2-Dy^2=C$. The case $C=1$ is the ordinary Pell problem. [Source, Open Problem 20](https://doi.org/10.54216/JNFS.030204).
+
+## Integral reconstruction from the cyclotomic pieces
+
+The ordinary scalar identity and the identity of the cyclic sub-indeterminacies are separate. Write $f(t)=a_n+\sum_{j=1}^{n-1}a_jt^j$. The ring map is
+\[
+ a+\sum_{j=1}^na_j I_j\longmapsto
+ \bigl(a,a+f(t)\bigr)\in \mathbb Z\times \mathbb Z[t]/(t^n-1).
+\]
+The multiplication table for the $I_j$ gives the second-coordinate cyclic convolution. The inverse subtracts the first coordinate from the constant coefficient of the second coordinate and uses that difference as the coefficient of $I_n$.
+
+For each $d\mid n$ let $K_d=\mathbb Q(\zeta_d)$ and $O_d=\mathbb Z[\zeta_d]$. The rational Chinese remainder theorem embeds the cyclic factor into $\prod_{d\mid n} O_d$. A tuple $b=(b_d)_d$ comes from the integral factor exactly when every coefficient
+\[
+  c_j=\frac1n\sum_{d\mid n}\operatorname{Tr}_{K_d/\mathbb Q}(b_d\zeta_d^{-j}),\qquad 0\le j<n,
+\]
+is integral. In fact, expanding each trace as a sum over primitive $d$th roots gives the ordinary inverse Fourier transform over all $n$th roots. The code computes each trace of a power using the integer sum $\operatorname{Tr}(\zeta_d^h)=\sum_{e\mid\gcd(d,h)}e\,\mu(d/e)$. To see this, partition the sum of the $h$th powers of all $d$th roots into sums over the primitive roots of each order dividing $d$. The original sum is $d$ if $d\mid h$ and zero otherwise, by the finite geometric series. Möbius inversion yields the formula for every integer $h$. The coefficient test only uses $b\bmod n$. It shows in particular that the image contains $n\prod O_d$. Include a separate factor $O=\mathbb Z$ for the first coordinate. Compute the component data $D_i,C_i$ using the ring map.
+
+## The finite search for a nonzero norm
+
+In a field component $K$ of the rational decomposition, first suppose $D\ne0$ and $C\ne0$. Set $L=K[u]/(u^2-D)$, an étale algebra that is either a quadratic field or $K\times K$, with involution $\sigma(u)=-u$. Its explicit order is $B=O[u]$. In this order the norm of $w=x+uy$ is $w\sigma(w)=x^2-Dy^2$. This equation forces $w$ to be nonzero at every embedding of $L$, including both coordinates in the split case.
+
+Take one archimedean embedding of $L$ from each complex-conjugate pair, and each real embedding. The involution permutes these places. Define $\ell_e(w)=\log|e(w)|$ and, for a place of $L$ over $v$ of $K$, set $z_e=\tfrac12\log|v(C)|$. The norm equation implies $\ell_e(w)+\ell_{e\sigma}(w)=2z_e$, so $\ell(w)-z$ lies in the real space
+\[
+  V=\{h:h_e+h_{e\sigma}=0\text{ at every place }e\}.
+\]
+For an actual quadratic field, the dimension $r$ of $V$ is the number of paired, distinct places. This is one for each complex place of $K$ and one for each real place where $D$ is positive. A real place where $D$ is negative gives a single place fixed by $\sigma$ and makes no contribution.
+
+In the split case, write $w=(a,b)$ in $K\times K$ with $ab=C$. Since $a,b$ lie in $O$, the positive integers $|N_{K/\mathbb Q}(a)|$ and $|N_{K/\mathbb Q}(b)|$ multiply to $|N_{K/\mathbb Q}(C)|$. Choose one of the finitely many divisors $q=|N_{K/\mathbb Q}(a)|$. The first component log vector has weighted sum $\log q$, with weight two at complex places and one at real places. In the vector $z$, add an equal shift to every coordinate of the first factor so their weighted sum reaches $\log q$, and subtract that shift at every matching second-factor coordinate. Its magnitude is at most $\log|N_{K/\mathbb Q}(C)|/(2[K:\mathbb Q])$. This gives the affine origin $z_q$. The homogeneous space in the split case is the subspace of $V$ with first-factor weighted sum zero. If $K$ has $m$ archimedean places, its dimension is $r=m-1$. Bound $q$ by $|N_{K/\mathbb Q}(C)|$, or use the finitely many $z_q$ separately.
+
+The units $g$ of norm one in $B$ have logarithms spanning the indicated homogeneous space. Dirichlet's theorem gives the archimedean unit lattice in the maximal order of a field or in the product of maximal orders. The explicit order has finite index in that order, so the congruence-one subgroup modulo a common denominator of the inclusion lies in the explicit order. Unit ranks agree. The image of the norm map on $B^\times$ lies in $O^\times$ and contains the squares of every unit of $O$, viewed as $u$-constant. Its rank hence equals the rank of $O^\times$. In the quadratic field, the rank difference is the number of paired places. In the split algebra, the two copies of the unit group each have rank $m-1$, giving rank $m-1$ for the kernel as well. The kernel modulo torsion thus has rank $r$, with discrete log image. The condition $g\equiv1\pmod {nB}$ leaves the same rank by finiteness of $B/nB$.
+
+Enumerate integral pairs $(p,q)$ in increasing coefficient boxes in the known power basis of $O$. Retain only $g=p+uq$ of exact norm one and residue $1$ modulo $nB$. Dovetail the search for $r$ such elements whose log-coordinate determinant on the paired places (omitting one place in the split case) is certified nonzero. For the square-root computation, a conjugate of a cyclotomic coefficient $D$ is real exactly when $D$ is fixed by complex conjugation, since the cyclotomic Galois group is abelian. The code checks this identity in the power basis before separating the sign of the real or imaginary part. All embeddings and nonzero algebraic absolute values admit computable isolating intervals, and the logarithm on positive intervals has computable enclosing intervals. A nonzero determinant eventually has an enclosure excluding zero. The rank argument establishes that this search terminates. For $r=0$ the empty generator list suffices.
+
+For any integral solution $w$, subtract integer multiples of the generator logarithms from $\ell(w)-z$ or $\ell(w)-z_q$ to place all coordinates in their fundamental parallelepiped. Equivalently, multiply $w$ by integer powers of the $g_j$. This keeps the norm fixed and preserves the residue of both $x,y$ modulo $nO$. The reduced element $w'$ satisfies
+\[
+ |e(w')|\le e^{z_e}\prod_{j=1}^r \max(1,|e(g_j)|,|e(g_j)|^{-1}) .
+\]
+Use $(z_q)_e$ in place of $z_e$ in the split case. These finitely many bounds have computable rational upper bounds. Apply them to $w'$ and $\sigma(w')$ to bound the embeddings of $x'=(w'+\sigma(w'))/2$ and $y'=(w'-\sigma(w'))/(2u)$. The denominator is nonzero at every place. Inverting the explicit power-basis embedding matrix gives an integral coefficient box, for example by any rational upper estimate of its row sums times the embedding bound. It is now a finite exact search to list all pairs in that box satisfying the norm equation. These are representatives, possibly redundant, for every solution modulo multiplication by the selected generators. No approximate calculation decides whether a pair solves the equation or belongs to the original ring.
+
+## Zero components and the final residue test
+
+If $D=0$, extract the at most two roots $x$ of $x^2=C$ over $K$ and require $x\in O$. Then $y$ ranges freely over $O$. If $D\ne0$ and $C=0$ in the quadratic field case, $x=y=0$. In the split case, find $s\in K$ with $s^2=D$, and take $x=sy$ or $x=-sy$ with $y\in O$. The root $s$ belongs to $O$ by integral closedness. These cases use ordinary exact polynomial factoring over number fields.
+
+Take one representative from each finite nonzero-norm list, one choice of branch for each zero case, and one residue modulo $nO$ for each free parameter. Apply the two inverse Fourier tests to the assembled $x$ and $y$. Each successful tuple gives one family of solutions by multiplying by arbitrary integer powers of the selected units in the nonzero-norm components and ranging over the corresponding residue classes in the free components. Congruence-one makes the test invariant under all these parameters. Every actual solution reduces to one of the successful tuples. The implementation first reduces using unrestricted norm-one units, computes the finite residue order of each generator, and splits each integer exponent into its residue and an integer multiple of that order. This yields the same completeness proof with smaller coefficient boxes. Independent inversion of the two Fourier transforms reconstructs the coefficients of the original ring. In particular a failed finite list decision rules out every solution.
+
+## Prior results
+
+The classical norm-one correspondence, the cyclotomic decomposition of rational cyclic group algebras, effective number-field arithmetic, and Dirichlet's theorem are established inputs. Standard integral norm solvers over number fields also address the nonzero field factors by a different method using ideals and units. Basheer, Ahmad and Ali study homomorphisms from the cyclic refinement to finite products of copies of the integers in a companion paper about units. Abobala, Sankari and Zeina prove in Theorems 1–2 that the order-two ring is the subring of $\mathbb Z^3$ whose last two coordinates have equal parity. They use those coordinates for linear Diophantine equations. Abobala and Ibrahim give a Pell algorithm in a refined ring whose defining idempotents split it directly over the integers. That arithmetic imposes no cyclic Fourier integrality condition. The result here treats the printed cyclic multiplication for all $n$ and includes split and zero-divisor data, with the explicit joint integrality filter and a terminating finite representative procedure. [Jespers and del Río, *Group Ring Groups*, Volume 1](https://doi.org/10.1515/9783110372946), [Magma handbook, integral norm equations](https://magma.maths.usyd.edu.au/magma/handbook/text/418), [Abobala and Ibrahim, 2021](https://doi.org/10.5281/zenodo.5485407), [Basheer, Ahmad and Ali, companion paper](https://doi.org/10.54216/GJMSA.010103), [Abobala, Sankari and Zeina, 2024](https://doi.org/10.22105/jfea.2024.423818.1321).
+
+## Reproduction
+
+Run `python verify.py` in the artifact directory with SymPy 1.14 and mpmath 1.3 installed. The verifier computes the cyclic transform independently by polynomial Bézout identities, expands the returned families at three integer choices, and checks the equation by multiplying directly in the printed basis. It also checks an exhaustive small coefficient box. Run `python solver.py instance.json` for a new integer coefficient instance whose `cycle`, `D` and `C` fields give the positive cycle size and the two lists in order `[scalar,I_1,...,I_n]`. The instance
+
+```json
+{"cycle": 2, "D": [1, -2, 2], "C": [1, 3, -3]}
+```
+
+returns `[]`. In the two cyclic components it asks for norms $1$ and $-5$ with coefficients $1$ and $5$, respectively. The first equation forces its $x$ odd and $y$ even modulo four. The second forces its $x$ even and $y$ odd. Both are individually solvable. Inverse evaluation requires matching parities for both variables. The output may contain repeated families for feasible inputs. The algorithm proves termination and does not give a polynomial runtime guarantee.
+
+In `CyclicPell.lean`, `sourceSplit_mul` and `cyclic_indeterminacy_mul` verify the product coordinates and cyclic basis law, `norm_one_move` proves preservation of the norm and the two residue coordinates, and the two zero-norm lemmas verify their algebraic branches. `cyclicEvaluation` gives the actual injective Fourier ring homomorphism on the cyclic group ring. `cyclicEvaluation_range` and `fourier_residue_invariant` prove the divisibility test and residue invariance for every positive cycle size once the inverse Fourier numerators are identified with integer traces. The general `fundamental_cell`, `assemble_families` and `finite_residue_patterns` lemmas check the bounded reduction and finite decision logic when given the log-space coordinates and complete local families. `no_order_two_pell_in_printed_ring` checks the explicit incompatible case in the actual printed three-coordinate multiplication. This manuscript proves the identification of the Fourier numerators, the Dirichlet finite-search termination argument and completeness of the implemented solver.
