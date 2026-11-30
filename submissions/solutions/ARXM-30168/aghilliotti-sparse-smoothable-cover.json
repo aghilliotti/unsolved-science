@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "ARXM-30168",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0",
+    "Python exact finite-field arithmetic"
+  ],
+  "date": "2026-11-30",
+  "summary": "Sharper quantitative answer to Jelisiejew Problem XXXV. An explicit length-25 scheme needs a smoothable cover of length at least 51. The sparse quotient bound improves the ordinary simultaneous quadratic-rank obstruction, which gives 47 here.",
+  "proof_file": "artifacts/aghilliotti-sparse-smoothable-cover/SOLUTION.md",
+  "artifact_file": "artifacts/aghilliotti-sparse-smoothable-cover/Defect.lean",
+  "payload": {
+    "source_scope": "Jelisiejew, Open problems in deformations of Artinian algebras, Hilbert schemes and around, arXiv:2307.08777v2, section 2.9, p. 14, Problem XXXV. The result concerns the question whether the defect can exceed length and a quantitative bound for the stated family.",
+    "result": "For a generic cubic-truncated graded algebra with Hilbert function (1,n,r), d=1+n+r and N=n(n+1)/2, the minimum cover length is at least ceil(r(N+n+1)/(n+r)). The specified n=15,r=9 scheme has length 25 and defect at least 26. The manuscript also proves the bound applies to abstract smoothable covers.",
+    "prior": "Bernardi and Ranestad's local cubic apolar scheme and the generic cubic border rank already imply an affirmative answer and quadratic growth. The dimension bound for ordinary simultaneous quadratic rank has the same leading coefficient in the n=2r regime. For n=15 and r=9 that rank is exactly 47 by the supplementary exact calculation, leaving a four-point improvement in the new cover lower bound.",
+    "verification_scope": "The written proof connects smoothability to the compatible monomial basis and flat family. Lean checks the sparse normalized quotient formula, generic Cramer calculation, polynomial dependence, specialization, independent coefficient tuple, and obstruction for every degree-25 through degree-50 cover chart. The Python companion verifies the comparison rank over GF(3)."
+  },
+  "references": [
+    "https://arxiv.org/pdf/2307.08777v2#page=14",
+    "https://arxiv.org/pdf/1110.2197",
+    "https://doi.org/10.1007/s40574-025-00472-9"
+  ]
+}
