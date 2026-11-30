@@ -336,6 +336,10 @@
     "submit/form-20580-discrimination-ulm-invariants": {
       "head": "dcc047b0e96f5368a318be6abc5a43321601bf55",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-21276-all-extension-permutation": {
+      "head": "87afe9a2301d45c804b4994450a94bb7b70355d0",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",

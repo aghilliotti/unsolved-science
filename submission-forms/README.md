@@ -16,6 +16,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-21276 · Solution: Permutation over all extensions
+
+[Copyable description](FORM-21276-all-extension-permutation-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46503258717)
+
 ### FORM-20580 · Solution: Show Ulm invariants cannot determine discrimination
 
 [Copyable description](FORM-20580-discrimination-ulm-invariants-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46502368519)
