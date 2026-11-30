@@ -4,13 +4,21 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (18)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (19)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
 ## Ready to submit
+
+### FORM-21747 · Solution: A non-sequentially-cancelable subspace at the endpoint
+
+**Points if merged** · 500 (solution)
+
+Answers Question 5.6. Every infinite-dimensional closed real subspace of class A_D contains a closed infinite-dimensional subspace that is not sequentially cancelable at 1.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21747-nsc?expand=1&title=%5BFORM-21747%5D+Solution%3A+A+non-sequentially-cancelable+subspace+at+the+endpoint&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21747%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21747%2Faghilliotti-endpoint-nsc.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AAnswers+Question+5.6.+Every+infinite-dimensional+closed+real+subspace+of+class+A_D+contains+a+closed+infinite-dimensional+subspace+that+is+not+sequentially+cancelable+at+1.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21747%2Fartifacts%2Faghilliotti-endpoint-nsc%2FNSC.lean%60.+Lean+proves+the+closed+infinite-dimensional+non-sequentially-cancelable+subspace+using+Theorem+5.5%282%29+of+the+source.+The+ambient+complementability+strengthening+is+proved+in+the+manuscript.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21747-endpoint-nsc-form.md)
 
 ### FORM-20221 · Solution: No finite stability constant for coordinate convexity
 
@@ -264,10 +272,6 @@ Solves Chen and Kauers’s Problem 17 by proving all nine conjectured rook-diago
 ### FORM-20272 · Solution: A polynomial algorithm for free-neighbor pairing
 
 [Evidence review hold](FORM-20272-free-neighbor-pairing-form.md)
-
-### FORM-21747 · Solution: A non-sequentially-cancelable subspace at the endpoint
-
-[Evidence review hold](FORM-21747-endpoint-nsc-form.md)
 
 ### FORM-20301 · Solution: Unbounded exponent for balanced bicliques
 

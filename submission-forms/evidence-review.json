@@ -236,6 +236,10 @@
     "submit/form-20221-convexity": {
       "head": "f91815a0ba437700ba8259edbaa321f037c99797",
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
+    },
+    "submit/form-21747-nsc": {
+      "head": "b73b62852febe2ce9e638e06abf09b33fd30ed33",
+      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
