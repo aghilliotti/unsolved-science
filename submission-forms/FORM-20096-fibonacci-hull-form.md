@@ -1,15 +1,19 @@
-# [FORM-20096] Solution: A fixed nonnilpotent element in the Fibonacci associative hull
+# [FORM-20096] Solution: A nonnilpotent Fibonacci element in characteristic two
 
-**Proof-scope review hold.** The novel derivation in the quotient and the transfer of the highest variable remain outside the exact certificate.
+**Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-The title and description below are preserved for research review. Opening a pull request is paused for this exact head.
+The upstream PR-event checks passed locally for fork head `b6820ee1732ce39c2447e580d4552dd3adf444a3` against upstream `bee93526cd9fc8a6041249a323e0425e60cda901`, including the changed Lean proofs and Lean self-tests.
 
-[Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/144c53ad4d8fa9aa921e09415c0d6a764372f854) · [Submission and written evidence](https://github.com/aghilliotti/unsolved-science/blob/144c53ad4d8fa9aa921e09415c0d6a764372f854/submissions/solutions/FORM-20096/aghilliotti-fibonacci-hull.json)
+Official single-entry verification and comparison passed on upstream `74a70438bf7f407665d1d62c810bf43739543d9f` at 2026-11-30 22:27 UTC. The additional hosted full-repository Lean scan is pending. [Fork Lean run](https://github.com/aghilliotti/unsolved-science/actions/runs/46526581487)
+
+**[Open the prefilled GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20096-fibonacci-hull?expand=1&title=%5BFORM-20096%5D+Solution%3A+A+nonnilpotent+Fibonacci+element+in+characteristic+two&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20096%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20096%2Faghilliotti-fibonacci-hull.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+exact%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AThe+intended+Fibonacci+hull+has+a+fixed+nonnilpotent+element+in+characteristic+two.+The+literal+2007+display+defines+a+nilpotent+hull.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20096%2Fartifacts%2Faghilliotti-fibonacci-hull%2FFibonacciCycle.lean%60.+Lean+proves+the+all-depth+derivative+recurrence.+Run+%60python3+verify.py%60+in+the+artifact+directory+for+the+exact+seed.+The+quotient+is+from+%5BPetrogradsky%E2%80%93Shestakov%2C+%C2%A77%5D%28https%3A%2F%2Fdoi.org%2F10.5802%2Fjolt.731%29.%0A%0ACredited+contributor+%40aghilliotti.%0A)**
+
+[Open the short GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20096-fibonacci-hull?expand=1&title=%5BFORM-20096%5D+Solution%3A+A+nonnilpotent+Fibonacci+element+in+characteristic+two) if you need to copy the description below. [Submission and evidence](https://github.com/aghilliotti/unsolved-science/blob/b6820ee1732ce39c2447e580d4552dd3adf444a3/submissions/solutions/FORM-20096/aghilliotti-fibonacci-hull.json)
 
 ## Title
 
 ~~~text
-[FORM-20096] Solution: A fixed nonnilpotent element in the Fibonacci associative hull
+[FORM-20096] Solution: A nonnilpotent Fibonacci element in characteristic two
 ~~~
 
 ## Description
@@ -23,7 +27,7 @@ The title and description below are preserved for research review. Opening a pul
 - **Models / engines used:** GPT-6.2 Sol (medium), Python exact, Lean 4.36
 
 ### Summary
-A fixed nonnilpotent element answers Zelmanov’s Problem 6 negatively in characteristic two for the intended generators from his cited construction. The literal 2007 formula instead yields a nilpotent hull.
+The intended Fibonacci hull has a fixed nonnilpotent element in characteristic two. The literal 2007 display defines a nilpotent hull.
 
 ## Checklist (all PRs)
 - [x] Submission layout follows repository rules.
@@ -39,7 +43,7 @@ A fixed nonnilpotent element answers Zelmanov’s Problem 6 negatively in charac
 - No registered verifier. Manual statement review.
 
 ## Notes for the maintainer
-SOLUTION.md proves the operator recurrence. Run `python verify.py` in the artifact directory. For the cycle and degree proof run `python tools/lean_check.py --require-compile submissions/solutions/FORM-20096/artifacts/aghilliotti-fibonacci-hull/FibonacciCycle.lean` from the repository root.
+From the repo root run `python3 tools/lean_check.py --require-compile submissions/solutions/FORM-20096/artifacts/aghilliotti-fibonacci-hull/FibonacciCycle.lean`. Lean proves the all-depth derivative recurrence. Run `python3 verify.py` in the artifact directory for the exact seed. The quotient is from [Petrogradsky–Shestakov, §7](https://doi.org/10.5802/jolt.731).
 
 Credited contributor @aghilliotti.
 ~~~

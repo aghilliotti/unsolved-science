@@ -392,6 +392,10 @@
     "submit/form-22048-pineapple-irregularity": {
       "head": "d34d1689594192faee025b2ccdccd93cf92b5d64",
       "basis": "Source and exact proof independently reviewed. Exact local PR-event checks and live comparison passed."
+    },
+    "submit/form-20096-fibonacci-hull": {
+      "head": "b6820ee1732ce39c2447e580d4552dd3adf444a3",
+      "basis": "Source and exact proof independently reviewed. Exact local PR-event checks and live comparison passed."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",
