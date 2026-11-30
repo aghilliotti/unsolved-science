@@ -2,9 +2,17 @@
 
 Each primary link fills in one upstream pull request’s title and description. Use the short link and copy block if needed. The submission record credits **@aghilliotti**. The site awards points after upstream review and merge.
 
-[Ready-to-submit table (47)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (48)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 ## Ready to submit
+
+### FORM-21844 · Solution: Root-exponential decay for the composite Hausdorff moment operator
+
+**Points if merged** · 500 (solution)
+
+Answers Gerth and Hofmann’s Open Question 2 by proving matching root-exponential upper and lower singular-value bounds for the exact composite Hausdorff moment operator.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21844-hausdorff-root-exponential?expand=1&title=%5BFORM-21844%5D+Solution%3A+Root-exponential+decay+for+the+composite+Hausdorff+moment+operator&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21844%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21844%2Faghilliotti-hausdorff-root-exponential.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%0A%0A%23%23%23+Summary%0AAnswers+Gerth+and+Hofmann%E2%80%99s+Open+Question+2+by+proving+matching+root-exponential+upper+and+lower+singular-value+bounds+for+the+exact+composite+Hausdorff+moment+operator.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60+for+exact+moment%2C+Cauchy+and+dyadic+checks.+The+written+proof+handles+all+indices.+PR+%231680+addresses+Questions+5%E2%80%936+and+leaves+Question+2+open.%0A%0ARepository+checks+passed.+This+problem+has+no+registered+verifier.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21844-hausdorff-root-exponential-form.md)
 
 ### ARXC-30147 · Solution: Prove half-chromatic-number inapproximability
 
