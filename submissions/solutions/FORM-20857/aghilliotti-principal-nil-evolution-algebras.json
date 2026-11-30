@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20857",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol"],
+  "date": "2026-11-30",
+  "summary": "Answers Question 15 for evolution algebras of arbitrary Hamel dimension over every field. Acyclicity characterizes principal nil, and the longest directed path length determines the exact common exponent when bounded. The Hilbert extension corrects the cited counterexample.",
+  "payload": {
+    "source_question": "Question 15 in Section 2.2.2 of Kaygorodov, Martín González and Viruel, Evolution algebras: a survey of results and a list of open problems.",
+    "claim": "An ordinary evolution algebra is principal-nil precisely when its natural-basis digraph is acyclic. For a nonzero algebra the least common principal exponent in the bounded case is L+2 for longest directed path length L. All bracketings with more than 2^L factors vanish. In the continuous Hilbert setting, elementwise principal nil already forces bounded path length.",
+    "reproduction": "Run python3 verify.py in the artifact directory. It checks 20,297 weighted structure matrices over F2 and F3 and confirms the sharp path and shortcut constructions. The written proof proves the unrestricted assertions.",
+    "proof": "artifacts/aghilliotti-principal-nil-evolution-algebras/SOLUTION.md",
+    "verifier": "artifacts/aghilliotti-principal-nil-evolution-algebras/verify.py"
+  },
+  "proof_file": "artifacts/aghilliotti-principal-nil-evolution-algebras/SOLUTION.md",
+  "references": [
+    "https://arxiv.org/abs/2610.22248v1",
+    "https://doi.org/10.1142/S0219498815501030",
+    "https://doi.org/10.1142/S0219498813500709",
+    "https://arxiv.org/abs/2311.08387",
+    "https://doi.org/10.1007/s13398-024-01616-w"
+  ]
+}
