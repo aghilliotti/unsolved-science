@@ -1,5 +1,7 @@
 # Densest k-Subgraph parameterized by modular width
 
+> **Verification status:** Awaiting full problem-specific verification. The full claim has a written proof. The Lean artifact checks selected lemmas, and the Python artifact checks a finite set of examples. Those checks leave the general claim awaiting formal proof or an exact certificate that covers all inputs.
+
 The first question in §7.3 of Ajwani et al., *Open Problems in (Hyper)Graph Decomposition*, asks whether Densest $k$-Subgraph is fixed-parameter tractable when the parameter is modular width. The problem is **W[1]-hard** under fixed-parameter many-one reductions, even on a single bounded-size substitution of threshold graphs. Conversely, it belongs to FPT if FPT = W[1]. Together these statements prove that the requested fixed-parameter algorithm exists exactly if FPT = W[1]. In particular the answer is negative under the usual separation hypothesis.
 
 The input for the decision problem is a finite simple graph $G$, a vertex budget $K$, and an edge threshold $E$. It asks whether a subset of at most $K$ vertices induces at least $E$ edges. When $K\le |V(G)|$, we may require exactly $K$ vertices, because adding vertices cannot decrease the edge count. Optimization and decision are equivalent through threshold queries and binary search. The parameter is the modular width of $G$, as defined in the survey. [Ajwani et al., §7.3, printed p. 25](https://arxiv.org/pdf/2310.11812#page=25).
