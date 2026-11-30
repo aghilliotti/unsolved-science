@@ -10,6 +10,12 @@ Use the ready-to-submit table for current forms. Earlier links for held entries 
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
+## Checked PR forms with full fork CI pending
+
+### FORM-20835 · Solution: Characterize ternary adjacency-kernel bases by false-twin quotients
+
+[Copyable description](FORM-20835-ternary-kernels-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46451180089)
+
 ## Ready to submit
 
 ### FORM-20789 · Solution: Ill-conditioned non-bursty DFT erasures
