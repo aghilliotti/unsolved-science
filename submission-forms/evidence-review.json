@@ -100,6 +100,14 @@
     "submit/form-20133-fuzzy-partition": {
       "head": "cb38684bac260135086975bac07e459e43cc003f",
       "basis": "Full Lean counterexample for original printed Problem 7.1; manuscript proves additional slope and interior differentiability criterion. Independent exact source, proof and novelty check."
+    },
+    "submit/form-20985-bochner-tube-infinity": {
+      "head": "f199d90aabca41e958168d6e12bd57f61dc693e3",
+      "basis": "Exact tube construction and infinite envelope fiber for both traits of Open Question 2.3, with supporting Lean geometric certificate and independently reviewed full analytic proof."
+    },
+    "submit/form-20090-two-segre-arc-extensions": {
+      "head": "3fcb69f6438de1837ba567cd873bc1ebac868e25",
+      "basis": "Full exact finite-field verification of two distinct 33-arcs with same fixed exponent-four type and shared six-arc in PG(3,32); independently verified source and witness."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
