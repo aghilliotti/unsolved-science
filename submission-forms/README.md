@@ -4,7 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Submission forms are on hold while evidence is reviewed against each problem's verification criteria. Earlier direct links are stale. Use only forms listed on the current ready-to-submit page.
 
-[Ready-to-submit table (13)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (14)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
@@ -17,6 +17,14 @@ Submission forms are on hold while evidence is reviewed against each problem's v
 Solves Tărnăuceanu’s Problems 1 and 2. The finite groups meeting the subgroup-exponent bound are exactly the cyclic groups of deficient or perfect order, and this class is closed under subgroups and quotients.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21202-subgroup-exponent-classification?expand=1&title=%5BFORM-21202%5D+Solution%3A+Classify+finite+groups+satisfying+the+subgroup-exponent+bound&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21202%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21202%2Faghilliotti-subgroup-exponent-classification.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ASolves+T%C4%83rn%C4%83uceanu%E2%80%99s+Problems+1+and+2.+The+finite+groups+meeting+the+subgroup-exponent+bound+are+exactly+the+cyclic+groups+of+deficient+or+perfect+order%2C+and+this+class+is+closed+under+subgroups+and+quotients.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21202%2Fartifacts%2Faghilliotti-subgroup-exponent-classification%2FExponentCount.lean%60.+Lean+proves+the+classification+and+closure+under+subgroups+and+quotients.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21202-subgroup-exponent-classification-form.md)
+
+### FORM-21935 · Solution: Sharp residual stability for double-averaged orbital maps
+
+**Points if merged** · 500 (solution)
+
+Solves Filomat §4 for positive second weights. Sharp original-equation residual bounds hold for both strongly decreasing quadratic and weighted weak convex orbital maps. Uniqueness gives well-posedness.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21935-positive-weight-orbital-stability?expand=1&title=%5BFORM-21935%5D+Solution%3A+Sharp+residual+stability+for+double-averaged+orbital+maps&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21935%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21935%2Faghilliotti-positive-weight-orbital-stability.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ASolves+Filomat+%C2%A74+for+positive+second+weights.+Sharp+original-equation+residual+bounds+hold+for+both+strongly+decreasing+quadratic+and+weighted+weak+convex+orbital+maps.+Uniqueness+gives+well-posedness.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21935%2Fartifacts%2Faghilliotti-positive-weight-orbital-stability%2FOrbitalStability.lean%60.+Lean+checks+both+sharp+bounds+and+well-posedness.+Published+averaged-equation+results+are+credited+in+the+proof.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21935-positive-weight-orbital-stability-form.md)
 
 ### FORM-20586 · Solution: Gaussian zeros violate the upper-density bound
 
@@ -480,14 +488,6 @@ Answers Guran’s Problem 10 negatively. An action on a lexicographically ordere
 
 [Evidence review hold](ARXM-30044-right-omega-narrow-form.md)
 
-### FORM-21076 · Solution: Refute both monic-group power subgroup conjectures
-
-**Points if merged** · 500 (solution)
-
-Refutes Conjectures 1 and 2 of Shtawzen (2022) using finite monic groups with m=2 and n=3. Two nonisomorphic groups of order 294 have isomorphic corresponding power subgroups. A group of order 2058 is not metabelian even though both power subgroups are. Lean verifies the groups and the counterexamples. Conjecture 3 follows from the classical Fitting theorem.
-
-[Evidence review hold](FORM-21076-monic-group-power-subgroups-form.md)
-
 ### FORM-21194 · Solution: Determine the bounded-height rectangular island maximum
 
 **Points if merged** · 500 (solution)
@@ -530,13 +530,31 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
-### FORM-21935 · Solution: Sharp residual stability for double-averaged orbital maps
+### FORM-20740 · Solution: Determine the directed geodesic diameter of Hamming graphs
 
 **Points if merged** · 500 (solution)
 
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46391855478).
+**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46393848748) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46393854497).
 
-Solves Filomat §4 for positive second weights. Sharp original-equation residual bounds hold for both strongly decreasing quadratic and weighted weak convex orbital maps. Uniqueness gives well-posedness.
+Solves Protasov's Problem 7. In the Cartesian product of m complete graphs of order n, every orientation admits a directed geodesic of length min(m,n−1), and an explicit modular-color orientation admits no longer one.
+
+### FORM-21901 · Solution: Empty tangent-bundle resolvent in a compact CAT(0) space
+
+**Points if merged** · 500 (solution)
+
+[PR #1860](https://github.com/Okidoki9903/unsolved-science/pull/1860) distinguishes the known A/B counterexamples and special Approach C settings and poses the remaining C question. This result disproves surjectivity for Approach C.
+
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46393701276).
+
+Answers Question 1, Approach C, negatively. In a compact CAT(0) space made by gluing Euclidean pages, three monotone tangent vectors force an empty resolvent at the origin in every maximal extension.
+
+### FORM-21076 · Solution: Refute reconstruction from coprime power subgroups
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46393310958).
+
+Disproves Shtawzen’s Conjecture 1. Two nonisomorphic groups of order 294 have isomorphic actual square subgroups and isomorphic actual cube subgroups.
 
 ## Open
 

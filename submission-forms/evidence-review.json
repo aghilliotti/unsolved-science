@@ -60,6 +60,18 @@
     "submit/form-21202-subgroup-exponent-classification": {
       "head": "21b2ff87a04c68590372578b2fe628294d8ea713",
       "basis": "Lean checks the full subgroup-exponent classification and all three closures of the stated finite-group class, for subgroups, homomorphic images and quotient groups."
+    },
+    "submit/form-21076-monic-group-power-subgroups": {
+      "head": "597ac8627255c30165a0f4702009622a1716c837",
+      "basis": "Lean verifies the full named Conjecture 1 counterexample on actual finite groups. It checks both proper power images at coprime divisors, both pairwise subgroup isomorphisms, and nonisomorphic ambient groups. Adjacent Gardam work is credited; Conjectures 2 and 3 are outside the record."
+    },
+    "submit/form-21901-cat0-tangent-minty-counterexample": {
+      "head": "f1e9b4cce4ae2f763cd84ea19dc07943915b4215",
+      "basis": "Full exact all-point Lean coordinate contradiction and maximal extension; independently reviewed written CAT(0) gluing and tangent geometry; answers source Question 1, Approach C."
+    },
+    "submit/form-20740-hamming-directed-diameter": {
+      "head": "106d0df678a1e03b8a55e8271c77dc276741c913",
+      "basis": "Full Lean HammingDiameter.problem_seven proves exact directed diameter and geodesicity for arbitrary source parameters; independent source, novelty, and theorem review."
     }
   },
   "notice": "Submission forms are on hold while evidence is reviewed against each problem's verification criteria. Earlier direct links are stale. Use only forms listed on the current ready-to-submit page."
