@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21880",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0",
+    "Mathlib",
+    "SymPy"
+  ],
+  "agent": "Codex",
+  "model": "GPT-6.2 Sol",
+  "model_provider": "OpenAI",
+  "date": "2026-11-30",
+  "summary": "For §6.5, every dual part lifts a prescribed ordered Clifford factorization uniquely exactly when all pairwise grade-twisted Sylvester operators are invertible. A quotient and remainder recursion gives exact compatibility for arbitrary dual parts, including singular systems.",
+  "proof_file": "artifacts/aghilliotti-clifford-lifting/SOLUTION.md",
+  "references": [
+    "https://arxiv.org/abs/1803.06194v1",
+    "https://arxiv.org/abs/1803.06194v6",
+    "https://doi.org/10.1016/j.cam.2018.09.045",
+    "https://doi.org/10.1007/s00006-021-01123-w",
+    "https://doi.org/10.1007/s00006-021-01173-0",
+    "https://github.com/Okidoki9903/unsolved-science/pull/1853"
+  ],
+  "payload": {
+    "source_question": "Section 6.5 asks for sufficient criteria for the coefficient system lifting a prescribed ordered primal factorization. This is Eq. (7) in arXiv v1 and Eq. (11) in arXiv v6. The theorem applies to every p,q and any ordered factorization, including repeated factors.",
+    "prior_work": "The source gives the linear system and generic uniqueness. Siegele–Pfurner–Schröcker treat non-Study dual quaternion cases with no real primal factor, simple real roots, and the repeated reduced obstruction. Shirokov solves individual Clifford Sylvester equations. The new result links all pairwise twisted operators to the determinant and tests all singular compatibilities. FORM-21756 is the journal alias. Open #1853 covers Theorem 3, and an earlier team draft on Remark 2 covers the zero-norm split case.",
+    "formal_scope": "Lean checks actual noncommutative polynomial division and both complete criteria for the ordered lift map over finite-dimensional algebras. The Clifford coordinate identification, determinant value, cokernel algorithm and repeated-real-linear quaternion specialization are proved in the manuscript.",
+    "supplemental_lean": "artifacts/aghilliotti-clifford-lifting/Lift.lean",
+    "reproduction": "From repository root run python tools/lean_check.py --require-compile submissions/solutions/FORM-21880/artifacts/aghilliotti-clifford-lifting/Lift.lean. From the artifact directory run python verify.py (SymPy 1.14). The script checks 56 exact determinant and rank cases and five targeted repeated-root and grade-twist fixtures."
+  }
+}
