@@ -10,6 +10,8 @@ The full upstream PR-event workflow passed locally for fork head `2cf2dadb9ca77e
 
 Official single-entry verification and comparison passed on upstream `a399d63885096ba4d0f20861a4576029f0c0baee` at 2026-11-30 23:24 UTC.
 
+[PR #2954](https://github.com/Okidoki9903/unsolved-science/pull/2954) audits finite character tests and cites a theorem for locally compact groups. This counterexample uses the non-locally-compact group ℓ₂.
+
 ## Title
 
 ~~~text
