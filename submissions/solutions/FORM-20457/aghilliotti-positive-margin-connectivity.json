@@ -13,24 +13,28 @@
   "summary": "Answers Yoshida's structural-zero Problem 4. Finite positive capacities give a chordal bipartite criterion when positive fibers exist. Unbounded tables admit exact padded-cycle probes and a sharp total-count cutoff I+J−3.",
   "date": "2026-11-30",
   "artifact_file": "artifacts/aghilliotti-positive-margin-connectivity/SOLUTION.md",
-  "proof_file": "artifacts/aghilliotti-positive-margin-connectivity/SOLUTION.md",
+  "proof_file": "artifacts/aghilliotti-positive-margin-connectivity/PositiveMarginProof.lean",
   "references": [
     "https://doi.org/10.18409/jas.v1i1.5",
     "https://www.ism.ac.jp/editsec/aism/pdf/062_4_0785.pdf",
     "https://doi.org/10.1006/aama.1998.0615",
     "https://doi.org/10.5802/afst.1469",
-    "https://doi.org/10.1216/JCA-2014-6-2-173"
+    "https://doi.org/10.1216/JCA-2014-6-2-173",
+    "https://doi.org/10.1080/00949650410001690079"
   ],
   "payload": {
     "result": "For fixed positive finite capacities the property holds iff the graph has an isolated vertex (vacuous) or is chordal bipartite. For unbounded tables padded induced cycles give a finite equivalent test with sharp total bound I+J−3.",
-    "formal_scope": "Lean verifies common-translation lifting, extraction of a bounded 0–1 padding from an arbitrary positive-margin transition, and replacement of positive paths by paths using base moves. The written proof gives cycle decomposition, the bounded criterion, and sharpness.",
+    "formal_scope": "Lean verifies the unbounded padded-cycle criterion and cutoff from induced-cycle reachability. It proves the bounded obstruction directly and the bounded classification from simple-cycle reachability and chord decomposition, including the capacity-feasible pivot order. SOLUTION.md proves the combinatorial inputs and sharpness. FORMALIZATION.md matches the hypotheses to the written proofs and the published reachability results.",
     "theorems": [
-      "PositiveMargin.choose_small_padding",
-      "PositiveMargin.replace_step",
-      "PositiveMargin.replace_path"
+      "PositiveMargin.yoshida_minimal_probes",
+      "PositiveMargin.yoshida_unbounded_cutoff",
+      "PositiveMargin.bounded_chordal_necessary",
+      "PositiveMargin.bounded_classification",
+      "PositiveMargin.yoshida_universal_bounded_classification",
+      "ChordCapacity.split_with_capacity"
     ],
-    "reproduction": "Run python3 verify.py --verify in the artifact directory. The exact verifier compares 4,608 small patterns with a separate fiber census and checks mixed-capacity and sharpness examples. Padding.lean is supplementary.",
+    "reproduction": "Run python3 verify.py --verify in the artifact directory to compare 4,608 small patterns against a separate exact fiber census and check unequal finite capacities and sharpness examples. Run tools/lean_check.py --require-compile on PositiveMarginProof.lean from the repository root.",
     "source_question": "Yoshida (2010), Problem 4, pp. 20–21, and Rapallo–Yoshida (2010), Problem 1, p. 804, ask about the allowed-cell patterns for positive-margin two-way table fibers.",
-    "prior_work": "Kahle–Rauh–Sullivant Lemma 2.5 gives sufficient and necessary criteria in terms of an ideal decomposition, equivalent in the prime case. The direct graph tests and sharp unbounded cutoff need no decomposition."
+    "prior_work": "Rapallo–Yoshida Eq. (11) and Corollary 1 give bounded simple-cycle reachability. Their Corollary 2 reproduces Aoki–Takemura’s unbounded induced-cycle Markov basis. Ohsugi–Hibi characterize quadratic generation for unrestricted margins. Kahle–Rauh–Sullivant Lemma 2.5 gives criteria in terms of an ideal decomposition, equivalent in the prime case under its hypotheses. The positive-margin saturation obstruction and the sharp unbounded cutoff are proved directly here."
   }
 }
