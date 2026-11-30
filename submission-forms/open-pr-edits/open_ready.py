@@ -14,7 +14,7 @@ FORK = "aghilliotti/unsolved-science"
 OWNER = "aghilliotti"
 BASE = "b85742e2961a36d117d7f582c92b353e4e8127ad"
 FORMS = "47f0863c0298b61854de6bd0ee94da0bf3b67f49"
-NEXT_FORMS = "b98040094c104f46a50da0461db907e2150d3531"
+NEXT_FORMS = "b3938b20948db7aa15dde24c369e7979f8273d01"
 FEED = "web/data/verified.json"
 
 @dataclass(frozen=True)
@@ -214,6 +214,15 @@ READY = (
     Submission("FORM-21941", "countable-cantor-sum-intervals",
                "c694e81dab80f04a305d77863782f5fcd3735b21", ('GeometricPartition.lean', 'SOLUTION.md'),
                forms_revision=NEXT_FORMS),
+    Submission("FORM-21731", "incompatible-geometric-convergence",
+               "581eb36adf130cabdfb530d7f485f10809115936", ('SOLUTION.md',),
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-20322", "laurent-truncation-crossings",
+               "d7b2e1f306c0ea6e76b4022fc972b84326281fb8", ('PROOF.md', 'Truncation.lean'),
+               forms_revision=NEXT_FORMS),
+    Submission("FORM-21786", "symmetric-palintiple-carries",
+               "249bdd0fb6847497d5fd05a77a20bf7b8fbf18d4", ('SOLUTION.md', 'SymmetricCarries.lean'),
+               forms_revision=NEXT_FORMS),
 )
 
 # Reviewed distinct questions or a catalog-only audit. A changed head requires review.
@@ -251,7 +260,14 @@ DISTINCT_WHILE_OPEN = {
                "a single commutation rule (Open Problem 42 / Problem 18(1))"),
     },
 }
+DISTINCT_MERGED_AUDITS = {
+    "FORM-21786": {
+        721: ("3fda278fb1f63378a5c79a836ebae11b2c8c2f55",
+              "3f714724e1dd93a1717bee0b4cb2ebc79c72fdf8"),
+    },
+}
 KNOWN_MAIN_FILES = {
+    "FORM-21786": {"submissions/solutions/FORM-21786/unbowedgod-spec-audit-palintiple-carry-converse.json"},
     "FORM-21183": {"submissions/solutions/FORM-21183/unbowedgod-spec-audit-carmichael-collection.json"},
 }
 
@@ -427,6 +443,13 @@ def existing_claims(item):
                 "GitHub returned incomplete prior-claim results")
         matches.extend(search["items"])
     allowed, overlaps = reviewed_open_claims(item)
+    for number, (head, merge) in DISTINCT_MERGED_AUDITS.get(item.pid, {}).items():
+        pr = api(f"repos/{UPSTREAM}/pulls/{number}")
+        if (pr["state"] == "closed" and pr["merged"] and pr["head"]["sha"] == head
+                and pr["merge_commit_sha"] == merge):
+            allowed.add(number)
+        else:
+            overlaps.append(f"reviewed audit PR #{number} has changed")
     for match in matches:
         if not token.search(f"{match['title']}\n{match.get('body') or ''}"):
             continue
