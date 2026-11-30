@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21137",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0"
+  ],
+  "date": "2026-11-30",
+  "summary": "An explicit dyadic comb gives a regular nonpolar real compact set with rational equilibrium masses at every gap and no nonlinear polynomial preimage presentation. This answers both yes-or-no questions in Alpan–Goncharov Problem 9 negatively.",
+  "proof_file": "artifacts/aghilliotti-rational-gap-julia-obstruction/SOLUTION.md",
+  "payload": {
+    "source_scope": "Published DRNA 10 (2017), §3, printed p.16, Problem 9. The proof excludes both generalized Julia sets for polynomial sequences of degrees at least two and the specified nested admissible-polynomial presentation. Closed, unmerged #1539 is a spec audit of Problem 3.",
+    "method": "Eremenko–Yuditskii’s converse comb theorem realizes slit masses 2^(-j-1) and distinct slit heights 2^(-j). Any nonlinear complex polynomial preimage forces a repetition among infinitely many stationary Green heights, because each nonexceptional regular fiber brings another stationary point at the same height.",
+    "formal_scope": "GapObstruction.dyadic_comb_no_polynomial_pullback verifies the dyadic obstruction from the published Green pullback identity and the prescribed stationary data. Lean checks the actual Fréchet chain rule, algebraic regular-fiber argument, and rational gap labels. The comb and Green-function hypotheses and mapping to the source are justified in the written proof.",
+    "reproduction": "python tools/lean_check.py --require-compile submissions/solutions/FORM-21137/artifacts/aghilliotti-rational-gap-julia-obstruction/GapObstruction.lean"
+  },
+  "references": [
+    "https://drna.padovauniversitypress.it/system/files/papers/AlpanGoncharov_DRNA2017.pdf#page=4",
+    "https://arxiv.org/pdf/1109.1464#page=12",
+    "https://arxiv.org/pdf/1503.07098#page=2",
+    "https://doi.org/10.1017/CBO9780511623776",
+    "https://doi.org/10.1007/s40315-022-00462-4",
+    "https://github.com/Okidoki9903/unsolved-science/pull/1539"
+  ]
+}
