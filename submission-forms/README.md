@@ -4,13 +4,21 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (21)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (22)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
 ## Ready to submit
+
+### FORM-20731 · Solution: Haar coefficient renormings fail the weak fixed-point property
+
+**Points if merged** · 500 (solution)
+
+Every positive coefficient parameter fails the weak fixed-point property for real L¹ with the same normalized Haar basis.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20731-haar?expand=1&title=%5BFORM-20731%5D+Solution%3A+Haar+coefficient+renormings+fail+the+weak+fixed-point+property&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20731%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20731%2Faghilliotti-haar-fixed-point.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AEvery+positive+coefficient+parameter+fails+the+weak+fixed-point+property+for+real+L%C2%B9+with+the+same+normalized+Haar+basis.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20731%2Fartifacts%2Faghilliotti-haar-fixed-point%2FHaarBlocks.lean%60.+Lean+verifies+the+signed+Haar+copy+and+weakly+compact+fixed-point+counterexample+for+every+b%3E0%2C+taking+Alspach%27s+published+witness+as+input.+The+manuscript+identifies+the+normalized+Schauder+coordinates.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20731-haar-fixed-point-form.md)
 
 ### FORM-20133 · Solution: Disprove the fuzzy partition integer-ratio conjecture
 
