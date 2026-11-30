@@ -240,6 +240,14 @@
     "submit/form-20301-unbounded-biclique-exponent": {
       "head": "4f0907978de89bd3a7b99d60261290f26fe5ad2d",
       "basis": "Peer-reviewed complete fixed-exponent refutation for Marx’s printed question. Written primary, finite-field exact replay and supporting Lean. Prior constructions credited."
+    },
+    "submit/form-22035-qaoa-large-loop-mixture": {
+      "head": "6a5fb602812c9dbb0abeb1e55ec299817d796725",
+      "basis": "Independent source, angle convention, and exact arithmetic checks passed. Supplying one explicit finite disconnected witness refutes the literal arbitrary-regular large-loop bound. Binkowski’s uniform theorem is a cited input."
+    },
+    "submit/form-20180-cyclic-power-map-groups-reviewed": {
+      "head": "42d36b69c84a3fd1fb086ef3c793546b15c67c6d",
+      "basis": "Independently checked original finite/infinite cyclic group question, Pettet’s convention, CRT stabilizers and constant factors. Exact tests, isolated merge replay, and hosted Verify passed; no registered verifier."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
