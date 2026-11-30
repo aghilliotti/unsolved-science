@@ -67,6 +67,38 @@ def commute(vector, checks):
     return all((vector & row).bit_count() % 2 == 0 for row in checks)
 
 
+def check_matrix_commutation_case(p, q, right):
+    size = len(p)
+    left = permutation_sum([p, q])
+    hx, hz = css(left, right)
+    assert all(commute(row, hz) for row in hx)
+    bx, bz = basis(hx), basis(hz)
+    k = 2 * size - len(bx) - len(bz)
+
+    inverse_q = tuple(q.index(i) for i in range(size))
+    t = tuple(p[inverse_q[i]] for i in range(size))
+    cycles = cycles_of(t)
+    z_basis = [sum(1 << inverse_q[point] for point in cycle) for cycle in cycles]
+    x_basis = [sum(1 << point for point in cycle) for cycle in cycles]
+    right_transpose = transpose(right, size)
+    assert all(commute(v, left) for v in z_basis)
+    assert all(commute(v, transpose(left, size)) for v in x_basis)
+
+    def image_rank(matrix, vectors):
+        return len(basis([sum(((row & v).bit_count() % 2) << i
+                              for i, row in enumerate(matrix)) for v in vectors]))
+
+    assert k == 2 * len(cycles) - image_rank(right, z_basis) - image_rank(right_transpose, x_basis)
+    z_weights = [v.bit_count() for v in z_basis if not in_span(v, bz)]
+    x_weights = [v.bit_count() for v in x_basis if not in_span(v << size, bx)]
+    assert k > 0 and (z_weights or x_weights)
+    bound = min(z_weights + x_weights)
+    assert k <= 2 * sum(len(cycle) >= bound for cycle in cycles)
+    assert k * bound <= 2 * size
+    return {"n": 2 * size, "k": k, "cycle_lengths": [len(c) for c in cycles],
+            "d_upper_bound": bound}
+
+
 def check_binomial(cycle_permutation, other_permutations):
     size = len(cycle_permutation)
     left = permutation_sum([tuple(range(size)), cycle_permutation])
@@ -189,9 +221,19 @@ def main():
     t = (1, 2, 0, 4, 5, 6, 3)
     unequal_cycles = check_binomial(t, [tuple(range(7)), t])
     assert unequal_cycles == (4, 3)
+    # This matrix intertwines the 3- and 4-cycles and so is not a sum of
+    # permutations that each commute with T.
+    cross_cycle_block = [0, 0, 0, 7, 7, 7, 7]
+    mixed_sizes = check_matrix_commutation_case(t, tuple(range(7)), cross_cycle_block)
+    # Here B=A commutes with A, but cannot commute with the individual P,Q.
+    p, q = (1, 0, 2, 3), (0, 2, 1, 3)
+    assert any(p[q[i]] != q[p[i]] for i in range(4))
+    noncommuting_summands = check_matrix_commutation_case(p, q, permutation_sum([p, q]))
     result = {
         "dihedral_scans": [dihedral_scan(r) for r in (3, 4, 6)],
         "unequal_cycle_action": {"k": unequal_cycles[0], "d_upper_bound": unequal_cycles[1]},
+        "matrix_commutation_only": {"unequal_cycles_mixed": mixed_sizes,
+                                     "noncommuting_summands": noncommuting_summands},
     }
     if args.repo:
         result["existing_BB144"] = bb_double_check(args.repo)
