@@ -4,13 +4,67 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (21)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (27)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
 ## Ready to submit
+
+### FORM-20199 · Solution: Characterize testing sets for the directional index
+
+**Points if merged** · 500 (solution)
+
+[PR #1803](https://github.com/Okidoki9903/unsolved-science/pull/1803) audits the separate Problem 6. This result gives the sharp testing-set criterion in Problem 12.
+
+Solves Bandura and Skaskiv’s Problem 12. A set determines every entire function’s directional L-index for every positive continuous weight exactly when its union of direction lines is dense.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20199-directional-index-testing-sets?expand=1&title=%5BFORM-20199%5D+Solution%3A+Characterize+testing+sets+for+the+directional+index&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20199%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20199%2Faghilliotti-directional-index-testing-sets.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ABandura-Skaskiv+Problem+12.+Universal+exact+sampling+of+the+directional+L-index+holds+exactly+when+the+tested+direction+lines+have+dense+union.+A+missed+open+set+allows+a+positive+continuous+weight+with+sampled+index+zero+and+global+index+one.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20199%2Fartifacts%2Faghilliotti-directional-index-testing-sets%2FDirectionalIndex.lean%60.+Lean+checks+the+slice+derivatives+and+sharp+0-versus-1+gap.+Credits+2008+sufficiency.+%231803+audits+Problem+6.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20199-directional-index-testing-sets-form.md)
+
+### FORM-20489 · Solution: Six-point quasi-contraction with no fixed point
+
+**Points if merged** · 500 (solution)
+
+Six points and two-element images refute §2 at coefficient 4/5. Lean proves the exact five-term all-pairs Hausdorff statement fails.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20489-small-quasi-contraction?expand=1&title=%5BFORM-20489%5D+Solution%3A+Six-point+quasi-contraction+with+no+fixed+point&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20489%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20489%2Faghilliotti-small-quasi-contraction.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Z3%2C+Python+3%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ASix+points+and+two-element+images+refute+%C2%A72+at+coefficient+4%2F5.+Lean+proves+the+exact+five-term+all-pairs+Hausdorff+statement+fails.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Named+source+question+addressed+in+the+stated+domain.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20489%2Fartifacts%2Faghilliotti-small-quasi-contraction%2FQuasiCounterexample.lean%60.+Lu+et+al.+give+a+positive+subrange+and+a+cyclic+example.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20489-small-quasi-contraction-form.md)
+
+### ARXM-30117 · Solution: No bounded bilateral orbit for an overcomplete rectangular Gabor frame
+
+**Points if merged** · 500 (solution)
+
+[PR #1290](https://github.com/Okidoki9903/unsolved-science/pull/1290) audits the truncated catalog abstract. This result answers the bilateral P1-a and later P3.
+
+No overcomplete rectangular Gabor frame on complex L²(ℝ) can be ordered as a bilateral orbit of a bounded linear operator, including rational lattice densities.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxm-30117-bilateral-gabor-orbit?expand=1&title=%5BARXM-30117%5D+Solution%3A+No+bounded+bilateral+orbit+for+an+overcomplete+rectangular+Gabor+frame&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXM-30117%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXM-30117%2Faghilliotti-bilateral-gabor-orbit.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36+with+pinned+Mathlib%0A%0A%23%23%23+Summary%0ANo+overcomplete+rectangular+Gabor+frame+on+complex+L%C2%B2%28%E2%84%9D%29+can+be+ordered+as+a+bilateral+orbit+of+a+bounded+linear+operator%2C+including+rational+lattice+densities.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FARXM-30117%2Fartifacts%2Faghilliotti-bilateral-gabor-orbit%2FGaborBilateral.lean%60.+Pinned+Lean+checks+the+literal+bilateral+Gabor+question+%28P1-a+and+later+P3%29.+Corso+covers+special+cases.+The+one-sided+case+is+due+to+Christensen%E2%80%93Hasannasab%E2%80%93Philipp.+%231290+is+a+source+audit.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](ARXM-30117-bilateral-gabor-orbit-form.md)
+
+### FORM-20522 · Solution: Weakly convergent increasing nets force cone normality
+
+**Points if merged** · 500 (solution)
+
+[PR #1809](https://github.com/Okidoki9903/unsolved-science/pull/1809) audits the separate Problem 2.5. This result answers Open Problem 6.2 on normal cones and weakly convergent increasing nets.
+
+Answers Glück's Open Problem 6.2. Lean constructs a norm-one increasing net converging weakly to zero in every ordered Banach space with a nonnormal cone.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20522-normality-from-weak-nets?expand=1&title=%5BFORM-20522%5D+Solution%3A+Weakly+convergent+increasing+nets+force+cone+normality&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20522%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20522%2Faghilliotti-normality-from-weak-nets.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AAnswers+Gl%C3%BCck%27s+Open+Problem+6.2.+Lean+constructs+a+norm-one+increasing+net+converging+weakly+to+zero+in+every+ordered+Banach+space+with+a+nonnormal+cone.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20522%2Fartifacts%2Faghilliotti-normality-from-weak-nets%2FWeakNets.lean%60.+The+final+theorem+uses+Mathlib%27s+weak+topology+and+includes+the+norm-bounded+variant.+Upstream+%231809+audits+the+distinct+Problem+2.5.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20522-normality-from-weak-nets-form.md)
+
+### FORM-20092 · Solution: Disprove weak Picard remetrization on a compact square
+
+**Points if merged** · 500 (solution)
+
+Disproves Open question 2D. A continuous map of the compact square has its fixed set as the intersection of its iterated images, yet no topologically equivalent scalar metric makes its successive orbit steps contract geometrically.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20092-compact-remetrization?expand=1&title=%5BFORM-20092%5D+Solution%3A+Disprove+weak+Picard+remetrization+on+a+compact+square&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20092%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20092%2Faghilliotti-compact-weak-picard-counterexample.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0ADisproves+Open+question+2D.+A+continuous+map+of+the+compact+square+has+its+fixed+set+as+the+intersection+of+its+iterated+images%2C+yet+no+topologically+equivalent+scalar+metric+makes+its+successive+orbit+steps+contract+geometrically.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile%60+on+the+bundled+ReMetric.lean.+%60WeakPicard2D.counterexample%60+proves+the+full+negative+answer+to+Open+question+2D+%28p.+19%29%2C+keeping+the+specified+cone+K.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20092-compact-weak-picard-counterexample-form.md)
+
+### FORM-20304 · Solution: A gap in both Hölder extension spectra
+
+**Points if merged** · 500 (solution)
+
+Disproves both metric-space interval assertions in Problem 5.5. The separate Banach-space question remains open.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20304-holder-spectrum?expand=1&title=%5BFORM-20304%5D+Solution%3A+A+gap+in+both+H%C3%B6lder+extension+spectra&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20304%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20304%2Faghilliotti-holder-spectrum.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0ADisproves+both+interval+assertions+in+Problem+5.5+for+metric+spaces.+At+C%3D101%2F100%2C+the+four-point+subset+%7B0%2C1%2C2%2C4%7D+of+the+line+and+a+circle+yield+two+extension+spectra+that+contain+one+small+exponent+and+1+but+omit+1%2F2.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20304%2Fartifacts%2Faghilliotti-holder-spectrum%2FHolderSpectrum.lean%60.+Lean+quantifies+over+all+partial+maps+at+the+included+exponents.+The+separate+Banach-space+case+remains+open.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20304-holder-spectrum-form.md)
 
 ### FORM-20731 · Solution: Haar coefficient renormings fail the weak fixed-point property
 
@@ -249,8 +303,6 @@ Identifies the lagged conditional noise moments missing from Eq. (1.2) and neede
 ### Waiting for submission-only branches
 
 - [FORM-20376](FORM-20376-poisson-complement-norm-form.md)
-- [ARXM-30117](ARXM-30117-bilateral-gabor-orbit-form.md)
-- [FORM-20489](FORM-20489-small-quasi-contraction-form.md)
 - [FORM-20658](FORM-20658-derivation-ranges-form.md)
 - [FORM-20648](FORM-20648-rickart-embedding-form.md)
 - [FORM-20714](FORM-20714-sparse-complements-form.md)
@@ -264,16 +316,12 @@ Identifies the lagged conditional noise moments missing from Eq. (1.2) and neede
 - [FORM-21886](FORM-21886-tikhonov-nonuniqueness-form.md)
 - [FORM-20646](FORM-20646-fuzzy-gh-density-and-nonseparability-form.md)
 - [FORM-21908](FORM-21908-norlund-cauchy-zero-law-form.md)
-- [FORM-20304](FORM-20304-holder-spectrum-form.md)
 - [FORM-20978](FORM-20978-spatial-fractional-kernel-form.md)
 - [FORM-20430](FORM-20430-adjoint-norm-comparison-form.md)
 - [FORM-20539](FORM-20539-sharp-power-integral-conditions-form.md)
 - [FORM-20215](FORM-20215-laurent-lfed-form.md)
 - [FORM-20986](FORM-20986-sixth-power-zeta-tail-form.md)
-- [FORM-20199](FORM-20199-directional-index-testing-sets-form.md)
 - [FORM-20702](FORM-20702-hole-cyclic-incidence-characterization-form.md)
-- [FORM-20092](FORM-20092-compact-weak-picard-counterexample-form.md)
-- [FORM-20522](FORM-20522-normality-from-weak-nets-form.md)
 - [FORM-20740](FORM-20740-hamming-directed-diameter-form.md)
 - [FORM-21076](FORM-21076-monic-group-power-subgroups-form.md)
 - [FORM-21202](FORM-21202-subgroup-exponent-classification-form.md)

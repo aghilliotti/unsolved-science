@@ -66,12 +66,12 @@
       "basis": "Full Lean HammingDiameter.problem_seven proves exact directed diameter and geodesicity for arbitrary source parameters; independent source, novelty, and theorem review."
     },
     "submit/form-20522-normality-from-weak-nets": {
-      "head": "37098097ddd3313ec37dcd14074f11c9f62e8c5e",
-      "basis": "Full exact Lean proof for source Open Problem 6.2 in the weak topology of ordered Banach spaces; includes the norm-bounded variant and independent source and theorem check."
+      "head": "39d90fa87eea34974c442d0021bc55a70988a6aa",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20092-compact-remetrization": {
-      "head": "9e385e652881cf9af67068f8b5e55f10abd55e2f",
-      "basis": "Full Lean proof refutes literal source Open Question 2D with a compact square scalar-cone example, including all hypotheses and arbitrary equivalent remetrizations; independent mathematical and priority review."
+      "head": "b6ba0cb5de2856cf09160e5d021cbc15165665d4",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20702-hole-cyclic-incidence-characterization": {
       "head": "0f8f9325c4cf9251f28a808c020c742db2e0528b",
@@ -82,8 +82,8 @@
       "basis": "Exact continuous ramp necessity and published-example counterexample in Lean, independent check of kernel identification and written sufficiency. Honest written proof primary."
     },
     "submit/form-20199-directional-index-testing-sets": {
-      "head": "5e0aff99567d787b3aebe90b61f208d3b9ab1c8b",
-      "basis": "Exact Lean projected-density equivalence for original P12 and strict 0-versus-1 gap, 2008 sufficiency credited; independent proof and source review."
+      "head": "68fdb247f953abc0b1d99d83c4d092a50e81949e",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20705-toric-dual-block-test": {
       "head": "1bfe1cfcdbf62224b97e7b5683eaed0ad7fff97e",
@@ -122,8 +122,8 @@
       "basis": "Full Lean Euclidean kernel square-integrability iff weighted Fourier energy, exact Abel and singular atom, original §2 Problem 1 and independent source/paper comparison."
     },
     "submit/form-20304-holder-spectrum": {
-      "head": "63c38663baaf2ea4e1716850b444d5ae5b9f67b4",
-      "basis": "Lean proves both metric-space noninterval assertions of Problem 5.5 with exact witnesses and quantification over all partial maps at the included exponents. Independent geometric replay and pinned compiler pass. The separate Banach-space version remains open."
+      "head": "53c53910ea2c1a75ce16ab819da02d0c7ffcb472",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-21908-norlund-cauchy-zero-law": {
       "head": "472ce5ea72d621109a6681000f7b7852fade444e",
@@ -178,8 +178,8 @@
       "basis": "The full literal revised Chu Question 2.1 general result is kernel-checked on Lean; independent manuscript and source scope review passed."
     },
     "submit/form-20489-small-quasi-contraction": {
-      "head": "73f67979a1bfa823524de7d3ec3e7a8edc27aeb3",
-      "basis": "A complete finite counterexample to the printed quasi-contraction question, independently replayed on all 216 triples and 15 pairs, with exact Lean evidence and later cyclic example credited."
+      "head": "780bab750873557e6181068a34fe2b3f73df52d5",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20777-compact-perturbations-of-d-symmetric-operators": {
       "head": "3c01a07a5798c19d397dc69b8518be98f64dcff3",
@@ -214,8 +214,8 @@
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     },
     "submit/arxm-30117-bilateral-gabor-orbit": {
-      "head": "f23f05fd08e57bf94872635bad49e2bb8fc4b5b7",
-      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
+      "head": "3dbc42d463aca29da2eebe5adb820e6ade205997",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20376-poisson-complement-norm": {
       "head": "2f0948d81c667a7f9488f5f071c59a9303acd103",
