@@ -4,13 +4,55 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (54)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (59)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits) · [Presentation history](https://github.com/aghilliotti/unsolved-science/blob/forms/individual-submissions/submission-forms/presentation-history.jsonl)
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
 ## Ready to submit
+
+### FORM-21076 · Solution: Refute reconstruction from coprime power subgroups
+
+**Points if merged** · 500 (solution)
+
+Disproves Shtawzen’s Conjecture 1. Two nonisomorphic groups of order 294 have isomorphic actual square subgroups and isomorphic actual cube subgroups.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21076-monic-group-power-subgroups?expand=1&title=%5BFORM-21076%5D+Solution%3A+Refute+reconstruction+from+coprime+power+subgroups&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21076%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21076%2Faghilliotti-monic-group-power-subgroups.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0ADisproves+Shtawzen%E2%80%99s+Conjecture+1.+Two+nonisomorphic+groups+of+order+294+have+isomorphic+actual+square+subgroups+and+isomorphic+actual+cube+subgroups.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+python3+verify.py+in+the+artifact+directory.+Lean+checks+actual+power+images+and+both+isomorphisms%2C+and+disproves+ambient+isomorphism.+Conjecture+1+only.+Gardam+is+credited+in+the+proof.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21076-monic-group-power-subgroups-form.md)
+
+### FORM-21111 · Solution: Planar polynomial disproves eventual spectral convergence domain inclusion in Problem 2.4
+
+**Points if merged** · 500 (solution)
+
+Answers Berinde–Mărușter–Rus Problem 2.4 negatively. A planar polynomial has a fixed point with strictly decreasing spectral radii of the iterate derivatives, while a point on a two-cycle belongs to every odd convergence domain and to no even one.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21111-spectral-convergence-domains?expand=1&title=%5BFORM-21111%5D+Solution%3A+Planar+polynomial+disproves+eventual+spectral+convergence+domain+inclusion+in+Problem+2.4&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21111%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21111%2Faghilliotti-spectral-convergence-domains.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0AAnswers+Berinde%E2%80%93M%C4%83ru%C8%99ter%E2%80%93Rus+Problem+2.4+negatively.+A+planar+polynomial+has+a+fixed+point+with+strictly+decreasing+spectral+radii+of+the+iterate+derivatives%2C+while+a+point+on+a+two-cycle+belongs+to+every+odd+convergence+domain+and+to+no+even+one.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Python+checks+16+exact+odd-even+pairs.+Lean+proves+the+counterexample+for+every+iterate.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21111-spectral-convergence-domains-form.md)
+
+### FORM-21202 · Solution: Classify finite groups satisfying the subgroup-exponent bound
+
+**Points if merged** · 500 (solution)
+
+Solves Tărnăuceanu’s Problems 1 and 2. The finite groups meeting the subgroup-exponent bound are exactly the cyclic groups of deficient or perfect order, and this class is closed under subgroups and quotients.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21202-subgroup-exponent-classification?expand=1&title=%5BFORM-21202%5D+Solution%3A+Classify+finite+groups+satisfying+the+subgroup-exponent+bound&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21202%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21202%2Faghilliotti-subgroup-exponent-classification.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ASolves+T%C4%83rn%C4%83uceanu%E2%80%99s+Problems+1+and+2.+The+finite+groups+meeting+the+subgroup-exponent+bound+are+exactly+the+cyclic+groups+of+deficient+or+perfect+order%2C+and+this+class+is+closed+under+subgroups+and+quotients.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21202%2Fartifacts%2Faghilliotti-subgroup-exponent-classification%2FExponentCount.lean%60.+Lean+proves+the+classification+and+closure+under+subgroups+and+quotients.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21202-subgroup-exponent-classification-form.md)
+
+### FORM-21883 · Solution: Counterexample to the printed critical-survival asymptotic
+
+**Points if merged** · 500 (solution)
+
+[PR #2014](https://github.com/Okidoki9903/unsolved-science/pull/2014) audits source scope and possible stronger hypotheses. This result disproves the printed Conjecture 1 under (4).
+
+Lean proves that the survival asymptotic of printed Conjecture 1 fails under (4). A written argument gives a critical law whose survival beats every fixed inverse power along one subsequence.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21883-sparse-critical-survival?expand=1&title=%5BFORM-21883%5D+Solution%3A+Counterexample+to+the+printed+critical-survival+asymptotic&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21883%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21883%2Faghilliotti-sparse-critical-survival.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%0A%0A%23%23%23+Summary%0ALean+proves+that+the+survival+asymptotic+of+printed+Conjecture+1+fails+under+%284%29.+A+written+argument+gives+a+critical+law+whose+survival+beats+every+fixed+inverse+power+along+one+subsequence.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21883%2Fartifacts%2Faghilliotti-sparse-critical-survival%2FSparse.lean%60.+Lean+proves+the+binary+counterexample+to+printed+%C2%A71+Conjecture+1+under+%284%29%2C+including+its+subcritical+input.+The+written+proof+gives+the+stronger+superpolynomial+subsequence.+Later+stronger-moment+versions+are+outside+scope.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21883-sparse-critical-survival-form.md)
+
+### FORM-21935 · Solution: Sharp residual stability for double-averaged orbital maps
+
+**Points if merged** · 500 (solution)
+
+Solves Filomat §4 for positive second weights. Sharp original-equation residual bounds hold for both strongly decreasing quadratic and weighted weak convex orbital maps. Uniqueness gives well-posedness.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21935-positive-weight-orbital-stability?expand=1&title=%5BFORM-21935%5D+Solution%3A+Sharp+residual+stability+for+double-averaged+orbital+maps&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21935%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21935%2Faghilliotti-positive-weight-orbital-stability.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ASolves+Filomat+%C2%A74+for+positive+second+weights.+Sharp+original-equation+residual+bounds+hold+for+both+strongly+decreasing+quadratic+and+weighted+weak+convex+orbital+maps.+Uniqueness+gives+well-posedness.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21935%2Fartifacts%2Faghilliotti-positive-weight-orbital-stability%2FOrbitalStability.lean%60.+Lean+checks+both+sharp+bounds+and+well-posedness.+Published+averaged-equation+results+are+credited+in+the+proof.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21935-positive-weight-orbital-stability-form.md)
 
 ### FORM-20430 · Solution: Closure of Seddik's adjoint norm comparison
 
@@ -574,12 +616,7 @@ Identifies the lagged conditional noise moments missing from Eq. (1.2) and neede
 
 ### Waiting for submission-only branches
 
-- [FORM-21883](FORM-21883-sparse-critical-survival-form.md)
-- [FORM-21076](FORM-21076-monic-group-power-subgroups-form.md)
-- [FORM-21202](FORM-21202-subgroup-exponent-classification-form.md)
-- [FORM-21935](FORM-21935-positive-weight-orbital-stability-form.md)
 - [FORM-21075](FORM-21075-mh-group-small-orders-form.md)
-- [FORM-21111](FORM-21111-spectral-convergence-domains-form.md)
 
 ### FORM-20272 · Solution: A polynomial algorithm for free-neighbor pairing
 

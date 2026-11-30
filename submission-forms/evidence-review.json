@@ -10,8 +10,8 @@
       "basis": "The finite C8, C9 and other named game cases are proved by the Lean game-force recursion and exact exhaustive enumerators. The census was independently replayed. The general unbounded source questions remain open."
     },
     "submit/form-21111-spectral-convergence-domains": {
-      "head": "55583f33d06e0dfd70b382b8f30eced0e39322c6",
-      "basis": "The Lean counterexample is an actual smooth polynomial on the plane and proves the fixed-point spectrum, strict radius decrease and infinitely many failed adjacent convergence-domain inclusions in Problem 2.4."
+      "head": "c67b8590e642d2660866205cfde57353df699fc5",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-21168-primitive-tensor-counterexamples": {
       "head": "ed93564a9fde0f939dbc2f4656b828c9d3bab78c",
@@ -46,16 +46,16 @@
       "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-21935-positive-weight-orbital-stability": {
-      "head": "77cd0c6c1d223006bd6818f39ae56cddfcb20ffe",
-      "basis": "Lean verifies the source original-equation residual bounds, well-posedness iff uniqueness under stability, and precise scalar/constant sharpness examples with positive second weights in both source classes."
+      "head": "ca1253ceb1c587ee1df77a6b3e5c23c441b73f41",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-21202-subgroup-exponent-classification": {
-      "head": "21b2ff87a04c68590372578b2fe628294d8ea713",
-      "basis": "Lean checks the full subgroup-exponent classification and all three closures of the stated finite-group class, for subgroups, homomorphic images and quotient groups."
+      "head": "4f1334280f18b82b48ed4f6d38e68bb83e5cc327",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-21076-monic-group-power-subgroups": {
-      "head": "597ac8627255c30165a0f4702009622a1716c837",
-      "basis": "Lean verifies the full named Conjecture 1 counterexample on actual finite groups. It checks both proper power images at coprime divisors, both pairwise subgroup isomorphisms, and nonisomorphic ambient groups. Adjacent Gardam work is credited; Conjectures 2 and 3 are outside the record."
+      "head": "8d928cb8acbd9c1ea5d3899c88b755c45ad7483d",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-21901-cat0-tangent-minty-counterexample": {
       "head": "f1e9b4cce4ae2f763cd84ea19dc07943915b4215",
@@ -146,8 +146,8 @@
       "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-21883-sparse-critical-survival": {
-      "head": "8e865544f885f9df5f0b460d02e0d93d931fcad6",
-      "basis": "Unconditional pinned Lean counterexample to the printed survival asymptotic under the actual criticality equation and finite moments, 153 declarations. Stronger weighted subsequence remains documented in the written proof."
+      "head": "46cda54c65fad0b2cc772137fd953af5a436aad6",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20739-partition-signs-lean": {
       "head": "5bc06e1e3e9a60311de869d6b9318e8c28a34fce",
