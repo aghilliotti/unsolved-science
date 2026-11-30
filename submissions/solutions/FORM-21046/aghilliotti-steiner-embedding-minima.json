@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21046",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol"],
+  "date": "2026-11-30",
+  "summary": "Disproves both proposed Steiner embedding minima in Section 6 and proves exact feasibility thresholds for two and four extra points, plus the exact minimum in two infinite parameter families.",
+  "payload": {
+    "source_question": "Sarvate and Zhang's two proposed minimum-extension formulas in Section 6, for the two possible residues of m. The exact minimum at every remaining parameter is a broader question.",
+    "claim": "Both formulas fail already at index one: the true minima for (m,n,lambda)=(3,5,1) and (7,11,1) are 6 and 8 instead of 16 and 80. We determine all two- and four-point feasibility thresholds in the open residue class, all three-group minima, and all index-one minima with m=1 modulo 6 and m+1 no larger than n.",
+    "reproduction": "Run python3 verify.py in the artifacts directory. Exact pair counts certify six completions from actual input designs, including both index-one counterexamples. The proof gives the general lower bounds.",
+    "proof": "artifacts/aghilliotti-steiner-embedding-minima/SOLUTION.md",
+    "verifier": "artifacts/aghilliotti-steiner-embedding-minima/verify.py"
+  },
+  "proof_file": "artifacts/aghilliotti-steiner-embedding-minima/SOLUTION.md",
+  "references": [
+    "https://doi.org/10.61091/jcmcc121-05",
+    "https://combinatorialpress.com/article/jcmcc/volume%20120/an-open-problem-in-embedding-2.pdf",
+    "https://ajc.maths.uq.edu.au/pdf/46/ajc_v46_p051.pdf",
+    "https://doi.org/10.1016/0097-3165(92)90099-G",
+    "https://doi.org/10.1016/0012-365X(73)90139-8"
+  ]
+}
