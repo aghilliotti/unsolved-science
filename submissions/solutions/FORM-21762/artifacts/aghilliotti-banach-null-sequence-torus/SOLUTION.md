@@ -1,8 +1,14 @@
-# Which Banach groups are characterizable?
+# Real \(\ell_2\) answers Gabriyelyan's Problem 2.10 negatively
 
-Let \(E\) be a real Banach space. As an additive topological group, \(E\) embeds into Gabriyelyan's uniform null-sequence torus \(\mathbb T_0^H\) if and only if it is linearly isomorphic to a closed subspace of \(c_0\). For separable \(E\), these conditions are also equivalent to characterizability in the sense of Gabriyelyan. In particular \(c_0\) is characterizable, and \(\ell_p\) is not characterizable for every \(1\le p<\infty\).
+The additive topological group of real \(\ell_2\) does not embed in Gabriyelyan's uniform null-sequence torus \(\mathbb T_0^H\). Finite-support rational sequences are countable and dense in this separable Banach space. His published Corollary 1.29 says that every characterizable separable Banach space embeds in this torus. In the sentence immediately after Problem 7.12, he explicitly applies that implication to say that a nonembeddable \(\ell_p\) gives a negative answer to his 2012 Problem 2.10. Thus real \(\ell_2\) is a counterexample. The 2012 publisher full text was inaccessible. The statement-to-source mapping uses the author's 2013 paper. [Corollary 1.29, p. 105](https://www.impan.pl/shop/en/publication/transaction/download/product/88776#page=11) [Problem 7.12, p. 124](https://www.impan.pl/shop/en/publication/transaction/download/product/88776#page=30) [2012 source](https://doi.org/10.1016/j.topol.2011.11.060)
 
-Gabriyelyan's [2013 paper](https://www.impan.pl/shop/en/publication/transaction/download/product/88776#page=30), printed pp. 124–125, poses the embedding question as Problem 7.12 and explicitly says that a negative example answers Problem 2.10 of his [2012 paper](https://doi.org/10.1016/j.topol.2011.11.060) in the negative. The 2013 paper's Corollary 1.29 supplies the necessary implication from characterizability to this kind of embedding. The 2012 publisher PDF was inaccessible, so the identification of Problem 2.10 here relies on the same author's explicit 2013 cross-reference. This treatment concerns the Banach-space question. The more general closed-subgroup classification in Problem 7.13 is separate.
+The Lean theorem `BanachTorus.real_l2_not_embeddable` excludes every additive topological embedding from Mathlib's actual real \(\ell_2\) into the sup-metric space \(C_0(\mathbb N,\mathbb R/\mathbb Z)\). The theorem `BanachTorus.real_l2_not_characterizable_of_corollary_1_29` applies the exact \(\ell_2\) specialization of the published implication as a premise. Run the following command from the repository root with pinned Lean and Mathlib.
+
+```sh
+python3 tools/lean_check.py --require-compile submissions/solutions/FORM-21762/artifacts/aghilliotti-banach-null-sequence-torus/Torus.lean
+```
+
+The rest of this manuscript gives the surrounding Banach-space argument. It includes the exact linear-embedding criterion used by the Lean proof and ancillary written characterizability results for closed subspaces of \(c_0\) and other finite \(\ell_p\). The contribution claims the negative answer witnessed by real \(\ell_2\).
 
 ## Metrics and lifting
 

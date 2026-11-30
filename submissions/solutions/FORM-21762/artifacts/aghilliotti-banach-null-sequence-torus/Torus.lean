@@ -381,6 +381,16 @@ theorem real_l2_not_embeddable :
   have hlt := b.orthonormal.linearIndependent.lt_aleph0_of_finiteDimensional
   simp at hlt
 
+/-- The actual ℓ₂ specialization of the author's published necessary condition
+for characterizability, Corollary 1.29, yields its negative instance. The
+published implication is an input, with its target stated explicitly. -/
+theorem real_l2_not_characterizable_of_corollary_1_29
+    (CharacterizableL2 : Prop)
+    (published_implication : CharacterizableL2 →
+      ∃ f : lp (fun _ : ℕ => ℝ) 2 →+ Seq ℕ Circle, IsEmbedding f) :
+    ¬ CharacterizableL2 := by
+  exact fun h => real_l2_not_embeddable (published_implication h)
+
 end InnerProduct
 
 end BanachTorus
