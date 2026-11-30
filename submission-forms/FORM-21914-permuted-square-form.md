@@ -2,7 +2,7 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-The upstream PR-event checks passed locally for fork head `3598a8a493dbf353afab85873d069aa4c9588f50` against `82dd7acb7e1ef3edb005567ecf5ba890182bf8f3`, including the changed Lean proofs and Lean self-tests. Dot handles final review and opening. The additional hosted full-repository Lean scan is still running. [Fork Lean run](https://github.com/aghilliotti/unsolved-science/actions/runs/46485517646)
+Fork head `3598a8a493dbf353afab85873d069aa4c9588f50` passed the merge replay against upstream `82dd7acb7e1ef3edb005567ecf5ba890182bf8f3` at 2026-11-30 18:37 UTC.
 
 [PR #779](https://github.com/Okidoki9903/unsolved-science/pull/779) is a merged specification audit correcting the proposed two-digit descent argument. This result proves convergence for the exact decimal map.
 

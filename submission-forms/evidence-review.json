@@ -287,7 +287,7 @@
     },
     "submit/form-21914-permuted-square": {
       "head": "3598a8a493dbf353afab85873d069aa4c9588f50",
-      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks and both hosted fork workflows passed."
     },
     "submit/form-20486-padic-affine-class": {
       "head": "16f31d201793ca1eb5b6d26291be6cbc309ff1d1",

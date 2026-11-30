@@ -4,7 +4,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (8)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (9)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
@@ -27,10 +27,6 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 ### FORM-20486 · Solution: Padic affine counterexample to Problem 7
 
 [Copyable description](FORM-20486-padic-affine-class-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46485865271)
-
-### FORM-21914 · Solution: Every decimal permuted-square orbit from N ≥ 10 reaches 18
-
-[Copyable description](FORM-21914-permuted-square-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46485517646)
 
 ## Recently submitted upstream
 
@@ -99,6 +95,16 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
 ## Ready for Dot
+
+### FORM-21914 · Solution: Every decimal permuted-square orbit from N ≥ 10 reaches 18
+
+**Points if merged** · 500 (solution)
+
+[PR #779](https://github.com/Okidoki9903/unsolved-science/pull/779) is a merged specification audit correcting the proposed two-digit descent argument. This result proves convergence for the exact decimal map.
+
+Proves Fortes’s Conjectures 1 and 2 for the exact decimal square–sort–subtract–digit-sum map. Every N ≥ 10 reaches the fixed point 18. Borrow counting and a modulo-16/5 argument exclude both lower sinks.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21914-permuted-square?expand=1&title=%5BFORM-21914%5D+Solution%3A+Every+decimal+permuted-square+orbit+from+N+%E2%89%A5+10+reaches+18&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21914%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21914%2Faghilliotti-permuted-square.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36.0%0A%0A%23%23%23+Summary%0A%0AProves+Fortes%E2%80%99s+Conjectures+1+and+2+for+the+exact+decimal+square%E2%80%93sort%E2%80%93subtract%E2%80%93digit-sum+map.+Every+N+%E2%89%A5+10+reaches+the+fixed+point+18.+Borrow+counting+and+a+modulo-16%2F5+argument+exclude+both+lower+sinks.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AReplay+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21914%2Fartifacts%2Faghilliotti-permuted-square%2FPermutedSquare.lean%60.+Lean+proves+convergence+of+the+source+map.+%23779+documents+the+prior+specification+gap.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21914-permuted-square-form.md)
 
 ### FORM-20816 · Solution: A totally convex hypersurface with a smaller isotopic competitor
 
@@ -172,9 +178,9 @@ False-twin multiplicities and the quotient Graver basis characterize ternary adj
 
 ## Evidence review hold
 
-- **ARXM-30168** · [Upstream PR #2631](https://github.com/Okidoki9903/unsolved-science/pull/2631) addresses the same length-25 threshold in Jelisiejew’s Problem XXXV. Independent fork evidence is available. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/56e3992b944462e1ca965b4d6c40599d1fbdd8db)
 - **ARXC-30020** · The written hardness proof was reviewed. Lean checks supporting statements, and the finite replay checks test instances. Full proof or exact verification of the stated equivalence is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/9b2f35b283dc0c27c19dd09e54221bd78b954c9b)
 - **FORM-20509** · The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/52b3459eb930158c4c15fe7059f39b17a2b5a5af)
+- **ARXM-30168** · [Upstream PR #2631](https://github.com/Okidoki9903/unsolved-science/pull/2631) addresses the same length-25 threshold in Jelisiejew’s Problem XXXV. Independent fork evidence is available. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/56e3992b944462e1ca965b4d6c40599d1fbdd8db)
 
 ### FORM-21168 · Solution: Counterexamples on local primitive degrees and irreducible tensors
 
