@@ -466,6 +466,22 @@ Identifies the lagged conditional noise moments missing from Eq. (1.2) and neede
 - **ARXC-30062** · The written scheduling proof was reviewed. The checked artifacts cover supporting statements, with the full proof or exact verification of the stated theorem pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/5d7e1c5208b478df126a7cf689d627fad9eaf347)
 - **FORM-20509** · The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/52b3459eb930158c4c15fe7059f39b17a2b5a5af)
 
+### FORM-20658 · Solution: Exact ranges for generalized finite operator pairs
+
+[Evidence review hold](FORM-20658-derivation-ranges-form.md)
+
+### FORM-20308 · Solution: A non-Noetherian semi-graded Artin–Schelter regular algebra
+
+[Evidence review hold](FORM-20308-triangular-sas-form.md)
+
+### FORM-21879 · Solution: Compact Q-groups and the pro-2 Fitting quotient
+
+[Evidence review hold](FORM-21879-compact-q-breadth-form.md)
+
+### FORM-20728 · Solution: Characterize ring embeddings of skew lattices
+
+[Evidence review hold](FORM-20728-skew-lattice-ring-embedding-form.md)
+
 ### ARXC-30042 · Solution: Problem 17: prove all nine rook-walk diagonal recurrences
 
 [Evidence review hold](ARXC-30042-rook-diagonal-recurrences-form.md)
@@ -500,11 +516,7 @@ Identifies the lagged conditional noise moments missing from Eq. (1.2) and neede
 
 ### Waiting for submission-only branches
 
-- [FORM-20658](FORM-20658-derivation-ranges-form.md)
-- [FORM-20308](FORM-20308-triangular-sas-form.md)
-- [FORM-21879](FORM-21879-compact-q-breadth-form.md)
 - [FORM-21883](FORM-21883-sparse-critical-survival-form.md)
-- [FORM-20728](FORM-20728-skew-lattice-ring-embedding-form.md)
 - [FORM-20430](FORM-20430-adjoint-norm-comparison-form.md)
 - [FORM-20986](FORM-20986-sixth-power-zeta-tail-form.md)
 - [FORM-20740](FORM-20740-hamming-directed-diameter-form.md)

@@ -137,10 +137,6 @@
       "head": "fc5679348f5383775546db0637e3bde4ee851922",
       "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
-    "submit/form-20728-skew-lattice-ring-embedding": {
-      "head": "1da9abb897ea792843008b6e57e0fca846164128",
-      "basis": "Lean proves the universal exact integer-span criterion for both ring joins, covering every skew lattice including all primitive lattices and skew chains; separate intrinsic primitive and finite size criteria proved in the reviewed manuscript."
-    },
     "submit/arxc-30163-invariant-trades-three-classes": {
       "head": "c5574f8cf1d5390eb3b17502f0e5a8782f1f1676",
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
@@ -153,10 +149,6 @@
       "head": "8e865544f885f9df5f0b460d02e0d93d931fcad6",
       "basis": "Unconditional pinned Lean counterexample to the printed survival asymptotic under the actual criticality equation and finite moments, 153 declarations. Stronger weighted subsequence remains documented in the written proof."
     },
-    "submit/form-21879-compact-q-breadth": {
-      "head": "e00ec3fd3a132b86fedf4f880437bc20f7977e3b",
-      "basis": "Full Lean formalization of exact compact finite-exponent Haar result. Source-suggested infinite-exponent breadth extension is verified in the written proof with published Shalev criterion, symbolic GlideAlgebra and exact finite quotient replay."
-    },
     "submit/form-20739-partition-signs-lean": {
       "head": "5bc06e1e3e9a60311de869d6b9318e8c28a34fce",
       "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
@@ -164,10 +156,6 @@
     "submit/form-21157-weak-set-contraction": {
       "head": "15a039add7203b236193d40b226e5eb2a1c809d4",
       "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
-    },
-    "submit/form-20308-triangular-sas": {
-      "head": "62977e1ab831e6e561ca8a01c47ff8c11110c6ae",
-      "basis": "Peer-reviewed triangular semi-graded algebra counterexample. Lean checks the algebra and exact cochain computation; the written argument verifies the grading, resolution and identification of Ext."
     },
     "submit/form-20722-integral-sum-rank": {
       "head": "ac75052235a0fa671087fdd1adad5d2de47b449c",
@@ -192,10 +180,6 @@
     "submit/form-20648-rickart-embedding": {
       "head": "fddc26e3e1a5cf0316165bec0a7754abd82e1b4b",
       "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
-    },
-    "submit/form-20658-derivation-ranges": {
-      "head": "6f3312f848a68ee7474f4671393f74e45c9dcae3",
-      "basis": "Independently reviewed proofs of sharp derivation ranges and the source’s specified rank-one classification. Lean certifies joint ranges and example directions; printed interpretation and additional claims are proved in the manuscript."
     },
     "submit/form-21245-elliptic-uniqueness": {
       "head": "a55c3d1513f192bae1b3389996211060fea3c3c0",
@@ -267,7 +251,11 @@
     "FORM-20299": "Lean checks the order-one patch model, kernel bounds and coefficient obstruction. The record claims all positive orders. The general claim and the formal link from the order-one model to the published definition need further verification.",
     "FORM-21250": "The manuscript proves the proposed uniform obstruction by recoloring. The Lean lemma assumes the all-graph recoloring implication and checks the arithmetic consequences. Exact verification of that implication is pending.",
     "FORM-20778": "The written proof places the symbol in the rational-pole plus VMOA class. Lean verifies a fixed Hardy-space obstruction, with exact evidence of VMOA membership pending. An earlier published construction already implies a negative answer without that class restriction.",
-    "ARXC-30042": "The same nine recurrences in Chen–Kauers Problem 17 are claimed in an open upstream submission. [Upstream PR #2111](https://github.com/Okidoki9903/unsolved-science/pull/2111)"
+    "ARXC-30042": "The same nine recurrences in Chen–Kauers Problem 17 are claimed in an open upstream submission. [Upstream PR #2111](https://github.com/Okidoki9903/unsolved-science/pull/2111)",
+    "FORM-20308": "The exact Lean checks cover the triangular algebra and Koszul complex. The claimed global dimension, connected semi-grading, and growth still require complete problem-specific verification.",
+    "FORM-20658": "The scalar operator norm and infinite-dimensional witnesses have exact Lean evidence. The full recorded classification and generated-pair closure criterion still require complete problem-specific verification.",
+    "FORM-21879": "Lean checks the finite Haar assertion. The arbitrary-exponent classification in the recorded scope still requires complete problem-specific verification.",
+    "FORM-20728": "Lean checks the universal ring embedding criterion. The recorded primitive coset permutation theorem and finite bounds still require complete problem-specific verification."
   },
   "unlisted_heads": {
     "ARXC-30020": "9b2f35b283dc0c27c19dd09e54221bd78b954c9b",
