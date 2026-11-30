@@ -4,11 +4,19 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (19)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (20)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 ## Ready to submit
+
+### FORM-21959 · Solution: Sharp fractional-integral ratio conditions
+
+**Points if merged** · 500 (solution)
+
+For α>0 and μ>−1, Dahmani–Metakkel El Ard (28) holds for every positive continuous f and every t>0 iff d=0 or both μ=0 and dδ≥0, where d=β−γ. An exact example refutes the 2012 proposed answer.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21959-fractional-integral-ratio-conditions?expand=1&title=%5BFORM-21959%5D+Solution%3A+Sharp+fractional-integral+ratio+conditions&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21959%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21959%2Faghilliotti-fractional-integral-ratio-sharp.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AFor+%CE%B1%3E0+and+%CE%BC%3E%E2%88%921%2C+Dahmani%E2%80%93Metakkel+El+Ard+%2828%29+holds+for+every+positive+continuous+f+and+every+t%3E0+iff+d%3D0+or+both+%CE%BC%3D0+and+d%CE%B4%E2%89%A50%2C+where+d%3D%CE%B2%E2%88%92%CE%B3.+An+exact+example+refutes+the+2012+proposed+answer.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21959%2Fartifacts%2Faghilliotti-fractional-integral-ratio-sharp%2FFractional.lean%60.+Source+%C2%A74+p.45.+Lean+checks+continuous+ramp+necessity+and+the+exact+2012+counterexample.+The+manuscript+identifies+the+kernel+and+proves+sufficiency.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21959-fractional-integral-ratio-sharp-form.md)
 
 ### FORM-20092 · Solution: Disprove weak Picard remetrization on a compact square
 
@@ -574,13 +582,21 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
+### FORM-20133 · Solution: Disprove the fuzzy partition integer-ratio conjecture
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** Submission checks · Lean checks.
+
+Disproves Problem 7.1. A continuous normal generating kernel satisfies integral symmetry (5) and gives a generalized uniform fuzzy partition with nonintegral bandwidth-to-shift ratio 3/2.
+
 ### FORM-20705 · Solution: Principal-block test for the separating dual cones
 
 **Points if merged** · 500 (solution)
 
 [PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) audits the separate primal membership test in Problem 1. This result answers Problems 2 and 3 on the dual and moments.
 
-**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46397864622) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46397870144).
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46397870144).
 
 An exact principal-block description of the separating dual cones and their homogeneous moment interpretation.
 
@@ -593,14 +609,6 @@ An exact principal-block description of the separating dual cones and their homo
 **Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46397653760).
 
 Solves Bandura and Skaskiv’s Problem 12. A set determines every entire function’s directional L-index for every positive continuous weight exactly when its union of direction lines is dense.
-
-### FORM-21959 · Solution: Sharp fractional-integral ratio conditions
-
-**Points if merged** · 500 (solution)
-
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46395900870).
-
-For α>0 and μ>−1, Dahmani–Metakkel El Ard (28) holds for every positive continuous f and every t>0 iff d=0 or both μ=0 and dδ≥0, where d=β−γ. An exact example refutes the 2012 proposed answer.
 
 ### FORM-20702 · Solution: Characterize hole-cyclically orientable graphs by incidence bipartiteness
 

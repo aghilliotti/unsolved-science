@@ -96,6 +96,10 @@
     "submit/form-20705-toric-dual-block-test": {
       "head": "1bfe1cfcdbf62224b97e7b5683eaed0ad7fff97e",
       "basis": "Independently checked exact principal block dual criterion and moment interpretation for P2/P3. Lean checks full matrix cylinder equivalence; manuscript identifies the toric dual and proves count; exact rational fixture."
+    },
+    "submit/form-20133-fuzzy-partition": {
+      "head": "cb38684bac260135086975bac07e459e43cc003f",
+      "basis": "Full Lean counterexample for original printed Problem 7.1; manuscript proves additional slope and interior differentiability criterion. Independent exact source, proof and novelty check."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
