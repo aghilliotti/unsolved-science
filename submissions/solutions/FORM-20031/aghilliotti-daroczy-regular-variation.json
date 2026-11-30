@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20031",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0"
+  ],
+  "date": "2026-11-30",
+  "summary": "A positive continuous solution of Daróczy’s equation is regularly varying of index −1, while its rescaled values x f(x) have subsequential limits 1 and 3. This answers Baron and Jarczyk’s §6 uniqueness question in the negative.",
+  "proof_file": "artifacts/aghilliotti-daroczy-regular-variation/RegularVariation.lean",
+  "payload": {
+    "source_scope": "Baron–Jarczyk, Aequationes Mathematicae 61 (2001), §6, equation (6.1), printed p.22, question about uniqueness in Karamata’s regularly varying class. This is the real-variable question. The separate globally convex question is outside the claim. Merged catalog spec audit #815 addresses Schröder, Abel and Böttcher benchmarks.",
+    "theorem": "Daroczy.daroczy_regular_variation_nonunique proves existence of a positive continuous f on x>0 satisfying f(x)=f(x+1)+f(x(x+1)), with f(c*x)/f(x) tending to 1/c as x→∞ for every c>0, and no representation f(x)=C/x. The two phase limits are verified by limitProfile_sample_high and limitProfile_sample_low.",
+    "method": "A positive averaging operator with telescoping weights x/((x+k)(x+k+1)) preserves the log-log phase to O(1/log x). A contracting positive barrier proves pointwise and locally uniform convergence, and dominated convergence gives the exact fixed point.",
+    "reproduction": "python tools/lean_check.py --require-compile submissions/solutions/FORM-20031/artifacts/aghilliotti-daroczy-regular-variation/RegularVariation.lean"
+  },
+  "references": [
+    "https://doi.org/10.1007/s000100050159",
+    "https://doczz.net/doc/7837098/survey-paper-recent-results-on-functional-equations-in",
+    "https://doi.org/10.1007/BF02227438",
+    "https://journals.us.edu.pl/index.php/AMSIL/article/view/14285",
+    "https://journals.us.edu.pl/index.php/AMSIL/article/download/14207/10932/40635",
+    "https://github.com/Okidoki9903/unsolved-science/pull/815"
+  ]
+}
