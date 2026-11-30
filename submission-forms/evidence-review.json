@@ -168,6 +168,14 @@
     "submit/form-21883-sparse-critical-survival": {
       "head": "8e865544f885f9df5f0b460d02e0d93d931fcad6",
       "basis": "Unconditional pinned Lean counterexample to the printed survival asymptotic under the actual criticality equation and finite moments, 153 declarations. Stronger weighted subsequence remains documented in the written proof."
+    },
+    "submit/form-21879-compact-q-breadth": {
+      "head": "e00ec3fd3a132b86fedf4f880437bc20f7977e3b",
+      "basis": "Full Lean formalization of exact compact finite-exponent Haar result. Source-suggested infinite-exponent breadth extension is verified in the written proof with published Shalev criterion, symbolic GlideAlgebra and exact finite quotient replay."
+    },
+    "submit/form-20739-partition-signs-lean": {
+      "head": "4de9679b07e63e2cc2317e045b6ee8427802a3bf",
+      "basis": "Full universal Lean sign proof for all four source classes from exact normalized recurrence (2), with manuscript deriving the source recurrence and independent integer witness replay."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
