@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20399",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Lean 4.36.0", "Mathlib", "Python exact arithmetic"],
+  "agent": "Codex",
+  "model": "GPT-6.2 Sol",
+  "model_provider": "OpenAI",
+  "date": "2026-11-30",
+  "summary": "Zhan's Problem 23 is decided for all square nonnegative sign patterns by a finite transient check and a rational identity obtained from strongly connected component residues. Recognition is coNP-complete. The same characterization and complexity hold for the nonincreasing variant.",
+  "proof_file": "artifacts/aghilliotti-monotone-support-counts/SOLUTION.md",
+  "references": [
+    "https://www.scribd.com/document/228531118/matrix-theory",
+    "https://doi.org/10.1186/s13660-018-1833-5",
+    "https://repozitorij.upr.si/IzpisGradiva.php?id=15267",
+    "https://journals.calstate.edu/pump/article/view/2233",
+    "https://doi.org/10.2140/involve.2021.14.703",
+    "https://doi.org/10.1088/1742-6596/3119/1/012038",
+    "https://doi.org/10.1016/j.ipl.2009.06.005",
+    "https://www.math.ucla.edu/~pak/papers/hard_presburger3.pdf"
+  ],
+  "payload": {
+    "source_question": "Zhan's §18 Problem 23 asks for a characterization of sign patterns of nonnegative square matrices whose positive-entry counts in successive powers from k=1 are nondecreasing. The following paragraph separately proposes the nonincreasing variant.",
+    "prior_work": "Xie, Filipovski, Brower and coauthors, Rodríguez Galván and coauthors, and Lu study restricted classes. Chrobak and To give the unary-language background; Stockmeyer and Meyer give the congruence-cover reduction ingredient. The residue-based global criterion and count-isolating cycle reduction are specific to the present problem.",
+    "formal_scope": "Lean verifies the exact support-to-walk statement for matrix powers, periodic monotonicity recognition given the tail residue table, and the integer second-moment expansion. The manuscript proves the graph cutoff, CRT identity, and complexity reductions. Python uses exact Boolean and rational arithmetic and tests 531 graphs, 170 formula inputs in both directions, and a late descent in a 60-vertex example.",
+    "supplemental_lean": "artifacts/aghilliotti-monotone-support-counts/SupportCount.lean",
+    "reproduction": "From the repository root run python tools/lean_check.py --require-compile submissions/solutions/FORM-20399/artifacts/aghilliotti-monotone-support-counts/SupportCount.lean and python submissions/solutions/FORM-20399/artifacts/aghilliotti-monotone-support-counts/verify.py."
+  }
+}
