@@ -4,7 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (7)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (8)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits) · [Presentation history](https://github.com/aghilliotti/unsolved-science/blob/forms/individual-submissions/submission-forms/presentation-history.jsonl)
 
@@ -70,6 +70,16 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-20090** · [View upstream PR #2387](https://github.com/Okidoki9903/unsolved-science/pull/2387) (open)
 
 ## Ready to submit
+
+### FORM-20755 · Solution: A non-narrow Maurey isometry for every finite p
+
+**Points if merged** · 500 (solution)
+
+[PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) audits Problem 1.1 on James-space renorming. This result answers the separate Maurey-operator question in Problem 3.1.
+
+Answers Krasikova’s Problem 3.1 by constructing an onto non-narrow Maurey isometry on real L^p[0,1] for every 1 ≤ p < ∞.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20755-maurey-signed-reflection?expand=1&title=%5BFORM-20755%5D+Solution%3A+A+non-narrow+Maurey+isometry+for+every+finite+p&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20755%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20755%2Faghilliotti-maurey-signed-reflection.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AAnswers+Krasikova%E2%80%99s+Problem+3.1+by+constructing+an+onto+non-narrow+Maurey+isometry+on+real+L%5Ep%5B0%2C1%5D+for+every+1+%E2%89%A4+p+%3C+%E2%88%9E.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ALean+4.36.0+and+independent+replay+checked+Problem+3.1+on+real+Lebesgue+L%5Ep.+From+formal%2F%2C+run+lake+env+lean+on+the+linked+proof.+Signed+reflection+preserves+norm+and+gives+zero+pairing.+The+written+proof+verifies+weak-star+nontriviality%2C+bounded+signs+and+both+partition-defined+measures.+Krasikova%27s+Example+1+covers+p%3D2.+%231840+audits+Problem+1.1.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20755-maurey-signed-reflection-form.md)
 
 ### ARXC-30062 · Solution: FPT three-machine flow-shop makespan
 

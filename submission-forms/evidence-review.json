@@ -252,6 +252,10 @@
     "submit/form-22035-qaoa-large-loop-mixture": {
       "head": "9233f55f02daa0c691710100b1913c7e4b5b750e",
       "basis": "The independent replay checks the exact connected optimized-graph claim. Binkowski’s connected K9,9 antecedent is a fixed-angle comparison; its conclusion explicitly leaves the graph-wise optimized conjecture open."
+    },
+    "submit/form-20755-maurey-signed-reflection": {
+      "head": "de0cf5fcdd032bd096629d83850278c0dfec3ea4",
+      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
