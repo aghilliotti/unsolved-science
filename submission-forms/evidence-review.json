@@ -236,6 +236,10 @@
     "submit/form-21863-inverse-binomial-small-order": {
       "head": "4f6f15b6a5091b41b029464300637178f4e618ad",
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
+    },
+    "submit/form-20736-polar-omissions": {
+      "head": "2b5d96187b8b654ecdf2d57b3c9f70fb932fe871",
+      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
