@@ -328,6 +328,10 @@
     "submit/form-20125-thick-attracting-basin": {
       "head": "92c209fc0e2162af123cb8836965b6b04864fb57",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-21159-minimum-potapov-degree": {
+      "head": "75a268726ebe5044dc0d69ea85580ecd3cf9cafd",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",

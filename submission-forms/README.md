@@ -16,6 +16,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-21159 · Solution: Lee Problem 4: exact minimum Potapov degree
+
+[Copyable description](FORM-21159-minimum-potapov-degree-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46500751257)
+
 ### FORM-20125 · Solution: No uniform stopping time in a proper affine attracting basin
 
 [Copyable description](FORM-20125-thick-attracting-basin-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46500900408)
