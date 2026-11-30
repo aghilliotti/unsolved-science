@@ -76,6 +76,18 @@
     "submit/form-20522-normality-from-weak-nets": {
       "head": "37098097ddd3313ec37dcd14074f11c9f62e8c5e",
       "basis": "Full exact Lean proof for source Open Problem 6.2 in the weak topology of ordered Banach spaces; includes the norm-bounded variant and independent source and theorem check."
+    },
+    "submit/form-20092-compact-remetrization": {
+      "head": "9e385e652881cf9af67068f8b5e55f10abd55e2f",
+      "basis": "Full Lean proof refutes literal source Open Question 2D with a compact square scalar-cone example, including all hypotheses and arbitrary equivalent remetrizations; independent mathematical and priority review."
+    },
+    "submit/form-20702-hole-cyclic-incidence-characterization": {
+      "head": "0f8f9325c4cf9251f28a808c020c742db2e0528b",
+      "basis": "Full Lean characterization of the original GROW 2024 p.9 Problem 1 for arbitrary graphs and indexed holes. Independent peer check, literature search and exact 33867 graph comparisons."
+    },
+    "submit/form-21959-fractional-integral-ratio-conditions": {
+      "head": "52b3cc262c13166d110ccf1d834385c70bdb3886",
+      "basis": "Exact continuous ramp necessity and published-example counterexample in Lean, independent check of kernel identification and written sufficiency. Honest written proof primary."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",

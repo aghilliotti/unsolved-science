@@ -4,7 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (15)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (18)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
@@ -19,6 +19,32 @@ Use the ready-to-submit table for current forms. Earlier links for held entries 
 Answers Glück's Open Problem 6.2. Lean constructs a norm-one increasing net converging weakly to zero in every ordered Banach space with a nonnormal cone.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20522-normality-from-weak-nets?expand=1&title=%5BFORM-20522%5D+Solution%3A+Weakly+convergent+increasing+nets+force+cone+normality&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20522%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20522%2Faghilliotti-normality-from-weak-nets.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AAnswers+Gl%C3%BCck%27s+Open+Problem+6.2.+Lean+constructs+a+norm-one+increasing+net+converging+weakly+to+zero+in+every+ordered+Banach+space+with+a+nonnormal+cone.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20522%2Fartifacts%2Faghilliotti-normality-from-weak-nets%2FWeakNets.lean%60.+The+final+theorem+uses+Mathlib%27s+weak+topology+and+includes+the+norm-bounded+variant.+Upstream+%231809+audits+the+distinct+Problem+2.5.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20522-normality-from-weak-nets-form.md)
+
+### FORM-20740 · Solution: Determine the directed geodesic diameter of Hamming graphs
+
+**Points if merged** · 500 (solution)
+
+Solves Protasov's Problem 7. In the Cartesian product of m complete graphs of order n, every orientation admits a directed geodesic of length min(m,n−1), and an explicit modular-color orientation admits no longer one.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20740-hamming-directed-diameter?expand=1&title=%5BFORM-20740%5D+Solution%3A+Determine+the+directed+geodesic+diameter+of+Hamming+graphs&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20740%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20740%2Faghilliotti-hamming-directed-diameter.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ASolves+Protasov%27s+Problem+7.+In+the+Cartesian+product+of+m+complete+graphs+of+order+n%2C+every+orientation+admits+a+directed+geodesic+of+length+min%28m%2Cn%E2%88%921%29%2C+and+an+explicit+modular-color+orientation+admits+no+longer+one.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20740%2Fartifacts%2Faghilliotti-hamming-directed-diameter%2FHammingDiameter.lean%60.+Lean+checks+the+exact+shortest-path+lower+bound+and+sharp+orientation.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20740-hamming-directed-diameter-form.md)
+
+### FORM-21901 · Solution: Empty tangent-bundle resolvent in a compact CAT(0) space
+
+**Points if merged** · 500 (solution)
+
+[PR #1860](https://github.com/Okidoki9903/unsolved-science/pull/1860) distinguishes the known A/B counterexamples and special Approach C settings and poses the remaining C question. This result disproves surjectivity for Approach C.
+
+Answers Question 1, Approach C, negatively. In a compact CAT(0) space made by gluing Euclidean pages, three monotone tangent vectors force an empty resolvent at the origin in every maximal extension.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21901-cat0-tangent-minty-counterexample?expand=1&title=%5BFORM-21901%5D+Solution%3A+Empty+tangent-bundle+resolvent+in+a+compact+CAT%280%29+space&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21901%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21901%2Faghilliotti-cat0-tangent-minty-counterexample.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%0A%0A%23%23%23+Summary%0AAnswers+Question+1%2C+Approach+C%2C+negatively.+In+a+compact+CAT%280%29+space+made+by+gluing+Euclidean+pages%2C+three+monotone+tangent+vectors+force+an+empty+resolvent+at+the+origin+in+every+maximal+extension.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21901%2Fartifacts%2Faghilliotti-cat0-tangent-minty-counterexample%2FCoordinates.lean%60.+Written+geometry+with+exact+Lean+coordinate+certificate.+Question+1%2C+Approach+C.+Related+%231860+is+a+source+audit.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21901-cat0-tangent-minty-counterexample-form.md)
+
+### FORM-21076 · Solution: Refute reconstruction from coprime power subgroups
+
+**Points if merged** · 500 (solution)
+
+Disproves Shtawzen’s Conjecture 1. Two nonisomorphic groups of order 294 have isomorphic actual square subgroups and isomorphic actual cube subgroups.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21076-monic-group-power-subgroups?expand=1&title=%5BFORM-21076%5D+Solution%3A+Refute+reconstruction+from+coprime+power+subgroups&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21076%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21076%2Faghilliotti-monic-group-power-subgroups.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0ADisproves+Shtawzen%E2%80%99s+Conjecture+1.+Two+nonisomorphic+groups+of+order+294+have+isomorphic+actual+square+subgroups+and+isomorphic+actual+cube+subgroups.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+python3+verify.py+in+the+artifact+directory.+Lean+checks+actual+power+images+and+both+isomorphisms%2C+and+disproves+ambient+isomorphism.+Conjecture+1+only.+Gardam+is+credited+in+the+proof.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21076-monic-group-power-subgroups-form.md)
 
 ### FORM-21202 · Solution: Classify finite groups satisfying the subgroup-exponent bound
 
@@ -540,31 +566,23 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
-### FORM-20740 · Solution: Determine the directed geodesic diameter of Hamming graphs
+### FORM-20702 · Solution: Characterize hole-cyclically orientable graphs by incidence bipartiteness
 
 **Points if merged** · 500 (solution)
 
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46393854497).
+[PR #1857](https://github.com/Okidoki9903/unsolved-science/pull/1857) audits the separate printed p. 13 edge-color multiplicity question. This result answers the p. 9 orientation-free characterization.
 
-Solves Protasov's Problem 7. In the Cartesian product of m complete graphs of order n, every orientation admits a directed geodesic of length min(m,n−1), and an explicit modular-color orientation admits no longer one.
+**Fork verification needs repair.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46395829848) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46395838027).
 
-### FORM-21901 · Solution: Empty tangent-bundle resolvent in a compact CAT(0) space
+Answers Beisegel's GROW 2024 p. 9 Problem 1. A graph is hole-cyclically orientable exactly when its undirected incidence graph joined at chordless-cycle corners is bipartite.
 
-**Points if merged** · 500 (solution)
-
-[PR #1860](https://github.com/Okidoki9903/unsolved-science/pull/1860) distinguishes the known A/B counterexamples and special Approach C settings and poses the remaining C question. This result disproves surjectivity for Approach C.
-
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46393701276).
-
-Answers Question 1, Approach C, negatively. In a compact CAT(0) space made by gluing Euclidean pages, three monotone tangent vectors force an empty resolvent at the origin in every maximal extension.
-
-### FORM-21076 · Solution: Refute reconstruction from coprime power subgroups
+### FORM-20092 · Solution: Disprove weak Picard remetrization on a compact square
 
 **Points if merged** · 500 (solution)
 
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46393310958).
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46395693557).
 
-Disproves Shtawzen’s Conjecture 1. Two nonisomorphic groups of order 294 have isomorphic actual square subgroups and isomorphic actual cube subgroups.
+Disproves Open question 2D. A continuous map of the compact square has its fixed set as the intersection of its iterated images, yet no topologically equivalent scalar metric makes its successive orbit steps contract geometrically.
 
 ## Open
 
