@@ -14,7 +14,7 @@ FORK = "aghilliotti/unsolved-science"
 OWNER = "aghilliotti"
 BASE = "b85742e2961a36d117d7f582c92b353e4e8127ad"
 FORMS = "47f0863c0298b61854de6bd0ee94da0bf3b67f49"
-NEXT_FORMS = "b8aacd4f8f9c7fc25ba02bc97a6523ec01503176"
+NEXT_FORMS = "b98040094c104f46a50da0461db907e2150d3531"
 FEED = "web/data/verified.json"
 
 @dataclass(frozen=True)
@@ -205,6 +205,15 @@ READY = (
     Submission("ARXC-30060", "oblivious-head-decidability",
                "973a75d5263e39b2a65254ad3f609429d9d0f422", ('Certificate.lean', 'SOLUTION.md', 'verify.py'),
                includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-21075", "mh-group-small-orders",
+               "9c7c15471406ec4c057ea6aeb7a7cfe69e41f3ed", ('MHGame.lean', 'PROOF.md', 'census.cpp', 'census.txt', 'verify.py'),
+               branch_override='submit/form-21075-mh-group-small-orders-reviewed', forms_revision=NEXT_FORMS),
+    Submission("FORM-21707", "additive-normality-counterexample",
+               "d682c785e000eac0d15cdf3249be0b9a459edece", ('SOLUTION.md',),
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-21941", "countable-cantor-sum-intervals",
+               "c694e81dab80f04a305d77863782f5fcd3735b21", ('GeometricPartition.lean', 'SOLUTION.md'),
+               forms_revision=NEXT_FORMS),
 )
 
 # Reviewed distinct questions or a catalog-only audit. A changed head requires review.
