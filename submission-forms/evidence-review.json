@@ -384,6 +384,10 @@
     "submit/form-20457-positive-margin-connectivity-reviewed": {
       "head": "525364ef2c23e332fc9b0a83f25efb2733d00755",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-21756-fixed-leading-split-quaternion": {
+      "head": "be0123b1db1c4aa15bcf9c374a86d3db7556a6b0",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",

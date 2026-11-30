@@ -14,6 +14,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-21756 · Solution: Classify zero-norm split-quaternion factorizations
+
+[Copyable description](FORM-21756-split-quaternion-zero-norm-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46513881987)
+
 ### FORM-20457 · Solution: Characterize basic-move connectivity with positive margins
 
 [Copyable description](FORM-20457-positive-margin-connectivity-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46512348607)

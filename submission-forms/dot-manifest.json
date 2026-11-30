@@ -5,6 +5,30 @@
   "fork_repository": "aghilliotti/unsolved-science",
   "entries": [
     {
+      "problem_id": "FORM-21756",
+      "contribution_type": "solution",
+      "status": "READY FOR DOT",
+      "base_branch": "main",
+      "checked_base_sha": "6a5cde34f0385f11950df97b248020067cdaca9d",
+      "checked_base_status": "verified",
+      "head_branch": "submit/form-21756-fixed-leading-split-quaternion",
+      "head_sha": "be0123b1db1c4aa15bcf9c374a86d3db7556a6b0",
+      "title": "[FORM-21756] Solution: Classify zero-norm split-quaternion factorizations",
+      "body": "## Contribution\n\n- **Type:** solution\n- **Problem:** FORM-21756\n- **Submission file:** submissions/solutions/FORM-21756/aghilliotti-split-quaternion-zero-norm.json\n- **Models / engines used:** GPT-6.2 Sol (medium), Lean 4.36, Mathlib\n\n### Summary\nIn the split-quaternion case of Remark 2, a zero-norm polynomial factors with its original leading coefficient on the left exactly when every coefficient image lies in the leading image. An exact quadratic obstruction corrects the claimed universal existence under this convention.\n\n## Checklist (all PRs)\n- [x] Submission layout follows repository rules.\n- [x] Local CLI and PR-diff checks passed.\n- [x] Public handle only.\n- [x] Artifacts stay in the problem folder.\n- [x] Problem brief and known dead ends reviewed.\n- [x] Verifiers, tools, scripts, schemas and workflows unchanged.\n\n### Solution / milestone\n- [x] Solves the named source question.\n- [x] Anti-loophole rule followed.\n- No registered verifier. Manual statement review.\n\n## Notes for the maintainer\nRemark 2 and Definition 2, split quaternions only. Lean checks the all-degree iff and a quadratic obstruction to the printed 2020 existence claim. #1853 concerns Theorem 3 and FORM-21880 concerns ordered lifting. From repository root run `python tools/lean_check.py --require-compile submissions/solutions/FORM-21756/artifacts/aghilliotti-split-quaternion-zero-norm/SplitFactorization.lean`.\n\nCredited contributor @aghilliotti.\n",
+      "prefilled_url": "https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21756-fixed-leading-split-quaternion?expand=1&title=%5BFORM-21756%5D+Solution%3A+Classify+zero-norm+split-quaternion+factorizations&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21756%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21756%2Faghilliotti-split-quaternion-zero-norm.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AIn+the+split-quaternion+case+of+Remark+2%2C+a+zero-norm+polynomial+factors+with+its+original+leading+coefficient+on+the+left+exactly+when+every+coefficient+image+lies+in+the+leading+image.+An+exact+quadratic+obstruction+corrects+the+claimed+universal+existence+under+this+convention.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARemark+2+and+Definition+2%2C+split+quaternions+only.+Lean+checks+the+all-degree+iff+and+a+quadratic+obstruction+to+the+printed+2020+existence+claim.+%231853+concerns+Theorem+3+and+FORM-21880+concerns+ordered+lifting.+From+repository+root+run+%60python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21756%2Fartifacts%2Faghilliotti-split-quaternion-zero-norm%2FSplitFactorization.lean%60.%0A%0ACredited+contributor+%40aghilliotti.%0A",
+      "contribution_path": "submissions/solutions/FORM-21756/aghilliotti-split-quaternion-zero-norm.json",
+      "files": [
+        "submissions/solutions/FORM-21756/aghilliotti-split-quaternion-zero-norm.json",
+        "submissions/solutions/FORM-21756/artifacts/aghilliotti-split-quaternion-zero-norm/SplitFactorization.lean",
+        "submissions/solutions/FORM-21756/artifacts/aghilliotti-split-quaternion-zero-norm/proof.md"
+      ],
+      "points_if_merged": 500,
+      "separate_credit_review": false,
+      "fork_verification": "full_lean_pending",
+      "form": "FORM-21756-split-quaternion-zero-norm-form.md",
+      "pending_fork_lean_run": "https://github.com/aghilliotti/unsolved-science/actions/runs/46513881987"
+    },
+    {
       "problem_id": "FORM-20457",
       "contribution_type": "solution",
       "status": "READY FOR DOT",
