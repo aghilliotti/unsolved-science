@@ -389,10 +389,6 @@
       "head": "27ec4dc5cc4698d5124d24cf88bd0446c39cebef",
       "basis": "Source and exact proof independently reviewed. Exact local PR-event checks and live comparison passed."
     },
-    "submit/form-22048-pineapple-irregularity": {
-      "head": "d34d1689594192faee025b2ccdccd93cf92b5d64",
-      "basis": "Source and exact proof independently reviewed. Exact local PR-event checks and live comparison passed."
-    },
     "submit/form-20096-fibonacci-hull": {
       "head": "b6820ee1732ce39c2447e580d4552dd3adf444a3",
       "basis": "Source and exact proof independently reviewed. Exact local PR-event checks and live comparison passed."
@@ -425,7 +421,8 @@
     "ARXM-30168": "[Upstream PR #2631](https://github.com/Okidoki9903/unsolved-science/pull/2631) addresses the same length-25 threshold in Jelisiejew’s Problem XXXV. Independent fork evidence is available.",
     "FORM-20124": "[Merged upstream PR #1003](https://github.com/Okidoki9903/unsolved-science/pull/1003) already proves the same order-27 threshold for Holtz–Schneider Problem 3a(i) under catalog alias ARXM-30020. The independently checked FORM-20124 branch remains available as research evidence.",
     "FORM-20473": "**Held for catalog placement.** The independently reviewed proof settles the remaining c≥4 cases of Alex–Gutman’s edge-Mostar Conjecture 4.2. FORM-20473 names the published vertex-index result, and [merged PR #941](https://github.com/Okidoki9903/unsolved-science/pull/941) asks for a separate edge-index entry. We are holding this result from the submission queue until an edge-specific entry or maintainer guidance clarifies credit eligibility.",
-    "FORM-20735": "[Upstream PR #2831](https://github.com/Okidoki9903/unsolved-science/pull/2831), reviewed at `1dc57217b5d5aee8ae10ca2f3d77af77527c7eef`, claims the same answer to Question 3.6.17.2 and the same sharp bound of 2n−1. Our exact current-base replay passed. Dot can review the independent fork evidence alongside the upstream claim."
+    "FORM-20735": "[Upstream PR #2831](https://github.com/Okidoki9903/unsolved-science/pull/2831), reviewed at `1dc57217b5d5aee8ae10ca2f3d77af77527c7eef`, claims the same answer to Question 3.6.17.2 and the same sharp bound of 2n−1. Our exact current-base replay passed. Dot can review the independent fork evidence alongside the upstream claim.",
+    "FORM-22048": "The all-orders pineapple theorem for Tait–Tobin Conjecture 3 was accepted in [upstream PR #2923](https://github.com/Okidoki9903/unsolved-science/pull/2923) as a reduction. Our independent proof and exact finite verification remain available for comparison. Dot should skip this submission."
   },
   "unlisted_heads": {
     "ARXC-30020": "9b2f35b283dc0c27c19dd09e54221bd78b954c9b",
@@ -635,6 +632,15 @@
       "title": "[FORM-20069] Solution: Decide realization of a graded Betti table",
       "form": "proof-scope/FORM-20069-479e1694b67cdc9d3dba76a6cae3843ad7ddc3e6.md",
       "reason": "The exact implementation accepts arbitrary input tables. Statement-level verification of the uniform Macaulay degree cutoff and the simultaneous flag criterion is pending."
+    }
+  },
+  "prior_claim_holds": {
+    "d34d1689594192faee025b2ccdccd93cf92b5d64": {
+      "problem_id": "FORM-22048",
+      "head_branch": "submit/form-22048-pineapple-irregularity",
+      "upstream_pr": 2923,
+      "upstream_merge": "b1440919d0579f47914e0b1c2abd262800bd428d",
+      "reason": "The all-orders pineapple theorem for Tait–Tobin Conjecture 3 was accepted in [upstream PR #2923](https://github.com/Okidoki9903/unsolved-science/pull/2923) as a reduction. Our independent proof and exact finite verification remain available for comparison. Dot should skip this submission."
     }
   }
 }
