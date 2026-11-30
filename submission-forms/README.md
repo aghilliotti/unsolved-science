@@ -16,6 +16,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-20580 · Solution: Show Ulm invariants cannot determine discrimination
+
+[Copyable description](FORM-20580-discrimination-ulm-invariants-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46502368519)
+
 ### FORM-21159 · Solution: Lee Problem 4: exact minimum Potapov degree
 
 [Copyable description](FORM-21159-minimum-potapov-degree-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46500751257)
