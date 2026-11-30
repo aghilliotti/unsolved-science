@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21941",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0",
+    "Mathlib"
+  ],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "Answers Jacob’s §4.2 Question 2 with exact criteria for interval sums and finite unions of intervals in the original Cantor parameters.",
+  "proof_file": "artifacts/aghilliotti-countable-cantor-sum-intervals/GeometricPartition.lean",
+  "references": [
+    "https://arxiv.org/pdf/2012.00813",
+    "https://doi.org/10.1007/s00025-021-01479-2"
+  ],
+  "payload": {
+    "source_question": "Justin Jacob, Subsums of Null Sequences: A Survey and Open Questions, Section 4.2 Question 2, p. 9, on countable sums of scaled homogeneous Cantor sets.",
+    "formal_scope": "Lean proves the strict-cutoff gap with repeated digits, interval coverage if and only if sorted digits are dominated by their tails, and the unique exponent partition used in the realizations.",
+    "written_proof": "artifacts/aghilliotti-countable-cantor-sum-intervals/SOLUTION.md",
+    "scope": "The written proof specializes the classical sorted-sequence characterizations to a test in original tail sizes and contraction ratios, reconstructs endpoints, handles nonsummable diameters, and realizes all multigeometric achievement sets and any finite number of components under the printed hypotheses."
+  }
+}
