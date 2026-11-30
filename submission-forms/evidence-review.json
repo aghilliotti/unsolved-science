@@ -16,6 +16,10 @@
     "submit/arxc-30042-rook-diagonal-recurrences": {
       "head": "11d0389bfa712680aa4554280fcdb80b83fc98cc",
       "basis": "The nine complete recurrence identities hold for all indices by exact integer polynomial row certificates and degree bounds. Source coefficients and the initial index were checked independently."
+    },
+    "submit/form-21168-primitive-tensor-counterexamples": {
+      "head": "b253fa78cbcf37d4e293c9943dc262655775041b",
+      "basis": "Lean proves the source-positive-support recurrence and all singleton degrees in the gap family, plus irreducibility and the successful and periodic singleton orbits of the full finite counterexample. This covers Q4.2 and Conjecture 4.5."
     }
   },
   "notice": "Submission forms are on hold while evidence is reviewed against each problem's verification criteria. Earlier direct links are stale. Use only forms listed on the current ready-to-submit page."

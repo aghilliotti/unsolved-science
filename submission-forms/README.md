@@ -4,7 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Submission forms are on hold while evidence is reviewed against each problem's verification criteria. Earlier direct links are stale. Use only forms listed on the current ready-to-submit page.
 
-[Ready-to-submit table (4)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (5)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 ## Ready to submit
 
@@ -15,6 +15,16 @@ Submission forms are on hold while evidence is reviewed against each problem's v
 Refutes Abobala's assertion that C8 is an MH group and settles the undecided C9 game. Neither group has a forcing winner. Also resolves all four named order-eight examples and classifies all groups through order ten.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21075-mh-group-small-orders-reviewed?expand=1&title=%5BFORM-21075%5D+Solution%3A+Abobala%E2%80%99s+cyclic+MH+games+of+orders+eight+and+nine+have+no+forcing+winner&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21075%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21075%2Faghilliotti-mh-group-small-orders.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Python+exact%2C+C%2B%2B20+exact+enumeration%0A%0A%23%23%23+Summary%0ARefutes+Abobala%27s+assertion+that+C8+is+an+MH+group+and+settles+the+undecided+C9+game.+Neither+group+has+a+forcing+winner.+Also+resolves+all+four+named+order-eight+examples+and+classifies+all+groups+through+order+ten.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+verify.py%60+and+the+independent+C%2B%2B20+census+in+the+artifact+directory.+Lean+checks+the+quantified+recurrence+and+named+order-eight+and+order-nine+games.+Both+tie+rules+agree.+The+general+unbounded+Problems+1+and+2+remain+open.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21075-mh-group-small-orders-form.md)
+
+### FORM-21168 · Solution: Counterexamples on local primitive degrees and irreducible tensors
+
+**Points if merged** · 500 (solution)
+
+[PR #1846](https://github.com/Okidoki9903/unsolved-science/pull/1846) specifies maximum primitive degree Question 4.1. This result settles local-degree Question 4.2 and Conjecture 4.5.
+
+Disproves Yuan, He and You's Question 4.2 and Conjecture 4.5. Primitive order-three tensors have arbitrarily large gaps in their local degree sets, and an irreducible tensor can have a successful singleton and a periodic singleton.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21168-primitive-tensor-counterexamples?expand=1&title=%5BFORM-21168%5D+Solution%3A+Counterexamples+on+local+primitive+degrees+and+irreducible+tensors&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21168%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21168%2Faghilliotti-primitive-tensor-counterexamples.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0ADisproves+Yuan%2C+He+and+You%27s+Question+4.2+and+Conjecture+4.5.+Primitive+order-three+tensors+have+arbitrarily+large+gaps+in+their+local+degree+sets%2C+and+an+irreducible+tensor+can+have+a+successful+singleton+and+a+periodic+singleton.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AThe+manuscript+gives+both+exact+constructions%2C+the+extension+to+arbitrary+order%2C+and+the+classification+of+successful+singleton+counts.+Run+python3+verify.py+from+the+artifact+directory.+Its+README+gives+the+pinned+Lean+command+for+the+parametric+gap+proof+and+the+irreducible+three-dimensional+counterexample.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21168-primitive-tensor-counterexamples-form.md)
 
 ### FORM-21135 · Solution: Chebyshev polynomials with no compact orthogonality measure in Problem 5.3
 
@@ -221,14 +231,6 @@ Answers §4.2 item (2) on decidability. Equivalence and nonemptiness are undecid
 Disproves Katz's Challenge 2.2 in every fixed genus at least ten by finding Frobenius polynomial fibers of size at least a positive power of the field size in characteristic two.
 
 [Evidence review hold](FORM-21936-supersingular-zeta-fibers-form.md)
-
-### FORM-21168 · Solution: Counterexamples on local primitive degrees and irreducible tensors
-
-**Points if merged** · 500 (solution)
-
-Disproves Yuan, He and You's Question 4.2 and Conjecture 4.5. Primitive order-three tensors have arbitrarily large gaps in their local degree sets, and an irreducible tensor can have a successful singleton and a periodic singleton.
-
-[Evidence review hold](FORM-21168-primitive-tensor-counterexamples-form.md)
 
 ### ARXC-30055 · Solution: Determine when paired cycle signs minimize spectral radius
 
