@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20609",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol", "Lean 4.36.0"],
+  "summary": "Answers Lauret–Linowitz Q8.9 for common round quotient manifolds. L(5;1,1) and L(5;1,2) have the same length set and no common finite-degree Riemannian quotient manifold. Their deck groups do lie in a finite nonfree group, satisfying the subsequent finite-index condition read without freeness.",
+  "date": "2026-11-30",
+  "proof_file": "artifacts/aghilliotti-spherical-common-quotient/SOLUTION.md",
+  "payload": {
+    "theorem_scope": "Question 8.9, New York J. Math. 30 (2024), pp. 717–718. All closed-geodesic lengths as a set, with iterates. The answer uses the common quotient manifold definition. The finite-index condition without freeness is satisfied by the example.",
+    "manuscript": "artifacts/aghilliotti-spherical-common-quotient/SOLUTION.md",
+    "auxiliary_lean": "artifacts/aghilliotti-spherical-common-quotient/Orders.lean",
+    "verification_scope": "Lean checks 10 declarations including prime-order subgroup conjugacy for finite fixed-point-free representations over algebraically closed fields and the deck generator spectral residue obstruction. The written proof handles complexification, Riemannian covers and geodesic periods."
+  }
+}
