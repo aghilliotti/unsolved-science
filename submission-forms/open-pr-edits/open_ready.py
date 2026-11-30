@@ -14,7 +14,7 @@ FORK = "aghilliotti/unsolved-science"
 OWNER = "aghilliotti"
 BASE = "b85742e2961a36d117d7f582c92b353e4e8127ad"
 FORMS = "47f0863c0298b61854de6bd0ee94da0bf3b67f49"
-NEXT_FORMS = "343c32a9c3a49fdb2807c76eca98247b05d6e109"
+NEXT_FORMS = "b8aacd4f8f9c7fc25ba02bc97a6523ec01503176"
 FEED = "web/data/verified.json"
 
 @dataclass(frozen=True)
@@ -202,6 +202,9 @@ READY = (
     Submission("FORM-21936", "supersingular-zeta-fibers",
                "2a013cf5c5e32068055c20886d1c0639c0676626", ('SOLUTION.md', 'verify.py'),
                branch_override='submit/form-21936-supersingular-zeta-fibers-reviewed', includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("ARXC-30060", "oblivious-head-decidability",
+               "973a75d5263e39b2a65254ad3f609429d9d0f422", ('Certificate.lean', 'SOLUTION.md', 'verify.py'),
+               includes_feed=False, forms_revision=NEXT_FORMS),
 )
 
 # Reviewed distinct questions or a catalog-only audit. A changed head requires review.
@@ -212,6 +215,10 @@ DISTINCT = {
     "FORM-21183": {668: "fe5717f107e886fdb7f432897703ef1b64039508"},
 }
 DISTINCT_WHILE_OPEN = {
+    "ARXC-30060": {
+        1252: ("f0ad10a3fa859cd9c26e8d94bfbc1d584c9f5d11",
+               "[Catalog Hygiene] 2 source-verified spec audits (ARXC-30020..ARXC-30060)"),
+    },
     "ARXC-30055": {
         750: ("20180dbe3937aefe9e8139462e0500cf2392a4f4",
               "[ARXC-30055] Solution: Lean 4 refutation of signed spectral radius problem (B_m, m >= 29)"),
