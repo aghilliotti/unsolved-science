@@ -122,6 +122,26 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
+### FORM-21012 · Solution: Prove the sharp Chatterjea range in generalized Branciari spaces
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46367377318) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46367383537).
+
+Solves Kostić’s Problem 1 by proving the Chatterjea fixed point theorem on complete generalized Branciari spaces for every constant below 1/2. The integer shift gives an exact counterexample at 1/2.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21012-sharp-chatterjea-constant?expand=1&title=%5BFORM-21012%5D+Solution%3A+Prove+the+sharp+Chatterjea+range+in+generalized+Branciari+spaces&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21012%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21012%2Faghilliotti-sharp-chatterjea-constant.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%0A%0A%23%23%23+Summary%0ASolves+Kosti%C4%87%E2%80%99s+Problem+1+by+proving+the+Chatterjea+fixed+point+theorem+on+complete+generalized+Branciari+spaces+for+every+constant+below+1%2F2.+The+integer+shift+gives+an+exact+counterexample+at+1%2F2.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AThe+exact+source+problem+is+%C2%A74+Problem+1.+The+proof+controls+each+finite+orbit+diameter+by+fixed+sufficiently+late+reference+points%2C+proving+the+full+strict+range+and+convergence.+Lean+checks+the+integer-shift+endpoint+failure+and+the+absorption+arithmetic.+The+proof+credits+the+related+rectangular+b-metric+result+and+explains+the+broader+hypothesis.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21012-sharp-chatterjea-constant-form.md)
+
+### FORM-20258 · Solution: Disprove universal Dedekind-complete lattice algebra extensions
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46367318490) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46367322152).
+
+Answers Wickstead’s Problem 12 negatively. Any proposed Dedekind-complete universal extension of the convergent sequences would give two distinct lattice algebra extensions of the ordinary limit map to the real numbers.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20258-no-universal-dedekind-extension?expand=1&title=%5BFORM-20258%5D+Solution%3A+Disprove+universal+Dedekind-complete+lattice+algebra+extensions&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20258%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20258%2Faghilliotti-no-universal-dedekind-extension.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AAnswers+Wickstead%E2%80%99s+Problem+12+negatively.+Any+proposed+Dedekind-complete+universal+extension+of+the+convergent+sequences+would+give+two+distinct+lattice+algebra+extensions+of+the+ordinary+limit+map+to+the+real+numbers.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AWritten+proof+applies+a+coordinatewise+supremum+and+two+ultrafilter+limits.+Lean+checks+the+order+constraints+and+the+distinct+extensions.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20258-no-universal-dedekind-extension-form.md)
+
 ### FORM-20415 · Solution: Prove the tripartite and multipartite line-completion conjectures
 
 **Points if merged** · 500 (solution)
