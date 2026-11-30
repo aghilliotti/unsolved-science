@@ -16,6 +16,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-20726 · Solution: Popov Problem 7 equal unconditional sign constants
+
+[Copyable description](FORM-20726-equal-sign-constants-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46496034215)
+
 ### FORM-21845 · Solution: A nontrivial analytic deformation of the resolved conifold
 
 [Copyable description](FORM-21845-w1-radial-deformation-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46492350989)
