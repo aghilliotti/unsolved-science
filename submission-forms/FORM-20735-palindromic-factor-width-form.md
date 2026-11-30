@@ -1,6 +1,6 @@
 # [FORM-20735] Solution: The sharp 2n−1 bound on palindromic factor length
 
-The upstream PR-event checks passed locally for fork head `f222556ad01afdce9ed6a79c1d0535a44eef7d84` against `c863d427694e40e6b5414d61c59eab8ab6beb55d`, including the changed Lean proofs and Lean self-tests. GitHub blocked upstream PR creation with HTTP 403. The additional hosted full-repository Lean scan is still running. [Fork Lean run](https://github.com/aghilliotti/unsolved-science/actions/runs/46472370885)
+Fork head `f222556ad01afdce9ed6a79c1d0535a44eef7d84` passed the merge replay against upstream `c863d427694e40e6b5414d61c59eab8ab6beb55d` at 2026-11-30 17:20 UTC.
 
 [PR #1857](https://github.com/Okidoki9903/unsolved-science/pull/1857) audits Question 2.4.17.3. This result answers the distinct Question 3.6.17.2 on palindromic factor width.
 
