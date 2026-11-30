@@ -18,8 +18,8 @@
       "basis": "Lean proves the source-positive-support recurrence and all singleton degrees in the gap family, plus irreducibility and the successful and periodic singleton orbits of the full finite counterexample. This covers Q4.2 and Conjecture 4.5."
     },
     "submit/form-20603-nielsen-beta-ratio-shape-reviewed": {
-      "head": "916f3b60f38f061100f33db87873d317c61cb908",
-      "basis": "Lean formalizes the source integral and iterated derivatives and proves both the non-MonotoneOn and non-AntitoneOn statements on the positive reals for every natural derivative order. The positive gap bounds are also proved. Known order one is credited."
+      "head": "ad9b7e1dceaa929b7436e8e7a73b9c46d24ba785",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-21786-symmetric-palintiple-carries": {
       "head": "7b29ff47c6b36028017342d2c87b1ad86718ad3b",
@@ -42,8 +42,8 @@
       "basis": "An exact rational absorbing-state computation covers every reachable state of the printed first-ruin game with two players and three tokens. It yields a counterexample to the universal ratio conjecture. The Lean finite matrix certificate supports the written first-step moment derivation."
     },
     "submit/form-20586-separated-gaussian-zero-density": {
-      "head": "71b4439fb80bb2c2dbf3c4303921ec8bd1cc0ddf",
-      "basis": "Lean witnesses a bounded Gaussian coefficient sequence, its resulting zeros, and strict upper Beurling-density reversal with rigorous constants, resolving P4.12. Sharper densities are stated in the separate written supplement."
+      "head": "5889b3dceb8d1d8f32f78701c48d5eccc1129354",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-21935-positive-weight-orbital-stability": {
       "head": "77cd0c6c1d223006bd6818f39ae56cddfcb20ffe",
@@ -102,12 +102,12 @@
       "basis": "Full Lean floor formula for all positive indices and exact onset n=782; independently checked argument, source scope, priority and 812 exact tests."
     },
     "submit/form-20215-laurent-lfed": {
-      "head": "683c13f56e95bd51fad30248688c0a3bd4263ff6",
-      "basis": "Full exact Lean counterexamples to both LFED Conjecture 1.5 map classes with mathematical/source/priority review. Liu Theorem 3.1 credited explicitly and distinguished."
+      "head": "55045304196d65d89c68a61c031090dc14fdb08b",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20539-sharp-power-integral-conditions": {
-      "head": "9d42aaa74bcbfdc3a52c9e35a231a5b18fcc162b",
-      "basis": "Full Lean necessary and sufficient positive-order Open Problem 1 theorem, original Theorem 17 conventions and independent proof and priority check."
+      "head": "676ef20703f1e239b1f161b801e04cb7fd44e69a",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/arxc-30104-geodetic-petersen-all-diameters": {
       "head": "021bd81c27184d32cf83ec6e3528242781df04cb",
@@ -134,8 +134,8 @@
       "basis": "Exact rational interval, integer polynomial and finite-field computations certify the source non-simple Parry counterexample. Independent root check confirms norm 236, difference 472 and primary PDF p. 7 (printed p. 8), Problem 13."
     },
     "submit/form-20646-fuzzy-gh-density-and-nonseparability": {
-      "head": "4bc76f11670409d63f17d8ee1f5027656fe5f1ab",
-      "basis": "Full pinned Lean checks the minimum t-norm nonseparability against arbitrary ambient fuzzy metric spaces and the separate finite-net density corollary, with the latter attributed to Gregori–Romaguera."
+      "head": "fc5679348f5383775546db0637e3bde4ee851922",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20728-skew-lattice-ring-embedding": {
       "head": "1da9abb897ea792843008b6e57e0fca846164128",
@@ -218,8 +218,8 @@
       "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20376-poisson-complement-norm": {
-      "head": "2f0948d81c667a7f9488f5f071c59a9303acd103",
-      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
+      "head": "5d0ee7fae9bd39305f359c86ddac15ebf56f4df4",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/arxm-30058-wijsman-baire-remetrization": {
       "head": "3aa865ef13be5f858d13d83342a6c5b811e7b201",

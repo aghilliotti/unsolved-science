@@ -4,13 +4,69 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (27)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (33)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
 ## Ready to submit
+
+### FORM-20215 · Solution: Disprove both noncommutative LFED assertions
+
+**Points if merged** · 500 (solution)
+
+[PR #1803](https://github.com/Okidoki9903/unsolved-science/pull/1803) specifies Conjecture 1.5 for ordinary and E-derivations. This result disproves both clauses.
+
+Disproves both clauses of the characteristic-zero LFED conjecture. On 2-by-2 rational Laurent matrices, the Euler derivation and identity minus dilation share a constant-term kernel that fails the Mathieu property.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20215-laurent-lfed?expand=1&title=%5BFORM-20215%5D+Solution%3A+Disprove+both+noncommutative+LFED+assertions&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20215%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20215%2Faghilliotti-laurent-lfed.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0ADisproves+both+clauses+of+the+characteristic-zero+LFED+conjecture.+On+2-by-2+rational+Laurent+matrices%2C+the+Euler+derivation+and+identity+minus+dilation+share+a+constant-term+kernel+that+fails+the+Mathieu+property.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20215%2Fartifacts%2Faghilliotti-laurent-lfed%2FLaurentImage.lean%60.+Lean+verifies+both+map-class+disproofs.+The+fixture+adapts+Liu%27s+Theorem+3.1+from+the+scalar+trace+to+the+matrix-valued+kernel.+%231803+audits+Conjecture+1.5.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20215-laurent-lfed-form.md)
+
+### FORM-20376 · Solution: Exact Lp Poisson complement norms at every radius
+
+**Points if merged** · 500 (solution)
+
+[PR #1803](https://github.com/Okidoki9903/unsolved-science/pull/1803) audits the separate zero-mode Hardy norm. This result gives the Poisson complement operator norm.
+
+For every 1<p<∞ and every Poisson radius, the Lᵖ norm of I−Pᵣ is exactly Cₚ. The manuscript also proves the Hardy compact-approximation equality asked after Problem 5.5.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20376-poisson-complement-norm?expand=1&title=%5BFORM-20376%5D+Solution%3A+Exact+Lp+Poisson+complement+norms+at+every+radius&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20376%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20376%2Faghilliotti-poisson-complement-norm.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36.0%2C+Mathlib%0A%0A%23%23%23+Summary%0AFor+every+1%3Cp%3C%E2%88%9E+and+every+Poisson+radius%2C+the+L%E1%B5%96+norm+of+I%E2%88%92P%E1%B5%A3+is+exactly+C%E2%82%9A.+The+manuscript+also+proves+the+Hardy+compact-approximation+equality+asked+after+Problem+5.5.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Named+source+question+addressed+in+its+domain.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20376%2Fartifacts%2Faghilliotti-poisson-complement-norm%2FKernelBounds.lean%60.+Lean+proves+the+exact+L%E1%B5%96+norm+equality+with+the+mean+complement%2C+identified+with+C%E2%82%9A+in+Eq.+%281.5%29.+The+Hardy+comparison+is+written.+%231803+audits+the+distinct+zero-mode+Hardy+norm.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20376-poisson-complement-norm-form.md)
+
+### FORM-20539 · Solution: Sharp conditions for the power integral inequality
+
+**Points if merged** · 500 (solution)
+
+For α,β>0, Nchama's Open Problem 1 holds for all f≥x−a iff λ≤p and I^λ≤I. For unrestricted positive f it holds iff λ=p and I≤1. Here p=(α+β)/β and I=(b-a)^(α+β+1)/(α+β+1).
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20539-sharp-power-integral-conditions?expand=1&title=%5BFORM-20539%5D+Solution%3A+Sharp+conditions+for+the+power+integral+inequality&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20539%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20539%2Faghilliotti-sharp-power-integral-conditions.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AFor+%CE%B1%2C%CE%B2%3E0%2C+Nchama%27s+Open+Problem+1+holds+for+all+f%E2%89%A5x%E2%88%92a+iff+%CE%BB%E2%89%A4p+and+I%5E%CE%BB%E2%89%A4I.+For+unrestricted+positive+f+it+holds+iff+%CE%BB%3Dp+and+I%E2%89%A41.+Here+p%3D%28%CE%B1%2B%CE%B2%29%2F%CE%B2+and+I%3D%28b-a%29%5E%28%CE%B1%2B%CE%B2%2B1%29%2F%28%CE%B1%2B%CE%B2%2B1%29.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Named+source+question+addressed+in+the+stated+domain.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20539%2Fartifacts%2Faghilliotti-sharp-power-integral-conditions%2FSharpIntegral.lean%60.+Credits+Chai-Zhao-Du.+Refutes+Kashuri-Liko+%282016%29+with+12%3C16.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20539-sharp-power-integral-conditions-form.md)
+
+### FORM-20586 · Solution: Gaussian zeros violate the upper-density bound
+
+**Points if merged** · 500 (solution)
+
+[PR #1809](https://github.com/Okidoki9903/unsolved-science/pull/1809) audits Problem 2.4 and lists Problem 4.12 as a distinct open question. This result disproves the inequality in Problem 4.12.
+
+Lean disproves Gröchenig's Problem 4.12. An explicit bounded Gaussian shift series has upper zero density at least 2 and upper coefficient sign-change density at most 3/2.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20586-separated-gaussian-zero-density?expand=1&title=%5BFORM-20586%5D+Solution%3A+Gaussian+zeros+violate+the+upper-density+bound&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20586%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20586%2Faghilliotti-separated-gaussian-zero-density.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ALean+disproves+Gr%C3%B6chenig%27s+Problem+4.12.+An+explicit+bounded+Gaussian+shift+series+has+upper+zero+density+at+least+2+and+upper+coefficient+sign-change+density+at+most+3%2F2.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20586%2Fartifacts%2Faghilliotti-separated-gaussian-zero-density%2FGaussianDensity.lean%60.+Lean+checks+the+recorded+density+reversal.+The+sharper+densities+are+written.+PR+%231809+audits+P2.4.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20586-separated-gaussian-zero-density-form.md)
+
+### FORM-20603 · Solution: Nielsen beta Problem 1 at every derivative order
+
+**Points if merged** · 500 (solution)
+
+Answers Nielsen beta Problem 1 for every derivative order. The ratio x beta^(n+1)(x)/beta^(n)(x) is neither increasing nor decreasing on x>0. Lean proves that the gap below -(n+1) is strictly positive and that it is bounded above by 2(n+1)min(x,1/x).
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20603-nielsen-beta-ratio-shape-reviewed?expand=1&title=%5BFORM-20603%5D+Solution%3A+Nielsen+beta+Problem+1+at+every+derivative+order&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20603%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20603%2Faghilliotti-nielsen-beta-ratio-shape.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%0A%0A%23%23%23+Summary%0AAnswers+Nielsen+beta+Problem+1+for+every+derivative+order.+The+ratio+x+beta%5E%28n%2B1%29%28x%29%2Fbeta%5E%28n%29%28x%29+is+neither+increasing+nor+decreasing+on+x%3E0.+Lean+proves+that+the+gap+below+-%28n%2B1%29+is+strictly+positive+and+that+it+is+bounded+above+by+2%28n%2B1%29min%28x%2C1%2Fx%29.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20603%2Fartifacts%2Faghilliotti-nielsen-beta-ratio-shape%2FNielsen.lean%60.+Source+%C2%A72%289%29.+Theorem+3+treats+n%3D1.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20603-nielsen-beta-ratio-shape-form.md)
+
+### FORM-20646 · Solution: Nonseparability of fuzzy Gromov–Hausdorff spaces
+
+**Points if merged** · 500 (solution)
+
+[PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) is a Q2 spec audit. This result answers Q1 for the minimum t-norm and proves the attributed finite-net consequence in Q2.
+
+Q1 fails for the minimum t-norm even with arbitrary ambient fuzzy metric spaces. Q2 is the attributed Gregori–Romaguera finite-net corollary.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20646-fuzzy-gh-density-and-nonseparability?expand=1&title=%5BFORM-20646%5D+Solution%3A+Nonseparability+of+fuzzy+Gromov%E2%80%93Hausdorff+spaces&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20646%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20646%2Faghilliotti-fuzzy-gh-density-and-nonseparability.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AFor+the+minimum+t-norm%2C+Q1+has+a+negative+answer%3A+no+countable+family+approximates+all+compact+fuzzy+metric+spaces%2C+even+with+arbitrary+ambient+fuzzy+metric+spaces.+Q2+follows+from+the+attributed+finite-net+theorem.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20646%2Fartifacts%2Faghilliotti-fuzzy-gh-density-and-nonseparability%2FFuzzyGH.lean%60.+Lean+checks+both+statements.+Q2+uses+published+Gregori%E2%80%93Romaguera+finite+nets.+%231840+is+a+Q2+spec+audit.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20646-fuzzy-gh-density-and-nonseparability-form.md)
 
 ### FORM-20199 · Solution: Characterize testing sets for the directional index
 
@@ -302,7 +358,6 @@ Identifies the lagged conditional noise moments missing from Eq. (1.2) and neede
 
 ### Waiting for submission-only branches
 
-- [FORM-20376](FORM-20376-poisson-complement-norm-form.md)
 - [FORM-20658](FORM-20658-derivation-ranges-form.md)
 - [FORM-20648](FORM-20648-rickart-embedding-form.md)
 - [FORM-20714](FORM-20714-sparse-complements-form.md)
@@ -314,22 +369,17 @@ Identifies the lagged conditional noise moments missing from Eq. (1.2) and neede
 - [FORM-21883](FORM-21883-sparse-critical-survival-form.md)
 - [FORM-20728](FORM-20728-skew-lattice-ring-embedding-form.md)
 - [FORM-21886](FORM-21886-tikhonov-nonuniqueness-form.md)
-- [FORM-20646](FORM-20646-fuzzy-gh-density-and-nonseparability-form.md)
 - [FORM-21908](FORM-21908-norlund-cauchy-zero-law-form.md)
 - [FORM-20978](FORM-20978-spatial-fractional-kernel-form.md)
 - [FORM-20430](FORM-20430-adjoint-norm-comparison-form.md)
-- [FORM-20539](FORM-20539-sharp-power-integral-conditions-form.md)
-- [FORM-20215](FORM-20215-laurent-lfed-form.md)
 - [FORM-20986](FORM-20986-sixth-power-zeta-tail-form.md)
 - [FORM-20702](FORM-20702-hole-cyclic-incidence-characterization-form.md)
 - [FORM-20740](FORM-20740-hamming-directed-diameter-form.md)
 - [FORM-21076](FORM-21076-monic-group-power-subgroups-form.md)
 - [FORM-21202](FORM-21202-subgroup-exponent-classification-form.md)
 - [FORM-21935](FORM-21935-positive-weight-orbital-stability-form.md)
-- [FORM-20586](FORM-20586-separated-gaussian-zero-density-form.md)
 - [FORM-20701](FORM-20701-even-cycle-book-labels-form.md)
 - [FORM-21786](FORM-21786-symmetric-palintiple-carries-form.md)
-- [FORM-20603](FORM-20603-nielsen-beta-ratio-shape-form.md)
 - [FORM-21075](FORM-21075-mh-group-small-orders-form.md)
 - [FORM-21168](FORM-21168-primitive-tensor-counterexamples-form.md)
 - [FORM-21135](FORM-21135-chebyshev-orthogonality-form.md)
