@@ -2,9 +2,17 @@
 
 Each primary link fills in one upstream pull request’s title and description. Use the short link and copy block if needed. The submission record credits **@aghilliotti**. The site awards points after upstream review and merge.
 
-[Ready-to-submit table (45)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (46)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 ## Ready to submit
+
+### FORM-20701 · Solution: Super edge-magic labels for Swita’s even-square cycle books
+
+**Points if merged** · 500 (solution)
+
+Solves Swita et al.'s Problem 1. Every mixed cycle book with 2r square pages and b triangular pages has a super edge-magic total labeling when r,b are positive. The explicit magic constant is 11r+3b+6.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20701-even-cycle-book-labels?expand=1&title=%5BFORM-20701%5D+Solution%3A+Super+edge-magic+labels+for+Swita%E2%80%99s+even-square+cycle+books&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20701%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20701%2Faghilliotti-even-cycle-book-labels.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%2C+Python+3%0A%0A%23%23%23+Summary%0ASolves+Swita+et+al.%27s+Problem+1.+Every+mixed+cycle+book+with+2r+square+pages+and+b+triangular+pages+has+a+super+edge-magic+total+labeling+when+r%2Cb+are+positive.+The+explicit+magic+constant+is+11r%2B3b%2B6.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Swita+et+al.+%C2%A75+Problem+1.+Formula+and+proof+are+in+PROOF.md.+Lean+checks+the+construction+for+general+parameters.+The+independent+Python+replay+checks+6%2C403+graphs.+Open+PR+%23957+concerns+Problem+2.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20701-even-cycle-book-labels-form.md)
 
 ### FORM-21599 · Solution: A closure theorem for inclusive varieties of semigroups
 
@@ -385,16 +393,6 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 Answers the §3.3 hardness question. The half-chromatic number is at least a third of the ordinary chromatic number. Zuckerman's n^(1-epsilon) hardness transfers.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxc-30147-chromatic-hardness?expand=1&title=%5BARXC-30147%5D+Solution%3A+Prove+half-chromatic-number+inapproximability&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXC-30147%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXC-30147%2Faghilliotti-metric-chromatic-inapproximability.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+exact%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AAnswers+the+%C2%A73.3+hardness+question.+The+half-chromatic+number+is+at+least+a+third+of+the+ordinary+chromatic+number.+Zuckerman%27s+n%5E%281-epsilon%29+hardness+transfers.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+The+full+proof+passed+independent+review.+Lean+checks+three+deductions.+Credits+%231451+Lemma+1+at+26fbf340c2c83a316913d46ee59ed7c661cb05e7+%28complete+and+planar+bounds%29.+%23949+at+d118ccf4ece8de21a17f6dd12032f25327f35fa2+covers+packing%2C+covering+and+brambles.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](ARXC-30147-metric-chromatic-inapproximability-form.md)
-
-### FORM-20701 · Solution: Super edge-magic labels for Swita’s even-square cycle books
-
-**Points if merged** · 500 (solution)
-
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46377349847).
-
-Solves Swita et al.'s Problem 1. Every mixed cycle book with 2r square pages and b triangular pages has a super edge-magic total labeling when r,b are positive. The explicit magic constant is 11r+3b+6.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20701-even-cycle-book-labels?expand=1&title=%5BFORM-20701%5D+Solution%3A+Super+edge-magic+labels+for+Swita%E2%80%99s+even-square+cycle+books&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20701%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20701%2Faghilliotti-even-cycle-book-labels.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%2C+Python+3%0A%0A%23%23%23+Summary%0ASolves+Swita+et+al.%27s+Problem+1.+Every+mixed+cycle+book+with+2r+square+pages+and+b+triangular+pages+has+a+super+edge-magic+total+labeling+when+r%2Cb+are+positive.+The+explicit+magic+constant+is+11r%2B3b%2B6.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Swita+et+al.+%C2%A75+Problem+1.+Formula+and+proof+are+in+PROOF.md.+Lean+checks+the+construction+for+general+parameters.+The+independent+Python+replay+checks+6%2C403+graphs.+Open+PR+%23957+concerns+Problem+2.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20701-even-cycle-book-labels-form.md)
 
 ## Open
 
