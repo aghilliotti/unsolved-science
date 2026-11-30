@@ -4,7 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Submission forms are on hold while evidence is reviewed against each problem's verification criteria. Earlier direct links are stale. Use only forms listed on the current ready-to-submit page.
 
-[Ready-to-submit table (6)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (7)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 ## Ready to submit
 
@@ -17,6 +17,14 @@ Submission forms are on hold while evidence is reviewed against each problem's v
 Resolves Holt’s two symmetric-carry questions: every symmetric palintiple has base divisible by the multiplier plus one and all carries equal zero or the multiplier minus one.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21786-symmetric-palintiple-carries?expand=1&title=%5BFORM-21786%5D+Solution%3A+Determine+the+carries+and+base+divisibility+of+symmetric+palintiples&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21786%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21786%2Faghilliotti-symmetric-palintiple-carries.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AResolves+Holt%E2%80%99s+two+symmetric-carry+questions%3A+every+symmetric+palintiple+has+base+divisible+by+the+multiplier+plus+one+and+all+carries+equal+zero+or+the+multiplier+minus+one.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21786%2Fartifacts%2Faghilliotti-symmetric-palintiple-carries%2FSymmetricCarries.lean%60.+Lean+finite_symmetric_palintiple+derives+carry+bounds+and+checks+reflected+indexing+for+the+full+source+claims.+Merged+%23721+is+the+prior+spec+audit+and+distinguishes+the+1089+theorem.%0A%0ARepository+checks+passed.+This+problem+has+no+registered+verifier.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21786-symmetric-palintiple-carries-form.md)
+
+### FORM-20603 · Solution: Nielsen beta Problem 1 at every derivative order
+
+**Points if merged** · 500 (solution)
+
+Answers Nielsen beta Problem 1 for every derivative order. The ratio x beta^(n+1)(x)/beta^(n)(x) is neither increasing nor decreasing on x>0. Lean proves that the gap below -(n+1) is strictly positive and that it is bounded above by 2(n+1)min(x,1/x).
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20603-nielsen-beta-ratio-shape-reviewed?expand=1&title=%5BFORM-20603%5D+Solution%3A+Nielsen+beta+Problem+1+at+every+derivative+order&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20603%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20603%2Faghilliotti-nielsen-beta-ratio-shape.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36.0%0A%0A%23%23%23+Summary%0AAnswers+Nielsen+beta+Problem+1+for+every+derivative+order.+The+ratio+x+beta%5E%28n%2B1%29%28x%29%2Fbeta%5E%28n%29%28x%29+is+neither+increasing+nor+decreasing+on+x%3E0.+Lean+proves+that+the+gap+below+-%28n%2B1%29+is+strictly+positive+and+that+it+is+bounded+above+by+2%28n%2B1%29min%28x%2C1%2Fx%29.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20603%2Fartifacts%2Faghilliotti-nielsen-beta-ratio-shape%2FNielsen.lean%60.+Source+%C2%A72%289%29.+Theorem+3+treats+n%3D1.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20603-nielsen-beta-ratio-shape-form.md)
 
 ### FORM-21075 · Solution: Abobala’s cyclic MH games of orders eight and nine have no forcing winner
 
@@ -170,14 +178,6 @@ Answers the §3.3 hardness question. The half-chromatic number is at least a thi
 
 [Evidence review hold](ARXC-30147-metric-chromatic-inapproximability-form.md)
 
-### FORM-20701 · Solution: Super edge-magic labels for Swita’s even-square cycle books
-
-**Points if merged** · 500 (solution)
-
-Solves Swita et al.'s Problem 1. Every mixed cycle book with 2r square pages and b triangular pages has a super edge-magic total labeling when r,b are positive. The explicit magic constant is 11r+3b+6.
-
-[Evidence review hold](FORM-20701-even-cycle-book-labels-form.md)
-
 ### FORM-21599 · Solution: A closure theorem for inclusive varieties of semigroups
 
 **Points if merged** · 500 (solution)
@@ -249,14 +249,6 @@ Answers the question after Proposition 3.27. On a nine-vertex cactus of equal od
 Gives a necessary and sufficient recurrence criterion for the full row-anisotropic planar walk in Question 1 and disproves the suggested converse to the paper's sufficient test.
 
 [Evidence review hold](FORM-21871-anisotropic-walk-recurrence-form.md)
-
-### FORM-20733 · Solution: Disprove the lagged Borel–Cantelli implication for every lag above one
-
-**Points if merged** · 500 (solution)
-
-Disproves the lagged summability implication for every lag at least three and gives an exact criterion by residue class.
-
-[Evidence review hold](FORM-20733-lagged-borel-cantelli-form.md)
 
 ### ARXC-30114 · Solution: Resolve the returning nondeterministic reversal question
 
@@ -492,11 +484,37 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
+### FORM-20794 · Solution: Dreidel first-ruin moment ratio counterexample
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46389996244) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46390002352).
+
+Refutes Banderier's Dreidel Conjecture 3. Under the printed first-ruin rules, two players starting with three tokens give E[T]^2/Var(T) = 1374778084/1023145823, distinct from 2/3.
+
+### FORM-20733 · Solution: Disprove the lagged Borel–Cantelli implication for m ≥ 3
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46389136541).
+
+Disproves Chandra and Rosalsky’s lagged summability implication for every open lag m ≥ 3. Lean verifies measurable events whose lagged product series converges and whose two marginal series both diverge.
+
+### FORM-20701 · Solution: Super edge-magic labels for Swita’s even-square cycle books
+
+**Points if merged** · 500 (solution)
+
+[PR #957](https://github.com/Okidoki9903/unsolved-science/pull/957) treats Problem 2 on odd-square obstructions. This result answers Problem 1 on even-square labels.
+
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46389339404).
+
+Solves Swita et al.'s Problem 1. Every mixed cycle book with 2r square pages and b triangular pages has a super edge-magic total labeling when r,b are positive. The explicit magic constant is 11r+3b+6.
+
 ### FORM-20127 · Solution: Characterize Helly circle split composition
 
 **Points if merged** · 500 (solution)
 
-**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46389071672) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46389076813).
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46389076813).
 
 Answers Durán–Grippo–Safe Problem 8. Split composition preserves Helly circle graphs exactly when the two marker neighborhoods have no opposing adjacent and nonadjacent pairs.
 
@@ -507,14 +525,6 @@ Answers Durán–Grippo–Safe Problem 8. Split composition preserves Helly circ
 **Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46388539643).
 
 Identifies the lagged conditional noise moments missing from Eq. (1.2) and needed in Appendix A.3. An exact counterexample under the printed marginal moments shows why the specification must disambiguate the noise law.
-
-### FORM-20603 · Solution: Nielsen beta Problem 1 at every derivative order
-
-**Points if merged** · 500 (solution)
-
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46388063891).
-
-Answers Nielsen beta Problem 1 for every derivative order. The ratio x beta^(n+1)(x)/beta^(n)(x) is neither increasing nor decreasing on x>0. Lean proves that the gap below -(n+1) is strictly positive and that it is bounded above by 2(n+1)min(x,1/x).
 
 ## Open
 

@@ -1,3 +1,3 @@
-# [FORM-20733] Solution: Disprove the lagged Borel–Cantelli implication for every lag above one
+# [FORM-20733] Solution: Disprove the lagged Borel–Cantelli implication for m ≥ 3
 
-**Evidence review hold.** Submission forms are on hold while evidence is reviewed against each problem's verification criteria. Earlier direct links are stale. Use only forms listed on the current ready-to-submit page.
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46389136541).

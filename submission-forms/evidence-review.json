@@ -40,6 +40,14 @@
     "submit/form-20701-even-cycle-book-labels": {
       "head": "acb1cf2abfd91bb1ef3a690f95ce2a44a34c6470",
       "basis": "Lean book_super_edge_magic checks the exact source book graph in its spine and page edge-slot model, vertex and edge label bijections, and all magic totals for arbitrary page counts."
+    },
+    "submit/form-20733-lagged-borel-cantelli": {
+      "head": "a8d9f12da32d8bd6cd3a69c21829e89f3068ae19",
+      "basis": "Lean proves the full measurable-event counterexample for every open lag in the published abstract, with summable lag products and both nonsummable marginal series. Supplementary written criterion excluded from the recorded claim."
+    },
+    "submit/form-20794-dreidel-first-ruin-ratio-exact": {
+      "head": "39b94fa5e992d35c9352c4abb349a3aa63f6d61b",
+      "basis": "An exact rational absorbing-state computation covers every reachable state of the printed first-ruin game with two players and three tokens. It yields a counterexample to the universal ratio conjecture. The Lean finite matrix certificate supports the written first-step moment derivation."
     }
   },
   "notice": "Submission forms are on hold while evidence is reviewed against each problem's verification criteria. Earlier direct links are stale. Use only forms listed on the current ready-to-submit page."
