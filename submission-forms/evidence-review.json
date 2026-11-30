@@ -129,10 +129,6 @@
       "head": "63c38663baaf2ea4e1716850b444d5ae5b9f67b4",
       "basis": "Lean proves both metric-space noninterval assertions of Problem 5.5 with exact witnesses and quantification over all partial maps at the included exponents. Independent geometric replay and pinned compiler pass. The separate Banach-space version remains open."
     },
-    "submit/form-20050-binary-regexp-shortest-omission": {
-      "head": "6e895e8adaad5520ed57e7f0b7a656f4a241b6d8",
-      "basis": "Written all-k width and least omission proof, independently reviewed. Two exact algorithms replay k=1…8. The new lower exponent improves 1/75 to 1/12; Martynova–Okhotin provide the separate earlier upper bound."
-    },
     "submit/form-21908-norlund-cauchy-zero-law": {
       "head": "472ce5ea72d621109a6681000f7b7852fade444e",
       "basis": "Independent audit checked exact §12.2 law, source polynomial identity, KTV Proposition 2.5 inputs and full Lean CDF limit from those published inputs. Written supplement gives the uniform rate and local Hermite splitting."
@@ -172,10 +168,6 @@
     "submit/form-21157-weak-set-contraction": {
       "head": "8386966abb61971fd277d48992ad3ada507ee4a2",
       "basis": "Peer-reviewed source Problem 1.3 and pinned proof of the sharp control minorant; existence follows by the cited Corollary 2.5."
-    },
-    "submit/form-20299-vanishing-berezin-coefficients": {
-      "head": "015e03f2da5aa95fc7915aac5ca2c95794af8d42",
-      "basis": "Peer-reviewed Problem 8 disproof for every positive m; exact Lean kernel and coefficient obstruction with written analytic bridge."
     },
     "submit/form-20308-triangular-sas": {
       "head": "62977e1ab831e6e561ca8a01c47ff8c11110c6ae",
@@ -258,7 +250,9 @@
     "FORM-20272": "The written all-graph Gallai–Edmonds and flow proof was independently reviewed. Lean covers five supporting lemmas and the exact replay covers finite cases. Full exact verification of the equivalence is pending.",
     "FORM-21832": "The manuscript gives the general rank formula. The checked artifacts cover supporting calculations; exact verification of the actual Čech comparison and both connecting maps is pending.",
     "FORM-20985": "The manuscript gives the general envelope construction. Lean checks auxiliary lemmas; full verification of its extension and projection identities is pending.",
-    "ARXC-30006": "The manuscript gives the all-field cutoff proof. The checked artifacts cover auxiliary inequalities and finite cases; full exact verification of the uniform character sums and collision counts is pending."
+    "ARXC-30006": "The manuscript gives the all-field cutoff proof. The checked artifacts cover auxiliary inequalities and finite cases; full exact verification of the uniform character sums and collision counts is pending.",
+    "FORM-20050": "The written proof treats all parameters. The exact automaton checker verifies finite instances, with verification of the all-parameter language and lower-bound theorem pending.",
+    "FORM-20299": "Lean checks the order-one patch model, kernel bounds and coefficient obstruction. The record claims all positive orders. The general claim and the formal link from the order-one model to the published definition need further verification."
   },
   "unlisted_heads": {
     "ARXC-30020": "9b2f35b283dc0c27c19dd09e54221bd78b954c9b",
