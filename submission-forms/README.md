@@ -6,7 +6,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (16)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (17)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -19,10 +19,6 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 ### FORM-20399 · Solution: Classify monotone support counts of nonnegative matrix powers
 
 [Copyable description](FORM-20399-monotone-support-counts-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46497475984)
-
-### FORM-20726 · Solution: Popov Problem 7 equal unconditional sign constants
-
-[Copyable description](FORM-20726-equal-sign-constants-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46496034215)
 
 ## Recently submitted upstream
 
@@ -91,6 +87,16 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
 ## Ready for Dot
+
+### FORM-20726 · Solution: Popov Problem 7 equal unconditional sign constants
+
+**Points if merged** · 500 (solution)
+
+[PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) audits Popov’s Problem 2 on complemented subspaces of L¹. This result answers the distinct Problem 7 on equal-sign constants.
+
+Popov's Problem 7 has an affirmative answer for real 1 < p < infinity with p != 2, by a tensor Haar basis with an exact maximum sign norm on the first-coordinate subspace. At p=1 the classical obstruction applies.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20726-equal-sign-constants?expand=1&title=%5BFORM-20726%5D+Solution%3A+Popov+Problem+7+equal+unconditional+sign+constants&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20726%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20726%2Faghilliotti-equal-sign-constants.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0APopov%27s+Problem+7+has+an+affirmative+answer+for+real+1+%3C+p+%3C+infinity+with+p+%21%3D+2%2C+by+a+tensor+Haar+basis+with+an+exact+maximum+sign+norm+on+the+first-coordinate+subspace.+At+p%3D1+the+classical+obstruction+applies.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20726%2Fartifacts%2Faghilliotti-equal-sign-constants%2FEqualSigns.lean%60.+Printed+p.+237%2C+Problem+7.+Lean+checks+the+sharp+mean+bound%2C+limiting+gap+and+two-cell+comparison+under+the+estimates+proved+in+SOLUTION.md.+Open+%231840+audits+a+distinct+L1+complemented-subspace+question.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20726-equal-sign-constants-form.md)
 
 ### FORM-20821 · Solution: Faithful finite-type criterion for tau-Prüfer rings
 

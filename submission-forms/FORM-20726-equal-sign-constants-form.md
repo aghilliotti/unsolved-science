@@ -2,7 +2,7 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-The upstream PR-event checks passed locally for fork head `2ef75e9d9fae1521b649537ebc6deed9a344ad24` against `6a5cde34f0385f11950df97b248020067cdaca9d`, including the changed Lean proofs and Lean self-tests. Dot handles final review and opening. The additional hosted full-repository Lean scan is still running. [Fork Lean run](https://github.com/aghilliotti/unsolved-science/actions/runs/46496034215)
+Fork head `2ef75e9d9fae1521b649537ebc6deed9a344ad24` passed the merge replay against upstream `6a5cde34f0385f11950df97b248020067cdaca9d` at 2026-11-30 19:37 UTC.
 
 [PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) audits Popov’s Problem 2 on complemented subspaces of L¹. This result answers the distinct Problem 7 on equal-sign constants.
 
