@@ -224,6 +224,10 @@
     "submit/form-21245-elliptic-uniqueness": {
       "head": "a55c3d1513f192bae1b3389996211060fea3c3c0",
       "basis": "Peer-verified explicit variable-coupling solid-torus counterexample. Exact rational Fourier and transverse identities and repository checks passed on the primary written proof."
+    },
+    "submit/form-21832-conifold-cohomology": {
+      "head": "a435f2c1483830ff46253964796b6d69e3868e39",
+      "basis": "Independently reviewed full Q22 cohomology-rank formula; exact supporting Lean and current repository replay pass, with earlier dissertation model and examples credited."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
