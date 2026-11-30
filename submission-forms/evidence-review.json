@@ -209,10 +209,6 @@
       "head": "be1a2823eabc35c4a92a25a322756395687380d2",
       "basis": "Revised exact rational-pole and VMOA counterexample certificate. Earlier indirect generic disproof is credited; scope is the explicit sufficiency class for this witness."
     },
-    "submit/form-21250-defective-chromatic-sequences": {
-      "head": "3a95a3934d2d3991b5d2edeb4acbb62cd7cc226c",
-      "basis": "Peer-reviewed exact Q1 counterexample with the prescribed chromatic sequence, exact finite replay and supplementary Lean. Distinct Q2 remains outside scope."
-    },
     "submit/form-22035-qaoa-large-loop-mixture": {
       "head": "6a5fb602812c9dbb0abeb1e55ec299817d796725",
       "basis": "Independent source, angle convention, and exact arithmetic checks passed. Supplying one explicit finite disconnected witness refutes the literal arbitrary-regular large-loop bound. Binkowski’s uniform theorem is a cited input."
@@ -252,7 +248,8 @@
     "FORM-20985": "The manuscript gives the general envelope construction. Lean checks auxiliary lemmas; full verification of its extension and projection identities is pending.",
     "ARXC-30006": "The manuscript gives the all-field cutoff proof. The checked artifacts cover auxiliary inequalities and finite cases; full exact verification of the uniform character sums and collision counts is pending.",
     "FORM-20050": "The written proof treats all parameters. The exact automaton checker verifies finite instances, with verification of the all-parameter language and lower-bound theorem pending.",
-    "FORM-20299": "Lean checks the order-one patch model, kernel bounds and coefficient obstruction. The record claims all positive orders. The general claim and the formal link from the order-one model to the published definition need further verification."
+    "FORM-20299": "Lean checks the order-one patch model, kernel bounds and coefficient obstruction. The record claims all positive orders. The general claim and the formal link from the order-one model to the published definition need further verification.",
+    "FORM-21250": "The manuscript proves the proposed uniform obstruction by recoloring. The Lean lemma assumes the all-graph recoloring implication and checks the arithmetic consequences. Exact verification of that implication is pending."
   },
   "unlisted_heads": {
     "ARXC-30020": "9b2f35b283dc0c27c19dd09e54221bd78b954c9b",

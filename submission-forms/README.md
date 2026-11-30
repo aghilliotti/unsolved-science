@@ -4,7 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (17)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (16)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
@@ -37,14 +37,6 @@ Ebanks’s Problem 3.7 and Conjecture 3.8 follow from a classification of additi
 Classifies the MA-group of every finite and infinite cyclic group, answering the first open problem of Shtawzen's paper. At order 15 the MA-group has 225 elements, whereas the printed formula gives 15.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20180-cyclic-power-map-groups-reviewed?expand=1&title=%5BFORM-20180%5D+Solution%3A+Classify+the+MA-group+of+every+cyclic+group&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20180%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20180%2Faghilliotti-cyclic-power-map-groups.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%0A%0A%23%23%23+Summary%0AClassifies+the+MA-group+of+every+finite+and+infinite+cyclic+group%2C+answering+the+first+open+problem+of+Shtawzen%27s+paper.+At+order+15+the+MA-group+has+225+elements%2C+whereas+the+printed+formula+gives+15.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Checks+every+map+through+order+six+and+cyclic+factors+through+order+60.+The+proof+credits+Pettet+and+keeps+the+constant-map+factor.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20180-cyclic-power-map-groups-form.md)
-
-### FORM-21250 · Solution: Nonrealizable defective chromatic sequences
-
-**Points if merged** · 500 (solution)
-
-Answers Question 1 in Section 5 negatively. For every r at least 64 the (4,r)-basic sequence satisfies the published necessary conditions but cannot occur. A local-lemma recoloring proves the universal obstruction. Exact rational checks and supplemental Lean verify the numeric criterion and sequence admissibility.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21250-defective-chromatic-sequences?expand=1&title=%5BFORM-21250%5D+Solution%3A+Nonrealizable+defective+chromatic+sequences&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21250%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21250%2Faghilliotti-defective-chromatic-sequences.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Python+3%0A%0A%23%23%23+Summary%0AAnswers+Question+1+in+Section+5+negatively.+For+every+r+at+least+64+the+%284%2Cr%29-basic+sequence+satisfies+the+published+necessary+conditions+but+cannot+occur.+A+local-lemma+recoloring+proves+the+universal+obstruction.+Exact+rational+checks+and+supplemental+Lean+verify+the+numeric+criterion+and+sequence+admissibility.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFull+written+proof+for+%C2%A75+Q1.+Q2+is+the+separate+r%3D4+instance.+Run+python3+verify.py.+Supplemental+Lean+checks+admissibility+and+the+exact+criterion+uniformly.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21250-defective-chromatic-sequences-form.md)
 
 ### FORM-20778 · Solution: A rational pole plus VMOA defeats the Hardy spectral test
 
@@ -177,6 +169,10 @@ Solves Chen and Kauers’s Problem 17 by proving all nine conjectured rook-diago
 - **ARXC-30020** · The written hardness proof was reviewed. Lean checks supporting statements, and the finite replay checks test instances. Full proof or exact verification of the stated equivalence is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/9b2f35b283dc0c27c19dd09e54221bd78b954c9b)
 - **ARXC-30062** · The written scheduling proof was reviewed. The checked artifacts cover supporting statements, with the full proof or exact verification of the stated theorem pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/5d7e1c5208b478df126a7cf689d627fad9eaf347)
 - **FORM-20509** · The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/52b3459eb930158c4c15fe7059f39b17a2b5a5af)
+
+### FORM-21250 · Solution: Nonrealizable defective chromatic sequences
+
+[Evidence review hold](FORM-21250-defective-chromatic-sequences-form.md)
 
 ### FORM-20299 · Solution: Vanishing Berezin transforms can have nonvanishing weighted coefficients
 
