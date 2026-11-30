@@ -168,6 +168,7 @@ False-twin multiplicities and the quotient Graver basis characterize ternary adj
 
 ## Evidence review hold
 
+- **ARXM-30168** · [Upstream PR #2631](https://github.com/Okidoki9903/unsolved-science/pull/2631) addresses the same length-25 threshold in Jelisiejew’s Problem XXXV. Independent fork evidence is available. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/56e3992b944462e1ca965b4d6c40599d1fbdd8db)
 - **ARXC-30020** · The written hardness proof was reviewed. Lean checks supporting statements, and the finite replay checks test instances. Full proof or exact verification of the stated equivalence is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/9b2f35b283dc0c27c19dd09e54221bd78b954c9b)
 - **FORM-20509** · The written Gaussian spectral limit proof was reviewed. Lean covers supporting lemmas. Full formal proof or exact verification of the stated limit is pending. [Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/52b3459eb930158c4c15fe7059f39b17a2b5a5af)
 
