@@ -388,6 +388,10 @@
     "submit/form-20096-fibonacci-hull": {
       "head": "b6820ee1732ce39c2447e580d4552dd3adf444a3",
       "basis": "Source and exact proof independently reviewed. Exact local PR-event checks and live comparison passed."
+    },
+    "submit/form-20742-convex-integral-ratio": {
+      "head": "5a27bd9aaf0a5673c766a241024749a335786dc2",
+      "basis": "Source and exact proof independently reviewed. Exact local PR-event checks and live comparison passed."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",

@@ -4,7 +4,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (23)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (24)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -77,6 +77,12 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-20794** · [View upstream PR #2391](https://github.com/Okidoki9903/unsolved-science/pull/2391) (open)
 - **FORM-20127** · [View upstream PR #2392](https://github.com/Okidoki9903/unsolved-science/pull/2392) (open)
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
+
+## Ready for Dot · additional fork Lean pending
+
+### FORM-20742 · Solution: Sharp exponents for the convex integral ratio
+
+[Copyable description](FORM-20742-convex-integral-ratio-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46537460979)
 
 ## Ready for Dot
 
