@@ -164,6 +164,16 @@ def verify():
     assert exhaustive_failure(4, 4, edges, product(range(2), repeat=len(edges)))
     print("4×4 with forbidden diagonal passes unbounded testing and fails at unit bounds.")
 
+    cycle_edges = ((0, 0), (0, 1), (1, 1), (1, 2), (2, 0), (2, 2))
+    assert has_isolate(4, 3, cycle_edges)
+    assert not exhaustive_failure(4, 3, cycle_edges,
+                                  product(range(2), repeat=len(cycle_edges)))
+    attached_edges = cycle_edges + ((3, 0), (3, 1))
+    capacities = (1, 2, 3, 1, 2, 1, 2, 3)
+    assert exhaustive_failure(4, 3, attached_edges,
+                              product(*(range(c + 1) for c in capacities)))
+    print("Isolated rows give no positive fibers. Unequal finite capacities can freeze attachments.")
+
     for rows, cols in ((3, 3), (3, 7), (6, 4), (8, 9)):
         six = {(0, 0), (0, 1), (1, 1), (1, 2), (2, 2), (2, 0)}
         edges = tuple(sorted(six | {(r, 0) for r in range(3, rows)}

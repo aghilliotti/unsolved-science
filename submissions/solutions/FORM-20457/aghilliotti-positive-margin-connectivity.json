@@ -10,10 +10,10 @@
     "Python exact arithmetic"
   ],
   "agent": "Codex",
-  "summary": "Answers Yoshida’s structural-zero Problem 4. For each fixed set of positive finite cell capacities, basic moves connect all positive-margin fibers exactly for chordal bipartite allowed-cell graphs. For unbounded cells, padded induced-cycle probes give a finite equivalent condition with sharp total-count cutoff I+J−3.",
+  "summary": "Answers Yoshida's structural-zero Problem 4. Finite positive capacities give a chordal bipartite criterion when positive fibers exist. Unbounded tables admit exact padded-cycle probes and a sharp total-count cutoff I+J−3.",
   "date": "2026-11-30",
   "artifact_file": "artifacts/aghilliotti-positive-margin-connectivity/SOLUTION.md",
-  "proof_file": "artifacts/aghilliotti-positive-margin-connectivity/Padding.lean",
+  "proof_file": "artifacts/aghilliotti-positive-margin-connectivity/SOLUTION.md",
   "references": [
     "https://doi.org/10.18409/jas.v1i1.5",
     "https://www.ism.ac.jp/editsec/aism/pdf/062_4_0785.pdf",
@@ -22,15 +22,15 @@
     "https://doi.org/10.1216/JCA-2014-6-2-173"
   ],
   "payload": {
-    "result": "Bounded tables admit an exact chordal-bipartite characterization. Unbounded tables admit exact finite recognition through padded induced cycles or all feasible positive fibers of total at most I+J−3, and the bound is sharp.",
+    "result": "For fixed positive finite capacities the property holds iff the graph has an isolated vertex (vacuous) or is chordal bipartite. For unbounded tables padded induced cycles give a finite equivalent test with sharp total bound I+J−3.",
     "formal_scope": "Lean verifies common-translation lifting, extraction of a bounded 0–1 padding from an arbitrary positive-margin transition, and replacement of positive paths by paths using base moves. The written proof gives cycle decomposition, the bounded criterion, and sharpness.",
     "theorems": [
       "PositiveMargin.choose_small_padding",
       "PositiveMargin.replace_step",
       "PositiveMargin.replace_path"
     ],
-    "reproduction": "Run python verify.py --verify in the artifact directory. This compares all 4,608 small patterns with an independent fiber census and verifies cutoff examples. Run python tools/lean_check.py --require-compile on the included Padding.lean.",
-    "source_question": "Yoshida (2010), Problem 4, and Rapallo–Yoshida (2010), Problem 1, on forbidden-cell patterns in positive-margin two-way table fibers.",
-    "prior_work": "Kahle, Rauh and Sullivant give earlier algebraic positive-margin criteria from binomial primary decompositions. This submission gives structural-zero graph tests and a sharp unbounded cutoff."
+    "reproduction": "Run python3 verify.py --verify in the artifact directory. The exact verifier compares 4,608 small patterns with a separate fiber census and checks mixed-capacity and sharpness examples. Padding.lean is supplementary.",
+    "source_question": "Yoshida (2010), Problem 4, pp. 20–21, and Rapallo–Yoshida (2010), Problem 1, p. 804, ask about the allowed-cell patterns for positive-margin two-way table fibers.",
+    "prior_work": "Kahle–Rauh–Sullivant Lemma 2.5 gives sufficient and necessary criteria in terms of an ideal decomposition, equivalent in the prime case. The direct graph tests and sharp unbounded cutoff need no decomposition."
   }
 }

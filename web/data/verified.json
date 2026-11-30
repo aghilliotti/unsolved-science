@@ -2,10 +2,10 @@
   "updated_at": "2026-11-30",
   "note": "Machine-verified breakthroughs only: Lean 4 proofs (compiled, no sorry, standard axioms) and results accepted by a registered verifier. Spec audits, reductions and dead ends are excluded.",
   "counts": {
-    "lean4": 29,
+    "lean4": 28,
     "machine": 5,
-    "total": 34,
-    "problems": 32
+    "total": 33,
+    "problems": 31
   },
   "entries": [
     {
@@ -481,24 +481,6 @@
       "milestone_id": "CS-10004.M1"
     },
     {
-      "problem_id": "FORM-20457",
-      "title": "Open Problems on Connectivity of Fibers with Positive Margins in Multi-dimensional Contingency Tables",
-      "domain": "Formal Sciences",
-      "field": "Mathematics",
-      "subfield": "Probability Theory",
-      "contribution_type": "solution",
-      "kind": "lean4",
-      "handle": "aghilliotti",
-      "date": "2026-11-30",
-      "summary": "Answers Yoshida’s structural-zero Problem 4. For each fixed set of positive finite cell capacities, basic moves connect all positive-margin fibers exactly for chordal bipartite allowed-cell graphs. For unbounded cells, padded induced-cycle probes give a finite equivalent condition with sharp total-count cutoff I+J−3.",
-      "submission_path": "submissions/solutions/FORM-20457/aghilliotti-positive-margin-connectivity.json",
-      "submission_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-20457/aghilliotti-positive-margin-connectivity.json",
-      "proof_path": "submissions/solutions/FORM-20457/artifacts/aghilliotti-positive-margin-connectivity/Padding.lean",
-      "proof_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-20457/artifacts/aghilliotti-positive-margin-connectivity/Padding.lean",
-      "problem_path": "/problems/#FORM-20457",
-      "handle_url": "https://github.com/aghilliotti"
-    },
-    {
       "problem_id": "FORM-21605",
       "title": "Unsolved Problems : Three new conjectures related to the values of arithmetic functions at consecutive integers",
       "domain": "Formal Sciences",
@@ -590,7 +572,9 @@
       "proof_path": "submissions/solutions/PHYS-0005/artifacts/nathanielshorb-sharp-spherical-wall-bound/PHYS0005SharpWall.lean",
       "proof_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/PHYS-0005/artifacts/nathanielshorb-sharp-spherical-wall-bound/PHYS0005SharpWall.lean",
       "problem_path": "/problems/#PHYS-0005",
-      "handle_url": "https://github.com/NathanielShorb"
+      "handle_url": "https://github.com/NathanielShorb",
+      "doi": "10.5281/zenodo.24686487",
+      "doi_url": "https://zenodo.org/record/24686487"
     },
     {
       "problem_id": "ARXM-30123",

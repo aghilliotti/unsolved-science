@@ -1,4 +1,0 @@
-[PASS] /workspace/scratch/positive-margin-connectivity/Padding.lean
-   - axiom audit passed on 18 declarations: only propext, Classical.choice, Quot.sound
-
-1/1 Lean file(s) passed.
