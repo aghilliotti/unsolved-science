@@ -2,7 +2,7 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-The upstream PR-event checks passed locally for fork head `980d4ae3fc4facd808c24386d88e8d7d64b5e3d9` against `6a5cde34f0385f11950df97b248020067cdaca9d`, including the changed Lean proofs and Lean self-tests. Dot handles final review and opening. The additional hosted full-repository Lean scan is still running. [Fork Lean run](https://github.com/aghilliotti/unsolved-science/actions/runs/46496540039)
+Fork head `980d4ae3fc4facd808c24386d88e8d7d64b5e3d9` passed the merge replay against upstream `6a5cde34f0385f11950df97b248020067cdaca9d` at 2026-11-30 19:41 UTC.
 
 [PR #1841](https://github.com/Okidoki9903/unsolved-science/pull/1841) audits the separate §11.4 optimistic conjecture on strongly flat modules. This result proves the §11.2 finite-type equivalence and criteria.
 

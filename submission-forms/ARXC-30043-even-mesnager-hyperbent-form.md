@@ -2,7 +2,7 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-The upstream PR-event checks passed locally for fork head `66f74ae635a58f280f67af4c809063bac6cb2ba4` against `6a5cde34f0385f11950df97b248020067cdaca9d`, including the changed Lean proofs and Lean self-tests. Dot handles final review and opening. The additional hosted full-repository Lean scan is still running. [Fork Lean run](https://github.com/aghilliotti/unsolved-science/actions/runs/46495487560)
+Fork head `66f74ae635a58f280f67af4c809063bac6cb2ba4` passed the merge replay against upstream `6a5cde34f0385f11950df97b248020067cdaca9d` at 2026-11-30 19:38 UTC.
 
 [PR #1037](https://github.com/Okidoki9903/unsolved-science/pull/1037) audits ordinary bentness. [PR #513](https://github.com/Okidoki9903/unsolved-science/pull/513) records a finite dead end for ordinary bentness. This result answers the separate hyper-bentness question.
 

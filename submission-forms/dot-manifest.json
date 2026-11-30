@@ -47,9 +47,8 @@
       ],
       "points_if_merged": 500,
       "separate_credit_review": false,
-      "fork_verification": "full_lean_pending",
-      "form": "FORM-20821-tau-prufer-criteria-form.md",
-      "pending_fork_lean_run": "https://github.com/aghilliotti/unsolved-science/actions/runs/46496540039"
+      "fork_verification": "passed",
+      "form": "FORM-20821-tau-prufer-criteria-form.md"
     },
     {
       "problem_id": "FORM-20399",
@@ -99,9 +98,8 @@
       ],
       "points_if_merged": 500,
       "separate_credit_review": false,
-      "fork_verification": "full_lean_pending",
-      "form": "ARXC-30043-even-mesnager-hyperbent-form.md",
-      "pending_fork_lean_run": "https://github.com/aghilliotti/unsolved-science/actions/runs/46495487560"
+      "fork_verification": "passed",
+      "form": "ARXC-30043-even-mesnager-hyperbent-form.md"
     },
     {
       "problem_id": "FORM-20726",
