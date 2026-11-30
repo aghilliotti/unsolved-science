@@ -349,8 +349,8 @@
     }
   },
   "dot_base_checkpoint": {
-    "upstream_main_sha": "82dd7acb7e1ef3edb005567ecf5ba890182bf8f3",
-    "status": "verified",
-    "reason": "Upstream PR #2416 changed the schema, CLI, contribution rules and verification workflow."
+    "upstream_main_sha": "6a5cde34f0385f11950df97b248020067cdaca9d",
+    "status": "revalidation_underway",
+    "reason": "Upstream PR #2404 changed the catalog, submission schema, CLI, and Verify workflow. The workflow now runs tests/test_external_results.py."
   }
 }

@@ -1,5 +1,7 @@
 # Ready for Dot
 
+**Current-base revalidation underway.** Upstream [PR #2404](https://github.com/Okidoki9903/unsolved-science/pull/2404) changed the submission schema, catalog and verification workflow at `6a5cde34`. Checks against `82dd7acb` are historical. The exact packets remain available. Dot should open a packet once its [manifest status](dot-manifest.json) returns to READY FOR DOT.
+
 Dot handles final review and opens upstream pull requests. Each contribution credits @aghilliotti. Each form has the exact title and description for review. Older entries under evidence review are listed in the main index.
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).

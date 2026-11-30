@@ -1,5 +1,7 @@
 # [FORM-20735] Solution: The sharp 2n−1 bound on palindromic factor length
 
+**Current-base revalidation underway.** Upstream [PR #2404](https://github.com/Okidoki9903/unsolved-science/pull/2404) changed the submission schema, catalog and verification workflow at `6a5cde34`. Checks against `82dd7acb` are historical. The exact packets remain available. Dot should open a packet once its [manifest status](dot-manifest.json) returns to READY FOR DOT.
+
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
 Fork head `f222556ad01afdce9ed6a79c1d0535a44eef7d84` passed the merge replay against upstream `82dd7acb7e1ef3edb005567ecf5ba890182bf8f3` at 2026-11-30 18:31 UTC.

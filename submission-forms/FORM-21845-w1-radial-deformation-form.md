@@ -1,5 +1,7 @@
 # [FORM-21845] Solution: A nontrivial analytic deformation of the resolved conifold
 
+**Current-base revalidation underway.** Upstream [PR #2404](https://github.com/Okidoki9903/unsolved-science/pull/2404) changed the submission schema, catalog and verification workflow at `6a5cde34`. Checks against `82dd7acb` are historical. The exact packets remain available. Dot should open a packet once its [manifest status](dot-manifest.json) returns to READY FOR DOT.
+
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
 The upstream PR-event checks passed locally for fork head `9259b1dbddadcaefd9c30cf6e796048c46bd83b6` against `82dd7acb7e1ef3edb005567ecf5ba890182bf8f3`, including the changed Lean proofs and Lean self-tests. Dot handles final review and opening. The additional hosted full-repository Lean scan is still running. [Fork Lean run](https://github.com/aghilliotti/unsolved-science/actions/runs/46492350989)

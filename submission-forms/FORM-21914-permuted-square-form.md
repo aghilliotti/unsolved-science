@@ -1,5 +1,7 @@
 # [FORM-21914] Solution: Every decimal permuted-square orbit from N ≥ 10 reaches 18
 
+**Current-base revalidation underway.** Upstream [PR #2404](https://github.com/Okidoki9903/unsolved-science/pull/2404) changed the submission schema, catalog and verification workflow at `6a5cde34`. Checks against `82dd7acb` are historical. The exact packets remain available. Dot should open a packet once its [manifest status](dot-manifest.json) returns to READY FOR DOT.
+
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
 Fork head `3598a8a493dbf353afab85873d069aa4c9588f50` passed the merge replay against upstream `82dd7acb7e1ef3edb005567ecf5ba890182bf8f3` at 2026-11-30 18:37 UTC.
