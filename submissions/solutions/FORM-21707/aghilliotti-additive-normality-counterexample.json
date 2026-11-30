@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21707",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol"],
+  "date": "2026-11-30",
+  "summary": "Disproves De Koninck and Kátai's conjecture in every integer base q: a q-normal number admits a single completely additive perturbation with discrepancy at least 1−1/q for every sample size.",
+  "payload": {
+    "source_question": "De Koninck and Kátai (2015), p. 229, §2 Conjecture that q-normality implies Eq. (2.1).",
+    "claim": "A normal word of digits taken from a completely multiplicative q-th-root sequence admits a completely additive correction cancelling the leading digit at every step. All fractional parts then lie in [0,1/q), disproving Eq. (2.1) for this normal number. The related constructive existence question follows from Avigad's earlier Theorem 2.4 with the original Kátai estimate.",
+    "reproduction": "The manuscript gives the exact digit-cancellation identity and a self-contained second-moment proof of normal words. The original printed discrepancy and the limiting quantifiers can be checked against p. 229 and Lemma 1.",
+    "proof": "artifacts/aghilliotti-additive-normality-counterexample/SOLUTION.md"
+  },
+  "proof_file": "artifacts/aghilliotti-additive-normality-counterexample/SOLUTION.md",
+  "references": [
+    "https://ac.inf.elte.hu/Vol_044_2015/227_44.pdf",
+    "https://doi.org/10.1007/s10986-010-9085-1",
+    "https://doi.org/10.1155/2014/437814",
+    "https://doi.org/10.1214/20-EJP456",
+    "https://arxiv.org/abs/1203.4126"
+  ]
+}
