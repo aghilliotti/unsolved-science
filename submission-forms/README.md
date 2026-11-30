@@ -4,7 +4,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (17)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (15)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -138,16 +138,6 @@ Fornæss–Sibony Question 2.14 has no uniform bound in its affine setting. A qu
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20125-thick-attracting-basin?expand=1&title=%5BFORM-20125%5D+Solution%3A+No+uniform+stopping+time+in+a+proper+affine+attracting+basin&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20125%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20125%2Faghilliotti-thick-attracting-basin.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AForn%C3%A6ss%E2%80%93Sibony+Question+2.14+has+no+uniform+bound+in+its+affine+setting.+A+quadratic+polynomial+automorphism+of+C%C2%B3+has+a+proper+attracting+basin+with+nonempty+boundary+and+arbitrarily+long+orbit+segments+whose+Euclidean+distances+from+both+the+boundary+and+the+attracting+point+exceed+1%2F8.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFor+Question+2.14+the+Lean+theorem+certifies+the+two+strict+Euclidean+distances+to+the+fixed+point+and+actual+basin+frontier+at+%CE%B4%3D1%2F8.+The+example+extends+the+source%27s+H%C3%A9non+form.+From+root+run+%60python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20125%2Fartifacts%2Faghilliotti-thick-attracting-basin%2FThickBasin.lean%60.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20125-thick-attracting-basin-form.md)
 
-### ARXC-30043 · Solution: Classify Mesnager hyper-bentness for even m
-
-**Points if merged** · 500 (solution)
-
-[PR #1037](https://github.com/Okidoki9903/unsolved-science/pull/1037) audits ordinary bentness. [PR #513](https://github.com/Okidoki9903/unsolved-science/pull/513) records a finite dead end for ordinary bentness. This result answers the separate hyper-bentness question.
-
-Answers Tang et al. §5. No even-m member with nonzero coefficients is hyper-bent for m≥4, and every bent member at m=2 is hyper-bent. An explicit unit power witnesses every obstruction.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxc-30043-hyperbent?expand=1&title=%5BARXC-30043%5D+Solution%3A+Classify+Mesnager+hyper-bentness+for+even+m&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXC-30043%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXC-30043%2Faghilliotti-even-mesnager-hyperbent.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Python+3%2C+NumPy%0A%0A%23%23%23+Summary%0AAnswers+Tang+et+al.+%C2%A75.+No+even-m+member+with+nonzero+coefficients+is+hyper-bent+for+m%E2%89%A54%2C+and+every+bent+member+at+m%3D2+is+hyper-bent.+An+explicit+unit+power+witnesses+every+obstruction.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Scope+is+%C2%A75+hyper-bentness.+%23513+and+%231037+concern+ordinary+bentness.+Lean+checks+the+main+obstruction+with+the+field+and+Gauss+inputs+in+the+manuscript.+Run+%60python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FARXC-30043%2Fartifacts%2Faghilliotti-even-mesnager-hyperbent%2FObstruction.lean%60.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](ARXC-30043-even-mesnager-hyperbent-form.md)
-
 ### FORM-21845 · Solution: A nontrivial analytic deformation of the resolved conifold
 
 **Points if merged** · 500 (solution)
@@ -222,14 +212,6 @@ Answers §4 for the quartic Freud weight with mass at zero. For positive mass in
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20070-freud-global-equilibrium?expand=1&title=%5BFORM-20070%5D+Solution%3A+Global+and+Nash+equilibrium+of+the+quartic+Freud+energy&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20070%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20070%2Faghilliotti-freud-global-equilibrium.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36.0%0A%0A%23%23%23+Summary%0A%0AAnswers+%C2%A74+for+the+quartic+Freud+weight+with+mass+at+zero.+For+positive+mass+in+even+degree+every+admissible+configuration+has+a+one-particle+descent+to+unboundedly+negative+energy%2C+ruling+out+global+and+one-particle+Nash+minima.+In+odd+degree+or+at+zero+mass%2C+the+zeros+uniquely+minimize+the+ordered+energy.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+from+repository+root+using+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20070%2Fartifacts%2Faghilliotti-freud-global-equilibrium%2FFreudEnergy.lean%60.+The+energy+and+descent+proofs+use+the+published+ladder+and+critical+equations.+The+supplemental+degree-two+local+threshold+has+a+written+proof+and+exact+symbolic+checks.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20070-freud-global-equilibrium-form.md)
 
-### FORM-20096 · Solution: A fixed nonnilpotent element in the Fibonacci associative hull
-
-**Points if merged** · 500 (solution)
-
-A fixed nonnilpotent element answers Zelmanov’s Problem 6 negatively in characteristic two for the intended generators from his cited construction. The literal 2007 formula instead yields a nilpotent hull.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20096-fibonacci-hull?expand=1&title=%5BFORM-20096%5D+Solution%3A+A+fixed+nonnilpotent+element+in+the+Fibonacci+associative+hull&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20096%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20096%2Faghilliotti-fibonacci-hull.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+exact%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AA+fixed+nonnilpotent+element+answers+Zelmanov%E2%80%99s+Problem+6+negatively+in+characteristic+two+for+the+intended+generators+from+his+cited+construction.+The+literal+2007+formula+instead+yields+a+nilpotent+hull.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ASOLUTION.md+proves+the+operator+recurrence.+Run+%60python+verify.py%60+in+the+artifact+directory.+For+the+cycle+and+degree+proof+run+%60python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20096%2Fartifacts%2Faghilliotti-fibonacci-hull%2FFibonacciCycle.lean%60+from+the+repository+root.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20096-fibonacci-hull-form.md)
-
 ### FORM-20835 · Solution: Characterize ternary adjacency-kernel bases by false-twin quotients
 
 **Points if merged** · 500 (solution)
@@ -245,6 +227,18 @@ False-twin multiplicities and the quotient Graver basis characterize ternary adj
 ## Proof-scope review hold
 
 These packets remain available for research review.
+
+### ARXC-30043 · Solution: Classify Mesnager hyper-bentness for even m
+
+The novel Chinese-remainder/polar-character bridge and the boundary case m=2 remain outside the unbounded certificate.
+
+[Review copy and research evidence](proof-scope/ARXC-30043-66f74ae635a58f280f67af4c809063bac6cb2ba4.md)
+
+### FORM-20096 · Solution: A fixed nonnilpotent element in the Fibonacci associative hull
+
+The novel derivation in the quotient and the transfer of the highest variable remain outside the exact certificate.
+
+[Review copy and research evidence](proof-scope/FORM-20096-144c53ad4d8fa9aa921e09415c0d6a764372f854.md)
 
 ### FORM-20223 · Solution: Solve Pell equations in cyclic refinements
 

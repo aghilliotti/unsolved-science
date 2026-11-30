@@ -599,6 +599,24 @@
       "title": "[FORM-20509] Solution: Gaussian collision eigenvalues condense into absolutely continuous spectrum",
       "form": "proof-scope/FORM-20509-52b3459eb930158c4c15fe7059f39b17a2b5a5af.md",
       "reason": "Lean covers supporting lemmas. The spectral theorem and the claimed full spectral limit remain in the reviewed written proof."
+    },
+    "66f74ae635a58f280f67af4c809063bac6cb2ba4": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "ARXC-30043",
+      "head_branch": "submit/arxc-30043-hyperbent",
+      "head_sha": "66f74ae635a58f280f67af4c809063bac6cb2ba4",
+      "title": "[ARXC-30043] Solution: Classify Mesnager hyper-bentness for even m",
+      "form": "proof-scope/ARXC-30043-66f74ae635a58f280f67af4c809063bac6cb2ba4.md",
+      "reason": "The novel Chinese-remainder/polar-character bridge and the boundary case m=2 remain outside the unbounded certificate."
+    },
+    "144c53ad4d8fa9aa921e09415c0d6a764372f854": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-20096",
+      "head_branch": "submit/form-20096-fibonacci-hull",
+      "head_sha": "144c53ad4d8fa9aa921e09415c0d6a764372f854",
+      "title": "[FORM-20096] Solution: A fixed nonnilpotent element in the Fibonacci associative hull",
+      "form": "proof-scope/FORM-20096-144c53ad4d8fa9aa921e09415c0d6a764372f854.md",
+      "reason": "The novel derivation in the quotient and the transfer of the highest variable remain outside the exact certificate."
     }
   }
 }

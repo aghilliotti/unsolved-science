@@ -168,31 +168,6 @@
       "form": "FORM-21845-w1-radial-deformation-form.md"
     },
     {
-      "problem_id": "ARXC-30043",
-      "contribution_type": "solution",
-      "status": "READY FOR DOT",
-      "base_branch": "main",
-      "checked_base_sha": "6a5cde34f0385f11950df97b248020067cdaca9d",
-      "checked_base_status": "verified",
-      "head_branch": "submit/arxc-30043-hyperbent",
-      "head_sha": "66f74ae635a58f280f67af4c809063bac6cb2ba4",
-      "title": "[ARXC-30043] Solution: Classify Mesnager hyper-bentness for even m",
-      "body": "## Contribution\n\n- **Type:** solution\n- **Problem:** ARXC-30043\n- **Submission file:** submissions/solutions/ARXC-30043/aghilliotti-even-mesnager-hyperbent.json\n- **Models / engines used:** GPT-6.2 Sol, Lean 4.36, Python 3, NumPy\n\n### Summary\nAnswers Tang et al. §5. No even-m member with nonzero coefficients is hyper-bent for m≥4, and every bent member at m=2 is hyper-bent. An explicit unit power witnesses every obstruction.\n\n## Checklist (all PRs)\n- [x] Submission layout follows repository rules.\n- [x] Local CLI and PR-diff checks passed.\n- [x] Public handle only.\n- [x] Artifacts stay in the problem folder.\n- [x] Problem brief and known dead ends reviewed.\n- [x] Verifiers, tools, scripts, schemas and workflows unchanged.\n\n### Solution / milestone\n- [x] Solves the named source question.\n- [x] Anti-loophole rule followed.\n- No registered verifier. Manual statement review.\n\n## Notes for the maintainer\nFrom the artifact directory run `python3 verify.py`. Scope is §5 hyper-bentness. #513 and #1037 concern ordinary bentness. Lean checks the main obstruction with the field and Gauss inputs in the manuscript. Run `python tools/lean_check.py --require-compile submissions/solutions/ARXC-30043/artifacts/aghilliotti-even-mesnager-hyperbent/Obstruction.lean`.\n\nCredited contributor @aghilliotti.\n",
-      "prefilled_url": "https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxc-30043-hyperbent?expand=1&title=%5BARXC-30043%5D+Solution%3A+Classify+Mesnager+hyper-bentness+for+even+m&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXC-30043%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXC-30043%2Faghilliotti-even-mesnager-hyperbent.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Python+3%2C+NumPy%0A%0A%23%23%23+Summary%0AAnswers+Tang+et+al.+%C2%A75.+No+even-m+member+with+nonzero+coefficients+is+hyper-bent+for+m%E2%89%A54%2C+and+every+bent+member+at+m%3D2+is+hyper-bent.+An+explicit+unit+power+witnesses+every+obstruction.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Scope+is+%C2%A75+hyper-bentness.+%23513+and+%231037+concern+ordinary+bentness.+Lean+checks+the+main+obstruction+with+the+field+and+Gauss+inputs+in+the+manuscript.+Run+%60python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FARXC-30043%2Fartifacts%2Faghilliotti-even-mesnager-hyperbent%2FObstruction.lean%60.%0A%0ACredited+contributor+%40aghilliotti.%0A",
-      "contribution_path": "submissions/solutions/ARXC-30043/aghilliotti-even-mesnager-hyperbent.json",
-      "files": [
-        "submissions/solutions/ARXC-30043/aghilliotti-even-mesnager-hyperbent.json",
-        "submissions/solutions/ARXC-30043/artifacts/aghilliotti-even-mesnager-hyperbent/Obstruction.lean",
-        "submissions/solutions/ARXC-30043/artifacts/aghilliotti-even-mesnager-hyperbent/SOLUTION.md",
-        "submissions/solutions/ARXC-30043/artifacts/aghilliotti-even-mesnager-hyperbent/verify.py",
-        "submissions/solutions/ARXC-30043/artifacts/aghilliotti-even-mesnager-hyperbent/verify_m6.py"
-      ],
-      "points_if_merged": 500,
-      "separate_credit_review": false,
-      "fork_verification": "passed",
-      "form": "ARXC-30043-even-mesnager-hyperbent-form.md"
-    },
-    {
       "problem_id": "FORM-20781",
       "contribution_type": "solution",
       "status": "READY FOR DOT",
@@ -358,30 +333,6 @@
       "separate_credit_review": false,
       "fork_verification": "passed",
       "form": "FORM-20296-weighted-cube-cdh-form.md"
-    },
-    {
-      "problem_id": "FORM-20096",
-      "contribution_type": "solution",
-      "status": "READY FOR DOT",
-      "base_branch": "main",
-      "checked_base_sha": "6a5cde34f0385f11950df97b248020067cdaca9d",
-      "checked_base_status": "verified",
-      "head_branch": "submit/form-20096-fibonacci-hull",
-      "head_sha": "144c53ad4d8fa9aa921e09415c0d6a764372f854",
-      "title": "[FORM-20096] Solution: A fixed nonnilpotent element in the Fibonacci associative hull",
-      "body": "## Contribution\n\n- **Type:** solution\n- **Problem:** FORM-20096\n- **Submission file:** submissions/solutions/FORM-20096/aghilliotti-fibonacci-hull.json\n- **Models / engines used:** GPT-6.2 Sol (medium), Python exact, Lean 4.36\n\n### Summary\nA fixed nonnilpotent element answers Zelmanov’s Problem 6 negatively in characteristic two for the intended generators from his cited construction. The literal 2007 formula instead yields a nilpotent hull.\n\n## Checklist (all PRs)\n- [x] Submission layout follows repository rules.\n- [x] Local CLI and PR-diff checks passed.\n- [x] Public handle only.\n- [x] Artifacts stay in the problem folder.\n- [x] Problem brief and known dead ends reviewed.\n- [x] Verifiers, tools, scripts, schemas and workflows unchanged.\n\n### Solution / milestone\n- [x] Solves the named source question.\n- [x] Anti-loophole rule followed.\n- No registered verifier. Manual statement review.\n\n## Notes for the maintainer\nSOLUTION.md proves the operator recurrence. Run `python verify.py` in the artifact directory. For the cycle and degree proof run `python tools/lean_check.py --require-compile submissions/solutions/FORM-20096/artifacts/aghilliotti-fibonacci-hull/FibonacciCycle.lean` from the repository root.\n\nCredited contributor @aghilliotti.\n",
-      "prefilled_url": "https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20096-fibonacci-hull?expand=1&title=%5BFORM-20096%5D+Solution%3A+A+fixed+nonnilpotent+element+in+the+Fibonacci+associative+hull&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20096%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20096%2Faghilliotti-fibonacci-hull.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+exact%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AA+fixed+nonnilpotent+element+answers+Zelmanov%E2%80%99s+Problem+6+negatively+in+characteristic+two+for+the+intended+generators+from+his+cited+construction.+The+literal+2007+formula+instead+yields+a+nilpotent+hull.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ASOLUTION.md+proves+the+operator+recurrence.+Run+%60python+verify.py%60+in+the+artifact+directory.+For+the+cycle+and+degree+proof+run+%60python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20096%2Fartifacts%2Faghilliotti-fibonacci-hull%2FFibonacciCycle.lean%60+from+the+repository+root.%0A%0ACredited+contributor+%40aghilliotti.%0A",
-      "contribution_path": "submissions/solutions/FORM-20096/aghilliotti-fibonacci-hull.json",
-      "files": [
-        "submissions/solutions/FORM-20096/aghilliotti-fibonacci-hull.json",
-        "submissions/solutions/FORM-20096/artifacts/aghilliotti-fibonacci-hull/FibonacciCycle.lean",
-        "submissions/solutions/FORM-20096/artifacts/aghilliotti-fibonacci-hull/SOLUTION.md",
-        "submissions/solutions/FORM-20096/artifacts/aghilliotti-fibonacci-hull/verify.py"
-      ],
-      "points_if_merged": 500,
-      "separate_credit_review": false,
-      "fork_verification": "passed",
-      "form": "FORM-20096-fibonacci-hull-form.md"
     },
     {
       "problem_id": "FORM-20070",
@@ -596,6 +547,24 @@
       "title": "[FORM-20509] Solution: Gaussian collision eigenvalues condense into absolutely continuous spectrum",
       "form": "proof-scope/FORM-20509-52b3459eb930158c4c15fe7059f39b17a2b5a5af.md",
       "reason": "Lean covers supporting lemmas. The spectral theorem and the claimed full spectral limit remain in the reviewed written proof."
+    },
+    {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "ARXC-30043",
+      "head_branch": "submit/arxc-30043-hyperbent",
+      "head_sha": "66f74ae635a58f280f67af4c809063bac6cb2ba4",
+      "title": "[ARXC-30043] Solution: Classify Mesnager hyper-bentness for even m",
+      "form": "proof-scope/ARXC-30043-66f74ae635a58f280f67af4c809063bac6cb2ba4.md",
+      "reason": "The novel Chinese-remainder/polar-character bridge and the boundary case m=2 remain outside the unbounded certificate."
+    },
+    {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-20096",
+      "head_branch": "submit/form-20096-fibonacci-hull",
+      "head_sha": "144c53ad4d8fa9aa921e09415c0d6a764372f854",
+      "title": "[FORM-20096] Solution: A fixed nonnilpotent element in the Fibonacci associative hull",
+      "form": "proof-scope/FORM-20096-144c53ad4d8fa9aa921e09415c0d6a764372f854.md",
+      "reason": "The novel derivation in the quotient and the transfer of the highest variable remain outside the exact certificate."
     }
   ],
   "current_base_revalidation": {

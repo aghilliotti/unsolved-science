@@ -1,14 +1,10 @@
 # [ARXC-30043] Solution: Classify Mesnager hyper-bentness for even m
 
-**Ready for Dot.** Dot performs final review and opens the upstream PR.
+**Proof-scope review hold.** The novel Chinese-remainder/polar-character bridge and the boundary case m=2 remain outside the unbounded certificate.
 
-Fork head `66f74ae635a58f280f67af4c809063bac6cb2ba4` passed the merge replay against upstream `6a5cde34f0385f11950df97b248020067cdaca9d` at 2026-11-30 19:38 UTC.
+The title and description below are preserved for research review. Opening a pull request is paused for this exact head.
 
-[PR #1037](https://github.com/Okidoki9903/unsolved-science/pull/1037) audits ordinary bentness. [PR #513](https://github.com/Okidoki9903/unsolved-science/pull/513) records a finite dead end for ordinary bentness. This result answers the separate hyper-bentness question.
-
-**[Open the prefilled GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxc-30043-hyperbent?expand=1&title=%5BARXC-30043%5D+Solution%3A+Classify+Mesnager+hyper-bentness+for+even+m&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXC-30043%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXC-30043%2Faghilliotti-even-mesnager-hyperbent.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Python+3%2C+NumPy%0A%0A%23%23%23+Summary%0AAnswers+Tang+et+al.+%C2%A75.+No+even-m+member+with+nonzero+coefficients+is+hyper-bent+for+m%E2%89%A54%2C+and+every+bent+member+at+m%3D2+is+hyper-bent.+An+explicit+unit+power+witnesses+every+obstruction.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Scope+is+%C2%A75+hyper-bentness.+%23513+and+%231037+concern+ordinary+bentness.+Lean+checks+the+main+obstruction+with+the+field+and+Gauss+inputs+in+the+manuscript.+Run+%60python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FARXC-30043%2Fartifacts%2Faghilliotti-even-mesnager-hyperbent%2FObstruction.lean%60.%0A%0ACredited+contributor+%40aghilliotti.%0A)**
-
-[Open the short GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxc-30043-hyperbent?expand=1&title=%5BARXC-30043%5D+Solution%3A+Classify+Mesnager+hyper-bentness+for+even+m) if you need to copy the description below. [Submission and evidence](https://github.com/aghilliotti/unsolved-science/blob/66f74ae635a58f280f67af4c809063bac6cb2ba4/submissions/solutions/ARXC-30043/aghilliotti-even-mesnager-hyperbent.json)
+[Research branch snapshot](https://github.com/aghilliotti/unsolved-science/tree/66f74ae635a58f280f67af4c809063bac6cb2ba4) · [Submission and written evidence](https://github.com/aghilliotti/unsolved-science/blob/66f74ae635a58f280f67af4c809063bac6cb2ba4/submissions/solutions/ARXC-30043/aghilliotti-even-mesnager-hyperbent.json)
 
 ## Title
 
