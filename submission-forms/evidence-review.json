@@ -120,6 +120,10 @@
     "submit/form-20539-sharp-power-integral-conditions": {
       "head": "9d42aaa74bcbfdc3a52c9e35a231a5b18fcc162b",
       "basis": "Full Lean necessary and sufficient positive-order Open Problem 1 theorem, original Theorem 17 conventions and independent proof and priority check."
+    },
+    "submit/arxc-30104-geodetic-petersen-all-diameters": {
+      "head": "021bd81c27184d32cf83ec6e3528242781df04cb",
+      "basis": "Exact all-diameter labelled classification via unrestricted written reduction and two independent finite rational profile enumerators, with independently checked sufficiency and orbit count. Exact source §3.B.1 and Petersen case §3.A."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",

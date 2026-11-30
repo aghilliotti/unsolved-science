@@ -4,11 +4,39 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (27)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (30)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 ## Ready to submit
+
+### ARXC-30104 · Solution: Classify geodetic Petersen subdivisions
+
+**Points if merged** · 500 (solution)
+
+[PR #1333](https://github.com/Okidoki9903/unsolved-science/pull/1333) audits the exact counting conventions. This result proves the §3.B.1 labelled formula and the Petersen case of §3.A.
+
+Classifies all geodetic Petersen subdivisions by six nonnegative matching weights. At every diameter d ≥ 2 there are binomial(d+3,5) fixed-core assignments, resolving Frasser §3.B.1 and the Petersen case of §3.A.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxc-30104-geodetic-petersen-all-diameters?expand=1&title=%5BARXC-30104%5D+Solution%3A+Classify+geodetic+Petersen+subdivisions&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXC-30104%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXC-30104%2Faghilliotti-geodetic-petersen-all-diameters.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+3%0A%0A%23%23%23+Summary%0AClassifies+all+geodetic+Petersen+subdivisions+by+six+nonnegative+matching+weights.+At+every+diameter+d+%E2%89%A5+2+there+are+binomial%28d%2B3%2C5%29+fixed-core+assignments%2C+resolving+Frasser+%C2%A73.B.1+and+the+Petersen+case+of+%C2%A73.A.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Open+audit+%231333+clarifies+the+fixed-core+count.+Two+exact+tree+checks+exclude+all+18+noncanonical+profiles.+The+manuscript+proves+the+reduction+and+all+diameters%2C+with+12+unlabeled+types+at+d%3D8.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](ARXC-30104-geodetic-petersen-all-diameters-form.md)
+
+### FORM-20539 · Solution: Sharp conditions for the power integral inequality
+
+**Points if merged** · 500 (solution)
+
+For α,β>0, Nchama's Open Problem 1 holds for all f≥x−a iff λ≤p and I^λ≤I. For unrestricted positive f it holds iff λ=p and I≤1. Here p=(α+β)/β and I=(b-a)^(α+β+1)/(α+β+1).
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20539-sharp-power-integral-conditions?expand=1&title=%5BFORM-20539%5D+Solution%3A+Sharp+conditions+for+the+power+integral+inequality&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20539%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20539%2Faghilliotti-sharp-power-integral-conditions.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AFor+%CE%B1%2C%CE%B2%3E0%2C+Nchama%27s+Open+Problem+1+holds+for+all+f%E2%89%A5x%E2%88%92a+iff+%CE%BB%E2%89%A4p+and+I%5E%CE%BB%E2%89%A4I.+For+unrestricted+positive+f+it+holds+iff+%CE%BB%3Dp+and+I%E2%89%A41.+Here+p%3D%28%CE%B1%2B%CE%B2%29%2F%CE%B2+and+I%3D%28b-a%29%5E%28%CE%B1%2B%CE%B2%2B1%29%2F%28%CE%B1%2B%CE%B2%2B1%29.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Named+source+question+addressed+in+the+stated+domain.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20539%2Fartifacts%2Faghilliotti-sharp-power-integral-conditions%2FSharpIntegral.lean%60.+Credits+Chai-Zhao-Du.+Refutes+Kashuri-Liko+%282016%29+with+12%3C16.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20539-sharp-power-integral-conditions-form.md)
+
+### FORM-20215 · Solution: Disprove both noncommutative LFED assertions
+
+**Points if merged** · 500 (solution)
+
+[PR #1803](https://github.com/Okidoki9903/unsolved-science/pull/1803) specifies Conjecture 1.5 for ordinary and E-derivations. This result disproves both clauses.
+
+Disproves both clauses of the characteristic-zero LFED conjecture. On 2-by-2 rational Laurent matrices, the Euler derivation and identity minus dilation share a constant-term kernel that fails the Mathieu property.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20215-laurent-lfed?expand=1&title=%5BFORM-20215%5D+Solution%3A+Disprove+both+noncommutative+LFED+assertions&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20215%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20215%2Faghilliotti-laurent-lfed.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0ADisproves+both+clauses+of+the+characteristic-zero+LFED+conjecture.+On+2-by-2+rational+Laurent+matrices%2C+the+Euler+derivation+and+identity+minus+dilation+share+a+constant-term+kernel+that+fails+the+Mathieu+property.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20215%2Fartifacts%2Faghilliotti-laurent-lfed%2FLaurentImage.lean%60.+Lean+verifies+both+map-class+disproofs.+The+fixture+adapts+Liu%27s+Theorem+3.1+from+the+scalar+trace+to+the+matrix-valued+kernel.+%231803+audits+Conjecture+1.5.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20215-laurent-lfed-form.md)
 
 ### FORM-20986 · Solution: The sixth-power zeta-tail floor for every index
 
@@ -643,26 +671,6 @@ Solves Smarandache's Open Problem 2.2 for convex circumscribed n-gons. The maxim
 Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matrices at every characteristic height and order, answering the cardinality question in Sendra's Sections 5 and 7. It also determines the sharp order threshold for stabilization of the cumulative count at each height at least six.
 
 [Evidence review hold](FORM-21039-exact-height-cardinalities-form.md)
-
-## Fork verification pending
-
-### FORM-20539 · Solution: Sharp conditions for the power integral inequality
-
-**Points if merged** · 500 (solution)
-
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46400349579).
-
-For α,β>0, Nchama's Open Problem 1 holds for all f≥x−a iff λ≤p and I^λ≤I. For unrestricted positive f it holds iff λ=p and I≤1. Here p=(α+β)/β and I=(b-a)^(α+β+1)/(α+β+1).
-
-### FORM-20215 · Solution: Disprove both noncommutative LFED assertions
-
-**Points if merged** · 500 (solution)
-
-[PR #1803](https://github.com/Okidoki9903/unsolved-science/pull/1803) specifies Conjecture 1.5 for ordinary and E-derivations. This result disproves both clauses.
-
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46400046075).
-
-Disproves both clauses of the characteristic-zero LFED conjecture. On 2-by-2 rational Laurent matrices, the Euler derivation and identity minus dilation share a constant-term kernel that fails the Mathieu property.
 
 ## Open
 
