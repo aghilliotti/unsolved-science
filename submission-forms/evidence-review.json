@@ -20,6 +20,26 @@
     "submit/form-21168-primitive-tensor-counterexamples": {
       "head": "b253fa78cbcf37d4e293c9943dc262655775041b",
       "basis": "Lean proves the source-positive-support recurrence and all singleton degrees in the gap family, plus irreducibility and the successful and periodic singleton orbits of the full finite counterexample. This covers Q4.2 and Conjecture 4.5."
+    },
+    "submit/form-20603-nielsen-beta-ratio-shape-reviewed": {
+      "head": "916f3b60f38f061100f33db87873d317c61cb908",
+      "basis": "Lean formalizes the source integral and iterated derivatives and proves both the non-MonotoneOn and non-AntitoneOn statements on the positive reals for every natural derivative order. The positive gap bounds are also proved. Known order one is credited."
+    },
+    "submit/form-21786-symmetric-palintiple-carries": {
+      "head": "7b29ff47c6b36028017342d2c87b1ad86718ad3b",
+      "basis": "Full finite-source Lean theorem finite_symmetric_palintiple proves both exact carry claims, the carry bounds from digit bounds, and reflected finite indexing."
+    },
+    "submit/form-21572-spec-audit-lagged-noise-moments": {
+      "head": "a0da03313c3e3df23aec8406e0ca71ef8f2f8e5f",
+      "basis": "Source audit of the lagged conditional moment absent from Eq. (1.2), with an exact literal counterexample and proposed replacement assumptions. Reviewed only as a spec audit."
+    },
+    "submit/form-20127-helly-circle-split-tree-verified": {
+      "head": "1d477479534fdaa50a4e8d36c5828e38abcb002e",
+      "basis": "The exact Lean arbitrary-graph diamond split criterion covers every novel case of Problem 8. The primary written proof applies the two published circle-graph bridges. The tree corollary is supplemental."
+    },
+    "submit/form-20701-even-cycle-book-labels": {
+      "head": "acb1cf2abfd91bb1ef3a690f95ce2a44a34c6470",
+      "basis": "Lean book_super_edge_magic checks the exact source book graph in its spine and page edge-slot model, vertex and edge label bijections, and all magic totals for arbitrary page counts."
     }
   },
   "notice": "Submission forms are on hold while evidence is reviewed against each problem's verification criteria. Earlier direct links are stale. Use only forms listed on the current ready-to-submit page."

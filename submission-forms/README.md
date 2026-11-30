@@ -4,9 +4,19 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Submission forms are on hold while evidence is reviewed against each problem's verification criteria. Earlier direct links are stale. Use only forms listed on the current ready-to-submit page.
 
-[Ready-to-submit table (5)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (6)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 ## Ready to submit
+
+### FORM-21786 · Solution: Determine the carries and base divisibility of symmetric palintiples
+
+**Points if merged** · 500 (solution)
+
+[PR #721](https://github.com/Okidoki9903/unsolved-science/pull/721) is an audit of the source and separates the 1089 theorem. This result proves the symmetric-carry questions.
+
+Resolves Holt’s two symmetric-carry questions: every symmetric palintiple has base divisible by the multiplier plus one and all carries equal zero or the multiplier minus one.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21786-symmetric-palintiple-carries?expand=1&title=%5BFORM-21786%5D+Solution%3A+Determine+the+carries+and+base+divisibility+of+symmetric+palintiples&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21786%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21786%2Faghilliotti-symmetric-palintiple-carries.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AResolves+Holt%E2%80%99s+two+symmetric-carry+questions%3A+every+symmetric+palintiple+has+base+divisible+by+the+multiplier+plus+one+and+all+carries+equal+zero+or+the+multiplier+minus+one.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21786%2Fartifacts%2Faghilliotti-symmetric-palintiple-carries%2FSymmetricCarries.lean%60.+Lean+finite_symmetric_palintiple+derives+carry+bounds+and+checks+reflected+indexing+for+the+full+source+claims.+Merged+%23721+is+the+prior+spec+audit+and+distinguishes+the+1089+theorem.%0A%0ARepository+checks+passed.+This+problem+has+no+registered+verifier.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21786-symmetric-palintiple-carries-form.md)
 
 ### FORM-21075 · Solution: Abobala’s cyclic MH games of orders eight and nine have no forcing winner
 
@@ -175,14 +185,6 @@ Solves Swita et al.'s Problem 1. Every mixed cycle book with 2r square pages and
 Gives an exact Birkhoff-type closure theorem for inclusive varieties of semigroups and proves the two stated closure conditions are irredundant.
 
 [Evidence review hold](FORM-21599-inclusive-variety-closure-form.md)
-
-### FORM-21786 · Solution: Determine the carries and base divisibility of symmetric palintiples
-
-**Points if merged** · 500 (solution)
-
-Resolves Holt’s two symmetric-carry questions: every symmetric palintiple has base divisible by the multiplier plus one and all carries equal zero or the multiplier minus one.
-
-[Evidence review hold](FORM-21786-symmetric-palintiple-carries-form.md)
 
 ### FORM-20322 · Solution: Disprove eventual simplicity of Laurent truncations
 
@@ -487,6 +489,32 @@ Solves Smarandache's Open Problem 2.2 for convex circumscribed n-gons. The maxim
 Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matrices at every characteristic height and order, answering the cardinality question in Sendra's Sections 5 and 7. It also determines the sharp order threshold for stabilization of the cumulative count at each height at least six.
 
 [Evidence review hold](FORM-21039-exact-height-cardinalities-form.md)
+
+## Fork verification pending
+
+### FORM-20127 · Solution: Characterize Helly circle split composition
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46389071672) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46389076813).
+
+Answers Durán–Grippo–Safe Problem 8. Split composition preserves Helly circle graphs exactly when the two marker neighborhoods have no opposing adjacent and nonadjacent pairs.
+
+### FORM-21572 · Spec audit: Specify the lagged noise moments needed for stability
+
+**Points if merged** · 50 (spec audit)
+
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46388539643).
+
+Identifies the lagged conditional noise moments missing from Eq. (1.2) and needed in Appendix A.3. An exact counterexample under the printed marginal moments shows why the specification must disambiguate the noise law.
+
+### FORM-20603 · Solution: Nielsen beta Problem 1 at every derivative order
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46388063891).
+
+Answers Nielsen beta Problem 1 for every derivative order. The ratio x beta^(n+1)(x)/beta^(n)(x) is neither increasing nor decreasing on x>0. Lean proves that the gap below -(n+1) is strictly positive and that it is bounded above by 2(n+1)min(x,1/x).
 
 ## Open
 
