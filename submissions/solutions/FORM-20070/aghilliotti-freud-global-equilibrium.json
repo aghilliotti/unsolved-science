@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20070",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol", "Lean 4.36.0"],
+  "summary": "Answers §4 for the quartic Freud weight with mass at zero. For positive mass in even degree every admissible configuration has a one-particle descent to unboundedly negative energy, ruling out global and one-particle Nash minima. In odd degree or at zero mass, the zeros uniquely minimize the ordered energy.",
+  "date": "2026-11-30",
+  "proof_file": "artifacts/aghilliotti-freud-global-equilibrium/FreudEnergy.lean"
+}
