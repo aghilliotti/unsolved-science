@@ -19,13 +19,14 @@
     "https://arxiv.org/abs/2004.11299v2",
     "https://arxiv.org/abs/1612.09519",
     "https://arxiv.org/abs/1908.09045",
+    "https://grk1670.math.uni-hamburg.de/moduli2013/BuchweitzFlenner-Defotheory.pdf",
     "https://arxiv.org/abs/1410.7086",
     "https://homepages.math.uic.edu/~coskun/snowbird.pdf",
     "https://repositorio.ucn.cl/server/api/core/bitstreams/aca009ae-0f16-48f7-a7d1-63e88d5d63cb/content"
   ],
   "payload": {
     "source_question": "Question 10 asks whether there exist nontrivial deformations of the formally rigid W1 under the source's analytic definition. Definition 6 requires a holomorphic surjective submersion over a complex disc that is locally smoothly trivial. The separate compactifiable category is not asserted.",
-    "prior_work": "Rubilar's thesis and GKRS prove the relevant tangent cohomology vanishes. GR excludes an older plane-to-punctured-plane example by smooth local triviality. Winkelmann gives plane/disc deformations with a real parameter; Coskun uses the same style of radius cutoff with a bounded central disc. The present example constructs and separates the actual W1 fibers over a complex disc.",
+    "prior_work": "Buchweitz–Flenner Example 3.4.20 gives the exact holomorphic plane-to-disc family and Liouville argument. We extend it to the twisted tautological bundle of W1 with an explicit smooth trivialization. Rubilar and GKRS prove formal rigidity. GR, Winkelmann and Coskun give related examples.",
     "formal_scope": "Lean proves actual overlap compatibility and openness of the chart domain, surjective derivative, mutually inverse smooth radius transformations and bounded-holomorphic-function separation. The manuscript identifies the charts with the tautological bundle and assembles the full family; the distinct compactifiable-category observation uses the standard Riemann extension theorem.",
     "supplemental_lean": "artifacts/aghilliotti-w1-radial-deformation/AtlasRadial.lean",
     "reproduction": "From the repository root run python tools/lean_check.py --require-compile submissions/solutions/FORM-21845/artifacts/aghilliotti-w1-radial-deformation/AtlasRadial.lean."

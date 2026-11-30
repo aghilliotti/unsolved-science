@@ -31,11 +31,14 @@ The question is stated in §4 immediately after Example 20 specifically discusse
 
 The separate compactifiable version of the question is outside this result. In fact the noncentral fibers here cannot be Zariski-open analytic subsets of compact complex spaces. After normalization a bounded holomorphic function would extend over the analytic boundary by the Riemann extension theorem, and then be constant on the relevant connected compact component.
 
-Gasparim and Rubilar discuss a plane-to-punctured-plane family with changing smooth type in their Example 2.1 and exclude it with Definition 2.3. Winkelmann, §3, gives plane–disc deformations via a continuous real-parameter family of complex structures on a fixed smooth surface. Coskun's noncompact example for Brody's theorem also uses the radius cutoff $|zw|<1$ over a complex parameter disc and puts a bounded disc over zero. The construction here places the full resolved conifold and its disc subbundles as fibers of a holomorphic submersion over a complex parameter disc, with an explicit smoothly trivial total space.
+Buchweitz and Flenner, Example 3.4.20, give the one-dimensional holomorphic family $\{(z,t):|zt|<1\}$ and use Liouville's theorem to distinguish its disc fibers from the central plane. The construction above extends their example to the two twisted tautological summands of $W_1$. It also gives an explicit smooth trivialization over the entire parameter disc.
+
+Gasparim and Rubilar discuss a plane-to-punctured-plane family with changing smooth type in their Example 2.1 and exclude it with Definition 2.3. Winkelmann, §3, gives plane–disc deformations via a continuous real-parameter family of complex structures on a fixed smooth surface. Coskun's noncompact example for Brody's theorem also uses the radius cutoff $|zw|<1$ over a complex parameter disc and puts a bounded disc over zero.
 
 - Ballico–Gasparim–Rubilar, [arXiv:2004.11299v2, Definition 6 and Question 10](https://arxiv.org/abs/2004.11299), [publisher DOI](https://doi.org/10.1007/s40863-021-00213-8).
 - Gasparim–Köppe–Rubilar–Suzuki, [arXiv:1612.09519, Definition 3.2 and Theorem 6.1](https://arxiv.org/abs/1612.09519).
 - Gasparim–Rubilar, [arXiv:1908.09045, Example 2.1, Definition 2.3 and Remark 2.4](https://arxiv.org/abs/1908.09045).
+- Buchweitz–Flenner, [*Deformation Theory*, Example 3.4.20, pp. 74–75](https://grk1670.math.uni-hamburg.de/moduli2013/BuchweitzFlenner-Defotheory.pdf).
 - Winkelmann, [arXiv:1410.7086, §3](https://arxiv.org/abs/1410.7086).
 - Rubilar, [institutional thesis, abstract and Theorem 6.1.1](https://repositorio.ucn.cl/server/api/core/bitstreams/aca009ae-0f16-48f7-a7d1-63e88d5d63cb/content).
 - Coskun, [noncompact disk-family example](https://homepages.math.uic.edu/~coskun/snowbird.pdf).
