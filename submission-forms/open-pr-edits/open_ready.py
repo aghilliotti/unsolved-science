@@ -14,7 +14,7 @@ FORK = "aghilliotti/unsolved-science"
 OWNER = "aghilliotti"
 BASE = "b85742e2961a36d117d7f582c92b353e4e8127ad"
 FORMS = "47f0863c0298b61854de6bd0ee94da0bf3b67f49"
-NEXT_FORMS = "2b37b95f8df8eef1fd6ee72b6245b080416237cf"
+NEXT_FORMS = "215957c00e8f89781dff6a59caa4e09cb5ca864b"
 FEED = "web/data/verified.json"
 
 @dataclass(frozen=True)
@@ -104,6 +104,18 @@ READY = (
     Submission('FORM-21238', 'label-induced-coloring-equalities',
                '960f9ce0f1a159137ee4d63588bf26ea85c09bc5', ('ColoringIdentities.lean', 'PROOF.md', 'verify.py'),
                includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission('FORM-21827', 'sharp-heat-chernoff-cusp-rates',
+               'e25ec649a42a09ecc4159e0768aff3ed97f69168', ('SOLUTION.md', 'verify.py'),
+               branch_override='submit/form-21827-sharp-heat-chernoff-cusp-rates-reviewed',
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission('FORM-20180', 'cyclic-power-map-groups',
+               '42d36b69c84a3fd1fb086ef3c793546b15c67c6d', ('SOLUTION.md', 'verify.py'),
+               branch_override='submit/form-20180-cyclic-power-map-groups-reviewed',
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission('FORM-20457', 'positive-margin-connectivity',
+               'c47199c7d01eb74412246a355230b9260ce15245', ('Lean-check.txt', 'Padding.lean', 'SOLUTION.md', 'verify.py'),
+               branch_override='submit/form-20457-positive-margin-connectivity-reviewed',
+               includes_feed=True, forms_revision=NEXT_FORMS),
 )
 
 # Reviewed distinct questions or a catalog-only audit. A changed head requires review.
@@ -111,6 +123,13 @@ DISTINCT = {
     "ARXM-30037": {842: "06a32668b3f1a5e343b0391530b2e275e3c79a37"},
     "ARXC-30050": {616: "b50eba286932d757aabca1dd71a5a50aa18a1d3b"},
     "FORM-21183": {668: "fe5717f107e886fdb7f432897703ef1b64039508"},
+}
+DISTINCT_WHILE_OPEN = {
+    "ARXM-30044": {
+        1260: ("cfef71645d659f00dd88b9b06dbf6ebd254dbf86",
+               "[ARXM-30044] Solution: Lean 4 proof of Problem 5 "
+               "(distal homeomorphism groups are pointwise left bounded)"),
+    },
 }
 KNOWN_MAIN_FILES = {
     "FORM-21183": {"submissions/solutions/FORM-21183/unbowedgod-spec-audit-carmichael-collection.json"},
@@ -258,6 +277,18 @@ def active_lease(issue):
     return True
 
 
+def reviewed_open_claims(item):
+    allowed, changed = set(), []
+    for number, (head, title) in DISTINCT_WHILE_OPEN.get(item.pid, {}).items():
+        pr = api(f"repos/{UPSTREAM}/pulls/{number}")
+        if (pr["state"] == "open" and not pr["merged"] and pr["head"]["sha"] == head
+                and pr["title"] == title):
+            allowed.add(number)
+        else:
+            changed.append(f"reviewed PR #{number} has changed")
+    return allowed, changed
+
+
 def existing_claims(item):
     token = re.compile(rf"(?<![A-Z0-9]){re.escape(item.pid)}(?![0-9])", re.I)
     route = f"repos/{UPSTREAM}/contents/submissions/solutions/{item.pid}"
@@ -275,12 +306,14 @@ def existing_claims(item):
         require(not search["incomplete_results"] and search["total_count"] <= len(search["items"]),
                 "GitHub returned incomplete prior-claim results")
         matches.extend(search["items"])
-    overlaps = []
+    allowed, overlaps = reviewed_open_claims(item)
     for match in matches:
         if not token.search(f"{match['title']}\n{match.get('body') or ''}"):
             continue
         number = match["number"]
         if "pull_request" in match:
+            if number in allowed:
+                continue
             reviewed_head = DISTINCT.get(item.pid, {}).get(number)
             if reviewed_head and api(f"repos/{UPSTREAM}/pulls/{number}")["head"]["sha"] == reviewed_head:
                 continue
@@ -305,6 +338,9 @@ def open_pr(item, title, body):
     assert_head(item)
     if already := existing(item):
         return f"SKIP already submitted {already[0]['html_url']}"
+    _, changed = reviewed_open_claims(item)
+    if changed:
+        return f"SKIP possible overlap ({', '.join(changed)})"
     try:
         created = api(f"repos/{UPSTREAM}/pulls", payload={
             "head": f"{OWNER}:{item.branch}", "base": "main", "title": title, "body": body,
@@ -334,9 +370,12 @@ def process(item, apply):
         return f"SKIP possible overlap ({', '.join(overlaps)})"
     if pending := pending_check(item):
         return f"SKIP waiting for successful checks: {pending}"
+    notice = ""
+    if item.pid in DISTINCT_WHILE_OPEN:
+        notice = " (a distinct open question shares this catalog ID; maintainer decides credit)"
     if not apply:
-        return f"READY {item.head[:12]} {title}"
-    return open_pr(item, title, body)
+        return f"READY {item.head[:12]} {title}{notice}"
+    return open_pr(item, title, body) + notice
 
 
 def main():
