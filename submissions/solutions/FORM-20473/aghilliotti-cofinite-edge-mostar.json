@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20473",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Python 3 exact graph arithmetic",
+    "Lean 4.36"
+  ],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "Every fixed cyclomatic number c≥4 has a cofinite edge Mostar spectrum. Explicit connected simple graph families give both parity classes in exact steps of two. This finishes Alex–Gutman Conjecture 4.2, the cofinite edge-index direction in Alex–Das §3.",
+  "proof_file": "artifacts/aghilliotti-cofinite-edge-mostar/SOLUTION.md",
+  "artifact_file": "artifacts/aghilliotti-cofinite-edge-mostar/verify.py",
+  "references": [
+    "https://doi.org/10.3390/sym17020291",
+    "https://doi.org/10.22108/toc.2024.139474.2115",
+    "https://doi.org/10.22049/cco.2024.29470.2019",
+    "https://github.com/Okidoki9903/unsolved-science/pull/941"
+  ],
+  "payload": {
+    "claim": "For every fixed c≥4, every sufficiently large integer is realized as edge Mostar index by a finite connected simple graph of cyclomatic number c.",
+    "source_scope": "Alex–Gutman Conjecture 4.2, p. 76, finishing c≥4 after the prior c=3 case. Alex–Das §3 identifies inverse edge Mostar for c≥4. Exact finite exceptions are not classified.",
+    "verification_scope": "SOLUTION.md proves the graph-distance formulas and arbitrary c. CycleVotes.lean checks the cycle pairings, parity, and exact affine distance arithmetic. The standalone Python command computes all-pairs shortest paths, graph rank, parity, and consecutive increments for 378 samples.",
+    "prior_work": "Alex–Gutman state the conjecture. Alex–Indulal–Mulloor solve c=3. Merged #941 audits the vertex-index catalog scope and identifies the edge direction as separate."
+  }
+}
