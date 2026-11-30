@@ -100,9 +100,8 @@
       ],
       "points_if_merged": 500,
       "separate_credit_review": false,
-      "fork_verification": "full_lean_pending",
-      "form": "FORM-21276-all-extension-permutation-form.md",
-      "pending_fork_lean_run": "https://github.com/aghilliotti/unsolved-science/actions/runs/46503258717"
+      "fork_verification": "passed",
+      "form": "FORM-21276-all-extension-permutation-form.md"
     },
     {
       "problem_id": "FORM-20580",

@@ -4,7 +4,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (19)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (20)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -25,10 +25,6 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 ### FORM-21805 · Solution: Borel classification of the structurally stable saturation
 
 [Copyable description](FORM-21805-borel-stable-saturation-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46504369987)
-
-### FORM-21276 · Solution: Permutation over all extensions
-
-[Copyable description](FORM-21276-all-extension-permutation-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46503258717)
 
 ### FORM-20580 · Solution: Show Ulm invariants cannot determine discrimination
 
@@ -101,6 +97,14 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
 ## Ready for Dot
+
+### FORM-21276 · Solution: Permutation over all extensions
+
+**Points if merged** · 500 (solution)
+
+For an n-variable polynomial of degree at most D, the first (D+1)^(2n)+1 extension degrees suffice to test balance over every finite extension, via characteristic-polynomial identities over the base field. In two variables, the balanced polynomials are exactly the first coordinates of finite surjective radicial maps of the plane defined over the original field.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21276-all-extension-permutation?expand=1&title=%5BFORM-21276%5D+Solution%3A+Permutation+over+all+extensions&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21276%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21276%2Faghilliotti-all-extension-permutation.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0AFor+an+n-variable+polynomial+of+degree+at+most+D%2C+the+first+%28D%2B1%29%5E%282n%29%2B1+extension+degrees+suffice+to+test+balance+over+every+finite+extension%2C+via+characteristic-polynomial+identities+over+the+base+field.+In+two+variables%2C+the+balanced+polynomials+are+exactly+the+first+coordinates+of+finite+surjective+radicial+maps+of+the+plane+defined+over+the+original+field.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify_examples.py%60.+From+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21276%2Fartifacts%2Faghilliotti-all-extension-permutation%2FExtensionTest.lean%60.+Lean+checks+the+determinant+test+under+the+written+bridges.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21276-all-extension-permutation-form.md)
 
 ### FORM-20125 · Solution: No uniform stopping time in a proper affine attracting basin
 
