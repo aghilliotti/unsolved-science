@@ -14,6 +14,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-20080 · Solution: Open Problem 4.8.1: exact reciprocal-delay basins
+
+[Copyable description](FORM-20080-reciprocal-delay-basins-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46507554988)
+
 ### FORM-20609 · Solution: Equal lengths without a common round quotient manifold
 
 [Copyable description](FORM-20609-spherical-common-quotient-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46505157451)
