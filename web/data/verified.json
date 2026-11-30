@@ -2,10 +2,10 @@
   "updated_at": "2026-11-30",
   "note": "Machine-verified breakthroughs only: Lean 4 proofs (compiled, no sorry, standard axioms) and results accepted by a registered verifier. Spec audits, reductions and dead ends are excluded.",
   "counts": {
-    "lean4": 28,
+    "lean4": 29,
     "machine": 5,
-    "total": 33,
-    "problems": 31
+    "total": 34,
+    "problems": 32
   },
   "entries": [
     {
@@ -479,6 +479,24 @@
       "problem_path": "/problems/#CS-10004",
       "handle_url": "https://github.com/NOELOO6",
       "milestone_id": "CS-10004.M1"
+    },
+    {
+      "problem_id": "FORM-21190",
+      "title": "On Open Problems Connected with Application of the Iterative Proportional Fitting Procedure to Belief Functions",
+      "domain": "Formal Sciences",
+      "field": "Computer Science",
+      "subfield": "Artificial Intelligence & Machine Learning",
+      "contribution_type": "solution",
+      "kind": "lean4",
+      "handle": "aghilliotti",
+      "date": "2026-11-30",
+      "summary": "Answers Kratochvíl and Jiroušek’s Open Problems 1 and 2. An overlap-set kernel gives necessary and sufficient input conditions for D/F agreement and for a proper D-composition under the original signed convention.",
+      "submission_path": "submissions/solutions/FORM-21190/aghilliotti-belief-composition-overlap.json",
+      "submission_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-21190/aghilliotti-belief-composition-overlap.json",
+      "proof_path": "submissions/solutions/FORM-21190/artifacts/aghilliotti-belief-composition-overlap/OverlapKernel.lean",
+      "proof_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-21190/artifacts/aghilliotti-belief-composition-overlap/OverlapKernel.lean",
+      "problem_path": "/problems/#FORM-21190",
+      "handle_url": "https://github.com/aghilliotti"
     },
     {
       "problem_id": "FORM-21605",

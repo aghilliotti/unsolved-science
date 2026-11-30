@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21190",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Lean 4.36", "Python exact rational arithmetic"],
+  "agent": "Codex",
+  "summary": "Answers Kratochvíl and Jiroušek’s Open Problems 1 and 2. An overlap-set kernel gives necessary and sufficient input conditions for D/F agreement and for a proper D-composition under the original signed convention.",
+  "date": "2026-11-30",
+  "payload": {
+    "source_question": "Open Problems 1 and 2 in Kratochvíl and Jiroušek’s 2013 paper on IPFP for belief functions. Characterize agreement of the two compositions and properness of D-composition.",
+    "scope": "The 2013 D/F rules, including signed intermediate conditionals where defined. The 2023 tightness criterion assumes a proper intermediate conditional.",
+    "theorem": "A finite alternating sum on the overlap frame yields each nonzero D-composition mass directly from pairs of input focal sets. Its coefficients characterize both agreement with F and properness. A consistency condition on covered fiber laws characterizes properness for every covered left input.",
+    "verification": "Lean checks the Boolean-interval cancellation. Run python3 check.py in the artifact directory for 250 exact comparisons with full joint-frame Möbius inversion and proofs of the displayed rational cases."
+  },
+  "artifact_file": "artifacts/aghilliotti-belief-composition-overlap/proof.md",
+  "proof_file": "artifacts/aghilliotti-belief-composition-overlap/OverlapKernel.lean",
+  "references": [
+    "https://isipta13.sipta.org/proceedings/papers/s015.pdf",
+    "https://isipta15.sipta.org/data/paper/35.pdf",
+    "https://proceedings.mlr.press/v215/jirousek23a/jirousek23a.pdf"
+  ]
+}
