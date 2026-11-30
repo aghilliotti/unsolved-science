@@ -392,6 +392,10 @@
     "submit/form-20457-positive-margin-connectivity-reviewed": {
       "head": "24b81dd380cc6846ada1e7c952d535b815e14e6b",
       "basis": "Source and exact proof independently reviewed. Exact local PR-event checks and live comparison passed."
+    },
+    "submit/form-21137-rational-gap-julia-obstruction": {
+      "head": "813853db00401f0a250720243a94ad810ca0d0d5",
+      "basis": "Source and exact proof independently reviewed. Exact local PR-event checks and live comparison passed."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",

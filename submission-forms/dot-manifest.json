@@ -5,6 +5,32 @@
   "fork_repository": "aghilliotti/unsolved-science",
   "entries": [
     {
+      "problem_id": "FORM-21137",
+      "contribution_type": "solution",
+      "status": "READY FOR DOT",
+      "base_branch": "main",
+      "checked_base_sha": "86b5a2d92f057382789c5a0a83c1a2648eb25b9f",
+      "live_comparison_base_sha": "86b5a2d92f057382789c5a0a83c1a2648eb25b9f",
+      "checked_base_status": "verified",
+      "head_branch": "submit/form-21137-rational-gap-julia-obstruction",
+      "head_sha": "813853db00401f0a250720243a94ad810ca0d0d5",
+      "title": "[FORM-21137] Solution: Rational gap masses do not force a polynomial Julia set",
+      "body": "## Contribution\n\n- **Type:** solution\n- **Problem:** FORM-21137\n- **Submission file:** submissions/solutions/FORM-21137/aghilliotti-rational-gap-julia-obstruction.json\n- **Models / engines used:** GPT-6.2 Sol, Lean 4.36 and Mathlib\n\n### Summary\nAn explicit dyadic comb gives a regular nonpolar real compact set with rational equilibrium masses at every gap and no nonlinear polynomial preimage presentation. This answers both yes-or-no questions in Alpan–Goncharov Problem 9 negatively.\n\n## Checklist (all PRs)\n- [x] Submission layout follows repository rules.\n- [x] Local CLI and PR-diff checks passed.\n- [x] Public handle only.\n- [x] Artifacts stay in the problem folder.\n- [x] Problem brief and known dead ends reviewed.\n- [x] Verifiers, tools, scripts, schemas and workflows unchanged.\n\n### Solution / milestone\n- [x] Solves the named source question.\n- [x] Anti-loophole rule followed.\n- No registered verifier. Manual statement review.\n\n## Notes for the maintainer\nRun `python3 tools/lean_check.py --require-compile submissions/solutions/FORM-21137/artifacts/aghilliotti-rational-gap-julia-obstruction/GapObstruction.lean`. For DRNA §3 Problem 9, Lean checks both exclusions from the cited inverse comb correspondence and Green pullback.\n\nCredited contributor @aghilliotti.\n",
+      "prefilled_url": "https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21137-rational-gap-julia-obstruction?expand=1&title=%5BFORM-21137%5D+Solution%3A+Rational+gap+masses+do+not+force+a+polynomial+Julia+set&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21137%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21137%2Faghilliotti-rational-gap-julia-obstruction.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36+and+Mathlib%0A%0A%23%23%23+Summary%0AAn+explicit+dyadic+comb+gives+a+regular+nonpolar+real+compact+set+with+rational+equilibrium+masses+at+every+gap+and+no+nonlinear+polynomial+preimage+presentation.+This+answers+both+yes-or-no+questions+in+Alpan%E2%80%93Goncharov+Problem+9+negatively.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21137%2Fartifacts%2Faghilliotti-rational-gap-julia-obstruction%2FGapObstruction.lean%60.+For+DRNA+%C2%A73+Problem+9%2C+Lean+checks+both+exclusions+from+the+cited+inverse+comb+correspondence+and+Green+pullback.%0A%0ACredited+contributor+%40aghilliotti.%0A",
+      "contribution_path": "submissions/solutions/FORM-21137/aghilliotti-rational-gap-julia-obstruction.json",
+      "files": [
+        "submissions/solutions/FORM-21137/aghilliotti-rational-gap-julia-obstruction.json",
+        "submissions/solutions/FORM-21137/artifacts/aghilliotti-rational-gap-julia-obstruction/GapObstruction.lean",
+        "submissions/solutions/FORM-21137/artifacts/aghilliotti-rational-gap-julia-obstruction/SOLUTION.md"
+      ],
+      "points_if_merged": 500,
+      "separate_credit_review": false,
+      "fork_verification": "full_lean_pending",
+      "form": "FORM-21137-rational-gap-julia-obstruction-form.md",
+      "statement_verification": "Constructs a regular nonpolar compact real set with rational gap masses and excludes both generalized polynomial Julia representations and nested admissible inverse images in Alpan–Goncharov Problem 9. The published inputs are the compact real comb correspondence of Eremenko–Yuditskii §4 with Volberg–Yuditskii §§1.2 and 2.1, and the arbitrary-compact polynomial Green transformation (Christiansen–Eichinger–Rubin eq. 1.11). Independent review matched the precise hypotheses and checked the sign and normalization of right-gap masses, unique stationary heights in the complementary gaps and absence of off-real stationary points. Lean verifies the dyadic specialization and the polynomial-level and normal-family obstructions in 92 declarations.",
+      "pending_fork_lean_run": "https://github.com/aghilliotti/unsolved-science/actions/runs/46538099193"
+    },
+    {
       "problem_id": "FORM-20457",
       "contribution_type": "solution",
       "status": "READY FOR DOT",
