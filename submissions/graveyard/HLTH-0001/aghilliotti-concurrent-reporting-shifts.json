@@ -13,5 +13,6 @@
   "agent": "Codex",
   "references": [
     "https://doi.org/10.1371/journal.pcbi.1008618"
-  ]
+  ],
+  "summary": "An exact reporting-delay construction gives equal early power and size under concurrent delay shifts. A separate two-country retrospective case study on 7,353 matched forecast rows found that the tested log-revision method improved WIS over raw counts in eight strata, while empirical 90% interval coverage ranged from 56.25% to 79.96%. The empirical replay measures the tested method and does not establish that the theoretical worst case occurred."
 }
