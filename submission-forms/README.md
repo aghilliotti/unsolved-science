@@ -16,6 +16,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### ARXC-30043 · Solution: Classify Mesnager hyper-bentness for even m
+
+[Copyable description](ARXC-30043-even-mesnager-hyperbent-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46495487560)
+
 ### FORM-20726 · Solution: Popov Problem 7 equal unconditional sign constants
 
 [Copyable description](FORM-20726-equal-sign-constants-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46496034215)

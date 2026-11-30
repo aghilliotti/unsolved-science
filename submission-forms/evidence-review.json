@@ -312,6 +312,10 @@
     "submit/form-20726-equal-sign-constants": {
       "head": "2ef75e9d9fae1521b649537ebc6deed9a344ad24",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/arxc-30043-hyperbent": {
+      "head": "66f74ae635a58f280f67af4c809063bac6cb2ba4",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",
