@@ -2,6 +2,8 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
+**Current-base revalidation underway.** Last checked on upstream `6a5cde34f0385f11950df97b248020067cdaca9d`. The exact head is being replayed on `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`.
+
 Fork head `2751268317932caeb2bcc36c15c3d68c3cd27d9d` passed the merge replay against upstream `6a5cde34f0385f11950df97b248020067cdaca9d` at 2026-11-30 20:29 UTC.
 
 [PR #2262](https://github.com/Okidoki9903/unsolved-science/pull/2262) answers the row-space Problem 1.2 under the same catalog ID. This result answers the adjacency-kernel Problem 1.1. Separate credit is subject to the repository’s whole-ID rule.

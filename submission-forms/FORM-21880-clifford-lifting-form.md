@@ -2,6 +2,8 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
+**Current-base revalidation underway.** Last checked on upstream `6a5cde34f0385f11950df97b248020067cdaca9d`. The exact head is being replayed on `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`.
+
 The upstream PR-event checks passed locally for fork head `228428164a849d312631e2387f2de14ea95a1ca1` against `6a5cde34f0385f11950df97b248020067cdaca9d`, including the changed Lean proofs and Lean self-tests. Dot handles final review and opening. The additional hosted full-repository Lean scan is still running. [Fork Lean run](https://github.com/aghilliotti/unsolved-science/actions/runs/46516155553)
 
 [PR #1853](https://github.com/Okidoki9903/unsolved-science/pull/1853) audits Theorem 3 under source alias FORM-21756. This result answers the ordered factorization lifting question in §6.5.

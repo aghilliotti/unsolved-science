@@ -1,5 +1,7 @@
 # Unsolved Science submission forms
 
+**Current-base revalidation underway.** Upstream main advanced to `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`. Rows awaiting replay show their last checked base. Their saved descriptions remain available for review.
+
 Dot performs final review and opens upstream pull requests. Each form provides the exact title, description and fork head for review. The submission record credits **@aghilliotti**. The site awards points after upstream review and merge.
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.

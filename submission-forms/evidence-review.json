@@ -437,9 +437,9 @@
     }
   },
   "dot_base_checkpoint": {
-    "upstream_main_sha": "6a5cde34f0385f11950df97b248020067cdaca9d",
-    "status": "verified",
-    "reason": "Upstream PR #2404 changed the catalog, submission schema, CLI, and Verify workflow. The workflow now runs tests/test_external_results.py."
+    "upstream_main_sha": "5b3013fcc8479b8e4b5a6181f1cade2a2ace5101",
+    "status": "pending",
+    "reason": "Upstream changed the auto-merge script, workflow, and unit tests."
   },
   "proof_scope_holds": {
     "acc425681f6d8bd81bb1e5be36c9213474b8f5f7": {
