@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "ARXC-30020",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": [
+    "GPT-6.2 Sol",
+    "Lean 4.36.0",
+    "Python 3"
+  ],
+  "summary": "Answers Section 7.3 Question 1. Densest k-Subgraph by modular width is FPT iff FPT = W[1]. The many-one hardness uses a bounded-order quotient of threshold graphs. The converse is an FPT Turing reduction to Multicolored Clique.",
+  "date": "2026-11-30",
+  "references": [
+    "https://arxiv.org/pdf/2310.11812#page=25",
+    "https://doi.org/10.4230/LIPIcs.IPEC.2022.23",
+    "https://doi.org/10.1016/j.tcs.2008.09.065",
+    "https://research.utwente.nl/en/publications/tight-complexity-bounds-for-fpt-subgraph-problems-parameterized-b-2/",
+    "https://github.com/Okidoki9903/unsolved-science/pull/1252",
+    "https://github.com/Okidoki9903/unsolved-science/pull/497"
+  ],
+  "artifact_file": "artifacts/aghilliotti-modular-width-densest-subgraph/SOLUTION.md"
+}
