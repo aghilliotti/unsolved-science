@@ -14,8 +14,7 @@ FORK = "aghilliotti/unsolved-science"
 OWNER = "aghilliotti"
 BASE = "b85742e2961a36d117d7f582c92b353e4e8127ad"
 FORMS = "47f0863c0298b61854de6bd0ee94da0bf3b67f49"
-NEXT_FORMS = "33c7ab59b27901d2ee55018eea82474d246b7932"
-BATCH_H_FORMS = "cc493a891af7d6b2c63c8b2d4e4c714d0dc6ee06"
+NEXT_FORMS = "f7bc2dc383ce3f9203bb393314163e283dceee7b"
 FEED = "web/data/verified.json"
 
 @dataclass(frozen=True)
@@ -144,10 +143,23 @@ READY = (
                includes_feed=False, forms_revision=NEXT_FORMS),
     Submission("FORM-20258", "no-universal-dedekind-extension",
                "0e142ca12730319cb8df7ce42b3836f893d1a117", ('Completion.lean', 'SOLUTION.md'),
-               includes_feed=True, forms_revision=BATCH_H_FORMS),
+               includes_feed=True, forms_revision=NEXT_FORMS),
     Submission("FORM-21012", "sharp-chatterjea-constant",
                "cd5408380aa4d0c4594b5508273caa2cd0b26314", ('SOLUTION.md', 'Sharp.lean'),
-               includes_feed=False, forms_revision=BATCH_H_FORMS),
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-21010", "ibn-al-khawwam-sixth",
+               "ef91e32e8015abe97e674b6d70d42916f04757d6", ('SOLUTION.md', 'verify.py'),
+               branch_override="submit/form-21010-ibn-al-khawwam-sixth-final",
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-21948", "tantrix-bipartite-eulerian",
+               "c2cd3fa72054f248861abf48928962a0b36c65ea", ('CrossingParity.lean', 'SOLUTION.md', 'verify.py'),
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-21135", "chebyshev-orthogonality",
+               "68eb000162b1e146a8a8e705dde9d4fc960c9a56", ('Counterexample.lean', 'SOLUTION.md'),
+               includes_feed=True, forms_revision=NEXT_FORMS),
+    Submission("FORM-21145", "pairwise-clustering-optimality",
+               "755d334ce550e150c233f147b4e1766e11eabc69", ('BinaryHessian.lean', 'independent_check.py', 'proof.md', 'verify_metric.py'),
+               includes_feed=True, forms_revision=NEXT_FORMS),
 )
 
 # Reviewed distinct questions or a catalog-only audit. A changed head requires review.
