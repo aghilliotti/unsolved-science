@@ -15,7 +15,7 @@ FORK = "aghilliotti/unsolved-science"
 OWNER = "aghilliotti"
 BASE = "b85742e2961a36d117d7f582c92b353e4e8127ad"
 FORMS = "47f0863c0298b61854de6bd0ee94da0bf3b67f49"
-NEXT_FORMS = "ac522b13628e7b1e972a81f35aefdb36aa3da1cb"
+NEXT_FORMS = "726d0b5c47d4c5a637610c189815cf99e8927c39"
 FEED = "web/data/verified.json"
 
 @dataclass(frozen=True)
@@ -233,6 +233,12 @@ READY = (
     Submission("ARXC-30147", "metric-chromatic-inapproximability",
                "fffd45c8f7bfd7aadf0d78584c26c102c04d17ed", ('Bounds.lean', 'SOLUTION.md', 'verify.py'),
                branch_override='submit/arxc-30147-chromatic-hardness', includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-21844", "hausdorff-root-exponential",
+               "d53d064544c93ac603d9d9477988ad2c2e7e306e", ('SOLUTION.md', 'verify.py'),
+               includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-21935", "positive-weight-orbital-stability",
+               "7aec4761b258b3f4336e02dec0551b60ca7b46e5", ('OrbitalStability.lean', 'SOLUTION.md'),
+               forms_revision=NEXT_FORMS),
 )
 
 # Reviewed distinct questions or a catalog-only audit. A changed head requires review.
@@ -243,6 +249,11 @@ DISTINCT = {
     "FORM-21183": {668: "fe5717f107e886fdb7f432897703ef1b64039508"},
 }
 DISTINCT_WHILE_OPEN = {
+    "FORM-21844": {
+        1680: ("f433a79583374f327f13a694c80a6bccff5daf22",
+               "[Spec audit] 2 source-verified audits (FORM-21844 Hilbert matrix spectrum, "
+               "SOC-20819 finite-fuel singular control)"),
+    },
     "ARXC-30147": {
         1451: ("26fbf340c2c83a316913d46ee59ed7c661cb05e7",
                "[ARXC-30147] Solution: Disproof of the complete continuous graph chromatic "
