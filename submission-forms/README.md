@@ -4,7 +4,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (15)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (14)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -162,14 +162,6 @@ Answers §5 item 4. The four printed triples exhaust those with 5-smooth F(a,b,7
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20925-f-smooth-triples?expand=1&title=%5BFORM-20925%5D+Solution%3A+The+four+F-smooth+primitive+triples+are+complete&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20925%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20925%2Faghilliotti-f-smooth-triples.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36.0%0A%0A%23%23%23+Summary%0A%0AAnswers+%C2%A75+item+4.+The+four+printed+triples+exhaust+those+with+5-smooth+F%28a%2Cb%2C720%29.+Integrality+forces+m%28m%2Bn%29+to+divide+10%2C368%2C000%3B+then+smoothness+is+equivalent+to+both+legs+being+5-smooth.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AReplay+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20925%2Fartifacts%2Faghilliotti-f-smooth-triples%2FSmoothTriples.lean%60.+Lean+checks+the+actual+rational+formula.+The+original+table+was+bounded.+%23666+is+an+audit+of+item+1.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20925-f-smooth-triples-form.md)
 
-### FORM-20069 · Solution: Decide realization of a graded Betti table
-
-**Points if merged** · 500 (solution)
-
-Problem 8.1 has an exact algorithm for any finite graded Betti table. A simultaneous coordinate flag reduces each necessary determinantal height condition to a finite Macaulay matrix at the sharp uniform degree i(D-1)+1. Gröbner unit-ideal tests on its full-rank charts decide realizability.
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20069-betti-table-recognition?expand=1&title=%5BFORM-20069%5D+Solution%3A+Decide+realization+of+a+graded+Betti+table&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20069%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20069%2Faghilliotti-betti-table-recognition.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%2C+SymPy%0A%0A%23%23%23+Summary%0AProblem+8.1+has+an+exact+algorithm+for+any+finite+graded+Betti+table.+A+simultaneous+coordinate+flag+reduces+each+necessary+determinantal+height+condition+to+a+finite+Macaulay+matrix+at+the+sharp+uniform+degree+i%28D-1%29%2B1.+Gr%C3%B6bner+unit-ideal+tests+on+its+full-rank+charts+decide+realizability.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AWritten+proof+and+exact+solver.+Lean+checks+the+Macaulay+span+and+sharpness.+Prior+constructibility+methods+credited.+In+the+artifact+directory+run+%60python+verify.py%60+%28116+slices%2C+19+tables%29.+From+root+run+%60python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20069%2Fartifacts%2Faghilliotti-betti-table-recognition%2FBettiMacaulay.lean%60.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20069-betti-table-recognition-form.md)
-
 ### FORM-20486 · Solution: Padic affine counterexample to Problem 7
 
 **Points if merged** · 500 (solution)
@@ -233,6 +225,12 @@ These packets remain available for research review.
 The novel Chinese-remainder/polar-character bridge and the boundary case m=2 remain outside the unbounded certificate.
 
 [Review copy and research evidence](proof-scope/ARXC-30043-66f74ae635a58f280f67af4c809063bac6cb2ba4.md)
+
+### FORM-20069 · Solution: Decide realization of a graded Betti table
+
+The exact implementation accepts arbitrary input tables. Statement-level verification of the uniform Macaulay degree cutoff and the simultaneous flag criterion is pending.
+
+[Review copy and research evidence](proof-scope/FORM-20069-479e1694b67cdc9d3dba76a6cae3843ad7ddc3e6.md)
 
 ### FORM-20096 · Solution: A fixed nonnilpotent element in the Fibonacci associative hull
 
