@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21801",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol"],
+  "date": "2026-11-30",
+  "summary": "Resolves the planar convexity-relaxation question in Galántai's Section 7: both Nelder–Mead variants have equal limiting vertex values on every bounded-below upper-semicontinuous quasiconvex objective. A lower-semicontinuous quasiconvex objective with perpetual shrink gives unequal limits.",
+  "payload": {
+    "source_question": "Relaxing the planar convexity hypotheses of Theorems 3 and 4, as asked in Section 7 of Galántai, The Nelder–Mead Simplex Algorithm Is Sixty Years Old.",
+    "claim": "Planar Algorithms 1 and 2 have equal finite limits of their three ordered vertex values for all real-valued bounded-below upper-semicontinuous quasiconvex objectives and every nondegenerate initialization. Lower semicontinuity alone does not suffice.",
+    "reproduction": "Run python3 verify.py in the artifact directory to check the reflection group and the perpetual-shrink example exactly. The written proof establishes the convergence result for arbitrary objectives in the stated class.",
+    "proof": "artifacts/aghilliotti-planar-quasiconvex-nelder-mead/SOLUTION.md",
+    "verifier": "artifacts/aghilliotti-planar-quasiconvex-nelder-mead/verify.py"
+  },
+  "proof_file": "artifacts/aghilliotti-planar-quasiconvex-nelder-mead/SOLUTION.md",
+  "references": [
+    "https://doi.org/10.3390/a17110523",
+    "https://acta.uni-obuda.hu/Galantai_150.pdf"
+  ]
+}
