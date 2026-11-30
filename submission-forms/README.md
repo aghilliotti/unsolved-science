@@ -4,21 +4,25 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (61)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (62)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits) · [Presentation history](https://github.com/aghilliotti/unsolved-science/blob/forms/individual-submissions/submission-forms/presentation-history.jsonl)
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
-## Checked PR forms with full fork CI pending
-
-### FORM-20835 · Solution: Characterize ternary adjacency-kernel bases by false-twin quotients
-
-[Copyable description](FORM-20835-ternary-kernels-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46451180089)
-
 [Other contribution types (1)](ready-to-submit.md#other-contribution-types)
 
 ## Ready to submit
+
+### FORM-20835 · Solution: Characterize ternary adjacency-kernel bases by false-twin quotients
+
+**Points if merged** · 500 (solution)
+
+[PR #1841](https://github.com/Okidoki9903/unsolved-science/pull/1841) specifies Problem 1.2 on the adjacency row space. This result answers the separate Problem 1.1 on ternary bases of the adjacency kernel.
+
+False-twin multiplicities and the quotient Graver basis characterize ternary adjacency-kernel bases. The published Graver bound gives an induced subgraph on at most 2^r(2r+1)^r vertices that preserves the answer at rank r.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20835-twin-kernels?expand=1&title=%5BFORM-20835%5D+Solution%3A+Characterize+ternary+adjacency-kernel+bases+by+false-twin+quotients&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20835%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20835%2Faghilliotti-ternary-kernels.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%2C+Python%0A%0A%23%23%23+Summary%0AFalse-twin+multiplicities+and+the+quotient+Graver+basis+characterize+ternary+adjacency-kernel+bases.+The+published+Graver+bound+gives+an+induced+subgraph+on+at+most+2%5Er%282r%2B1%29%5Er+vertices+that+preserves+the+answer+at+rank+r.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ALean+checks+the+graph+criterion+and+induced+truncation+from+a+primitive+bound.+The+manuscript+applies+that+bound+and+proves+the+degree-three+reduction.+From+the+repository+root+run+%60python+tools%2Flean_check.py+--require-compile+--changed+origin%2Fmain%60.+From+the+artifact+directory+run+%60python+verify.py%60.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20835-ternary-kernels-form.md)
 
 ### FORM-20191 · Reduction: Cubic connected-set growth via a 2-core count
 

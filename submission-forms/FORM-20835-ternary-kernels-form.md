@@ -1,6 +1,6 @@
 # [FORM-20835] Solution: Characterize ternary adjacency-kernel bases by false-twin quotients
 
-The upstream PR-event checks passed locally for fork head `2751268317932caeb2bcc36c15c3d68c3cd27d9d` against `91e56c477e44ed69c5e40ddc14d4a32284a687ff`, including the changed Lean proofs and Lean self-tests. GitHub blocked upstream PR creation with HTTP 403. The additional hosted full-repository Lean scan is still running. [Fork Lean run](https://github.com/aghilliotti/unsolved-science/actions/runs/46451180089)
+Fork head `2751268317932caeb2bcc36c15c3d68c3cd27d9d` passed the merge replay against upstream `bb653bed23b90efa97486365d81412792aebdba9` at 2026-11-30 15:49 UTC.
 
 [PR #1841](https://github.com/Okidoki9903/unsolved-science/pull/1841) specifies Problem 1.2 on the adjacency row space. This result answers the separate Problem 1.1 on ternary bases of the adjacency kernel.
 

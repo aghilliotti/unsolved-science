@@ -251,7 +251,7 @@
     },
     "submit/form-20835-twin-kernels": {
       "head": "2751268317932caeb2bcc36c15c3d68c3cd27d9d",
-      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks and both exact hosted workflows passed."
     },
     "submit/form-20191-cubic-connected-set-reduction": {
       "head": "29c0b0e3eff26b083f6d9a3674a36258ab56761f",
