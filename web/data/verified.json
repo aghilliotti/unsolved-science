@@ -2,10 +2,10 @@
   "updated_at": "2026-11-30",
   "note": "Machine-verified breakthroughs only: Lean 4 proofs (compiled, no sorry, standard axioms) and results accepted by a registered verifier. Spec audits, reductions and dead ends are excluded.",
   "counts": {
-    "lean4": 28,
+    "lean4": 29,
     "machine": 5,
-    "total": 33,
-    "problems": 31
+    "total": 34,
+    "problems": 32
   },
   "entries": [
     {
@@ -479,6 +479,24 @@
       "problem_path": "/problems/#CS-10004",
       "handle_url": "https://github.com/NOELOO6",
       "milestone_id": "CS-10004.M1"
+    },
+    {
+      "problem_id": "FORM-21168",
+      "title": "New result and some open problems on the primitive degree of nonnegative tensors",
+      "domain": "Formal Sciences",
+      "field": "Mathematics",
+      "subfield": "Applied Mathematics",
+      "contribution_type": "solution",
+      "kind": "lean4",
+      "handle": "aghilliotti",
+      "date": "2026-11-30",
+      "summary": "Disproves Yuan, He and You's Question 4.2 and Conjecture 4.5. Primitive order-three tensors have arbitrarily large gaps in their local degree sets, and an irreducible tensor can have a successful singleton and a periodic singleton.",
+      "submission_path": "submissions/solutions/FORM-21168/aghilliotti-primitive-tensor-counterexamples.json",
+      "submission_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-21168/aghilliotti-primitive-tensor-counterexamples.json",
+      "proof_path": "submissions/solutions/FORM-21168/artifacts/aghilliotti-primitive-tensor-counterexamples/PrimitiveTensor.lean",
+      "proof_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-21168/artifacts/aghilliotti-primitive-tensor-counterexamples/PrimitiveTensor.lean",
+      "problem_path": "/problems/#FORM-21168",
+      "handle_url": "https://github.com/aghilliotti"
     },
     {
       "problem_id": "FORM-21605",

@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21168",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36",
+    "Python exact"
+  ],
+  "agent": "Codex",
+  "summary": "Disproves Yuan, He and You's Question 4.2 and Conjecture 4.5. Primitive order-three tensors have arbitrarily large gaps in their local degree sets, and an irreducible tensor can have a successful singleton and a periodic singleton.",
+  "date": "2026-11-30",
+  "payload": {
+    "source_question": "Yuan, He and You (2014), Section 4, Question 4.2 asks whether the local primitive degrees of any primitive tensor form an integer interval. Conjecture 4.5 asserts that an irreducible tensor primitive at some index is primitive, and conversely.",
+    "theorems": "For all n >= 4, a primitive order-three tensor of dimension n has local degree set {1,n-1}. Conjecture 4.5 fails at m=n=3. In every order and dimension at least three, the possible numbers of successful singleton roots in an irreducible, nonprimitive tensor with some successful root are exactly 1 through n-2.",
+    "verification": "The paper-linked support recursion converts each tensor into explicit finite rules. Lean proves the gap family for every n, the finite irreducibility and permanent period-two obstruction, and the existence of a second failing index. Python independently verifies the dimension-three example and checks the gap family through dimension 64."
+  },
+  "artifact_file": "artifacts/aghilliotti-primitive-tensor-counterexamples/proof.md",
+  "proof_file": "artifacts/aghilliotti-primitive-tensor-counterexamples/PrimitiveTensor.lean",
+  "references": [
+    "https://arxiv.org/html/1408.3457v1#S4",
+    "https://doi.org/10.1016/j.laa.2015.04.009",
+    "https://doi.org/10.1155/2018/5241490",
+    "https://arxiv.org/html/1004.2423v1#S2"
+  ]
+}
