@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21022",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol"],
+  "date": "2026-11-30",
+  "summary": "Computes every exact raw moment of the parking-function count on a random rooted labelled tree and on a uniformly random mapping, covering the two versions of the higher-moment question in Srakar and Lackner–Panholzer.",
+  "payload": {
+    "source_question": "Higher moments, Srakar Section 3 item (7) for rooted labelled trees and the cited Lackner–Panholzer Section 5 item (2) for mappings.",
+    "claim": "Multiclass overflow yields exact tree and mapping generating functions and finite integer recurrences. For fixed moment order d, the recurrences use O_d(N^(2d+2)) and O_d(N^(2d+3)) arithmetic operations, respectively, with O_d(N^(d+1)) integer storage and O_d(N log(N+1)) bits per integer. These are finite-n claims.",
+    "reproduction": "Run python3 verify.py in the artifact directory. It compares the first three moments against direct parking on all rooted labelled trees and mappings of orders 1 through 4 and prints both second-moment tables.",
+    "proof": "artifacts/aghilliotti-exact-parking-moments/SOLUTION.md",
+    "verifier": "artifacts/aghilliotti-exact-parking-moments/verify.py"
+  },
+  "proof_file": "artifacts/aghilliotti-exact-parking-moments/SOLUTION.md",
+  "references": [
+    "https://arxiv.org/abs/2505.15826v1",
+    "https://doi.org/10.1016/j.jcta.2016.03.001",
+    "https://marielouise.lackner.xyz/mappingparking_preprint.pdf"
+  ]
+}
