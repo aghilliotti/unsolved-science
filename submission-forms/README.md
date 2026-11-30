@@ -4,7 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (45)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (46)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
@@ -17,6 +17,16 @@ Use the ready-to-submit table for current forms. Earlier links for held entries 
 Disproves Lezama's §4.3 Problem 4 over every field. An indecomposable connected semi-graded Artin–Schelter regular algebra of GK and left global dimension two has a nonzero augmentation quotient, zero divisors, and an infinite strict chain of left ideals.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20308-triangular-sas?expand=1&title=%5BFORM-20308%5D+Solution%3A+A+non-Noetherian+semi-graded+Artin%E2%80%93Schelter+regular+algebra&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20308%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20308%2Faghilliotti-triangular-sas.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ADisproves+Lezama%27s+%C2%A74.3+Problem+4+over+every+field.+An+indecomposable+connected+semi-graded+Artin%E2%80%93Schelter+regular+algebra+of+GK+and+left+global+dimension+two+has+a+nonzero+augmentation+quotient%2C+zero+divisors%2C+and+an+infinite+strict+chain+of+left+ideals.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20308%2Fartifacts%2Faghilliotti-triangular-sas%2FSASCandidates.lean%60.+Pinned+Lean+checks+the+exact+triangular+algebra%2C+ideal+chain%2C+idempotents+and+dual+Koszul+exactness.+The+manuscript+proves+semi-grading%2C+growth+and+global+dimension.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20308-triangular-sas-form.md)
+
+### ARXC-30006 · Solution: Prove a uniform cutoff for Costas dot addition
+
+**Points if merged** · 500 (solution)
+
+[PR #659](https://github.com/Okidoki9903/unsolved-science/pull/659) is a collection and classification spec audit. This result answers Drakakis’s finite-cutoff question in Problem 11.
+
+All five Costas dot-addition constructions in Drakakis's Section 3.2.2 fail over fields of size at least 2^100. This answers the finite-cutoff question in Problem 11, uniformly over primitive elements, phases, and insertion offsets.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxc-30006-costas-dot-addition-cutoff?expand=1&title=%5BARXC-30006%5D+Solution%3A+Prove+a+uniform+cutoff+for+Costas+dot+addition&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXC-30006%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXC-30006%2Faghilliotti-costas-dot-addition-cutoff.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+3%2C+Lean+4%0A%0A%23%23%23+Summary%0AAll+five+Costas+dot-addition+constructions+in+Drakakis%27s+Section+3.2.2+fail+over+fields+of+size+at+least+2%5E100.+This+answers+the+finite-cutoff+question+in+Problem+11%2C+uniformly+over+primitive+elements%2C+phases%2C+and+insertion+offsets.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Section+5.2+Problem+11+of+arXiv%3A1102.5727v1.+Read+SOLUTION.md+for+the+all-field+proof+using+Fu%E2%80%93Wan+Thms+4.5%E2%80%934.6.+Python+replays+6%2C728+finite+candidates.+Lean+checks+field+identities+and+intervals.+Merged+%23659+is+a+separate+spec+audit.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](ARXC-30006-costas-dot-addition-cutoff-form.md)
 
 ### FORM-20299 · Solution: Vanishing Berezin transforms can have nonvanishing weighted coefficients
 
@@ -49,6 +59,8 @@ Proves all four signs conjectured in Problem 3 for the partition power-product c
 ### FORM-21879 · Solution: Compact Q-groups and the pro-2 Fitting quotient
 
 **Points if merged** · 500 (solution)
+
+[PR #2046](https://github.com/Okidoki9903/unsolved-science/pull/2046) proposes archiving the generic catalog entry. It is pending upstream and leaves the stated compact Q-group result untouched.
 
 Answers Russo's Problem 4. Every compact Q-group of exponent p^e is finite nilpotent, with order at most p^(2e) and a trivial Fitting quotient. For the extension in Problem 4(ii), the same breadth bounds imply solvability, but a pro-2 glide-reflection example has Fitting quotient C2 x C2.
 
@@ -149,6 +161,8 @@ Solves Surgailis’s Problem 1. The regular Euclidean fractional walk kernel is 
 ### FORM-20430 · Solution: Closure of Seddik's adjoint norm comparison
 
 **Points if merged** · 500 (solution)
+
+[PR #2030](https://github.com/Okidoki9903/unsolved-science/pull/2030) proposes archiving the generic catalog entry. It is pending upstream and leaves Equation (20) untouched.
 
 Classifies Seddik's Problem 3, equation (20). The inequality holds for every bounded test operator exactly when the invertible operator is a nonzero complex scalar multiple of a unitary or self-adjoint operator.
 
@@ -818,11 +832,27 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
+### FORM-20777 · Solution: Compact perturbations of D-symmetric operators are not norm closed
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46416528912) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46416534722).
+
+Answers the norm-closure question negatively. The zero-first-weight limit of infinite-multiplicity D-symmetric shifts has an adjoint-derivation block that no compact perturbation can remove. An additional square-zero partial isometry has exact distance 1/2 from the set.
+
+### FORM-20489 · Solution: Six-point quasi-contraction with no fixed point
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46416455940) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46416460619).
+
+Six points and two-element images refute §2 at coefficient 4/5. Lean proves the exact five-term all-pairs Hausdorff statement fails.
+
 ### FORM-20714 · Solution: Realize every density for highly sparse sets
 
 **Points if merged** · 500 (solution)
 
-**Fork verification needs repair.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46415137818) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46415143152).
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46415143152).
 
 Answers Chu's revised Question 2.1. For every nonempty highly sparse B and every α in [0,1], some A+B has asymptotic density α.
 
@@ -830,19 +860,9 @@ Answers Chu's revised Question 2.1. For every nonempty highly sparse B and every
 
 **Points if merged** · 500 (solution)
 
-**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46415045907) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46415051064).
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46415051064).
 
 Answers Ye and Wang, p. 4 Problems 1 and 2. A graph admits distinct integral sum labels exactly when some edge-witness choice makes each collision and nonedge form increase the rational edge-row rank.
-
-### ARXC-30006 · Solution: Prove a uniform cutoff for Costas dot addition
-
-**Points if merged** · 500 (solution)
-
-[PR #659](https://github.com/Okidoki9903/unsolved-science/pull/659) is a collection and classification spec audit. This result answers Drakakis’s finite-cutoff question in Problem 11.
-
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46414433102).
-
-All five Costas dot-addition constructions in Drakakis's Section 3.2.2 fail over fields of size at least 2^100. This answers the finite-cutoff question in Problem 11, uniformly over primitive elements, phases, and insertion offsets.
 
 ## Open
 

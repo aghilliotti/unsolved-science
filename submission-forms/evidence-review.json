@@ -196,6 +196,14 @@
     "submit/form-20714-sparse-complements": {
       "head": "25c86a6d39b0ffb9109dab2da22e5f575584b912",
       "basis": "The full literal revised Chu Question 2.1 general result is kernel-checked on Lean; independent manuscript and source scope review passed."
+    },
+    "submit/form-20489-small-quasi-contraction": {
+      "head": "73f67979a1bfa823524de7d3ec3e7a8edc27aeb3",
+      "basis": "A complete finite counterexample to the printed quasi-contraction question, independently replayed on all 216 triples and 15 pairs, with exact Lean evidence and later cyclic example credited."
+    },
+    "submit/form-20777-compact-perturbations-of-d-symmetric-operators": {
+      "head": "3c01a07a5798c19d397dc69b8518be98f64dcff3",
+      "basis": "Peer-cleared exact operator result and source limits. Kernel certificates and manuscript cover the stated content with their scopes distinguished."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
