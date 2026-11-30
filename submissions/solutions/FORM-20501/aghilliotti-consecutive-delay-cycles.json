@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20501",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0",
+    "Mathlib 4.36.0"
+  ],
+  "date": "2026-11-30",
+  "summary": "Proves Conjecture 2 for all consecutive delay lengths. At k=3 the equilibrium attracts every solution exactly when alpha is at most two. Above two, all nonconstant limiting cycles have prime period six and form one analytic family.",
+  "proof_file": "artifacts/aghilliotti-consecutive-delay-cycles/PROOF.md",
+  "payload": {
+    "source_scope": "Ladas, Lugo and Palladino, Open Problems and Conjectures on Rational Systems in Three Dimensions, §2, Conjecture 2, p.313.",
+    "method": "Apply exact cyclic coordinate minimization to a symmetric weighted residue energy. This extends Zeraoulia's two-delay proof of the distinct Conjecture 3. A paired linear system classifies the period-six solutions.",
+    "result": "Every positive trajectory approaches one periodic solution with period dividing k+3. At k=3, alpha=2 is the exact threshold. Above it, the positive six-periodic family is parameterized by an analytic closed curve.",
+    "verification_scope": "PROOF.md proves global convergence by the analytic descent theorem and the geometry and prime periods of the cycles. Cycles.lean checks delay reflection, the finite energy increment, and the exact existence threshold for nonconstant positive six-phase recurrence solutions using the paired system equivalence."
+  },
+  "references": [
+    "https://doi.org/10.5644/SJM.08.2.11",
+    "https://sjm.ba/index.php/sjm/article/download/267/265/268#page=3",
+    "https://www.preprints.org/manuscript/202611.0986",
+    "https://doi.org/10.1007/s10107-011-0484-9"
+  ],
+  "artifact_file": "artifacts/aghilliotti-consecutive-delay-cycles/PROOF.md"
+}
