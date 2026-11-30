@@ -4,7 +4,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (12)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (13)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -17,10 +17,6 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 ### FORM-21845 · Solution: A nontrivial analytic deformation of the resolved conifold
 
 [Copyable description](FORM-21845-w1-radial-deformation-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46492350989)
-
-### FORM-20781 · Solution: Compute the sharp order-index across noncommutative inclines
-
-[Copyable description](FORM-20781-sharp-noncommutative-order-index-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46489948037)
 
 ## Recently submitted upstream
 
@@ -89,6 +85,14 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
 ## Ready for Dot
+
+### FORM-20781 · Solution: Compute the sharp order-index across noncommutative inclines
+
+**Points if merged** · 500 (solution)
+
+Answers Han–Li §5. The maximum order-index across unital noncommutative inclines is exactly n(n−1) for n≥2. Lean checks both the universal bound and an attaining incline.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20781-sharp-order-index?expand=1&title=%5BFORM-20781%5D+Solution%3A+Compute+the+sharp+order-index+across+noncommutative+inclines&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20781%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20781%2Faghilliotti-sharp-noncommutative-order-index.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Python+3%2C+C%2B%2B20%0A%0A%23%23%23+Summary%0AAnswers+Han%E2%80%93Li+%C2%A75.+The+maximum+order-index+across+unital+noncommutative+inclines+is+exactly+n%28n%E2%88%921%29+for+n%E2%89%A52.+Lean+checks+both+the+universal+bound+and+an+attaining+incline.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AMerged+%231145+audits+the+commutative+baseline.+Lean+checks+the+exact+extremum+across+carriers.+Run+%60python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20781%2Fartifacts%2Faghilliotti-sharp-noncommutative-order-index%2FProof.lean%60.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20781-sharp-noncommutative-order-index-form.md)
 
 ### FORM-20925 · Solution: The four F-smooth primitive triples are complete
 
