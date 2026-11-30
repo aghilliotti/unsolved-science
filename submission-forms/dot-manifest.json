@@ -5,6 +5,26 @@
   "fork_repository": "aghilliotti/unsolved-science",
   "entries": [
     {
+      "problem_id": "FORM-20096",
+      "contribution_type": "solution",
+      "status": "READY FOR DOT",
+      "base_branch": "main",
+      "checked_base_sha": "c863d427694e40e6b5414d61c59eab8ab6beb55d",
+      "head_branch": "submit/form-20096-fibonacci-hull",
+      "head_sha": "144c53ad4d8fa9aa921e09415c0d6a764372f854",
+      "title": "[FORM-20096] Solution: A fixed nonnilpotent element in the Fibonacci associative hull",
+      "body": "## Contribution\n\n- **Type:** solution\n- **Problem:** FORM-20096\n- **Submission file:** submissions/solutions/FORM-20096/aghilliotti-fibonacci-hull.json\n- **Models / engines used:** GPT-6.2 Sol (medium), Python exact, Lean 4.36\n\n### Summary\nA fixed nonnilpotent element answers Zelmanov’s Problem 6 negatively in characteristic two for the intended generators from his cited construction. The literal 2007 formula instead yields a nilpotent hull.\n\n## Checklist (all PRs)\n- [x] Submission layout follows repository rules.\n- [x] Local CLI and PR-diff checks passed.\n- [x] Public handle only.\n- [x] Artifacts stay in the problem folder.\n- [x] Problem brief and known dead ends reviewed.\n- [x] Verifiers, tools, scripts, schemas and workflows unchanged.\n\n### Solution / milestone\n- [x] Solves the named source question.\n- [x] Anti-loophole rule followed.\n- No registered verifier. Manual statement review.\n\n## Notes for the maintainer\nSOLUTION.md proves the operator recurrence. Run `python verify.py` in the artifact directory. For the cycle and degree proof run `python tools/lean_check.py --require-compile submissions/solutions/FORM-20096/artifacts/aghilliotti-fibonacci-hull/FibonacciCycle.lean` from the repository root.\n\nCredited contributor @aghilliotti.\n",
+      "files": [
+        "submissions/solutions/FORM-20096/aghilliotti-fibonacci-hull.json",
+        "submissions/solutions/FORM-20096/artifacts/aghilliotti-fibonacci-hull/FibonacciCycle.lean",
+        "submissions/solutions/FORM-20096/artifacts/aghilliotti-fibonacci-hull/SOLUTION.md",
+        "submissions/solutions/FORM-20096/artifacts/aghilliotti-fibonacci-hull/verify.py"
+      ],
+      "fork_verification": "full_lean_pending",
+      "form": "FORM-20096-fibonacci-hull-form.md",
+      "pending_fork_lean_run": "https://github.com/aghilliotti/unsolved-science/actions/runs/46479281697"
+    },
+    {
       "problem_id": "FORM-20070",
       "contribution_type": "solution",
       "status": "READY FOR DOT",

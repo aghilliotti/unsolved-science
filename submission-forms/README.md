@@ -12,6 +12,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-20096 · Solution: A fixed nonnilpotent element in the Fibonacci associative hull
+
+[Copyable description](FORM-20096-fibonacci-hull-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46479281697)
+
 ### FORM-20070 · Solution: Global and Nash equilibrium of the quartic Freud energy
 
 [Copyable description](FORM-20070-freud-global-equilibrium-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46477374191)
