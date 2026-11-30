@@ -16,6 +16,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-21762 · Solution: Real ℓ₂ answers Gabriyelyan’s Problem 2.10 negatively
+
+[Copyable description](FORM-21762-banach-null-sequence-torus-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46516225604)
+
 ### FORM-20580 · Solution: Show Ulm invariants cannot determine discrimination
 
 [Copyable description](FORM-20580-discrimination-ulm-invariants-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46518000710)
@@ -31,10 +35,6 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 ### FORM-21805 · Solution: Borel classification of the structurally stable saturation
 
 [Copyable description](FORM-21805-borel-stable-saturation-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46516711930)
-
-### FORM-21762 · Solution: Real ℓ₂ answers Gabriyelyan’s Problem 2.10 negatively
-
-[Copyable description](FORM-21762-banach-null-sequence-torus-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46516225604)
 
 ### FORM-21880 · Solution: Exact criteria for ordered Clifford lifting
 
