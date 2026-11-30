@@ -360,6 +360,10 @@
     "submit/form-21880-clifford-lifting": {
       "head": "fbc73469fff92c4e724742b7e6853646d913a24f",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-20711-exceptional-area": {
+      "head": "425f5b6afeedd2b24c0c204018e265505cf0e905",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",
