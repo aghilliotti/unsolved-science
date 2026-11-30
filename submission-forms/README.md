@@ -4,7 +4,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (23)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (25)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
@@ -27,6 +27,26 @@ Two distinct 33-arcs of the same fixed exponent-four projective type share a six
 Answers both parts of Hazra's Open Question 2.3 negatively. A Bochner tube at infinity in C³ with a round-ball tube type has an infinite envelope fiber.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20985-bochner-tube-infinity?expand=1&title=%5BFORM-20985%5D+Solution%3A+An+infinite+envelope+fiber+for+a+Bochner+tube+at+infinity&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20985%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20985%2Faghilliotti-bochner-tube-infinity.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AAnswers+both+parts+of+Hazra%27s+Open+Question+2.3+negatively.+A+Bochner+tube+at+infinity+in+C%C2%B3+with+a+round-ball+tube+type+has+an+infinite+envelope+fiber.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20985%2Fartifacts%2Faghilliotti-bochner-tube-infinity%2FTubeGeometry.lean%60.+Written+proof+with+auxiliary+Lean+geometry%2Flogarithm+patch+and+fiber-injection+checks.+Uses+Hazra%E2%80%93Porten+Lemma+2.3+for+the+bounded+seed+and+Nemirovskii%E2%80%93Shafikov+Lemma+2.1+for+map+extension.+Source+permits+n%E2%89%A52+and+the+witness+is+in+C%C2%B3.+%231860+is+an+open+spec+audit+of+Q2.3.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20985-bochner-tube-infinity-form.md)
+
+### FORM-20705 · Solution: Principal-block test for the separating dual cones
+
+**Points if merged** · 500 (solution)
+
+[PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) audits the separate primal membership test in Problem 1. This result answers Problems 2 and 3 on the dual and moments.
+
+An exact principal-block description of the separating dual cones and their homogeneous moment interpretation.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20705-toric-dual-block-test?expand=1&title=%5BFORM-20705%5D+Solution%3A+Principal-block+test+for+the+separating+dual+cones&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20705%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20705%2Faghilliotti-toric-dual-block-test.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0AAn+exact+principal-block+description+of+the+separating+dual+cones+and+their+homogeneous+moment+interpretation.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20705%2Fartifacts%2Faghilliotti-toric-dual-block-test%2FCylinder.lean%60.+Source+%C2%A73.2+Open+Problems+2%E2%80%933.+Lean+checks+the+full+PSD+plus+toric-core+atom+equivalence+for+finite+cylinders.+The+manuscript+derives+the+dual+test+and+sharp+atom+count.+Exact+Python+replays+the+ternary+sextic+example.+%231840+audits+distinct+Problem+1.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20705-toric-dual-block-test-form.md)
+
+### FORM-20199 · Solution: Characterize testing sets for the directional index
+
+**Points if merged** · 500 (solution)
+
+[PR #1803](https://github.com/Okidoki9903/unsolved-science/pull/1803) audits the separate Problem 6. This result gives the sharp testing-set criterion in Problem 12.
+
+Solves Bandura and Skaskiv’s Problem 12. A set determines every entire function’s directional L-index for every positive continuous weight exactly when its union of direction lines is dense.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20199-directional-index-testing-sets?expand=1&title=%5BFORM-20199%5D+Solution%3A+Characterize+testing+sets+for+the+directional+index&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20199%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20199%2Faghilliotti-directional-index-testing-sets.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0ABandura-Skaskiv+Problem+12.+Universal+exact+sampling+of+the+directional+L-index+holds+exactly+when+the+tested+direction+lines+have+dense+union.+A+missed+open+set+allows+a+positive+continuous+weight+with+sampled+index+zero+and+global+index+one.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20199%2Fartifacts%2Faghilliotti-directional-index-testing-sets%2FDirectionalIndex.lean%60.+Lean+checks+exact+equality+of+finite+bounds+using+the+actual+slice+derivatives+and+the+finite+index+gap.+The+2008+sufficiency+is+credited.+%231803+audits+separate+Problem+6.+Manual+statement+review+applies.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20199-directional-index-testing-sets-form.md)
 
 ### FORM-21959 · Solution: Sharp fractional-integral ratio conditions
 
@@ -610,6 +630,14 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
+### FORM-20986 · Solution: The sixth-power zeta-tail floor for every index
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46399556828).
+
+Proves Xu–Zhang–Chen’s sixth-power reciprocal zeta-tail floor formula for every positive index. The uncorrected polynomial first stabilizes at 782.
+
 ### FORM-20133 · Solution: Disprove the fuzzy partition integer-ratio conjecture
 
 **Points if merged** · 500 (solution)
@@ -617,26 +645,6 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 **Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46398064403).
 
 Disproves Problem 7.1. A continuous normal generating kernel satisfies integral symmetry (5) and gives a generalized uniform fuzzy partition with nonintegral bandwidth-to-shift ratio 3/2.
-
-### FORM-20705 · Solution: Principal-block test for the separating dual cones
-
-**Points if merged** · 500 (solution)
-
-[PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) audits the separate primal membership test in Problem 1. This result answers Problems 2 and 3 on the dual and moments.
-
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46397870144).
-
-An exact principal-block description of the separating dual cones and their homogeneous moment interpretation.
-
-### FORM-20199 · Solution: Characterize testing sets for the directional index
-
-**Points if merged** · 500 (solution)
-
-[PR #1803](https://github.com/Okidoki9903/unsolved-science/pull/1803) audits the separate Problem 6. This result gives the sharp testing-set criterion in Problem 12.
-
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46397653760).
-
-Solves Bandura and Skaskiv’s Problem 12. A set determines every entire function’s directional L-index for every positive continuous weight exactly when its union of direction lines is dense.
 
 ## Open
 

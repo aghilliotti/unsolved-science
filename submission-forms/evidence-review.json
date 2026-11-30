@@ -108,6 +108,14 @@
     "submit/form-20090-two-segre-arc-extensions": {
       "head": "3fcb69f6438de1837ba567cd873bc1ebac868e25",
       "basis": "Full exact finite-field verification of two distinct 33-arcs with same fixed exponent-four type and shared six-arc in PG(3,32); independently verified source and witness."
+    },
+    "submit/form-20986-sixth-power-zeta-tail": {
+      "head": "98d547a6ae90a154aad6d8f30c3f43bac5ea8d71",
+      "basis": "Full Lean floor formula for all positive indices and exact onset n=782; independently checked argument, source scope, priority and 812 exact tests."
+    },
+    "submit/form-20215-laurent-lfed": {
+      "head": "683c13f56e95bd51fad30248688c0a3bd4263ff6",
+      "basis": "Full exact Lean counterexamples to both LFED Conjecture 1.5 map classes with mathematical/source/priority review. Liu Theorem 3.1 credited explicitly and distinguished."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
