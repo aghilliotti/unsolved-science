@@ -228,6 +228,10 @@
     "submit/form-21832-conifold-cohomology": {
       "head": "a435f2c1483830ff46253964796b6d69e3868e39",
       "basis": "Independently reviewed full Q22 cohomology-rank formula; exact supporting Lean and current repository replay pass, with earlier dissertation model and examples credited."
+    },
+    "submit/form-20778-hardy-spectral-boundary": {
+      "head": "be1a2823eabc35c4a92a25a322756395687380d2",
+      "basis": "Revised exact rational-pole and VMOA counterexample certificate. Earlier indirect generic disproof is credited; scope is the explicit sufficiency class for this witness."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
