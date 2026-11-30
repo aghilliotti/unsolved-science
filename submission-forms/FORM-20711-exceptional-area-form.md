@@ -2,7 +2,7 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-The upstream PR-event checks passed locally for fork head `425f5b6afeedd2b24c0c204018e265505cf0e905` against `6a5cde34f0385f11950df97b248020067cdaca9d`, including the changed Lean proofs and Lean self-tests. Dot handles final review and opening. The additional hosted full-repository Lean scan is still running. [Fork Lean run](https://github.com/aghilliotti/unsolved-science/actions/runs/46509689585)
+Fork head `425f5b6afeedd2b24c0c204018e265505cf0e905` passed the merge replay against upstream `6a5cde34f0385f11950df97b248020067cdaca9d` at 2026-11-30 20:46 UTC.
 
 [PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) audits the separate Question 1. This result disproves Conjecture 2 on whole-plane exceptional area.
 

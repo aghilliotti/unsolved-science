@@ -4,7 +4,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (26)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (27)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -33,10 +33,6 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 ### FORM-22048 · Solution: Classify the most irregular connected graph at every order
 
 [Copyable description](FORM-22048-all-order-pineapple-irregularity-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46510674193)
-
-### FORM-20711 · Solution: Conjecture 2: exceptional area grows superlinearly
-
-[Copyable description](FORM-20711-exceptional-area-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46509689585)
 
 ### FORM-21880 · Solution: Exact criteria for ordered Clifford lifting
 
@@ -109,6 +105,16 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
 ## Ready for Dot
+
+### FORM-20711 · Solution: Conjecture 2: exceptional area grows superlinearly
+
+**Points if merged** · 500 (solution)
+
+[PR #1840](https://github.com/Okidoki9903/unsolved-science/pull/1840) audits the separate Question 1. This result disproves Conjecture 2 on whole-plane exceptional area.
+
+Conjecture 2 is false. For cubic coordinate gaps and the series 1 + exp(z1), every exceptional set for the whole-plane Erdős–Macintyre relation has area divided by r tending to infinity.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20711-exceptional-area?expand=1&title=%5BFORM-20711%5D+Solution%3A+Conjecture+2%3A+exceptional+area+grows+superlinearly&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20711%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20711%2Faghilliotti-exceptional-area.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AConjecture+2+is+false.+For+cubic+coordinate+gaps+and+the+series+1+%2B+exp%28z1%29%2C+every+exceptional+set+for+the+whole-plane+Erd%C5%91s%E2%80%93Macintyre+relation+has+area+divided+by+r+tending+to+infinity.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20711%2Fartifacts%2Faghilliotti-exceptional-area%2FExceptionalSlabs.lean%60.+Lean+verifies+the+two-term+witness+and+forced+strip+area.+The+manuscript+adds+full+support+and+all+dimensions.+%231840+addresses+Question+1.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20711-exceptional-area-form.md)
 
 ### FORM-20080 · Solution: Open Problem 4.8.1: exact reciprocal-delay basins
 
