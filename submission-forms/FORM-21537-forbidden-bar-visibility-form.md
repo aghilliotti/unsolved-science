@@ -1,6 +1,6 @@
 # [FORM-21537] Solution: An induced obstruction for every bar visibility parameter
 
-**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46384078067) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46384082969).
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46384082969).
 
 [PR #1850](https://github.com/Okidoki9903/unsolved-science/pull/1850) specifies point-visibility coloring Open Problem 4. This result answers bar-visibility Open Problem 20 and the two originating induced-obstruction questions.
 
