@@ -6,7 +6,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (19)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (20)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -35,10 +35,6 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 ### FORM-20580 · Solution: Show Ulm invariants cannot determine discrimination
 
 [Copyable description](FORM-20580-discrimination-ulm-invariants-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46502368519)
-
-### FORM-20125 · Solution: No uniform stopping time in a proper affine attracting basin
-
-[Copyable description](FORM-20125-thick-attracting-basin-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46500900408)
 
 ## Recently submitted upstream
 
@@ -107,6 +103,16 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
 ## Ready for Dot
+
+### FORM-20125 · Solution: No uniform stopping time in a proper affine attracting basin
+
+**Points if merged** · 500 (solution)
+
+[PR #1151](https://github.com/Okidoki9903/unsolved-science/pull/1151) audits the paper-level catalog entry. This result disproves the uniform bound in the affine setting of Question 2.14.
+
+Fornæss–Sibony Question 2.14 has no uniform bound in its affine setting. A quadratic polynomial automorphism of C³ has a proper attracting basin with nonempty boundary and arbitrarily long orbit segments whose Euclidean distances from both the boundary and the attracting point exceed 1/8.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20125-thick-attracting-basin?expand=1&title=%5BFORM-20125%5D+Solution%3A+No+uniform+stopping+time+in+a+proper+affine+attracting+basin&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20125%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20125%2Faghilliotti-thick-attracting-basin.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AForn%C3%A6ss%E2%80%93Sibony+Question+2.14+has+no+uniform+bound+in+its+affine+setting.+A+quadratic+polynomial+automorphism+of+C%C2%B3+has+a+proper+attracting+basin+with+nonempty+boundary+and+arbitrarily+long+orbit+segments+whose+Euclidean+distances+from+both+the+boundary+and+the+attracting+point+exceed+1%2F8.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFor+Question+2.14+the+Lean+theorem+certifies+the+two+strict+Euclidean+distances+to+the+fixed+point+and+actual+basin+frontier+at+%CE%B4%3D1%2F8.+The+example+extends+the+source%27s+H%C3%A9non+form.+From+root+run+%60python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20125%2Fartifacts%2Faghilliotti-thick-attracting-basin%2FThickBasin.lean%60.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20125-thick-attracting-basin-form.md)
 
 ### FORM-21159 · Solution: Lee Problem 4: exact minimum Potapov degree
 
