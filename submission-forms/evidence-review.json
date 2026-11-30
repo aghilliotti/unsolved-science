@@ -4,6 +4,18 @@
     "submit/form-21135-chebyshev-orthogonality": {
       "head": "68eb000162b1e146a8a8e705dde9d4fc960c9a56",
       "basis": "Lean proves all norm axioms, unique monic minimizers in every degree and the compact-probability orthogonality impossibility in the recorded Problem 5.3 answer."
+    },
+    "submit/form-21075-mh-group-small-orders-reviewed": {
+      "head": "9c7c15471406ec4c057ea6aeb7a7cfe69e41f3ed",
+      "basis": "The finite C8, C9 and other named game cases are proved by the Lean game-force recursion and exact exhaustive enumerators. The census was independently replayed. The general unbounded source questions remain open."
+    },
+    "submit/form-21111-spectral-convergence-domains": {
+      "head": "55583f33d06e0dfd70b382b8f30eced0e39322c6",
+      "basis": "The Lean counterexample is an actual smooth polynomial on the plane and proves the fixed-point spectrum, strict radius decrease and infinitely many failed adjacent convergence-domain inclusions in Problem 2.4."
+    },
+    "submit/arxc-30042-rook-diagonal-recurrences": {
+      "head": "11d0389bfa712680aa4554280fcdb80b83fc98cc",
+      "basis": "The nine complete recurrence identities hold for all indices by exact integer polynomial row certificates and degree bounds. Source coefficients and the initial index were checked independently."
     }
   },
   "notice": "Submission forms are on hold while evidence is reviewed against each problem's verification criteria. Earlier direct links are stale. Use only forms listed on the current ready-to-submit page."

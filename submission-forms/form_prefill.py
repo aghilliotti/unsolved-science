@@ -10,6 +10,7 @@ FORK = "aghilliotti/unsolved-science"
 FORK_OWNER, FORK_REPOSITORY = FORK.split("/")
 SOLUTIONS = {"solution", "milestone"}
 MAX_PRIMARY_URL = 1900
+NO_VERIFIER_LINE = "- No registered verifier. Manual statement review."
 
 CHECK_SECTION = {
     "solution": "Solution / milestone",
@@ -91,6 +92,9 @@ def render_form(template, path, entry, report, notes, reviewed_source, *, files=
         if report.get("verifier_report") is not None:
             specific.append((verified, "Registered verifier accepts the input."))
 
+    verifier_status = ([NO_VERIFIER_LINE] if kind in SOLUTIONS and
+                       report.get("verifier_report") is None else [])
+
     def checkboxes(checks):
         return [f"- [{'x' if checked else ' '}] {message}" for checked, message in checks]
 
@@ -105,7 +109,7 @@ def render_form(template, path, entry, report, notes, reviewed_source, *, files=
         f"- **Models / engines used:** {models}", "",
         "### Summary", (summary or entry.get("summary") or entry["approach"]).strip(), "",
         "## Checklist (all PRs)", *checkboxes(common), "",
-        f"### {CHECK_SECTION[kind]}", *checkboxes(specific), "",
+        f"### {CHECK_SECTION[kind]}", *checkboxes(specific), *verifier_status, "",
         "## Notes for the maintainer", notes, "",
         f"Credited contributor @{entry['github_handle']}.", "",
     ])

@@ -4,9 +4,17 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Submission forms are on hold while evidence is reviewed against each problem's verification criteria. Earlier direct links are stale. Use only forms listed on the current ready-to-submit page.
 
-[Ready-to-submit table (1)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (4)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 ## Ready to submit
+
+### FORM-21075 · Solution: Abobala’s cyclic MH games of orders eight and nine have no forcing winner
+
+**Points if merged** · 500 (solution)
+
+Refutes Abobala's assertion that C8 is an MH group and settles the undecided C9 game. Neither group has a forcing winner. Also resolves all four named order-eight examples and classifies all groups through order ten.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21075-mh-group-small-orders-reviewed?expand=1&title=%5BFORM-21075%5D+Solution%3A+Abobala%E2%80%99s+cyclic+MH+games+of+orders+eight+and+nine+have+no+forcing+winner&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21075%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21075%2Faghilliotti-mh-group-small-orders.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Python+exact%2C+C%2B%2B20+exact+enumeration%0A%0A%23%23%23+Summary%0ARefutes+Abobala%27s+assertion+that+C8+is+an+MH+group+and+settles+the+undecided+C9+game.+Neither+group+has+a+forcing+winner.+Also+resolves+all+four+named+order-eight+examples+and+classifies+all+groups+through+order+ten.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+verify.py%60+and+the+independent+C%2B%2B20+census+in+the+artifact+directory.+Lean+checks+the+quantified+recurrence+and+named+order-eight+and+order-nine+games.+Both+tie+rules+agree.+The+general+unbounded+Problems+1+and+2+remain+open.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21075-mh-group-small-orders-form.md)
 
 ### FORM-21135 · Solution: Chebyshev polynomials with no compact orthogonality measure in Problem 5.3
 
@@ -16,7 +24,25 @@ Submission forms are on hold while evidence is reviewed against each problem's v
 
 Answers Problem 5.3 negatively. An explicit coefficient norm has unique monic Chebyshev polynomials in every degree, yet no compactly supported probability measure makes even the positive-degree minimizers pairwise orthogonal.
 
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21135-chebyshev-orthogonality?expand=1&title=%5BFORM-21135%5D+Solution%3A+Chebyshev+polynomials+with+no+compact+orthogonality+measure+in+Problem+5.3&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21135%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21135%2Faghilliotti-chebyshev-orthogonality.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36%0A%0A%23%23%23+Summary%0AAnswers+Problem+5.3+negatively.+An+explicit+coefficient+norm+has+unique+monic+Chebyshev+polynomials+in+every+degree%2C+yet+no+compactly+supported+probability+measure+makes+even+the+positive-degree+minimizers+pairwise+orthogonal.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21135%2Fartifacts%2Faghilliotti-chebyshev-orthogonality%2FCounterexample.lean%60.+Lean+checks+the+norm%2C+unique+minimizers%2C+and+failure+of+orthogonality+for+every+compact+probability+measure.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21135-chebyshev-orthogonality-form.md)
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21135-chebyshev-orthogonality?expand=1&title=%5BFORM-21135%5D+Solution%3A+Chebyshev+polynomials+with+no+compact+orthogonality+measure+in+Problem+5.3&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21135%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21135%2Faghilliotti-chebyshev-orthogonality.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36%0A%0A%23%23%23+Summary%0AAnswers+Problem+5.3+negatively.+An+explicit+coefficient+norm+has+unique+monic+Chebyshev+polynomials+in+every+degree%2C+yet+no+compactly+supported+probability+measure+makes+even+the+positive-degree+minimizers+pairwise+orthogonal.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21135%2Fartifacts%2Faghilliotti-chebyshev-orthogonality%2FCounterexample.lean%60.+Lean+checks+the+norm%2C+unique+minimizers%2C+and+failure+of+orthogonality+for+every+compact+probability+measure.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21135-chebyshev-orthogonality-form.md)
+
+### FORM-21111 · Solution: Planar polynomial disproves eventual spectral convergence domain inclusion in Problem 2.4
+
+**Points if merged** · 500 (solution)
+
+Answers Berinde–Mărușter–Rus Problem 2.4 negatively. A planar polynomial has a fixed point with strictly decreasing spectral radii of the iterate derivatives, while a point on a two-cycle belongs to every odd convergence domain and to no even one.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21111-spectral-convergence-domains?expand=1&title=%5BFORM-21111%5D+Solution%3A+Planar+polynomial+disproves+eventual+spectral+convergence+domain+inclusion+in+Problem+2.4&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21111%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21111%2Faghilliotti-spectral-convergence-domains.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0AAnswers+Berinde%E2%80%93M%C4%83ru%C8%99ter%E2%80%93Rus+Problem+2.4+negatively.+A+planar+polynomial+has+a+fixed+point+with+strictly+decreasing+spectral+radii+of+the+iterate+derivatives%2C+while+a+point+on+a+two-cycle+belongs+to+every+odd+convergence+domain+and+to+no+even+one.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Python+checks+16+exact+odd-even+pairs.+Lean+proves+the+counterexample+for+every+iterate.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21111-spectral-convergence-domains-form.md)
+
+### ARXC-30042 · Solution: Problem 17: prove all nine rook-walk diagonal recurrences
+
+**Points if merged** · 500 (solution)
+
+[PR #998](https://github.com/Okidoki9903/unsolved-science/pull/998) audits catalog taxonomy and proposes a benchmark. This result proves the original Problem 17 recurrence identities.
+
+Solves Chen and Kauers’s Problem 17 by proving all nine conjectured rook-diagonal recurrences in dimensions 4–12. A d-dimensional moment transition gives polynomial row certificates, checked against the original Mathematica coefficients in every dimension.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxc-30042-rook-diagonal-recurrences?expand=1&title=%5BARXC-30042%5D+Solution%3A+Problem+17%3A+prove+all+nine+rook-walk+diagonal+recurrences&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXC-30042%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXC-30042%2Faghilliotti-rook-diagonal-recurrences.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+exact%2C+C%2B%2B+prime-field+elimination%0A%0A%23%23%23+Summary%0ASolves+Chen+and+Kauers%E2%80%99s+Problem+17+by+proving+all+nine+conjectured+rook-diagonal+recurrences+in+dimensions+4%E2%80%9312.+A+d-dimensional+moment+transition+gives+polynomial+row+certificates%2C+checked+against+the+original+Mathematica+coefficients+in+every+dimension.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Checks+all+nine+polynomial+identities+and+n%3D0.+The+proof+gives+commands+for+original+Mathematica+comparison+and+prime-field+rank.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](ARXC-30042-rook-diagonal-recurrences-form.md)
 
 ## Evidence review hold
 
@@ -179,14 +205,6 @@ Answers Jacob’s §4.2 Question 2 with exact criteria for interval sums and fin
 Disproves De Koninck and Kátai's conjecture in every integer base q: a q-normal number admits a single completely additive perturbation with discrepancy at least 1−1/q for every sample size.
 
 [Evidence review hold](FORM-21707-additive-normality-counterexample-form.md)
-
-### FORM-21075 · Solution: Abobala’s cyclic MH games of orders eight and nine have no forcing winner
-
-**Points if merged** · 500 (solution)
-
-Refutes Abobala's assertion that C8 is an MH group and settles the undecided C9 game. Neither group has a forcing winner. Also resolves all four named order-eight examples and classifies all groups through order ten.
-
-[Evidence review hold](FORM-21075-mh-group-small-orders-form.md)
 
 ### ARXC-30060 · Solution: Settle emptiness and equivalence with data-independent heads
 
@@ -372,14 +390,6 @@ Answers Sofi’s Problem 2.23 negatively by constructing a nonatomic vector meas
 
 [Evidence review hold](FORM-21205-nonconvex-vector-subrange-form.md)
 
-### FORM-21111 · Solution: Planar polynomial disproves eventual spectral convergence domain inclusion in Problem 2.4
-
-**Points if merged** · 500 (solution)
-
-Answers Berinde–Mărușter–Rus Problem 2.4 negatively. A planar polynomial has a fixed point with strictly decreasing spectral radii of the iterate derivatives, while a point on a two-cycle belongs to every odd convergence domain and to no even one.
-
-[Evidence review hold](FORM-21111-spectral-convergence-domains-form.md)
-
 ### ARXC-30100 · Solution: Decide cyclic equality for complete length-reducing rewriting systems
 
 **Points if merged** · 500 (solution)
@@ -387,14 +397,6 @@ Answers Berinde–Mărușter–Rus Problem 2.4 negatively. A planar polynomial h
 Answers Kfoury's Open Problem 37 for the finite chains of transpositions in Definition 36. In every finite complete strictly length-reducing system, a path connecting cyclic words can be kept at or below the maximum of the two input lengths and twice the maximum left-side length minus two. Bounded graph connectivity decides the relation.
 
 [Evidence review hold](ARXC-30100-cyclic-equality-decidable-form.md)
-
-### ARXC-30042 · Solution: Problem 17: prove all nine rook-walk diagonal recurrences
-
-**Points if merged** · 500 (solution)
-
-Solves Chen and Kauers’s Problem 17 by proving all nine conjectured rook-diagonal recurrences in dimensions 4–12. A d-dimensional moment transition gives polynomial row certificates, checked against the original Mathematica coefficients in every dimension.
-
-[Evidence review hold](ARXC-30042-rook-diagonal-recurrences-form.md)
 
 ### FORM-20457 · Solution: Characterize basic-move connectivity with positive margins
 
