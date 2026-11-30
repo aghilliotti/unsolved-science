@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21762",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": [
+    "GPT-6.2 Sol",
+    "Lean 4.36.0"
+  ],
+  "summary": "A real Banach group embeds in the uniform null-sequence torus exactly when it embeds linearly in c₀. This classifies the separable Banach groups that are characterizable. In particular ℓ₂ answers Gabriyelyan’s Problem 2.10 negatively.",
+  "date": "2026-11-30",
+  "proof_file": "artifacts/aghilliotti-banach-null-sequence-torus/SOLUTION.md",
+  "payload": {
+    "theorem_scope": "The separable Banach-space question in Gabriyelyan’s Problem 2.10, identified by the same author’s 2013 Problem 7.12 and Corollary 1.29. The 2012 publisher full text was inaccessible. The author’s printed 2013 follow-up specifies that the ℓ₂ obstruction yields a negative answer.",
+    "sources": [
+      "https://doi.org/10.1016/j.topol.2011.11.060",
+      "https://www.impan.pl/shop/en/publication/transaction/download/product/88776#page=30"
+    ],
+    "manuscript": "artifacts/aghilliotti-banach-null-sequence-torus/SOLUTION.md",
+    "auxiliary_lean": "artifacts/aghilliotti-banach-null-sequence-torus/Torus.lean",
+    "verification_scope": "Lean proves the classification of group embeddings into the uniform null-sequence torus, and excludes the actual real ℓ₂. The written proof applies Corollary 1.29 and constructs a characterizing sequence for every closed linear subspace of c₀. Other finite ℓp exclusions are written."
+  }
+}
