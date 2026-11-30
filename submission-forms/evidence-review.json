@@ -116,6 +116,10 @@
     "submit/form-20215-laurent-lfed": {
       "head": "683c13f56e95bd51fad30248688c0a3bd4263ff6",
       "basis": "Full exact Lean counterexamples to both LFED Conjecture 1.5 map classes with mathematical/source/priority review. Liu Theorem 3.1 credited explicitly and distinguished."
+    },
+    "submit/form-20539-sharp-power-integral-conditions": {
+      "head": "9d42aaa74bcbfdc3a52c9e35a231a5b18fcc162b",
+      "basis": "Full Lean necessary and sufficient positive-order Open Problem 1 theorem, original Theorem 17 conventions and independent proof and priority check."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",
