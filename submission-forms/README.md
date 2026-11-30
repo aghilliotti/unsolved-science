@@ -14,6 +14,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-20784 · Solution: Refute the adjoint identity over unrestricted inclines
+
+[Copyable description](FORM-20784-noncommutative-adjoint-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46484032210)
+
 ### FORM-20816 · Solution: A totally convex hypersurface with a smaller isotopic competitor
 
 [Copyable description](FORM-20816-totally-convex-area-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46482682810)
