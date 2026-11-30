@@ -674,125 +674,11 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Open
 
-### FORM-20436 · Solution: Classify local multiset dimension of bicyclic theta graphs
-
-**Points if merged** · 500 (solution)
-
-[View upstream PR #1242](https://github.com/Okidoki9903/unsolved-science/pull/1242)
-
-### FORM-21192 · Solution: Counterexample to Beeler's chorded odd cycle peg-solitaire conjecture
-
-**Points if merged** · 500 (solution)
-
-[View upstream PR #1244](https://github.com/Okidoki9903/unsolved-science/pull/1244)
-
-### FORM-21178 · Solution: Construct L-nested path designs at all eight missing orders
-
-**Points if merged** · 500 (solution)
-
-[View upstream PR #1246](https://github.com/Okidoki9903/unsolved-science/pull/1246)
-
-### FORM-20408 · Solution: Exclude a proposed vertex of the four-dimensional torus coloring region
-
-**Points if merged** · 500 (solution)
-
-[View upstream PR #1123](https://github.com/Okidoki9903/unsolved-science/pull/1123)
-
-### ARXM-30037 · Solution: Prove Minkowski indecomposability of every FFS3 realization
-
-**Points if merged** · 500 (solution)
-
-[PR #842](https://github.com/Okidoki9903/unsolved-science/pull/842) addresses Eberhard’s §4 question under the same catalog ID. Separate credit for Yost’s §3 result is subject to the repository’s whole-ID rule.
-
-[View upstream PR #1256](https://github.com/Okidoki9903/unsolved-science/pull/1256)
-
-### FORM-20333 · Disprove the graph-energy maximizer in Conjecture 5.13
-
-**Points if merged** · 500 (solution)
-
-[View upstream PR #989](https://github.com/Okidoki9903/unsolved-science/pull/989)
-
-### ARXM-30062 · Disprove equivalence of 1-almost-greedy and 1-semi-greedy bases in Question 4
-
-**Points if merged** · 500 (solution)
-
-[View upstream PR #990](https://github.com/Okidoki9903/unsolved-science/pull/990)
-
-### FORM-21183 · Solution: Classify Coman’s Fermat Conjectures 21–24 under both conventions
-
-**Points if merged** · 500 (solution)
-
-[View upstream PR #1254](https://github.com/Okidoki9903/unsolved-science/pull/1254)
-
-### FORM-21036 · Classify metric dimension under positive edge weights and perturbations
-
-**Points if merged** · 500 (solution)
-
-[View upstream PR #996](https://github.com/Okidoki9903/unsolved-science/pull/996)
-
-### ARXM-30020 · Prove the sharp order-27 stability threshold in Holtz–Schneider Problem 3a(i)
-
-**Points if merged** · 500 (solution)
-
-[PR #606](https://github.com/Okidoki9903/unsolved-science/pull/606) addresses Problem 3c under the same catalog ID. Separate credit for Problem 3a(i) is subject to the repository’s whole-ID rule.
-
-[View upstream PR #1003](https://github.com/Okidoki9903/unsolved-science/pull/1003)
-
-### FORM-20154 · Count marked standard Young tableaux in Han’s Problem 6.2
-
-**Points if merged** · 500 (solution)
-
-[View upstream PR #1005](https://github.com/Okidoki9903/unsolved-science/pull/1005)
-
-### ARXC-30050 · Solution: Determine the sharp P-gadget sizes in Gutin–Kim Conjecture 3.1
-
-**Points if merged** · 500 (solution)
-
-[PR #616](https://github.com/Okidoki9903/unsolved-science/pull/616) addresses Conjecture 5.4 under the same catalog ID. Separate credit for Conjecture 3.1 is subject to the repository’s whole-ID rule.
-
-[View upstream PR #1258](https://github.com/Okidoki9903/unsolved-science/pull/1258)
-
-### FORM-20656 · Solution: Prove that all infinite cardinals occur as group packing numbers
-
-**Points if merged** · 500 (solution)
-
-[View upstream PR #1248](https://github.com/Okidoki9903/unsolved-science/pull/1248)
-
-### FORM-20756 · Solution: Disprove Skaskiv and Zadorozhna’s sharp constant conjecture
-
-**Points if merged** · 500 (solution)
-
-[View upstream PR #1251](https://github.com/Okidoki9903/unsolved-science/pull/1251)
-
-### FORM-20694 · Give a 72-point proof for monochromatic unit squares in four dimensions
-
-**Points if merged** · 500 (solution)
-
-[View upstream PR #775](https://github.com/Okidoki9903/unsolved-science/pull/775)
-
-### FORM-21566 · Disprove Conjectures 3 and 4 on additive functions at shifted primes
-
-**Points if merged** · 500 (solution)
-
-[View upstream PR #741](https://github.com/Okidoki9903/unsolved-science/pull/741)
-
-### ARXC-30142 · Certify exact distances for four cases of the binary BCH family
-
-**Points if merged** · 40 (reduction)
-
-[View upstream PR #635](https://github.com/Okidoki9903/unsolved-science/pull/635)
-
 ### MATH-10261 · Determine the minimum order of a line-graph counterexample
 
 **Points if merged** · 40 (reduction)
 
 [View upstream PR #638](https://github.com/Okidoki9903/unsolved-science/pull/638)
-
-### ARXM-30043 · Verify separable permutation Möbius extrema through length 14
-
-**Points if merged** · 40 (reduction)
-
-[View upstream PR #640](https://github.com/Okidoki9903/unsolved-science/pull/640)
 
 ### MATH-10162 · Certify the 499-triangle bound for every single-line replacement
 
@@ -803,6 +689,120 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 **Description correction pending.** [Copy the checked replacement](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
 ## Merged
+
+### FORM-20436 · Solution: Classify local multiset dimension of bicyclic theta graphs
+
+**Credited on the leaderboard** · 500 (solution)
+
+[View upstream PR #1242](https://github.com/Okidoki9903/unsolved-science/pull/1242)
+
+### FORM-21192 · Solution: Counterexample to Beeler's chorded odd cycle peg-solitaire conjecture
+
+**Credited on the leaderboard** · 500 (solution)
+
+[View upstream PR #1244](https://github.com/Okidoki9903/unsolved-science/pull/1244)
+
+### FORM-21178 · Solution: Construct L-nested path designs at all eight missing orders
+
+**Credited on the leaderboard** · 500 (solution)
+
+[View upstream PR #1246](https://github.com/Okidoki9903/unsolved-science/pull/1246)
+
+### FORM-20408 · Solution: Exclude a proposed vertex of the four-dimensional torus coloring region
+
+**Credited on the leaderboard** · 500 (solution)
+
+[View upstream PR #1123](https://github.com/Okidoki9903/unsolved-science/pull/1123)
+
+### ARXM-30037 · Solution: Prove Minkowski indecomposability of every FFS3 realization
+
+**Credited on the leaderboard** · 500 (solution)
+
+[PR #842](https://github.com/Okidoki9903/unsolved-science/pull/842) addresses Eberhard’s §4 question under the same catalog ID. The leaderboard records separate credit for Yost’s §3 result.
+
+[View upstream PR #1256](https://github.com/Okidoki9903/unsolved-science/pull/1256)
+
+### FORM-20333 · Disprove the graph-energy maximizer in Conjecture 5.13
+
+**Credited on the leaderboard** · 500 (solution)
+
+[View upstream PR #989](https://github.com/Okidoki9903/unsolved-science/pull/989)
+
+### ARXM-30062 · Disprove equivalence of 1-almost-greedy and 1-semi-greedy bases in Question 4
+
+**Credited on the leaderboard** · 500 (solution)
+
+[View upstream PR #990](https://github.com/Okidoki9903/unsolved-science/pull/990)
+
+### FORM-21183 · Solution: Classify Coman’s Fermat Conjectures 21–24 under both conventions
+
+**Credited on the leaderboard** · 500 (solution)
+
+[View upstream PR #1254](https://github.com/Okidoki9903/unsolved-science/pull/1254)
+
+### FORM-21036 · Classify metric dimension under positive edge weights and perturbations
+
+**Credited on the leaderboard** · 500 (solution)
+
+[View upstream PR #996](https://github.com/Okidoki9903/unsolved-science/pull/996)
+
+### ARXM-30020 · Prove the sharp order-27 stability threshold in Holtz–Schneider Problem 3a(i)
+
+**Credited on the leaderboard** · 500 (solution)
+
+[PR #606](https://github.com/Okidoki9903/unsolved-science/pull/606) addresses Problem 3c under the same catalog ID. The leaderboard records separate credit for Problem 3a(i).
+
+[View upstream PR #1003](https://github.com/Okidoki9903/unsolved-science/pull/1003)
+
+### FORM-20154 · Count marked standard Young tableaux in Han’s Problem 6.2
+
+**Credited on the leaderboard** · 500 (solution)
+
+[View upstream PR #1005](https://github.com/Okidoki9903/unsolved-science/pull/1005)
+
+### ARXC-30050 · Solution: Determine the sharp P-gadget sizes in Gutin–Kim Conjecture 3.1
+
+**Credited on the leaderboard** · 500 (solution)
+
+[PR #616](https://github.com/Okidoki9903/unsolved-science/pull/616) addresses Conjecture 5.4 under the same catalog ID. Separate credit for Conjecture 3.1 is subject to the repository’s whole-ID rule.
+
+[View upstream PR #1258](https://github.com/Okidoki9903/unsolved-science/pull/1258)
+
+### FORM-20656 · Solution: Prove that all infinite cardinals occur as group packing numbers
+
+**Credited on the leaderboard** · 500 (solution)
+
+[View upstream PR #1248](https://github.com/Okidoki9903/unsolved-science/pull/1248)
+
+### FORM-20756 · Solution: Disprove Skaskiv and Zadorozhna’s sharp constant conjecture
+
+**Credited on the leaderboard** · 500 (solution)
+
+[View upstream PR #1251](https://github.com/Okidoki9903/unsolved-science/pull/1251)
+
+### FORM-20694 · Give a 72-point proof for monochromatic unit squares in four dimensions
+
+**Credited on the leaderboard** · 500 (solution)
+
+[View upstream PR #775](https://github.com/Okidoki9903/unsolved-science/pull/775)
+
+### FORM-21566 · Disprove Conjectures 3 and 4 on additive functions at shifted primes
+
+**Credited on the leaderboard** · 500 (solution)
+
+[View upstream PR #741](https://github.com/Okidoki9903/unsolved-science/pull/741)
+
+### ARXC-30142 · Certify exact distances for four cases of the binary BCH family
+
+**Credited on the leaderboard** · 40 (reduction)
+
+[View upstream PR #635](https://github.com/Okidoki9903/unsolved-science/pull/635)
+
+### ARXM-30043 · Verify separable permutation Möbius extrema through length 14
+
+**Credited on the leaderboard** · 40 (reduction)
+
+[View upstream PR #640](https://github.com/Okidoki9903/unsolved-science/pull/640)
 
 ### ARXM-30121 · Disprove the shifted-sum assertion for pure O-sequences in Section 3(B)
 
