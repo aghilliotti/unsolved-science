@@ -14,6 +14,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-20501 · Solution: Convergence with consecutive delays
+
+[Copyable description](FORM-20501-consecutive-delay-cycles-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46513842041)
+
 ### FORM-21756 · Solution: Classify zero-norm split-quaternion factorizations
 
 [Copyable description](FORM-21756-split-quaternion-zero-norm-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46513881987)
