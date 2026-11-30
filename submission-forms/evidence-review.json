@@ -388,6 +388,10 @@
     "submit/form-20415-line-completion-conjectures": {
       "head": "73d25e56c54800b55e9d10b431d7211ace7e3130",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-20069-betti-table-recognition": {
+      "head": "ac452e86b6fcef7964fc5317ec6d7bcb6bdc79e9",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",
