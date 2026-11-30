@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20784",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": [
+    "GPT-6.2 Sol",
+    "Lean 4.36.0",
+    "Python 3"
+  ],
+  "summary": "Resolves Zhou and Tan's unrestricted question on p. 313 by a Lean-checked 3-by-3 counterexample. The written proof characterizes commutativity by the identity in every fixed order at least three.",
+  "date": "2026-11-30",
+  "references": [
+    "https://xbzrb1.fzu.edu.cn/ch/reader/view_abstract.aspx?file_no=20060377&flag=1",
+    "https://doi.org/10.1016/S0165-0114(03)00165-9",
+    "https://ijpam.uniud.it/online_issue/201636/34-JiangTian.pdf"
+  ],
+  "artifact_file": "artifacts/aghilliotti-noncommutative-adjoint/SOLUTION.md",
+  "proof_file": "artifacts/aghilliotti-noncommutative-adjoint/Proof.lean"
+}
