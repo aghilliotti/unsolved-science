@@ -342,12 +342,14 @@
     "FORM-21168": "[PR #2284](https://github.com/Okidoki9903/unsolved-science/pull/2284) also addresses Question 4.2 and Conjecture 4.5. The checked fork evidence remains available.",
     "ARXC-30104": "[PR #2124](https://github.com/Okidoki9903/unsolved-science/pull/2124) includes an overlapping all-diameter Petersen classification and count. Scope and priority are under review.",
     "ARXC-30163": "[PR #2162](https://github.com/Okidoki9903/unsolved-science/pull/2162) also resolves the same Conjecture 6.3. The checked fork evidence remains available.",
-    "ARXM-30168": "[Upstream PR #2631](https://github.com/Okidoki9903/unsolved-science/pull/2631) addresses the same length-25 threshold in Jelisiejew’s Problem XXXV. Independent fork evidence is available."
+    "ARXM-30168": "[Upstream PR #2631](https://github.com/Okidoki9903/unsolved-science/pull/2631) addresses the same length-25 threshold in Jelisiejew’s Problem XXXV. Independent fork evidence is available.",
+    "FORM-20124": "[Merged upstream PR #1003](https://github.com/Okidoki9903/unsolved-science/pull/1003) already proves the same order-27 threshold for Holtz–Schneider Problem 3a(i) under catalog alias ARXM-30020. The independently checked FORM-20124 branch remains available as research evidence."
   },
   "unlisted_heads": {
     "ARXC-30020": "9b2f35b283dc0c27c19dd09e54221bd78b954c9b",
     "FORM-20509": "52b3459eb930158c4c15fe7059f39b17a2b5a5af",
-    "ARXM-30168": "56e3992b944462e1ca965b4d6c40599d1fbdd8db"
+    "ARXM-30168": "56e3992b944462e1ca965b4d6c40599d1fbdd8db",
+    "FORM-20124": "7a3b63a1ce9592b1bc209ec160d3e31d8fd1a56a"
   },
   "superseded_held_heads": {
     "5d7e1c5208b478df126a7cf689d627fad9eaf347": {
