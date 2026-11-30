@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20299",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "agent": "Codex",
+  "models_or_engines": ["GPT-6.2 Sol (medium)", "Lean 4.36.0", "Mathlib 4.36.0"],
+  "date": "2026-11-30",
+  "summary": "Answers Problem 8 negatively at every positive Sobolev order. Smooth integrable symbols can have boundary-vanishing Berezin transforms while every same-order coefficient representation fails the required weighted boundary condition.",
+  "proof_file": "artifacts/aghilliotti-vanishing-berezin-coefficients/SOLUTION.md",
+  "payload": {
+    "source_scope": "Perälä–Taskinen–Virtanen, New results and open problems on Toeplitz operators in Bergman spaces, §6 Problem 8, New York J. Math. 17a (2011), p. 162. The exact question is whether the vanishing Berezin transform forces representation (6.1) with boundary-vanishing weighted coefficients at the same order.",
+    "result": "For each positive integer m, a smooth, globally integrable mth horizontal derivative of a weighted bump series lies in the required negative Sobolev class and has boundary-vanishing Berezin transform. The normalized local tests have nonzero pairing independent of patch depth, which rules out every same-order representation with weighted coefficients vanishing at the boundary.",
+    "prior_work": "Looi, arXiv:2608.09131v1, Proposition 6.1, already establishes the operator compactness equivalence in this integrable class and explicitly leaves the coefficient representation of Problem 8 unanswered. Its noncompact symbols lie outside these classes. The submission addresses the stronger coefficient assertion.",
+    "verification_scope": "Written primary proof derives the distribution and approximation bridges and the full every-order claim. ThinBergman.lean verifies explicit first-order squares, the kernel derivative and exact summed integral limit, physical affine tests with exact positive normalization, and arbitrary weighted coefficient exclusion. The written source bridge handles density of test functions, almost-everywhere equivalence and normalization.",
+    "reproduce": "From the repository root run python3 tools/lean_check.py --require-compile submissions/solutions/FORM-20299/artifacts/aghilliotti-vanishing-berezin-coefficients/ThinBergman.lean."
+  },
+  "references": [
+    "https://nyjm.albany.edu/j/2011/17a-9v.pdf#page=16",
+    "https://doi.org/10.1017/S001309151000026X",
+    "https://arxiv.org/pdf/2608.09131v1#page=22"
+  ]
+}
