@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20985",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": ["GPT-6.2 Sol", "Lean 4.36.0", "Mathlib"],
+  "agent": "Codex",
+  "date": "2026-11-30",
+  "summary": "Answers both parts of Hazra's Open Question 2.3 negatively. A Bochner tube at infinity in C³ with a round-ball tube type has an infinite envelope fiber.",
+  "proof_file": "artifacts/aghilliotti-bochner-tube-infinity/SOLUTION.md",
+  "references": [
+    "https://doi.org/10.1515/conop-2025-0014",
+    "https://arxiv.org/abs/2306.00441",
+    "https://math.sci.uwo.ca/~shafikov/papers/izvest-8.pdf",
+    "https://miun.diva-portal.org/smash/record.jsf?pid=diva2%3A2049697",
+    "https://github.com/Okidoki9903/unsolved-science/pull/1860"
+  ],
+  "payload": {
+    "source_question": "Definition 2.2 and Open Question 2.3 for n at least 2 ask whether the envelope is always finitely sheeted or schlicht with smooth connected boundary of the tube type.",
+    "claim": "An infinite fiber already occurs in complex dimension three with a round real ball as tube type. Real translation and positive scaling give a centered ball of any prescribed positive radius, as in the thesis's Question 6.1.3.",
+    "prior_work": "The bounded infinite-sheeted seed and distinguishing logarithm are Hazra–Porten Theorem 1.1 and Lemma 2.3. The holomorphic slice map extends by Nemirovskii–Shafikov Lemma 2.1. Upstream PR #1860 is an open specification audit only.",
+    "reproduction": "SOLUTION.md is the primary proof. Auxiliary TubeGeometry.lean checks the exact tube geometry, analytic logarithm patch, and inference of an infinite fiber from the projection and value identities. The envelope results are invoked with citations in the manuscript."
+  }
+}
