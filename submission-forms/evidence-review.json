@@ -337,10 +337,6 @@
       "head": "87afe9a2301d45c804b4994450a94bb7b70355d0",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     },
-    "submit/form-21805-borel-stable-saturation": {
-      "head": "105326ba741268a01092481d56088ef9e3779436",
-      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
-    },
     "submit/form-21575-rainbow-threshold": {
       "head": "918c565c24b77ac9374f3958b345775519428d9c",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
