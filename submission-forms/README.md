@@ -10,7 +10,7 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 **Points if merged** · 500 (solution)
 
-[PR #1858](https://github.com/Okidoki9903/unsolved-science/pull/1858) is a spec audit of Question 3.10 about landing of geodesic rays. This contribution disproves Conjecture 3.5.
+[PR #1858](https://github.com/Okidoki9903/unsolved-science/pull/1858) is a spec audit of Question 3.10 about landing of geodesic rays. This result disproves Conjecture 3.5.
 
 Disproves Bracci and Ökten’s Conjecture 3.5 using a product of a half disk and a disk. The exact escaping Kobayashi geodesics have distinct endpoint limits whose real segment lies in the boundary while its complex line enters the domain.
 
@@ -27,6 +27,8 @@ Solves Filomat §4 for positive second weights. Sharp original-equation residual
 ### FORM-21844 · Solution: Root-exponential decay for the composite Hausdorff moment operator
 
 **Points if merged** · 500 (solution)
+
+[PR #1680](https://github.com/Okidoki9903/unsolved-science/pull/1680) audits Questions 5–6 on the Hilbert matrix. This result settles Question 2 for the composite operator.
 
 Answers Gerth and Hofmann’s Open Question 2 by proving matching root-exponential upper and lower singular-value bounds for the exact composite Hausdorff moment operator.
 
@@ -53,6 +55,8 @@ Solves Swita et al.'s Problem 1. Every mixed cycle book with 2r square pages and
 ### FORM-21599 · Solution: A closure theorem for inclusive varieties of semigroups
 
 **Points if merged** · 500 (solution)
+
+[PR #1850](https://github.com/Okidoki9903/unsolved-science/pull/1850) specifies Lyapin Notebook Problem 5.3 on embeddings of periodic commutative semigroups. This result proves the inclusive-variety closure theorem.
 
 Gives an exact Birkhoff-type closure theorem for inclusive varieties of semigroups and proves the two stated closure conditions are irredundant.
 
@@ -86,6 +90,8 @@ Disproves Murase and Ohta's general assertion about simultaneous geometric conve
 
 **Points if merged** · 500 (solution)
 
+[PR #1860](https://github.com/Okidoki9903/unsolved-science/pull/1860) audits the known single geometric sequence dichotomy. This result treats countable Cantor sums in §4.2 Question 2.
+
 Answers Jacob’s §4.2 Question 2 with exact criteria for interval sums and finite unions of intervals in the original Cantor parameters.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21941-countable-cantor-sum-intervals?expand=1&title=%5BFORM-21941%5D+Solution%3A+Characterize+intervals+in+countable+Cantor+sums&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21941%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21941%2Faghilliotti-countable-cantor-sum-intervals.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AAnswers+Jacob%E2%80%99s+%C2%A74.2+Question+2+with+exact+criteria+for+interval+sums+and+finite+unions+of+intervals+in+the+original+Cantor+parameters.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21941%2Fartifacts%2Faghilliotti-countable-cantor-sum-intervals%2FGeometricPartition.lean%60.+Lean+verifies+the+strict+digit-cutoff+gap%2C+the+sorted+interval+criterion%2C+and+the+unique+exponent+partition.+The+independently+reviewed+written+proof+gives+the+exact+original-parameter+tests+and+constructions.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21941-countable-cantor-sum-intervals-form.md)
@@ -93,6 +99,8 @@ Answers Jacob’s §4.2 Question 2 with exact criteria for interval sums and fin
 ### FORM-21707 · Solution: A normal number whose additive perturbation has persistent discrepancy
 
 **Points if merged** · 500 (solution)
+
+[PR #1853](https://github.com/Okidoki9903/unsolved-science/pull/1853) specifies the separate problem of constructing a real with uniformly vanishing discrepancy. This result refutes sufficiency of q-normality.
 
 Disproves De Koninck and Kátai's conjecture in every integer base q: a q-normal number admits a single completely additive perturbation with discrepancy at least 1−1/q for every sample size.
 
@@ -125,6 +133,8 @@ Disproves Katz's Challenge 2.2 in every fixed genus at least ten by finding Frob
 ### FORM-21168 · Solution: Counterexamples on local primitive degrees and irreducible tensors
 
 **Points if merged** · 500 (solution)
+
+[PR #1846](https://github.com/Okidoki9903/unsolved-science/pull/1846) specifies maximum primitive degree Question 4.1. This result settles local-degree Question 4.2 and Conjecture 4.5.
 
 Disproves Yuan, He and You's Question 4.2 and Conjecture 4.5. Primitive order-three tensors have arbitrarily large gaps in their local degree sets, and an irreducible tensor can have a successful singleton and a periodic singleton.
 
@@ -168,6 +178,8 @@ Answers the open returning nondeterministic reversal question in Kutrib, Malcher
 
 **Points if merged** · 500 (solution)
 
+[PR #1842](https://github.com/Okidoki9903/unsolved-science/pull/1842) specifies the broad residual embedding question. This result refutes the two proposed formulas and proves the stated special optima. The general optimum remains open.
+
 Disproves both proposed Steiner embedding minima in Section 6 and proves exact feasibility thresholds for two and four extra points, plus the exact minimum in two infinite parameter families.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21046-steiner-embedding-minima?expand=1&title=%5BFORM-21046%5D+Solution%3A+Disprove+the+two+proposed+embedding+minima&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21046%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21046%2Faghilliotti-steiner-embedding-minima.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%0A%0A%23%23%23+Summary%0ADisproves+both+proposed+Steiner+embedding+minima+in+Section+6+and+proves+exact+feasibility+thresholds+for+two+and+four+extra+points%2C+plus+the+exact+minimum+in+two+infinite+parameter+families.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+python3+verify.py+to+check+six+exact+pair-count+certificates.+The+solution+covers+both+printed+guesses%2C+gives+exact+thresholds+at+two+and+four+extra+points%2C+and+computes+the+optimum+in+two+infinite+parameter+families.+The+broader+optimum+outside+these+ranges+remains+open.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21046-steiner-embedding-minima-form.md)
@@ -175,6 +187,8 @@ Disproves both proposed Steiner embedding minima in Section 6 and proves exact f
 ### FORM-21940 · Solution: Decide just touching from invariant digit lattices
 
 **Points if merged** · 500 (solution)
+
+[PR #1860](https://github.com/Okidoki9903/unsolved-science/pull/1860) audits the known scalar digit theorem. This result treats the matrix-class criterion and the coordinatewise-gcd counterexample.
 
 Gives an invariant-subspace test for when a digit system is just touching in the source's matrix class and an elementary diagonal counterexample to sufficiency of coordinatewise gcd one.
 
@@ -224,6 +238,8 @@ Solves Tărnăuceanu’s Problems 1 and 2. The finite groups meeting the subgrou
 
 **Points if merged** · 500 (solution)
 
+[PR #1841](https://github.com/Okidoki9903/unsolved-science/pull/1841) audits known first-moment counts. This result gives exact recurrences for all raw moments.
+
 Computes every exact raw moment of the parking-function count on a random rooted labelled tree and on a uniformly random mapping, covering the two versions of the higher-moment question in Srakar and Lackner–Panholzer.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21022-exact-parking-moments-source-checked?expand=1&title=%5BFORM-21022%5D+Solution%3A+Compute+all+exact+parking-count+moments+for+trees+and+mappings&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21022%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21022%2Faghilliotti-exact-parking-moments.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%0A%0A%23%23%23+Summary%0AComputes+every+exact+raw+moment+of+the+parking-function+count+on+a+random+rooted+labelled+tree+and+on+a+uniformly+random+mapping%2C+covering+the+two+versions+of+the+higher-moment+question+in+Srakar+and+Lackner%E2%80%93Panholzer.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+python3+verify.py+in+the+artifact+directory.+It+directly+enumerates+host+trees+and+mappings+and+simulates+ordered+parking+to+reproduce+three+moments+through+n%3D4%2C+and+confirms+the+published+first-moment+identity+through+n%3D5.+The+proof+gives+polynomial-time+exact+finite+moment+recurrences+at+each+fixed+moment+order%2C+with+zero-net+occupancy+enforced+separately+for+each+mapping+component.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21022-exact-parking-moments-form.md)
@@ -239,6 +255,8 @@ Proves that a deterministic common channel maximizes pairwise mutual information
 ### FORM-21135 · Solution: Chebyshev polynomials with no compact orthogonality measure in Problem 5.3
 
 **Points if merged** · 500 (solution)
+
+[PR #1842](https://github.com/Okidoki9903/unsolved-science/pull/1842) specifies Markov-exponent Problem 4.4. This result answers Chebyshev orthogonality Problem 5.3.
 
 Answers Problem 5.3 negatively. An explicit coefficient norm has unique monic Chebyshev polynomials in every degree, yet no compactly supported probability measure makes even the positive-degree minimizers pairwise orthogonal.
 
@@ -256,6 +274,8 @@ Answers the Eulerian, bipartiteness, planarity, vertex-coloring, and edge-colori
 
 **Points if merged** · 500 (solution)
 
+[PR #1841](https://github.com/Okidoki9903/unsolved-science/pull/1841) audits Problem 28, a known quartic reduction. This result classifies rational targets in Problem 6.
+
 Solves Ibn al-Khawwām’s sixth problem for every rational target. A cubic denominator test and one integer binary search decide existence and reconstruct the unique unordered pair. The sole integer target is 28, from 1+9.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21010-ibn-al-khawwam-sixth-final?expand=1&title=%5BFORM-21010%5D+Solution%3A+Solve+Ibn+al-Khaww%C4%81m%E2%80%99s+sixth+problem+for+rational+targets&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21010%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21010%2Faghilliotti-ibn-al-khawwam-sixth.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%0A%0A%23%23%23+Summary%0ASolves+Ibn+al-Khaww%C4%81m%E2%80%99s+sixth+problem+for+every+rational+target.+A+cubic+denominator+test+and+one+integer+binary+search+decide+existence+and+reconstruct+the+unique+unordered+pair.+The+sole+integer+target+is+28%2C+from+1%2B9.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Checks+1%2C004+rational+chord+fixtures+and+target+28.+The+proof+credits+the+historical+substitution+and+distinguishes+Problem+11.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21010-ibn-al-khawwam-sixth-form.md)
@@ -264,6 +284,8 @@ Solves Ibn al-Khawwām’s sixth problem for every rational target. A cubic deno
 
 **Points if merged** · 500 (solution)
 
+[PR #1841](https://github.com/Okidoki9903/unsolved-science/pull/1841) audits the known four-point inequality separation. This result resolves the sharp Chatterjea range in Problem 1.
+
 Solves Kostić’s Problem 1 by proving the Chatterjea fixed point theorem on complete generalized Branciari spaces for every constant below 1/2. The integer shift gives an exact counterexample at 1/2.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21012-sharp-chatterjea-constant?expand=1&title=%5BFORM-21012%5D+Solution%3A+Prove+the+sharp+Chatterjea+range+in+generalized+Branciari+spaces&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21012%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21012%2Faghilliotti-sharp-chatterjea-constant.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%0A%0A%23%23%23+Summary%0ASolves+Kosti%C4%87%E2%80%99s+Problem+1+by+proving+the+Chatterjea+fixed+point+theorem+on+complete+generalized+Branciari+spaces+for+every+constant+below+1%2F2.+The+integer+shift+gives+an+exact+counterexample+at+1%2F2.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21012%2Fartifacts%2Faghilliotti-sharp-chatterjea-constant%2FSharp.lean%60.+Lean+checks+the+endpoint+counterexample+and+absorption+inequality.+The+written+convergence+proof+covers+the+strict+range+and+credits+related+results.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21012-sharp-chatterjea-constant-form.md)
@@ -271,6 +293,8 @@ Solves Kostić’s Problem 1 by proving the Chatterjea fixed point theorem on co
 ### FORM-20258 · Solution: Disprove universal Dedekind-complete lattice algebra extensions
 
 **Points if merged** · 500 (solution)
+
+[PR #1803](https://github.com/Okidoki9903/unsolved-science/pull/1803) specifies Wickstead’s Problem 2 on regular-operator embeddings. This result disproves the universal extension in Problem 12.
 
 Answers Wickstead’s Problem 12 negatively. Any proposed Dedekind-complete universal extension of the convergent sequences would give two distinct lattice algebra extensions of the ordinary limit map to the real numbers.
 
@@ -287,6 +311,8 @@ Proves Bagga and Beineke's eight displayed tripartite line-completion formulas a
 ### FORM-20857 · Solution: Solve Question 15 on principal nil evolution algebras
 
 **Points if merged** · 500 (solution)
+
+[PR #1841](https://github.com/Okidoki9903/unsolved-science/pull/1841) specifies the separate tensor non-cancellation question. This result answers principal nilpotence Question 15.
 
 Answers Question 15 for evolution algebras of arbitrary Hamel dimension over every field. Acyclicity characterizes principal nil, and the longest directed path length determines the exact common exponent when bounded. The Hilbert extension corrects the cited counterexample.
 
@@ -312,7 +338,7 @@ Answers Berinde–Mărușter–Rus Problem 2.4 negatively. A planar polynomial h
 
 **Points if merged** · 500 (solution)
 
-[PR #1335](https://github.com/Okidoki9903/unsolved-science/pull/1335) addresses Problem 43 for asymmetric adjacent swaps. [PR #1347](https://github.com/Okidoki9903/unsolved-science/pull/1347) addresses Problem 42 on commutation. This contribution answers Problem 37. Separate credit under the same catalog ID is subject to the repository’s whole-ID rule.
+[PR #1335](https://github.com/Okidoki9903/unsolved-science/pull/1335) addresses Problem 43 for asymmetric adjacent swaps. [PR #1347](https://github.com/Okidoki9903/unsolved-science/pull/1347) addresses Problem 42 on commutation. [PR #1436](https://github.com/Okidoki9903/unsolved-science/pull/1436) answers Problem 43 for permutation sweepers. This contribution answers Problem 37. Separate credit under the same catalog ID is subject to the repository’s whole-ID rule.
 
 Answers Kfoury's Open Problem 37 for the finite chains of transpositions in Definition 36. In every finite complete strictly length-reducing system, a path connecting cyclic words can be kept at or below the maximum of the two input lengths and twice the maximum left-side length minus two. Bounded graph connectivity decides the relation.
 
@@ -380,6 +406,8 @@ Refutes Conjectures 1 and 2 of Shtawzen (2022) using finite monic groups with m=
 
 **Points if merged** · 500 (solution)
 
+[PR #1846](https://github.com/Okidoki9903/unsolved-science/pull/1846) audits a proved rooted-tree counting lemma. This result gives a bounded-height rectangular-island transfer formula.
+
 Gives an exact transfer formula for the maximum bounded-height rectangular island count at all dimensions and heights. Finite certificates give explicit formulas for every length with four or five rows at height three.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21194-bounded-height-rectangular-islands?expand=1&title=%5BFORM-21194%5D+Solution%3A+Determine+the+bounded-height+rectangular+island+maximum&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21194%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21194%2Faghilliotti-bounded-height-rectangular-islands.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+exact%0A%0A%23%23%23+Summary%0AGives+an+exact+transfer+formula+for+the+maximum+bounded-height+rectangular+island+count+at+all+dimensions+and+heights.+Finite+certificates+give+explicit+formulas+for+every+length+with+four+or+five+rows+at+height+three.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+transfer.py+--verify%60.+Checks+two+height-three+formulas+and+small+exhaustive+counts.+The+transfer+formula+applies+to+every+grid+and+height.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21194-bounded-height-rectangular-islands-form.md)
@@ -395,6 +423,8 @@ Resolves the planar convexity-relaxation question in Galántai's Section 7: both
 ### FORM-21120 · Solution: Prove sharp complement bounds for twelve matching parameters
 
 **Points if merged** · 500 (solution)
+
+[PR #1842](https://github.com/Okidoki9903/unsolved-science/pull/1842) audits the known connected-matching identity. This result gives sharp graph-complement bounds.
 
 Answers the survey's §6 Nordhaus–Gaddum question with sharp lower and upper bounds on the sum and product of all twelve defined maximum P-matching parameters of a graph and its complement. The proof gives extremal constructions for every order and covers the irredundant, neighborhood, and six classical matching variants.
 
@@ -422,7 +452,7 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 **Points if merged** · 500 (solution)
 
-**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46381395415) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46381401588).
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46381401588).
 
 The least universal host dimension is continuum for analytic rank-one-defect 2-isometries of fixed norm R>1, even with finite-order m-isometric hosts. The unrestricted Question 11 obstruction uses known weighted shifts.
 

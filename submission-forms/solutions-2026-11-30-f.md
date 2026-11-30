@@ -9,4 +9,4 @@ Each row contains one submission credited to @aghilliotti. Use the full prefill 
 
 [PR #1335](https://github.com/Okidoki9903/unsolved-science/pull/1335) addresses Problem 43 for asymmetric adjacent swaps under ARXC-30100. Separate credit for Problem 37 depends on maintainer review under the repository’s whole-ID rule.
 
-[PR #1347](https://github.com/Okidoki9903/unsolved-science/pull/1347) addresses Problem 42 on confluence modulo commutation under ARXC-30100.
+[PR #1347](https://github.com/Okidoki9903/unsolved-science/pull/1347) addresses Problem 42 on confluence modulo commutation under ARXC-30100. [PR #1436](https://github.com/Okidoki9903/unsolved-science/pull/1436) addresses Problem 43 for permutation sweepers.

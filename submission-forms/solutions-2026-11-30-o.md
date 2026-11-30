@@ -12,4 +12,6 @@ Each row contains one submission credited to @aghilliotti. Use the full prefill 
 
 [PR #1451](https://github.com/Okidoki9903/unsolved-science/pull/1451) addresses complete and planar applications under ARXC-30147. Separate credit for the §3.3 inapproximability question depends on maintainer review under the repository’s whole-ID rule.
 
-[PR #1858](https://github.com/Okidoki9903/unsolved-science/pull/1858) is a spec audit of Question 3.10. This contribution disproves Conjecture 3.5.
+[PR #1680](https://github.com/Okidoki9903/unsolved-science/pull/1680) audits Questions 5–6 on the Hilbert matrix. This result settles Question 2 for the composite operator.
+
+[PR #1858](https://github.com/Okidoki9903/unsolved-science/pull/1858) is a spec audit of Question 3.10 about landing of geodesic rays. This result disproves Conjecture 3.5.
