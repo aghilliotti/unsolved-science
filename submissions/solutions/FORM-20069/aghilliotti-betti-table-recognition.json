@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20069",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0",
+    "Mathlib",
+    "SymPy"
+  ],
+  "agent": "Codex",
+  "model": "GPT-6.2 Sol",
+  "model_provider": "OpenAI",
+  "date": "2026-11-30",
+  "summary": "Problem 8.1 has an exact algorithm for any finite graded Betti table. A simultaneous coordinate flag reduces each necessary determinantal height condition to a finite Macaulay matrix at the sharp uniform degree i(D-1)+1. Gröbner unit-ideal tests on its full-rank charts decide realizability.",
+  "proof_file": "artifacts/aghilliotti-betti-table-recognition/SOLUTION.md",
+  "references": [
+    "https://pi.math.cornell.edu/~irena/papers/finiteRes.pdf",
+    "https://doi.org/10.1216/JCA-2009-1-1-159",
+    "https://people.math.sc.edu/kustin/teaching/746/Buchsbaum-Eisenbud-What-makes-a-complex-exact.pdf",
+    "https://arxiv.org/abs/0806.4401",
+    "https://arxiv.org/abs/2111.05817",
+    "https://arxiv.org/abs/2605.25259",
+    "https://doi.org/10.1016/0747-7171(92)90023-W"
+  ],
+  "payload": {
+    "source_question": "Peeva and Stillman Problem 8.1 asks for an algorithm deciding if an arbitrary proposed diagram is the graded Betti table of a finitely generated module over a polynomial ring. Section 2 assumes an algebraically closed field of characteristic zero.",
+    "prior_work": "Uses Buchsbaum–Eisenbud acyclicity and standard exact Gröbner and Nullstellensatz methods. Erman proves finite generation for actual bounded tables and computes virtual generators. Jiang et al. give special-ray obstructions. Kapustka et al. use Gröbner strata on Hilbert schemes of points. Comprehensive Gröbner systems give an alternative constructible route. The explicit common flag, degree bound and decision algorithm are the contribution here.",
+    "formal_scope": "Lean checks the exact span criterion for a whole homogeneous ideal piece in terms of the degree-compatible monomial multiples, and pure-power sharpness at the previous degree. The manuscript proves the generic coordinate flag, Cohen–Macaulay height bound, exactness and algorithm termination.",
+    "supplemental_lean": "artifacts/aghilliotti-betti-table-recognition/BettiMacaulay.lean",
+    "reproduction": "From the artifact directory run python verify.py with SymPy 1.14.0. It checks 116 homogeneous ideal slices against an independent zero-dimensional Gröbner criterion and 19 whole-table examples. From the repository root run python tools/lean_check.py --require-compile submissions/solutions/FORM-20069/artifacts/*/*.lean."
+  }
+}
