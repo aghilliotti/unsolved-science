@@ -107,6 +107,35 @@ theorem classify_saturation
   · intro h
     exact E.trans (E.symm hx'.choose_spec) (E.trans h hy'.choose_spec)
 
+
+/-- The saturation of a specified set of witnesses, which may be smaller than
+the whole locus with relatively open equivalence classes. -/
+def saturationOf (S : Set X) : Set X := { x | ∃ y ∈ S, E.r x y }
+
+theorem classify_saturation_of_subset (S : Set X) (hS : ∀ x ∈ S, locallyStable E x)
+    (hclass : ∀ d : X, MeasurableSet {x : X | E.r x d}) :
+    MeasurableSet (saturationOf E S) ∧
+    ∃ code : X → ℕ, Measurable code ∧
+      ∀ x ∈ saturationOf E S, ∀ y ∈ saturationOf E S,
+        code x = code y ↔ E.r x y := by
+  obtain ⟨hsat, code, hcode, hcomplete⟩ := classify_saturation E hclass
+  have hs : saturationOf E S ⊆ saturated E := by
+    rintro x ⟨y, hy, hxy⟩
+    exact ⟨y, hS y hy, hxy⟩
+  have hy (y : X) (hy : y ∈ S) : y ∈ saturated E :=
+    ⟨y, hS y hy, E.refl y⟩
+  have hset : saturationOf E S = saturated E ∩ code ⁻¹' (code '' S) := by
+    ext x
+    constructor
+    · rintro ⟨y, hyS, hxy⟩
+      have hx := hs (show x ∈ saturationOf E S from ⟨y, hyS, hxy⟩)
+      exact ⟨hx, y, hyS, ((hcomplete x hx y (hy y hyS)).2 hxy).symm⟩
+    · rintro ⟨hx, y, hyS, heq⟩
+      exact ⟨y, hyS, (hcomplete x hx y (hy y hyS)).1 heq.symm⟩
+  refine ⟨?_, code, hcode, fun x hx y hyS => hcomplete x (hs hx) y (hs hyS)⟩
+  rw [hset]
+  exact hsat.inter (hcode (show MeasurableSet (code '' S) by trivial))
+
 end Classes
 
 section Action
@@ -150,6 +179,22 @@ theorem ambient_classification (ι : X → Y) (hi : Continuous ι)
   intro d
   let := hQ (ι d)
   exact hi.measurable (orbit_borel (G:=G) (ι d))
+
+
+/-- Pull back the ambient conjugacy orbits of the specified stable witnesses. -/
+theorem ambient_classification_of_subset (ι : X → Y) (hi : Continuous ι)
+    (hQ : ∀ y : Y, PolishSpace (G ⧸ MulAction.stabilizer G y))
+    (S : Set X)
+    (hS : ∀ x ∈ S, locallyStable ((MulAction.orbitRel G Y).comap ι) x) :
+    let E := (MulAction.orbitRel G Y).comap ι
+    MeasurableSet (saturationOf E S) ∧
+      ∃ code : X → ℕ, Measurable code ∧
+        ∀ x ∈ saturationOf E S, ∀ y ∈ saturationOf E S,
+          code x = code y ↔ ∃ g : G, g • ι y = ι x := by
+  apply classify_saturation_of_subset _ S hS
+  intro d
+  let := hQ (ι d)
+  exact hi.measurable (orbit_borel (G := G) (ι d))
 
 end Action
 end StableSaturation
