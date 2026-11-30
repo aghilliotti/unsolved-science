@@ -35,24 +35,38 @@ def checklist_items(template):
 
 
 def reproduction_note(notes, problem, submission, files):
-    """Use the contribution’s documented check or its conventional verifier entry point."""
-    runnable = re.search(r"\b(?:python3?|g\+\+|lake env lean|lean --run)\s+\S+", notes)
-    if runnable:
-        return notes
+    """Keep documented replay commands and add a compiling Lean check when needed."""
+    lean_commands = re.compile(r"\bpython3?\s+tools/lean_check\.py\b([^`\n]*)")
+    other_notes = lean_commands.sub("", notes)
+    runnable = re.search(r"\b(?:python3?|g\+\+|lake env lean|lean --run)\s+\S+", other_notes)
     scripts = [Path(name).name for name in files if name.endswith("/verify.py") or
                re.search(r"/verify_[a-z0-9_]+\.py$", name)]
     args = {"FORM-20457": " --verify", "FORM-21039": " --verify-to 7"}.get(problem, "")
-    if scripts:
-        command = f"From the artifact directory run `python3 {scripts[0]}{args}`."
-    elif any(name.endswith("/transfer.py") for name in files):
-        command = "From the artifact directory run `python3 transfer.py --verify`."
-    else:
-        lean = next((name for name in files if name.endswith(".lean")), None)
-        if lean:
-            command = f"From the repo root run `python3 tools/lean_check.py --require-compile {lean}`."
-        else:
-            command = f"For the repository record, run `python3 tools/unsolved.py check {submission}` from the repo root."
-    return f"{command} {notes}".strip()
+    lean_files = {name for name in files if name.endswith(".lean")}
+    commands = []
+    if not runnable and scripts:
+        commands.append(f"From the artifact directory run `python3 {scripts[0]}{args}`.")
+    elif not runnable and any(name.endswith("/transfer.py") for name in files):
+        commands.append("From the artifact directory run `python3 transfer.py --verify`.")
+
+    covered_lean = set()
+    non_compiling = {"--static-only", "--audit-only", "--expect-fail", "--plan"}
+    for invocation in lean_commands.finditer(notes):
+        options = invocation[1].split()
+        option_names = {option.partition("=")[0] for option in options}
+        if "--require-compile" not in options or non_compiling.intersection(option_names):
+            continue
+        if "--all" in options or re.search(r"(?:^|\s)--changed(?:=|\s+)origin/main(?:\s|$)", invocation[1]):
+            covered_lean.update(lean_files)
+        covered_lean.update(lean_files.intersection(option.removeprefix("./") for option in options))
+    unchecked_lean = lean_files - covered_lean
+    if unchecked_lean:
+        target = min(unchecked_lean) if len(unchecked_lean) == 1 else "--changed origin/main"
+        commands.append(f"From the repo root run `python3 tools/lean_check.py --require-compile {target}`.")
+
+    if not lean_files and not commands and not runnable:
+        commands.append(f"For the repository record, run `python3 tools/unsolved.py check {submission}` from the repo root.")
+    return " ".join(filter(None, (*commands, notes)))
 
 
 def render_form(template, path, entry, report, notes, reviewed_source, *, files=(), summary=None):
