@@ -16,6 +16,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-20399 · Solution: Classify monotone support counts of nonnegative matrix powers
+
+[Copyable description](FORM-20399-monotone-support-counts-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46497475984)
+
 ### ARXC-30043 · Solution: Classify Mesnager hyper-bentness for even m
 
 [Copyable description](ARXC-30043-even-mesnager-hyperbent-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46495487560)
