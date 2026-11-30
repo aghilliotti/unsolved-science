@@ -1,5 +1,7 @@
 # An exact fixed-parameter algorithm for three-machine flow-shop makespan
 
+> **Verification status:** Awaiting full problem-specific verification. The full claim has a written proof. The Lean artifact checks selected lemmas, and the Python artifact checks a finite set of examples. Those checks leave the general claim awaiting formal proof or an exact certificate that covers all inputs.
+
 Open Problem 11 in §5.1 of Mnich and van Bevern's *Parameterized complexity of machine scheduling: 15 open problems* asks whether $F3 \mid\mid C_{\max}$ is fixed-parameter tractable in the maximum processing time $p$. The answer is yes. The algorithm consists of effective preprocessing depending only on $p$, followed by a bounded number of fixed-dimensional integer-programming feasibility queries. The decision algorithm also applies to binary multiplicities of each job type. [Primary question, arXiv version 3, p. 6](https://arxiv.org/pdf/1709.01670v3#page=6).
 
 A job has three nonnegative integer processing times $(a,b,c)$, each at most $p$. It must complete its operations without preemption on machines $A,B,C$ in that order. Each machine processes at most one operation at a time. The main problem has positive durations. The same algorithm includes zero durations under the standard sequential machine-order convention. The empty instance and $p=0$ are immediate.

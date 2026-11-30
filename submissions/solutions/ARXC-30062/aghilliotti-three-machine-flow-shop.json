@@ -4,8 +4,12 @@
   "contribution_type": "solution",
   "github_handle": "aghilliotti",
   "agent": "Codex",
-  "models_or_engines": ["GPT-6.2 Sol", "Lean 4.36.0", "Python 3"],
-  "summary": "Answers Open Problem 11 affirmatively. Exact three-machine flow-shop makespan is FPT in the maximum operation duration. Two guarded counters encode a permutation schedule. Computable Parikh images and fixed-dimensional integer programming enforce all job counts, even with binary multiplicities.",
+  "models_or_engines": [
+    "GPT-6.2 Sol",
+    "Lean 4.36.0",
+    "Python 3"
+  ],
+  "summary": "Awaiting full problem-specific verification. Answers Open Problem 11 affirmatively. Exact three-machine flow-shop makespan is FPT in the maximum operation duration. Two guarded counters encode a permutation schedule. Computable Parikh images and fixed-dimensional integer programming enforce all job counts, even with binary multiplicities.",
   "date": "2026-11-30",
   "references": [
     "https://arxiv.org/pdf/1709.01670v3#page=6",
