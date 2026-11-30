@@ -144,6 +144,14 @@
     "submit/form-21908-norlund-cauchy-zero-law": {
       "head": "472ce5ea72d621109a6681000f7b7852fade444e",
       "basis": "Independent audit checked exact §12.2 law, source polynomial identity, KTV Proposition 2.5 inputs and full Lean CDF limit from those published inputs. Written supplement gives the uniform rate and local Hermite splitting."
+    },
+    "submit/form-20394-dynamical-norm": {
+      "head": "8a3d7ec835a538e67804499b4050114afbbffd37",
+      "basis": "Exact rational interval, integer polynomial and finite-field computations certify the source non-simple Parry counterexample. Independent root check confirms norm 236, difference 472 and primary PDF p. 7 (printed p. 8), Problem 13."
+    },
+    "submit/form-20646-fuzzy-gh-density-and-nonseparability": {
+      "head": "4bc76f11670409d63f17d8ee1f5027656fe5f1ab",
+      "basis": "Full pinned Lean checks the minimum t-norm nonseparability against arbitrary ambient fuzzy metric spaces and the separate finite-net density corollary, with the latter attributed to Gregori–Romaguera."
     }
   },
   "notice": "Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.",

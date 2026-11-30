@@ -4,11 +4,21 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (33)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (35)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 ## Ready to submit
+
+### FORM-20394 · Solution: Disprove the Dynamical Norm Conjecture
+
+**Points if merged** · 500 (solution)
+
+[PR #1803](https://github.com/Okidoki9903/unsolved-science/pull/1803) audits Problem 9. This result gives a counterexample to the distinct Dynamical Norm Conjecture in Problem 13.
+
+Disproves Akiyama's Dynamical Norm Conjecture, Problem 13. A non-simple Parry number with minimal preperiod 3 and period 15 has absolute algebraic norm 236 and the conjectured digit difference 472.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20394-dynamical-norm?expand=1&title=%5BFORM-20394%5D+Solution%3A+Disprove+the+Dynamical+Norm+Conjecture&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20394%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20394%2Faghilliotti-dynamical-norm.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+exact%0A%0A%23%23%23+Summary%0ADisproves+Akiyama%27s+Dynamical+Norm+Conjecture%2C+Problem+13.+A+non-simple+Parry+number+with+minimal+preperiod+3+and+period+15+has+absolute+algebraic+norm+236+and+the+conjectured+digit+difference+472.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+verify.py%60+in+the+artifact+directory.+%5BProblem+13%2C+printed+p.+8%5D%28https%3A%2F%2Fwww.numdam.org%2Fitem%2F10.5802%2Facirm.2.pdf%23page%3D7%29.+%231803+audits+Problem+9.+Integer%2C+rational+and+finite-field+checks+verify+the+witness.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20394-dynamical-norm-form.md)
 
 ### FORM-20050 · Solution: Improve binary regular expression omission bound
 
@@ -19,6 +29,14 @@ Use the ready-to-submit table for current forms. Earlier links for held entries 
 Improves the explicit lower exponent for Open Problem 6 from 1/75 to 1/12. A binary regular expression of width 12k+64 first omits a word of length (3k+4)2^(k-1)+2.
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20050-binary-regexp-shortest-omission?expand=1&title=%5BFORM-20050%5D+Solution%3A+Improve+binary+regular+expression+omission+bound&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20050%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20050%2Faghilliotti-binary-regexp-shortest-omission.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+3%0A%0A%23%23%23+Summary%0AImproves+the+explicit+lower+exponent+for+Open+Problem+6+from+1%2F75+to+1%2F12.+A+binary+regular+expression+of+width+12k%2B64+first+omits+a+word+of+length+%283k%2B4%292%5E%28k-1%29%2B2.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+Open+Problem+6+asks+for+improved+bounds.+New+lower+proof+handles+all+k%2C+with+exact+Thompson+BFS+checks+for+k%3D1%E2%80%938.+Martynova%E2%80%93Okhotin+supply+the+existing+upper+bound.+%231060+is+a+separate+open+conversion+spec+audit.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20050-binary-regexp-shortest-omission-form.md)
+
+### FORM-20304 · Solution: A gap in both Hölder extension spectra
+
+**Points if merged** · 500 (solution)
+
+Disproves both metric-space interval assertions in Problem 5.5. The separate Banach-space question remains open.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20304-holder-spectrum?expand=1&title=%5BFORM-20304%5D+Solution%3A+A+gap+in+both+H%C3%B6lder+extension+spectra&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20304%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20304%2Faghilliotti-holder-spectrum.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0ADisproves+both+interval+assertions+in+Problem+5.5+for+metric+spaces.+At+C%3D101%2F100%2C+the+four-point+subset+%7B0%2C1%2C2%2C4%7D+of+the+line+and+a+circle+yield+two+extension+spectra+that+contain+one+small+exponent+and+1+but+omit+1%2F2.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20304%2Fartifacts%2Faghilliotti-holder-spectrum%2FHolderSpectrum.lean%60.+Lean+quantifies+over+all+partial+maps+at+the+included+exponents.+The+separate+Banach-space+case+remains+open.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20304-holder-spectrum-form.md)
 
 ### FORM-20978 · Solution: Square integrability of the Euclidean fractional walk kernel
 
@@ -700,13 +718,15 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
-### FORM-20304 · Solution: A gap in both Hölder extension spectra
+### FORM-21908 · Solution: The Cauchy limit for Nörlund polynomial zeros
 
 **Points if merged** · 500 (solution)
 
-**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46404313247).
+[PR #792](https://github.com/Okidoki9903/unsolved-science/pull/792) audits the separate §12.1 zero-locus conjecture. This result answers the §12.2 limiting Cauchy law.
 
-Disproves both metric-space interval assertions in Problem 5.5. The separate Banach-space question remains open.
+**Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46405596486).
+
+Proves Oury’s §12.2 Cauchy zero law for every fixed positive integer order of the Nörlund polynomials. The CDF converges at every real cutoff, with uniform error O(p^(-1/2)) proved in writing.
 
 ## Open
 
