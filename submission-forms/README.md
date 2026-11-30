@@ -4,6 +4,22 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 ## Ready to submit
 
+### FORM-20180 · Solution: Classify the MA-group of every cyclic group
+
+**Points if merged** · 500 (solution)
+
+Classifies the MA-group of every finite and infinite cyclic group, answering the first open problem of Shtawzen's paper. It also corrects the printed squarefree formula at order 15.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20180-cyclic-power-map-groups-reviewed?expand=1&title=%5BFORM-20180%5D+Solution%3A+Classify+the+MA-group+of+every+cyclic+group&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20180%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20180%2Faghilliotti-cyclic-power-map-groups.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%0A%0A%23%23%23+Summary%0AClassifies+the+MA-group+of+every+finite+and+infinite+cyclic+group%2C+answering+the+first+open+problem+of+Shtawzen%27s+paper.+It+also+corrects+the+printed+squarefree+formula+at+order+15.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AThe+proof+credits+Pettet%E2%80%99s+classical+centralizer+near-ring+and+explicitly+retains+the+constant-map+factor+permitted+by+Shtawzen.+It+computes+every+cyclic+orbit-stabilizer+factor+and+treats+the+infinite+cyclic+group.+The+independent+audit+checked+the+printed+definitions+and+the+squarefree+correction+at+order+15.+The+exact+verifier+enumerates+all+maps+through+order+six+and+all+factor+generators+through+order+60.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20180-cyclic-power-map-groups-form.md)
+
+### FORM-21827 · Solution: Determine the sharp heat Chernoff rates for both cusp families
+
+**Points if merged** · 500 (solution)
+
+Determines the exact fixed-time uniform convergence rate of the original heat Chernoff schemes for both cusp families studied by Katalova, Nikbakht and Remizov. It proves a nonconstant phase dependence for the normalized periodic error when lattice aliases dominate.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21827-sharp-heat-chernoff-cusp-rates-reviewed?expand=1&title=%5BFORM-21827%5D+Solution%3A+Determine+the+sharp+heat+Chernoff+rates+for+both+cusp+families&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21827%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21827%2Faghilliotti-sharp-heat-chernoff-cusp-rates.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%0A%0A%23%23%23+Summary%0ADetermines+the+exact+fixed-time+uniform+convergence+rate+of+the+original+heat+Chernoff+schemes+for+both+cusp+families+studied+by+Katalova%2C+Nikbakht+and+Remizov.+It+proves+a+nonconstant+phase+dependence+for+the+normalized+periodic+error+when+lattice+aliases+dominate.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AThe+proof+credits+the+earlier+smooth-data+estimates+and+derives+the+previously+unexplained+fractional+rates+for+both+cusp+families%2C+including+the+explicit+periodic+alias+profile.+The+independent+review+checked+the+source%2C+Fourier+estimates%2C+crossover%2C+and+priority.+An+exact+rational+verifier+checks+the+G+and+S+moment+defects+and+an+elementary+cusp+recurrence.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-21827-sharp-heat-chernoff-cusp-rates-form.md)
+
 ### FORM-21194 · Solution: Determine the bounded-height rectangular island maximum
 
 **Points if merged** · 500 (solution)
@@ -30,6 +46,16 @@ Gives an exact formula for the number of upper Hessenberg Toeplitz Bohemian matr
 
 ## Fork verification pending
 
+### FORM-20457 · Solution: Characterize basic-move connectivity with positive margins
+
+**Points if merged** · 500 (solution)
+
+**Fork verification is pending.** [Submission checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46365303258) · [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46365307273).
+
+Answers Yoshida’s structural-zero Problem 4. For each fixed set of positive finite cell capacities, basic moves connect all positive-margin fibers exactly for chordal bipartite allowed-cell graphs. For unbounded cells, padded induced-cycle probes give a finite equivalent condition with sharp total-count cutoff I+J−3.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20457-positive-margin-connectivity-reviewed?expand=1&title=%5BFORM-20457%5D+Solution%3A+Characterize+basic-move+connectivity+with+positive+margins&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20457%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20457%2Faghilliotti-positive-margin-connectivity.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0AAnswers+Yoshida%E2%80%99s+structural-zero+Problem+4.+For+each+fixed+set+of+positive+finite+cell+capacities%2C+basic+moves+connect+all+positive-margin+fibers+exactly+for+chordal+bipartite+allowed-cell+graphs.+For+unbounded+cells%2C+padded+induced-cycle+probes+give+a+finite+equivalent+condition+with+sharp+total-count+cutoff+I%2BJ%E2%88%923.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A%0A%23%23+Notes+for+the+maintainer%0AAnswers+Problem+4.+Bounded+fibers+have+a+chordal+bipartite+criterion.+Unbounded+fibers+have+a+sharp+I%2BJ%E2%88%923+cutoff.+Lean+verifies+padding+and+path+lifting.+Python+checks+4%2C608+patterns+against+exhaustive+fibers.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Short form and copyable description](FORM-20457-positive-margin-connectivity-form.md)
+
 ### FORM-21238 · Solution: Characterize equality for label-induced chromatic numbers
 
 **Points if merged** · 500 (solution)
@@ -44,7 +70,7 @@ Answers Arumugam et al.'s Problems 3.1 and 3.2 with graph-only characterizations
 
 **Points if merged** · 500 (solution)
 
-[PR #1260](https://github.com/Okidoki9903/unsolved-science/pull/1260) addresses Problem 5 under the same catalog ID. This contribution answers Problem 10. Separate credit is subject to the repository’s whole-ID rule.
+[PR #1260](https://github.com/Okidoki9903/unsolved-science/pull/1260) addresses Problem 5 only. This contribution answers Problem 10. Separate credit under the same catalog ID is subject to the repository’s whole-ID rule.
 
 **Fork verification is pending.** [Lean checks](https://github.com/aghilliotti/unsolved-science/actions/runs/46364508159).
 

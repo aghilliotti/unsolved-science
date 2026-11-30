@@ -76,6 +76,7 @@ def verify_current_main(repo, main, head, submission, files):
             validate_scope(submission, changes)
             if set(changes) != set(files):
                 raise ValueError("Current-main merge changes differ from the manifest")
+            run(worktree, sys.executable, "scripts/verify_submissions.py", submission)
             path = worktree / SHOWCASE
             committed = path.read_bytes() if path.exists() else None
             generated = generate_showcase(worktree, main, submission)
