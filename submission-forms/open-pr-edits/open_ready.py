@@ -15,6 +15,7 @@ OWNER = "aghilliotti"
 BASE = "b85742e2961a36d117d7f582c92b353e4e8127ad"
 FORMS = "47f0863c0298b61854de6bd0ee94da0bf3b67f49"
 NEXT_FORMS = "33c7ab59b27901d2ee55018eea82474d246b7932"
+BATCH_H_FORMS = "cc493a891af7d6b2c63c8b2d4e4c714d0dc6ee06"
 FEED = "web/data/verified.json"
 
 @dataclass(frozen=True)
@@ -141,6 +142,12 @@ READY = (
                "989df5b9c4f4e37ca466f513866bee96e98403d6", ('Completion.lean', 'SOLUTION.md', 'verify.py'),
                branch_override="submit/form-20415-line-completion-conjectures",
                includes_feed=False, forms_revision=NEXT_FORMS),
+    Submission("FORM-20258", "no-universal-dedekind-extension",
+               "0e142ca12730319cb8df7ce42b3836f893d1a117", ('Completion.lean', 'SOLUTION.md'),
+               includes_feed=True, forms_revision=BATCH_H_FORMS),
+    Submission("FORM-21012", "sharp-chatterjea-constant",
+               "cd5408380aa4d0c4594b5508273caa2cd0b26314", ('SOLUTION.md', 'Sharp.lean'),
+               includes_feed=False, forms_revision=BATCH_H_FORMS),
 )
 
 # Reviewed distinct questions or a catalog-only audit. A changed head requires review.
