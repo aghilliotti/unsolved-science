@@ -4,7 +4,7 @@ Copy the Markdown from the replacement page. On the existing pull request, open 
 
 You can also download [apply_descriptions.py](apply_descriptions.py) and run `python3 apply_descriptions.py --apply` in a shell where GitHub CLI is already signed in as `aghilliotti`. Running it without `--apply` previews each update. It checks the original description and head before writing, skips changed PRs, and reads back each saved body.
 
-Bulk submission is paused while we check whether each artifact verifies the full claim in its problem brief. Discard earlier downloads of the batch opener and check the current forms index before opening any prepared pull request.
+Bulk submission is paused while we check whether each artifact verifies the full claim in its problem brief and migrate affected branches to change only `submissions/`. Discard earlier downloads of the batch opener. Use the current forms index to confirm that a branch is ready. [Current forms index](https://github.com/aghilliotti/unsolved-science/tree/forms/individual-submissions/submission-forms)
 
 | Open pull request | Description update | Replacement text |
 |---|---|---|

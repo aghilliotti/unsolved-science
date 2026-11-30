@@ -13,7 +13,8 @@ UPSTREAM = "Okidoki9903/unsolved-science"
 FORK = "aghilliotti/unsolved-science"
 OWNER = "aghilliotti"
 BASE = "b85742e2961a36d117d7f582c92b353e4e8127ad"
-PAUSED = "Bulk submission is paused for a verification-scope review. Discard earlier downloads of this helper."
+PAUSED = ("Bulk submission is paused for evidence and submission-path review. "
+          "Discard earlier downloads of this helper and use the current forms index.")
 FORMS = "47f0863c0298b61854de6bd0ee94da0bf3b67f49"
 NEXT_FORMS = "a7b0aa0b56a7ba85feba017f7e087a544f9abbed"
 FEED = "web/data/verified.json"
@@ -466,13 +467,26 @@ def assert_head(item):
     require(remote["commit"]["sha"] == item.head, f"{item.branch} moved from its reviewed head")
 
 
+def assert_submission_paths(paths, label):
+    outside = sorted(path for path in paths
+                     if not path.startswith("submissions/")
+                     or any(part in ("", ".", "..") for part in path.split("/")))
+    require(not outside, f"{label} changes paths outside submissions/: {outside}")
+
+
 def assert_compare(item):
+    assert_submission_paths(item.files, "Reviewed manifest")
     cmp = api(f"repos/{UPSTREAM}/compare/main...{OWNER}:{item.branch}")
     require(cmp["base_commit"]["sha"] == cmp["merge_base_commit"]["sha"] == BASE,
             "Reviewed merge base changed")
     require(cmp["commits"] and cmp["commits"][-1]["sha"] == item.head,
             "Comparison has a different head")
-    require({row["filename"]: row["status"] for row in cmp["files"]} == item.files,
+    files = cmp["files"]
+    assert_submission_paths(
+        (row[key] for row in files for key in ("filename", "previous_filename") if key in row),
+        "Live comparison",
+    )
+    require({row["filename"]: row["status"] for row in files} == item.files,
             "Comparison has unexpected file changes")
     record = api(f"repos/{FORK}/contents/{item.record}", params={"ref": item.head}, raw=True)
     record = json.loads(record)
@@ -602,6 +616,7 @@ def open_pr(item, title, body):
         return f"SKIP already submitted {already[0]['html_url']}"
     if overlaps := existing_claims(item):
         return f"SKIP possible overlap ({', '.join(overlaps)})"
+    assert_compare(item)
     try:
         created = api(f"repos/{UPSTREAM}/pulls", payload={
             "head": f"{OWNER}:{item.branch}", "base": "main", "title": title, "body": body,
