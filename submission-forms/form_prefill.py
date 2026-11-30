@@ -96,6 +96,13 @@ def render_form(template, path, entry, report, notes, reviewed_source, *, files=
     return "\n".join(lines)
 
 
+def form_title(problem, kind, description):
+    label = kind.replace("_", " ").capitalize()
+    bare = description.removeprefix(f"[{problem}] ").strip()
+    bare = bare.removeprefix(label + ":").lstrip()
+    return f"[{problem}] {label}: {bare}"
+
+
 def compare_url(branch, title, body=None):
     query = {"expand": "1", "title": title}
     if body is not None:
