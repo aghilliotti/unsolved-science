@@ -112,21 +112,30 @@ def verify_prefill(url, branch, title, body):
         raise ValueError(f"Prefill does not round-trip for {branch}")
 
 
+def current_main_hold(row):
+    check = row.get("current_main_check", {})
+    if check.get("head") == row["sha"] and check.get("ok") is False:
+        return check["reason"]
+    return ""
+
+
 def fallback_filename(row):
     return f"{row['pid']}-{row['slug']}-form.md"
 
 
-def render_fallback(row, body):
+def render_fallback(row, body, *, status_note=""):
     verify_prefill(row["url"], row["branch"], row["title"], body)
     if not body.endswith("\n"):
         raise ValueError("The prefilled description must end in a newline")
     short = compare_url(row["branch"], row["title"])
     evidence = f"https://github.com/{FORK}/blob/{row['sha']}/{row['path']}"
     fence = "~" * max(3, 1 + max((len(m) for m in re.findall("~+", body)), default=0))
+    status = f"{status_note}\n\n" if status_note else ""
     return (
         f"# {row['title']}\n\n"
-        f"[Open the short GitHub form]({short})\n\n"
-        f"GitHub fills the title. Copy the description below into the form. "
+        f"{status}"
+        f"**[Open the prefilled GitHub form]({row['url']})**\n\n"
+        f"[Open the short GitHub form]({short}) if you need to copy the description below. "
         f"[Submission and evidence]({evidence})\n\n"
         f"## Title\n\n{fence}text\n{row['title']}\n{fence}\n\n"
         f"## Description\n\n{fence}markdown\n{body}{fence}\n"
