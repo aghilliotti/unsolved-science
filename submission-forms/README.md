@@ -12,6 +12,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-20925 · Solution: The four F-smooth primitive triples are complete
+
+[Copyable description](FORM-20925-f-smooth-triples-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46488623229)
+
 ### FORM-20069 · Solution: Decide realization of a graded Betti table
 
 [Copyable description](FORM-20069-betti-table-recognition-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46488183316)
