@@ -4,11 +4,21 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (63)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (64)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 ## Ready to submit
+
+### ARXM-30058 · Solution: Baire Wijsman hyperspaces for every metric imply a Baire base
+
+**Points if merged** · 500 (solution)
+
+[PR #1053](https://github.com/Okidoki9903/unsolved-science/pull/1053) is a source audit that identifies Question 4.7 as a proposed target. This result proves the compatible-remetrization statement for Question 4.7.
+
+Answers Cao’s Question 4.7. Baireness of the Wijsman hyperspace for every compatible metric implies Baireness of the metrizable base.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/arxm-30058-wijsman-baire-remetrization?expand=1&title=%5BARXM-30058%5D+Solution%3A+Baire+Wijsman+hyperspaces+for+every+metric+imply+a+Baire+base&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+ARXM-30058%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FARXM-30058%2Faghilliotti-wijsman-baire-remetrization.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36+with+pinned+Mathlib%0A%0A%23%23%23+Summary%0AAnswers+Cao%E2%80%99s+Question+4.7.+Baireness+of+the+Wijsman+hyperspace+for+every+compatible+metric+implies+Baireness+of+the+metrizable+base.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FARXM-30058%2Fartifacts%2Faghilliotti-wijsman-baire-remetrization%2FWijsmanBaire.lean%60.+Pinned+Lean+proves+all+of+Cao%E2%80%99s+Question+4.7+on+the+original+underlying+space.+Beyer+de+Ryke%E2%80%99s+2026+counterexamples+address+4.4%E2%80%934.5.+%231053+is+a+source+audit.+Showcase+feed+regenerated.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](ARXM-30058-wijsman-baire-remetrization-form.md)
 
 ### FORM-22035 · Solution: Refute the arbitrary-regular QAOA large-loop conjecture
 
