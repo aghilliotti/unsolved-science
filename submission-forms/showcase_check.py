@@ -1,4 +1,4 @@
-"""Validate the optional deterministic showcase update for a single contribution."""
+"""Validate one submission’s paths and replay repository checks."""
 import json
 from pathlib import Path
 import subprocess
@@ -17,14 +17,12 @@ def run(cwd, *args):
 
 
 def validate_scope(submission, changes):
-    """Count the feed separately and disallow any other extra or modified file."""
+    """Allow additions to one submission record and its own artifact directory."""
     path = Path(submission)
     prefix = (path.parent / "artifacts" / path.stem).as_posix() + "/"
     if changes.get(submission) != "added":
         raise ValueError(f"The contribution must add {submission}")
     for name, status in changes.items():
-        if name == SHOWCASE and status == "modified":
-            continue
         if status != "added" or (name != submission and not name.startswith(prefix)):
             raise ValueError(f"Unexpected change: {status} {name}")
 
@@ -61,7 +59,7 @@ def generate_showcase(worktree, base, submission):
 
 
 def verify_current_main(repo, main, head, submission, files):
-    """Replay the merge and require the committed feed to match regeneration exactly."""
+    """Replay the merge and check the unchanged committed showcase snapshot."""
     with tempfile.TemporaryDirectory(prefix="review-submission-main-") as tmp:
         worktree = Path(tmp) / "review"
         run(repo, "git", "worktree", "add", "--quiet", "--detach", str(worktree), main)
@@ -77,11 +75,7 @@ def verify_current_main(repo, main, head, submission, files):
             if set(changes) != set(files):
                 raise ValueError("Current-main merge changes differ from the manifest")
             run(worktree, sys.executable, "scripts/verify_submissions.py", submission)
-            path = worktree / SHOWCASE
-            committed = path.read_bytes() if path.exists() else None
-            generated = generate_showcase(worktree, main, submission)
-            actual = path.read_bytes() if path.exists() else None
-            if committed != actual or generated != (SHOWCASE in changes):
-                raise ValueError("The merged showcase feed differs from exact repository regeneration")
+            run(worktree, sys.executable, "scripts/validate_problems.py")
+            run(worktree, sys.executable, SHOWCASE_TEST)
         finally:
             run(repo, "git", "worktree", "remove", "--force", str(worktree))
