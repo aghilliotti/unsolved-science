@@ -4,13 +4,61 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (40)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (45)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
 ## Ready to submit
+
+### FORM-21157 · Solution: Geometric convergence for weak set contractions
+
+**Points if merged** · 500 (solution)
+
+[PR #1846](https://github.com/Okidoki9903/unsolved-science/pull/1846) audits single-valued Corollary 2.3. This result settles the bounded-set question in Problem 1.3.
+
+Problem 1.3 has an affirmative answer for nonempty closed bounded values. Its control class is exactly θ(t)≥c·min(t,1) for some c>0, which supplies geometric orbit convergence.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21157-weak-set-contraction?expand=1&title=%5BFORM-21157%5D+Solution%3A+Geometric+convergence+for+weak+set+contractions&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21157%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21157%2Faghilliotti-weak-set-contraction.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AProblem+1.3+has+an+affirmative+answer+for+nonempty+closed+bounded+values.+Its+control+class+is+exactly+%CE%B8%28t%29%E2%89%A5c%C2%B7min%28t%2C1%29+for+some+c%3E0%2C+which+supplies+geometric+orbit+convergence.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Named+source+question+addressed+in+the+stated+domain.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21157%2Fartifacts%2Faghilliotti-weak-set-contraction%2FBoundedHausdorff.lean%60.+Corollary+2.5+applies+after+the+new+control+minorant.+%231846+audits+Corollary+2.3.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21157-weak-set-contraction-form.md)
+
+### FORM-21168 · Solution: Counterexamples on local primitive degrees and irreducible tensors
+
+**Points if merged** · 500 (solution)
+
+[PR #1846](https://github.com/Okidoki9903/unsolved-science/pull/1846) specifies maximum primitive degree Question 4.1. This result settles local-degree Question 4.2 and Conjecture 4.5.
+
+Disproves Yuan, He and You's Question 4.2 and Conjecture 4.5. Primitive order-three tensors have arbitrarily large gaps in their local degree sets, and an irreducible tensor can have a successful singleton and a periodic singleton.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21168-primitive-tensor-counterexamples?expand=1&title=%5BFORM-21168%5D+Solution%3A+Counterexamples+on+local+primitive+degrees+and+irreducible+tensors&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21168%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21168%2Faghilliotti-primitive-tensor-counterexamples.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0ADisproves+Yuan%2C+He+and+You%27s+Question+4.2+and+Conjecture+4.5.+Primitive+order-three+tensors+have+arbitrarily+large+gaps+in+their+local+degree+sets%2C+and+an+irreducible+tensor+can+have+a+successful+singleton+and+a+periodic+singleton.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AThe+manuscript+gives+both+exact+constructions%2C+the+extension+to+arbitrary+order%2C+and+the+classification+of+successful+singleton+counts.+Run+python3+verify.py+from+the+artifact+directory.+Its+README+gives+the+pinned+Lean+command+for+the+parametric+gap+proof+and+the+irreducible+three-dimensional+counterexample.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21168-primitive-tensor-counterexamples-form.md)
+
+### FORM-21786 · Solution: Determine the carries and base divisibility of symmetric palintiples
+
+**Points if merged** · 500 (solution)
+
+[PR #721](https://github.com/Okidoki9903/unsolved-science/pull/721) is an audit of the source and separates the 1089 theorem. This result proves the symmetric-carry questions.
+
+Resolves Holt’s two symmetric-carry questions: every symmetric palintiple has base divisible by the multiplier plus one and all carries equal zero or the multiplier minus one.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21786-symmetric-palintiple-carries?expand=1&title=%5BFORM-21786%5D+Solution%3A+Determine+the+carries+and+base+divisibility+of+symmetric+palintiples&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21786%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21786%2Faghilliotti-symmetric-palintiple-carries.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AResolves+Holt%E2%80%99s+two+symmetric-carry+questions%3A+every+symmetric+palintiple+has+base+divisible+by+the+multiplier+plus+one+and+all+carries+equal+zero+or+the+multiplier+minus+one.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21786%2Fartifacts%2Faghilliotti-symmetric-palintiple-carries%2FSymmetricCarries.lean%60.+Lean+finite_symmetric_palintiple+derives+carry+bounds+and+checks+reflected+indexing+for+the+full+source+claims.+Merged+%23721+is+the+prior+spec+audit+and+distinguishes+the+1089+theorem.%0A%0ARepository+checks+passed.+This+problem+has+no+registered+verifier.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21786-symmetric-palintiple-carries-form.md)
+
+### FORM-21886 · Solution: Tikhonov regularization can have unbounded multiplicity
+
+**Points if merged** · 500 (solution)
+
+One compact scalar pseudomonotone VI has a unique solution, but at least two Tikhonov-regularized solutions for every 0<ε<1/1296 and at least J for every 0<ε<(10J+10)^−4.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21886-tikhonov-nonuniqueness?expand=1&title=%5BFORM-21886%5D+Solution%3A+Tikhonov+regularization+can+have+unbounded+multiplicity&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21886%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21886%2Faghilliotti-tikhonov-nonuniqueness.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AOne+compact+scalar+pseudomonotone+VI+has+a+unique+solution%2C+but+at+least+two+Tikhonov-regularized+solutions+for+every+0%3C%CE%B5%3C1%2F1296+and+at+least+J+for+every+0%3C%CE%B5%3C%2810J%2B10%29%5E%E2%88%924.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21886%2Fartifacts%2Faghilliotti-tikhonov-nonuniqueness%2FTikhonov.lean%60.+Answers+Hao+%C2%A73+%2F+Khanh+%C2%A72+uniqueness.+Tam%E2%80%93Yao%E2%80%93Yen+resolved+pseudomonotonicity.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21886-tikhonov-nonuniqueness-form.md)
+
+### FORM-21908 · Solution: The Cauchy limit for Nörlund polynomial zeros
+
+**Points if merged** · 500 (solution)
+
+[PR #792](https://github.com/Okidoki9903/unsolved-science/pull/792) audits the separate §12.1 zero-locus conjecture. This result answers the §12.2 limiting Cauchy law.
+
+Proves Oury’s §12.2 Cauchy zero law for every fixed positive integer order of the Nörlund polynomials. The CDF converges at every real cutoff, with uniform error O(p^(-1/2)) proved in writing.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21908-norlund-cauchy-zero-law?expand=1&title=%5BFORM-21908%5D+Solution%3A+The+Cauchy+limit+for+N%C3%B6rlund+polynomial+zeros&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21908%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21908%2Faghilliotti-norlund-cauchy-zero-law.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AProves+Oury%E2%80%99s+%C2%A712.2+Cauchy+zero+law+for+every+fixed+positive+integer+order+of+the+N%C3%B6rlund+polynomials.+The+CDF+converges+at+every+real+cutoff%2C+with+uniform+error+O%28p%5E%28-1%2F2%29%29+proved+in+writing.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21908%2Fartifacts%2Faghilliotti-norlund-cauchy-zero-law%2FRootGrid.lean%60.+Oury+%C2%A712.2+p43.+Lean+checks+exact+Cauchy+CDF+limit+for+the+source+finite-difference+roots%2C+conditional+on+published+KTV+Prop.+2.5+degree%2C+line+and+simplicity+facts+mapped+in+manuscript.+L%C3%B3pez%E2%80%93Temme+credited.+%23792+treats+%C2%A712.1+instead.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21908-norlund-cauchy-zero-law-form.md)
 
 ### FORM-20648 · Solution: Right-projection-preserving embedding for every weakly Rickart star ring
 
@@ -428,21 +476,16 @@ Identifies the lagged conditional noise moments missing from Eq. (1.2) and neede
 
 - [FORM-20658](FORM-20658-derivation-ranges-form.md)
 - [FORM-20308](FORM-20308-triangular-sas-form.md)
-- [FORM-21157](FORM-21157-weak-set-contraction-form.md)
 - [FORM-21879](FORM-21879-compact-q-breadth-form.md)
 - [FORM-21883](FORM-21883-sparse-critical-survival-form.md)
 - [FORM-20728](FORM-20728-skew-lattice-ring-embedding-form.md)
-- [FORM-21886](FORM-21886-tikhonov-nonuniqueness-form.md)
-- [FORM-21908](FORM-21908-norlund-cauchy-zero-law-form.md)
 - [FORM-20430](FORM-20430-adjoint-norm-comparison-form.md)
 - [FORM-20986](FORM-20986-sixth-power-zeta-tail-form.md)
 - [FORM-20740](FORM-20740-hamming-directed-diameter-form.md)
 - [FORM-21076](FORM-21076-monic-group-power-subgroups-form.md)
 - [FORM-21202](FORM-21202-subgroup-exponent-classification-form.md)
 - [FORM-21935](FORM-21935-positive-weight-orbital-stability-form.md)
-- [FORM-21786](FORM-21786-symmetric-palintiple-carries-form.md)
 - [FORM-21075](FORM-21075-mh-group-small-orders-form.md)
-- [FORM-21168](FORM-21168-primitive-tensor-counterexamples-form.md)
 - [FORM-21111](FORM-21111-spectral-convergence-domains-form.md)
 
 ### FORM-20272 · Solution: A polynomial algorithm for free-neighbor pairing

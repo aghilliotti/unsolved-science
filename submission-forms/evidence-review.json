@@ -14,16 +14,16 @@
       "basis": "The Lean counterexample is an actual smooth polynomial on the plane and proves the fixed-point spectrum, strict radius decrease and infinitely many failed adjacent convergence-domain inclusions in Problem 2.4."
     },
     "submit/form-21168-primitive-tensor-counterexamples": {
-      "head": "b253fa78cbcf37d4e293c9943dc262655775041b",
-      "basis": "Lean proves the source-positive-support recurrence and all singleton degrees in the gap family, plus irreducibility and the successful and periodic singleton orbits of the full finite counterexample. This covers Q4.2 and Conjecture 4.5."
+      "head": "ed93564a9fde0f939dbc2f4656b828c9d3bab78c",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20603-nielsen-beta-ratio-shape-reviewed": {
       "head": "ad9b7e1dceaa929b7436e8e7a73b9c46d24ba785",
       "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-21786-symmetric-palintiple-carries": {
-      "head": "7b29ff47c6b36028017342d2c87b1ad86718ad3b",
-      "basis": "Full finite-source Lean theorem finite_symmetric_palintiple proves both exact carry claims, the carry bounds from digit bounds, and reflected finite indexing."
+      "head": "f40fd0d6b814047840a87fbf29e3ceb7464a36df",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-21572-spec-audit-lagged-noise-moments": {
       "head": "a0da03313c3e3df23aec8406e0ca71ef8f2f8e5f",
@@ -126,8 +126,8 @@
       "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-21908-norlund-cauchy-zero-law": {
-      "head": "472ce5ea72d621109a6681000f7b7852fade444e",
-      "basis": "Independent audit checked exact §12.2 law, source polynomial identity, KTV Proposition 2.5 inputs and full Lean CDF limit from those published inputs. Written supplement gives the uniform rate and local Hermite splitting."
+      "head": "7bdf4c0d0c0a9fcdb04492a325fe2c9424412739",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20394-dynamical-norm": {
       "head": "8a3d7ec835a538e67804499b4050114afbbffd37",
@@ -146,8 +146,8 @@
       "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     },
     "submit/form-21886-tikhonov-nonuniqueness": {
-      "head": "413b59cf8a156bdac5f5f40a5d8476f8ff17ee11",
-      "basis": "Both full exact continuum Lean statements were independently checked for the unique unregularized VI and arbitrarily many regularized solutions on the same compact interval. The distinct 2013 pseudomonotonicity answer is credited."
+      "head": "4a2695a26bfc05356d019f55ae2cc46d1c5c1ebd",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-21883-sparse-critical-survival": {
       "head": "8e865544f885f9df5f0b460d02e0d93d931fcad6",
@@ -162,8 +162,8 @@
       "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-21157-weak-set-contraction": {
-      "head": "8386966abb61971fd277d48992ad3ada507ee4a2",
-      "basis": "Peer-reviewed source Problem 1.3 and pinned proof of the sharp control minorant; existence follows by the cited Corollary 2.5."
+      "head": "15a039add7203b236193d40b226e5eb2a1c809d4",
+      "basis": "Previously reviewed submission bytes are identical. The submission-only diff, current-base replay and exact hosted workflows passed."
     },
     "submit/form-20308-triangular-sas": {
       "head": "62977e1ab831e6e561ca8a01c47ff8c11110c6ae",
