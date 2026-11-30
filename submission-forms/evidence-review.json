@@ -425,7 +425,6 @@
   },
   "unlisted_heads": {
     "ARXC-30020": "9b2f35b283dc0c27c19dd09e54221bd78b954c9b",
-    "FORM-20509": "52b3459eb930158c4c15fe7059f39b17a2b5a5af",
     "ARXM-30168": "56e3992b944462e1ca965b4d6c40599d1fbdd8db",
     "FORM-20124": "7a3b63a1ce9592b1bc209ec160d3e31d8fd1a56a",
     "FORM-20473": "06fa7e09a35eec09811558103f86d182ae89f399"
@@ -441,5 +440,169 @@
     "upstream_main_sha": "6a5cde34f0385f11950df97b248020067cdaca9d",
     "status": "verified",
     "reason": "Upstream PR #2404 changed the catalog, submission schema, CLI, and Verify workflow. The workflow now runs tests/test_external_results.py."
+  },
+  "proof_scope_holds": {
+    "acc425681f6d8bd81bb1e5be36c9213474b8f5f7": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-20501",
+      "head_branch": "submit/form-20501-consecutive-delay-cycles",
+      "head_sha": "acc425681f6d8bd81bb1e5be36c9213474b8f5f7",
+      "title": "[FORM-20501] Solution: Convergence with consecutive delays",
+      "form": "proof-scope/FORM-20501-acc425681f6d8bd81bb1e5be36c9213474b8f5f7.md",
+      "reason": "The Lean artifact verifies the six-phase threshold. The stated convergence theorem for every delay length remains in the written proof."
+    },
+    "8b5cd6374bb89fb3e1b033aa02830658220fdcf1": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-21137",
+      "head_branch": "submit/form-21137-rational-gap-julia-obstruction",
+      "head_sha": "8b5cd6374bb89fb3e1b033aa02830658220fdcf1",
+      "title": "[FORM-21137] Solution: Rational gap masses do not force a polynomial Julia set",
+      "form": "proof-scope/FORM-21137-8b5cd6374bb89fb3e1b033aa02830658220fdcf1.md",
+      "reason": "Lean checks the polynomial obstruction. The construction of the compact set and the critical data connecting it to the example remain in the written proof."
+    },
+    "5967c17b32e7541afc6739854e1f9a80af15b06d": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-20959",
+      "head_branch": "submit/form-20959-sombor-extremizers",
+      "head_sha": "5967c17b32e7541afc6739854e1f9a80af15b06d",
+      "title": "[FORM-20959] Solution: Euler Sombor extremizers at fixed domination",
+      "form": "proof-scope/FORM-20959-5967c17b32e7541afc6739854e1f9a80af15b06d.md",
+      "reason": "The Lean artifact verifies supporting inequalities, and exact graph tests cover finite orders. The global graph classification and eventual extremal-family proof remain in the manuscript."
+    },
+    "525364ef2c23e332fc9b0a83f25efb2733d00755": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-20457",
+      "head_branch": "submit/form-20457-positive-margin-connectivity-reviewed",
+      "head_sha": "525364ef2c23e332fc9b0a83f25efb2733d00755",
+      "title": "[FORM-20457] Solution: Characterize basic-move connectivity with positive margins",
+      "form": "proof-scope/FORM-20457-525364ef2c23e332fc9b0a83f25efb2733d00755.md",
+      "reason": "Verification of the structural connectivity criterion for arbitrary support patterns and margins is pending."
+    },
+    "2667d5e244a20500f5ff8bfb6c55218dc323882f": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-21762",
+      "head_branch": "submit/form-21762-banach-null-sequence-torus",
+      "head_sha": "2667d5e244a20500f5ff8bfb6c55218dc323882f",
+      "title": "[FORM-21762] Solution: Banach group embeddings into the uniform null-sequence torus",
+      "form": "proof-scope/FORM-21762-2667d5e244a20500f5ff8bfb6c55218dc323882f.md",
+      "reason": "The formal proof covers the ℓ₂ counterexample, and the published corollary gives the corresponding obstruction. The draft also claims a broader classification that remains manuscript-only. A narrower packet is in review."
+    },
+    "75a268726ebe5044dc0d69ea85580ecd3cf9cafd": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-21159",
+      "head_branch": "submit/form-21159-minimum-potapov-degree",
+      "head_sha": "75a268726ebe5044dc0d69ea85580ecd3cf9cafd",
+      "title": "[FORM-21159] Solution: Lee Problem 4: exact minimum Potapov degree",
+      "form": "proof-scope/FORM-21159-75a268726ebe5044dc0d69ea85580ecd3cf9cafd.md",
+      "reason": "The Hardy multiplier and divisor correspondence and the full minimum-degree theorem remain in the written proof."
+    },
+    "4082776c4b1818a9fe1edfcfcdd80dab30faa300": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-20223",
+      "head_branch": "submit/form-20223-cyclic-pell-solver",
+      "head_sha": "4082776c4b1818a9fe1edfcfcdd80dab30faa300",
+      "title": "[FORM-20223] Solution: Solve Pell equations in cyclic refinements",
+      "form": "proof-scope/FORM-20223-4082776c4b1818a9fe1edfcfcdd80dab30faa300.md",
+      "reason": "The finite reconstruction checks and Lean verification support the algorithm. Verification of termination for all allowed inputs is pending."
+    },
+    "87afe9a2301d45c804b4994450a94bb7b70355d0": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-21276",
+      "head_branch": "submit/form-21276-all-extension-permutation",
+      "head_sha": "87afe9a2301d45c804b4994450a94bb7b70355d0",
+      "title": "[FORM-21276] Solution: Permutation over all extensions",
+      "form": "proof-scope/FORM-21276-87afe9a2301d45c804b4994450a94bb7b70355d0.md",
+      "reason": "The radicial descent and completeness steps remain in the written proof."
+    },
+    "980d4ae3fc4facd808c24386d88e8d7d64b5e3d9": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-20821",
+      "head_branch": "submit/form-20821-tau-prufer-criteria",
+      "head_sha": "980d4ae3fc4facd808c24386d88e8d7d64b5e3d9",
+      "title": "[FORM-20821] Solution: Faithful finite-type criterion for tau-Prüfer rings",
+      "form": "proof-scope/FORM-20821-980d4ae3fc4facd808c24386d88e8d7d64b5e3d9.md",
+      "reason": "The equivalence with the Gabriel-filter and localization conditions remains in the written proof."
+    },
+    "7093bca1c88e579b82c5c9dedcc173d030d5ac67": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-20399",
+      "head_branch": "submit/form-20399-monotone-support-counts",
+      "head_sha": "7093bca1c88e579b82c5c9dedcc173d030d5ac67",
+      "title": "[FORM-20399] Solution: Classify monotone support counts of nonnegative matrix powers",
+      "form": "proof-scope/FORM-20399-7093bca1c88e579b82c5c9dedcc173d030d5ac67.md",
+      "reason": "The artifact verifies the criterion from certified residue data. Verification of the unconditional cutoff construction is pending."
+    },
+    "2ef75e9d9fae1521b649537ebc6deed9a344ad24": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-20726",
+      "head_branch": "submit/form-20726-equal-sign-constants",
+      "head_sha": "2ef75e9d9fae1521b649537ebc6deed9a344ad24",
+      "title": "[FORM-20726] Solution: Popov Problem 7 equal unconditional sign constants",
+      "form": "proof-scope/FORM-20726-2ef75e9d9fae1521b649537ebc6deed9a344ad24.md",
+      "reason": "The tensor-Haar Lᵖ estimates needed for the claimed result remain in the written proof."
+    },
+    "79d914096e612b904e7764ac823f08d683dda4f4": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-20816",
+      "head_branch": "submit/form-20816-totally-convex-area",
+      "head_sha": "79d914096e612b904e7764ac823f08d683dda4f4",
+      "title": "[FORM-20816] Solution: A totally convex hypersurface with a smaller isotopic competitor",
+      "form": "proof-scope/FORM-20816-79d914096e612b904e7764ac823f08d683dda4f4.md",
+      "reason": "The global manifold, isotopy and strict clamping constructions remain in the written proof."
+    },
+    "105326ba741268a01092481d56088ef9e3779436": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-21805",
+      "head_branch": "submit/form-21805-borel-stable-saturation",
+      "head_sha": "105326ba741268a01092481d56088ef9e3779436",
+      "title": "[FORM-21805] Solution: Borel classification of the structurally stable saturation",
+      "form": "proof-scope/FORM-21805-105326ba741268a01092481d56088ef9e3779436.md",
+      "reason": "Verification of the selection and saturation steps for the stated class is pending."
+    },
+    "dcc047b0e96f5368a318be6abc5a43321601bf55": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-20580",
+      "head_branch": "submit/form-20580-discrimination-ulm-invariants",
+      "head_sha": "dcc047b0e96f5368a318be6abc5a43321601bf55",
+      "title": "[FORM-20580] Solution: Show Ulm invariants cannot determine discrimination",
+      "form": "proof-scope/FORM-20580-dcc047b0e96f5368a318be6abc5a43321601bf55.md",
+      "reason": "Lean covers the rank and first-Ulm arguments and the case p=2. The claimed comparison across all Ulm layers remains in the written proof."
+    },
+    "ccb1c414288c8c28ffdf1dee02f62b29c174d01f": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-22048",
+      "head_branch": "submit/form-22048-pineapple-irregularity",
+      "head_sha": "ccb1c414288c8c28ffdf1dee02f62b29c174d01f",
+      "title": "[FORM-22048] Solution: Classify the most irregular connected graph at every order",
+      "form": "proof-scope/FORM-22048-ccb1c414288c8c28ffdf1dee02f62b29c174d01f.md",
+      "reason": "The graph-to-algebra reduction using Schur and trace bounds and the bracket argument remain in the written proof."
+    },
+    "918c565c24b77ac9374f3958b345775519428d9c": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-21575",
+      "head_branch": "submit/form-21575-rainbow-threshold",
+      "head_sha": "918c565c24b77ac9374f3958b345775519428d9c",
+      "title": "[FORM-21575] Solution: Exact rainbow three-term progression thresholds",
+      "form": "proof-scope/FORM-21575-918c565c24b77ac9374f3958b345775519428d9c.md",
+      "reason": "Lean and exact finite checks cover the upper and finite residual cases. The geometric and color-coarsening reductions for the lower bound remain in the written proof."
+    },
+    "fbc73469fff92c4e724742b7e6853646d913a24f": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-21880",
+      "head_branch": "submit/form-21880-clifford-lifting",
+      "head_sha": "fbc73469fff92c4e724742b7e6853646d913a24f",
+      "title": "[FORM-21880] Solution: Exact criteria for ordered Clifford lifting",
+      "form": "proof-scope/FORM-21880-fbc73469fff92c4e724742b7e6853646d913a24f.md",
+      "reason": "Lean verifies the coefficient and ordered lifting criteria. The submission metadata must point to that proof and distinguish the written determinant and quaternion extensions."
+    },
+    "52b3459eb930158c4c15fe7059f39b17a2b5a5af": {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-20509",
+      "head_branch": "submit/form-20509-gaussian-spectral-condensation",
+      "head_sha": "52b3459eb930158c4c15fe7059f39b17a2b5a5af",
+      "title": "[FORM-20509] Solution: Gaussian collision eigenvalues condense into absolutely continuous spectrum",
+      "form": "proof-scope/FORM-20509-52b3459eb930158c4c15fe7059f39b17a2b5a5af.md",
+      "reason": "Lean covers supporting lemmas. The spectral theorem and the claimed full spectral limit remain in the reviewed written proof."
+    }
   }
 }
