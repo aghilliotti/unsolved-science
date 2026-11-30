@@ -146,8 +146,8 @@
       "basis": "Lean proves the universal exact integer-span criterion for both ring joins, covering every skew lattice including all primitive lattices and skew chains; separate intrinsic primitive and finite size criteria proved in the reviewed manuscript."
     },
     "submit/arxc-30163-invariant-trades-three-classes": {
-      "head": "cb24980fa39d6b51ea2ac6ddf30905cccc933a0f",
-      "basis": "Full Lean Conjecture 6.3 type theorem for all r and m gives exactly three voter classes, r valid shift-minimal winning types, divisibility by m+1 for every invariant trade and a matching witness. Independently audited manuscript and verified 54 full finite games."
+      "head": "c5574f8cf1d5390eb3b17502f0e5a8782f1f1676",
+      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     },
     "submit/form-21886-tikhonov-nonuniqueness": {
       "head": "413b59cf8a156bdac5f5f40a5d8476f8ff17ee11",
