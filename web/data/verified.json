@@ -490,7 +490,7 @@
       "kind": "lean4",
       "handle": "aghilliotti",
       "date": "2026-11-30",
-      "summary": "Disproves the lagged summability implication for every lag at least three and gives an exact criterion by residue class.",
+      "summary": "Disproves Chandra and Rosalsky’s lagged summability implication for every open lag m ≥ 3. Lean verifies measurable events whose lagged product series converges and whose two marginal series both diverge.",
       "submission_path": "submissions/solutions/FORM-20733/aghilliotti-lagged-borel-cantelli.json",
       "submission_url": "https://github.com/Okidoki9903/unsolved-science/blob/main/submissions/solutions/FORM-20733/aghilliotti-lagged-borel-cantelli.json",
       "proof_path": "submissions/solutions/FORM-20733/artifacts/aghilliotti-lagged-borel-cantelli/LaggedSummability.lean",

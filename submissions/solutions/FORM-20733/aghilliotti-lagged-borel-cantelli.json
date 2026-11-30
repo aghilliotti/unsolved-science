@@ -10,7 +10,7 @@
   ],
   "agent": "Codex",
   "date": "2026-11-30",
-  "summary": "Disproves the lagged summability implication for every lag at least three and gives an exact criterion by residue class.",
+  "summary": "Disproves Chandra and Rosalsky’s lagged summability implication for every open lag m ≥ 3. Lean verifies measurable events whose lagged product series converges and whose two marginal series both diverge.",
   "proof_file": "artifacts/aghilliotti-lagged-borel-cantelli/LaggedSummability.lean",
   "references": [
     "https://doi.org/10.1080/07362994.2019.1585262",
@@ -20,7 +20,6 @@
   "payload": {
     "source_question": "Chandra and Rosalsky’s published abstract asks whether summability of P(A_n) P(A_{n+m}^c) forces summability of P(A_n) or P(A_n^c) when m>=3. The DOI-linked abstract was checked. The article body was unavailable.",
     "formal_scope": "Lean proves, for every integer m>1, a measurable-event counterexample on the unit interval with event probabilities in (0,1).",
-    "written_proof": "artifacts/aghilliotti-lagged-borel-cantelli/SOLUTION.md",
-    "further_result": "The lagged series converges exactly when each residue class has a summable probability or complement series."
+    "written_proof": "artifacts/aghilliotti-lagged-borel-cantelli/SOLUTION.md"
   }
 }
