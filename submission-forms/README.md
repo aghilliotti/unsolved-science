@@ -4,13 +4,21 @@ Each primary link fills in one upstream pull request’s title and description. 
 
 Use the ready-to-submit table for current forms. Earlier links for held entries may be stale while their evidence is reviewed against the problem-specific requirements.
 
-[Ready-to-submit table (20)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
+[Ready-to-submit table (21)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md)
 
 [Source audits (1)](ready-to-submit.md#source-audits)
 
 Upstream now accepts contributor changes only under `submissions/`. Forms whose branches include generated showcase data are on hold for migration. [Upstream rule](https://github.com/Okidoki9903/unsolved-science/commit/0b1d1fa)
 
 ## Ready to submit
+
+### FORM-20133 · Solution: Disprove the fuzzy partition integer-ratio conjecture
+
+**Points if merged** · 500 (solution)
+
+Disproves Problem 7.1. A continuous normal generating kernel satisfies integral symmetry (5) and gives a generalized uniform fuzzy partition with nonintegral bandwidth-to-shift ratio 3/2.
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20133-fuzzy-partition?expand=1&title=%5BFORM-20133%5D+Solution%3A+Disprove+the+fuzzy+partition+integer-ratio+conjecture&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20133%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20133%2Faghilliotti-noninteger-fuzzy-partition.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0ADisproves+Problem+7.1.+A+continuous+normal+generating+kernel+satisfies+integral+symmetry+%285%29+and+gives+a+generalized+uniform+fuzzy+partition+with+nonintegral+bandwidth-to-shift+ratio+3%2F2.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20133%2Fartifacts%2Faghilliotti-noninteger-fuzzy-partition%2FCounterexample.lean%60.+Lean+verifies+the+full+h%2Fr%3D3%2F2+counterexample.+The+manuscript+restores+the+integer-ratio+iff+under+interior+differentiability+and+a+nonzero+right+derivative+at+zero.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20133-noninteger-fuzzy-partition-form.md)
 
 ### ARXC-30163 · Solution: Prove Conjecture 6.3 with three voter classes
 
@@ -260,7 +268,6 @@ Solves Chen and Kauers’s Problem 17 by proving all nine conjectured rook-diago
 - [FORM-20539](FORM-20539-sharp-power-integral-conditions-form.md)
 - [FORM-20215](FORM-20215-laurent-lfed-form.md)
 - [FORM-20986](FORM-20986-sixth-power-zeta-tail-form.md)
-- [FORM-20133](FORM-20133-noninteger-fuzzy-partition-form.md)
 - [FORM-20199](FORM-20199-directional-index-testing-sets-form.md)
 - [FORM-20702](FORM-20702-hole-cyclic-incidence-characterization-form.md)
 - [FORM-20092](FORM-20092-compact-weak-picard-counterexample-form.md)

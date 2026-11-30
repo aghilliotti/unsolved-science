@@ -94,8 +94,8 @@
       "basis": "Independently checked exact principal block dual criterion and moment interpretation for P2/P3. Lean checks full matrix cylinder equivalence; manuscript identifies the toric dual and proves count; exact rational fixture."
     },
     "submit/form-20133-fuzzy-partition": {
-      "head": "cb38684bac260135086975bac07e459e43cc003f",
-      "basis": "Full Lean counterexample for original printed Problem 7.1; manuscript proves additional slope and interior differentiability criterion. Independent exact source, proof and novelty check."
+      "head": "ae67f977ce73db1e5dd49d2c9136f6e022aa4d41",
+      "basis": "Exact source scope, mathematical argument and priority independently reviewed, and both hosted workflows passed on the frozen head."
     },
     "submit/form-20090-two-segre-arc-extensions": {
       "head": "3fcb69f6438de1837ba567cd873bc1ebac868e25",
