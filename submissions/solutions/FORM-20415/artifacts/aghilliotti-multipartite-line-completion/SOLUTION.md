@@ -1,6 +1,6 @@
 # Line completion numbers of complete multipartite graphs
 
-Bagga and Beineke list eight conjectured formulas for nearly equal tripartite graphs in Section 3 and conjecture that their Theorems 3.8 and 3.9 extend to complete multipartite graphs. All eight formulas hold, and both extensions hold for any number of parts. The original paper already proves Conjecture 1 and the equal-odd value in Conjecture 8. [Bagga and Beineke, *New results and open problems in line graphs*, §3, pp. 188–190](https://doi.org/10.1080/09728600.2022.2093146)
+Bagga and Beineke list eight conjectured formulas for nearly equal tripartite graphs in Section 3 and conjecture that their Theorems 3.8 and 3.9 extend to complete multipartite graphs. All eight formulas hold, and both extensions hold for any number of parts. Source Theorem 3.8 already proves the all-even tripartite case, which includes Conjecture 1. Source Theorem 3.9 proves the equal-odd term of Conjecture 8. The other two terms in Conjecture 8 repeat the cases in Conjectures 3 and 4, and the second term in Conjecture 7 repeats Conjecture 5. [Bagga and Beineke, *New results and open problems in line graphs*, §3, pp. 188–190](https://doi.org/10.1080/09728600.2022.2093146)
 
 Let r ≥ 2 be the number of parts, let n = (n₁,…,nᵣ) have positive integer entries, and write Q(a) = Σ_{i<j} aᵢaⱼ. Define
 
@@ -10,9 +10,9 @@ Thus β is the largest common number of edges attainable in two induced subgraph
 
 ## From vertex splits to super line graphs
 
-The index-p super line graph has the p-edge subsets as its vertices, with distinct subsets adjacent when they have respective distinct incident edges in the original graph. Let p ≥ 1. A vertex split with at least p edges per side gives two nonadjacent p-edge subsets.
+The index-p super line graph has the p-edge subsets as its vertices, with distinct subsets adjacent when they have respective distinct incident edges in the original graph. Let 1 ≤ p ≤ |E|. A vertex split with at least p edges per side gives two nonadjacent p-edge subsets.
 
-Conversely, suppose X and Y are nonadjacent distinct p-edge subsets. Let c = |X ∩ Y|. Their common edges form a matching, and none of its endpoints lies in an edge of X ∖ Y or Y ∖ X. The two latter sets have disjoint supports and p−c ≥ 1 edges each. For each common edge, assign one endpoint to each support. Every newly assigned vertex is adjacent to at least one endpoint of any fixed edge already on its side, because the two endpoints of that fixed edge lie in different parts. This supplies at least c distinct additional edges to each side. Thus β(n) ≥ p. It follows that the line completion number is β(n)+1.
+Conversely, suppose X and Y are nonadjacent distinct p-edge subsets. Let c = |X ∩ Y|. Their common edges form a matching, and none of its endpoints lies in an edge of X ∖ Y or Y ∖ X. The two latter sets have disjoint supports and p−c ≥ 1 edges each. For each common edge, assign one endpoint to each support. Every newly assigned vertex is adjacent to at least one endpoint of any fixed edge already on its side, because the two endpoints of that fixed edge lie in different parts. This supplies at least c distinct additional edges to each side. Thus β(n) ≥ p. Thus the super line graph is complete exactly when p > β(n). Since two disjoint induced sides use disjoint edges, β(n) ≤ floor(|E|/2). The graph has at least one edge, so the least available complete index is β(n)+1. Bagga and Beineke already express the tripartite problem using this split optimum. The argument above proves the equivalence for any number of parts, including the case of overlapping edge subsets. Gutiérrez and Lladó had identified the same split optimum with the edge-residual number and established this equivalence for graphs of minimum degree at least half their order. For complete bipartite graphs their proof already handles common edges by replacing each with two disjoint edges. They also computed the two-part cases of both extensions. Their density hypothesis need not hold for an unbalanced complete multipartite graph. [Gutiérrez and Lladó, Ars Combinatoria 63 (2002), Theorems 5, 10 and 11](https://combinatorialpress.com/article/ars/Volume%20063/volume-63-paper-5.pdf)
 
 ## All eight tripartite formulas
 
@@ -49,4 +49,15 @@ Here the second inequality follows by squaring the two nonnegative sides and usi
 
 **All parts equal and odd.** If nᵢ = 2k+1 for each i, put k+1 vertices from each of floor(r/2) parts and k from each other part in side a. The complementary side has the reverse counts. Both sides are balanced, and the smaller has M = floor(r(2k+1)/2) vertices. Hence β(2k+1,…,2k+1) = tᵣ(M). For r=3 this reduces to k(3k+2), as in Theorem 3.9. For explicit integer evaluation, tᵣ(M) = binom(M,2) − (r−s)binom(q,2) − s binom(q+1,2) when M = rq+s and 0 ≤ s < r.
 
-The proof for all-even parts uses the elementary reverse triangle inequality for the quadratic form 2Q; the equal-odd result and the eight formulas use the elementary balancing characterization of Turán graphs. Run python3 verify.py to check the formulas against complete split enumerations and to test β+1 directly from the super line graph definition on small graphs.
+## Reproduction
+
+`Completion.lean` proves every split optimum in the table and both extensions. Its `tripartite_formulas` gives the universal upper bounds and exact attainable witnesses for all k. Its `equal_odd_optimum` and `all_even_optimum` prove the instances for arbitrary numbers of parts using the doubled integer edge count 2Q. The equivalence between this split optimum and the super line graph is the separate written proof above.
+
+From the repository root run
+
+```sh
+python tools/lean_check.py --require-compile submissions/solutions/FORM-20415/artifacts/aghilliotti-multipartite-line-completion/Completion.lean
+python3 submissions/solutions/FORM-20415/artifacts/aghilliotti-multipartite-line-completion/verify.py
+```
+
+The Python verifier checks 191 formula instances by exhaustive vertex-split counts and directly checks the line completion number on 23 small graphs.

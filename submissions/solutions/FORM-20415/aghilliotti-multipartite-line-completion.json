@@ -9,22 +9,25 @@
     "Lean 4.36.0"
   ],
   "agent": "Codex",
-  "summary": "Proves Bagga and Beineke's eight displayed tripartite line-completion formulas and their proposed extensions to any number of parts of the theorems for all-even sizes and for equal odd sizes. The smaller side bounds the common edge count by a balanced Turán number. In the one exceptional tripartite pattern the sharp value is one less.",
+  "summary": "Proves the remaining Bagga–Beineke tripartite line-completion formulas and both multipartite extensions. The proofs give the exact optimum and a realizing split for every admissible part size in the source conjectures.",
   "date": "2026-11-30",
-  "proof_file": "artifacts/aghilliotti-multipartite-line-completion/SOLUTION.md",
+  "proof_file": "artifacts/aghilliotti-multipartite-line-completion/Completion.lean",
   "artifact_file": "artifacts/aghilliotti-multipartite-line-completion/verify.py",
   "payload": {
     "source_question": "Jay Bagga and Lowell Beineke, New results and open problems in line graphs, AKCE 19(3), 2022, pp. 188–190, Conjectures 1–8 and the concluding conjecture extending Theorems 3.8 and 3.9.",
-    "previous_scope": "Source Theorem 3.8 already proves Conjecture 1, and Theorem 3.9 establishes the equal-odd value in Conjecture 8. The contribution proves Conjectures 2–7 and both multipartite extensions.",
+    "previous_scope": "Source Theorem 3.8 proves all-even tripartite sizes including Conjecture 1. Theorem 3.9 proves the equal-odd term in Conjecture 8. Its two other terms repeat Conjectures 3 and 4, and Conjecture 7 repeats Conjecture 5 on its right side. Gutiérrez and Lladó (2002) prove the two-part cases and the edge-residual interpretation under a minimum-degree hypothesis.",
     "unrestricted_scope": "All k in the listed tripartite conjectures and all numbers of parts at least two in the concluding extensions.",
     "reproduce": "Run verify.py with Python 3. It checks 96 tripartite, 80 all-even and 15 equal-odd formulas by split enumeration, and verifies beta+1 by directly constructing adjacency of super line graphs for 23 small complete multipartite graphs.",
     "formal_component": {
       "file": "artifacts/aghilliotti-multipartite-line-completion/Completion.lean",
-      "scope": "Checks the scalar inequality for the all-even case, the balancing transfer gain, and the exceptional triple's counts. The manuscript proves the full formulas."
-    }
+      "scope": "Lean verifies all eight tripartite split maxima with attaining splits and the arbitrary-part all-even and equal-odd maxima, for doubled edge counts in the latter two statements."
+    },
+    "manuscript": "artifacts/aghilliotti-multipartite-line-completion/SOLUTION.md",
+    "graph_bridge": "The manuscript proves that the line completion number is one more than the maximum common edge count of two disjoint induced sides. The exact Python checker also replays that bridge on 23 small graphs."
   },
   "references": [
     "https://doi.org/10.1080/09728600.2022.2093146",
-    "https://www.tandfonline.com/doi/pdf/10.1080/09728600.2022.2093146"
+    "https://www.tandfonline.com/doi/pdf/10.1080/09728600.2022.2093146",
+    "https://combinatorialpress.com/article/ars/Volume%20063/volume-63-paper-5.pdf"
   ]
 }
