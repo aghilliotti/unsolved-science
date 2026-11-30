@@ -380,6 +380,10 @@
     "submit/form-21762-banach-null-sequence-torus": {
       "head": "2667d5e244a20500f5ff8bfb6c55218dc323882f",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
+    },
+    "submit/form-20457-positive-margin-connectivity-reviewed": {
+      "head": "525364ef2c23e332fc9b0a83f25efb2733d00755",
+      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",

@@ -14,6 +14,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 
 ## Ready for Dot · additional fork Lean pending
 
+### FORM-20457 · Solution: Characterize basic-move connectivity with positive margins
+
+[Copyable description](FORM-20457-positive-margin-connectivity-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46512348607)
+
 ### FORM-21762 · Solution: Banach group embeddings into the uniform null-sequence torus
 
 [Copyable description](FORM-21762-banach-null-sequence-torus-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46512252798)
@@ -718,14 +722,6 @@ Answers Sofi’s Problem 2.23 negatively by constructing a nonatomic vector meas
 Answers Kfoury's Open Problem 37 for the finite chains of transpositions in Definition 36. In every finite complete strictly length-reducing system, a path connecting cyclic words can be kept at or below the maximum of the two input lengths and twice the maximum left-side length minus two. Bounded graph connectivity decides the relation.
 
 [Evidence review hold](ARXC-30100-cyclic-equality-decidable-form.md)
-
-### FORM-20457 · Solution: Characterize basic-move connectivity with positive margins
-
-**Points if merged** · 500 (solution)
-
-Answers Yoshida’s structural-zero Problem 4. For each fixed set of positive finite cell capacities, basic moves connect all positive-margin fibers exactly for chordal bipartite allowed-cell graphs. For unbounded cells, padded induced-cycle probes give a finite equivalent condition with sharp total-count cutoff I+J−3.
-
-[Evidence review hold](FORM-20457-positive-margin-connectivity-form.md)
 
 ### FORM-21827 · Solution: Determine the sharp heat Chernoff rates for both cusp families
 
