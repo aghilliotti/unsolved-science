@@ -2,9 +2,7 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-**Current-base revalidation underway.** Last checked on upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`. The exact head is being replayed on `eeea7bc22b9913dcdafa941639f91c50e2f9999b`.
-
-The full upstream PR-event workflow passed locally for fork head `be0123b1db1c4aa15bcf9c374a86d3db7556a6b0` against upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`.
+The full upstream PR-event workflow passed locally for fork head `be0123b1db1c4aa15bcf9c374a86d3db7556a6b0` against upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:39 UTC.
 
 Source alias FORM-21880 covers the separate §6.5 ordered factorization lifting question.
 
@@ -14,7 +12,7 @@ Source alias FORM-21880 covers the separate §6.5 ordered factorization lifting 
 
 [Open the short GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21756-fixed-leading-split-quaternion?expand=1&title=%5BFORM-21756%5D+Solution%3A+Classify+zero-norm+split-quaternion+factorizations) if you need to copy the description below. [Submission and evidence](https://github.com/aghilliotti/unsolved-science/blob/be0123b1db1c4aa15bcf9c374a86d3db7556a6b0/submissions/solutions/FORM-21756/aghilliotti-split-quaternion-zero-norm.json)
 
-Official single-entry verification and comparison passed on upstream `bf864135b23d65edfb571b978d1e7f48870bc0b5` at 2026-12-01 00:12 UTC.
+Official single-entry verification and comparison passed on upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:41 UTC.
 
 ## Title
 
