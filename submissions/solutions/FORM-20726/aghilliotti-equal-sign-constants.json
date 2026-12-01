@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20726",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol (medium)",
+    "Lean 4.36.0"
+  ],
+  "agent": "Codex",
+  "date": "2026-12-01",
+  "summary": "Answers Popov’s separable Problem 7: a split unconditional basis with equal sign constants exists on the Borel Lebesgue square for every 1 < p < infinity with p != 2, and no unconditional basis exists at p = 1. The accompanying Lean proof checks the real case.",
+  "proof_file": "artifacts/aghilliotti-equal-sign-constants/HaarProblem7Real.lean",
+  "artifact_file": "artifacts/aghilliotti-equal-sign-constants/SOLUTION.md",
+  "references": [
+    "https://journals.pnu.edu.ua/index.php/cmp/article/download/3907/4480/8172#page=9",
+    "https://doi.org/10.15330/cmp.12.1.229-241",
+    "https://doi.org/10.1112/s0024609304003881"
+  ],
+  "payload": {
+    "source_question": "Popov, 2020, Section 3.5, Problem 7, printed p. 237. For 1 <= p < infinity with p != 2, does Lp([0,1]^2) admit an unconditional basis split into an x-only basis and other vectors, whose full sign constant equals the sign constant of the x-only subbasis?",
+    "construction": "For p > 2, tensor Haar on the two x-halves has uniform sign bounds. A change in the two-dimensional plane of cell means makes the full sign bound sharp on a first-coordinate vector. Reciprocal-scale finite Haar biorthogonality and Young’s inequality prove the 1 < p < 2 bound. Dyadic density and bounded finite projections give the unconditional Schauder basis. For p = 1, signed partial-sum kernels imply an impossible integrable identity kernel.",
+    "prior_scope": "Problem 7 concerns the separable square. The separate Problem 6 concerns the uncountable sign product, and Problem 2 concerns complemented non-Schur subspaces of L1.",
+    "verification": "The standalone Lean file verifies the full real statement including the actual coefficient series, equal sharp norms, and the p = 1 obstruction. Lean 4.36.0 compiled it, leanchecker independently replayed the inert export, and the axiom audit covered 735 declarations using propext, Classical.choice, and Quot.sound only. SOLUTION.md includes a written extension to complex scalars with real signs."
+  }
+}
