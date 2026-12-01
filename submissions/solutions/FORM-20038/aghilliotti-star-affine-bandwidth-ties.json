@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20038",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol",
+    "Python exact rational LP replay",
+    "Lean 4.36.0",
+    "Mathlib 4.36.0"
+  ],
+  "agent": "Codex",
+  "summary": "Answers Beaumont et al. Section III-C’s open tie-breaking question for large-load one-round StarAffine scheduling. Sort by increasing inverse bandwidth, then decreasing W_i − w_i G_i/g_i. The proof characterizes all optimal orders and gives an explicit sufficient load cutoff.",
+  "date": "2026-12-01",
+  "artifact_file": "artifacts/aghilliotti-star-affine-bandwidth-ties/SOLUTION.md",
+  "proof_file": "artifacts/aghilliotti-star-affine-bandwidth-ties/StarAffine.lean",
+  "references": [
+    "https://doi.org/10.1109/TPDS.2005.35",
+    "https://www.labri.fr/perso/obeaumon/publis/tpds2005.pdf#page=7",
+    "https://doi.org/10.4304/jsw.9.7.1757-1766",
+    "https://www.jsoftware.us/vol9/jsw0907-10.pdf#page=3",
+    "https://doi.org/10.1109/71.895794",
+    "https://doi.org/10.1016/j.apm.2007.06.014",
+    "https://escholarship.org/uc/item/2bn997rb",
+    "https://arxiv.org/abs/1601.05480",
+    "https://doi.org/10.4230/LIPIcs.ISAAC.2024.44",
+    "https://github.com/Okidoki9903/unsolved-science/blob/8624477f09d84f37b0ffc0bc35b9448c88b118d6/submissions/solutions/FORM-20038/jakeybakeypants-spec-audit-divisible-load-scheduling.json"
+  ]
+}
