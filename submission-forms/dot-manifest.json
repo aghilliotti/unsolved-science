@@ -5,6 +5,34 @@
   "fork_repository": "aghilliotti/unsolved-science",
   "entries": [
     {
+      "problem_id": "FORM-21548",
+      "contribution_type": "reduction",
+      "status": "READY FOR DOT",
+      "base_branch": "main",
+      "checked_base_sha": "eeea7bc22b9913dcdafa941639f91c50e2f9999b",
+      "live_comparison_base_sha": "eeea7bc22b9913dcdafa941639f91c50e2f9999b",
+      "checked_base_status": "verified",
+      "head_branch": "submit/form-21548-clique-partition-ratio-reduction",
+      "head_sha": "3766a224745f8a06db6aaf1c5751f83136c6ae8d",
+      "title": "[FORM-21548] Reduction: Reduce the clique partition to cover ratio to finite linear programs",
+      "body": "## Contribution\n\n- **Type:** reduction\n- **Problem:** FORM-21548\n- **Submission file:** submissions/solutions/FORM-21548/aghilliotti-clique-partition-ratio-reduction.json\n- **Models / engines used:** GPT-6.2 Sol, Python exact, Lean 4.36, Mathlib 4.36\n\n### Summary\nFinite LPs approximate the optimal ratio. The strict endpoint is attained and the lower bound improves from 1/64 to 1/56. The exact constant remains open.\n\n## Checklist (all PRs)\n- [x] Submission layout follows repository rules.\n- [x] Local CLI and PR-diff checks passed.\n- [x] Public handle only.\n- [x] Artifacts stay in the problem folder.\n- [x] Problem brief and known dead ends reviewed.\n- [x] Verifiers, tools, scripts, schemas and workflows unchanged.\n\n### Reduction\n- [x] Reduction argument is checkable.\n\n## Notes for the maintainer\nRun `python3 verify.py` in the artifact directory and `python3 tools/lean_check.py --require-compile --changed origin/main` at repo root. Lean checks arithmetic. REDUCTION.md and ENDPOINT.md give the written proofs.\n\nCredited contributor @aghilliotti.\n",
+      "prefilled_url": "https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21548-clique-partition-ratio-reduction?expand=1&title=%5BFORM-21548%5D+Reduction%3A+Reduce+the+clique+partition+to+cover+ratio+to+finite+linear+programs&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+reduction%0A-+%2A%2AProblem%3A%2A%2A+FORM-21548%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21548%2Faghilliotti-clique-partition-ratio-reduction.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Python+exact%2C+Lean+4.36%2C+Mathlib+4.36%0A%0A%23%23%23+Summary%0AFinite+LPs+approximate+the+optimal+ratio.+The+strict+endpoint+is+attained+and+the+lower+bound+improves+from+1%2F64+to+1%2F56.+The+exact+constant+remains+open.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Reduction%0A-+%5Bx%5D+Reduction+argument+is+checkable.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+verify.py%60+in+the+artifact+directory+and+%60python3+tools%2Flean_check.py+--require-compile+--changed+origin%2Fmain%60+at+repo+root.+Lean+checks+arithmetic.+REDUCTION.md+and+ENDPOINT.md+give+the+written+proofs.%0A%0ACredited+contributor+%40aghilliotti.%0A",
+      "contribution_path": "submissions/solutions/FORM-21548/aghilliotti-clique-partition-ratio-reduction.json",
+      "files": [
+        "submissions/solutions/FORM-21548/aghilliotti-clique-partition-ratio-reduction.json",
+        "submissions/solutions/FORM-21548/artifacts/aghilliotti-clique-partition-ratio-reduction/CrossingBound.lean",
+        "submissions/solutions/FORM-21548/artifacts/aghilliotti-clique-partition-ratio-reduction/ENDPOINT.md",
+        "submissions/solutions/FORM-21548/artifacts/aghilliotti-clique-partition-ratio-reduction/LOWER-BOUND.md",
+        "submissions/solutions/FORM-21548/artifacts/aghilliotti-clique-partition-ratio-reduction/REDUCTION.md",
+        "submissions/solutions/FORM-21548/artifacts/aghilliotti-clique-partition-ratio-reduction/verify.py"
+      ],
+      "points_if_merged": 40,
+      "separate_credit_review": false,
+      "fork_verification": "unavailable_actions_disabled",
+      "form": "FORM-21548-clique-partition-ratio-reduction-form.md",
+      "statement_verification": "Reduction of the Erdős–Faudree–Ordman edge clique partition-to-cover ratio to finite linear programs with a certified error. Independent review checked the affine-plane cutoff, LP dual and strict endpoint argument. The four-cover family improves the published 1/64 lower bound to 1/56. Exact finite edge loads were reproduced. Lean verifies the crossing inequality and arithmetic. The global optimum is still unknown."
+    },
+    {
       "problem_id": "FORM-21137",
       "contribution_type": "solution",
       "status": "READY FOR DOT",

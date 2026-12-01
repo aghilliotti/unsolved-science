@@ -392,6 +392,10 @@
     "submit/form-21137-rational-gap-julia-obstruction": {
       "head": "813853db00401f0a250720243a94ad810ca0d0d5",
       "basis": "Source and exact proof independently reviewed. Exact local PR-event checks and live comparison passed."
+    },
+    "submit/form-21548-clique-partition-ratio-reduction": {
+      "head": "3766a224745f8a06db6aaf1c5751f83136c6ae8d",
+      "basis": "Source and exact proof independently reviewed. Exact local PR-event checks and live comparison passed."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",

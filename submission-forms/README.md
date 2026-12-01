@@ -6,7 +6,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (25)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (26)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -81,6 +81,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
 ## Ready for Dot
+
+### FORM-21548 · Reduction: Reduce the clique partition to cover ratio to finite linear programs
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21548-clique-partition-ratio-reduction?expand=1&title=%5BFORM-21548%5D+Reduction%3A+Reduce+the+clique+partition+to+cover+ratio+to+finite+linear+programs&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+reduction%0A-+%2A%2AProblem%3A%2A%2A+FORM-21548%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21548%2Faghilliotti-clique-partition-ratio-reduction.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Python+exact%2C+Lean+4.36%2C+Mathlib+4.36%0A%0A%23%23%23+Summary%0AFinite+LPs+approximate+the+optimal+ratio.+The+strict+endpoint+is+attained+and+the+lower+bound+improves+from+1%2F64+to+1%2F56.+The+exact+constant+remains+open.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Reduction%0A-+%5Bx%5D+Reduction+argument+is+checkable.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+verify.py%60+in+the+artifact+directory+and+%60python3+tools%2Flean_check.py+--require-compile+--changed+origin%2Fmain%60+at+repo+root.+Lean+checks+arithmetic.+REDUCTION.md+and+ENDPOINT.md+give+the+written+proofs.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21548-clique-partition-ratio-reduction-form.md)
 
 ### FORM-20742 · Solution: Sharp exponents for the convex integral ratio
 
