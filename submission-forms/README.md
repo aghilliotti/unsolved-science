@@ -1,12 +1,12 @@
 # Unsolved Science submission forms
 
-**Current-base revalidation underway.** Upstream main advanced to `352b9c699ca8ceb4ea7d013f597bd10b1ee5bb41`. Rows awaiting replay show their last checked base. Their saved descriptions remain available for review.
+**Current-base revalidation underway.** Upstream main advanced to `96ad16e6184b136a5fa81715ee19c99c6625fb26`. The repository-wide Lean integration test and strict community rebuild fail on line 309 of the merged FORM-20305 proof. The same integration failure reproduced on clean upstream. [Upstream source](https://github.com/Okidoki9903/unsolved-science/blob/96ad16e6184b136a5fa81715ee19c99c6625fb26/submissions/solutions/FORM-20305/artifacts/unbowedgod-linz15-uninorms/Linz15.lean#L309). Rows awaiting replay show their last checked base.
 
 Dot performs final review and opens upstream pull requests. Each form provides the exact title, description and fork head for review. The submission record credits **@aghilliotti**. The site awards points after upstream review and merge.
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (26)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (0) · 26 awaiting verification](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 

@@ -1,8 +1,8 @@
 # [FORM-20070] Solution: Global and Nash equilibrium of the quartic Freud energy
 
-**Ready for Dot.** Dot performs final review and opens the upstream PR.
+**Current-base revalidation underway.** Last checked on upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`. Review is on hold for `96ad16e6184b136a5fa81715ee19c99c6625fb26`. The repository-wide Lean integration test and strict community rebuild fail on line 309 of the merged FORM-20305 proof. The same integration failure reproduced on clean upstream. [Upstream source](https://github.com/Okidoki9903/unsolved-science/blob/96ad16e6184b136a5fa81715ee19c99c6625fb26/submissions/solutions/FORM-20305/artifacts/unbowedgod-linz15-uninorms/Linz15.lean#L309).
 
-**Current-base revalidation underway.** Last checked on upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`. The exact head is being replayed on `352b9c699ca8ceb4ea7d013f597bd10b1ee5bb41`.
+**Saved form for Dot.** Wait for current-base verification before opening the upstream PR.
 
 The full upstream PR-event workflow passed locally for fork head `b3ebb3c2e311eef3ea5200bae02a5ec652d3f340` against upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`.
 
