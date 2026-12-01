@@ -365,10 +365,6 @@
       "head": "e502c06d78fbc85a99433c3be398da736e8cc36e",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
     },
-    "submit/form-20415-line-completion-conjectures": {
-      "head": "73d25e56c54800b55e9d10b431d7211ace7e3130",
-      "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
-    },
     "submit/form-20069-betti-table-recognition": {
       "head": "ac452e86b6fcef7964fc5317ec6d7bcb6bdc79e9",
       "basis": "Source and exact proof independently reviewed. Current upstream PR-event checks passed locally. Full fork Lean scan pending."
@@ -426,7 +422,8 @@
     "FORM-20124": "[Merged upstream PR #1003](https://github.com/Okidoki9903/unsolved-science/pull/1003) already proves the same order-27 threshold for Holtz–Schneider Problem 3a(i) under catalog alias ARXM-30020. The independently checked FORM-20124 branch remains available as research evidence.",
     "FORM-20473": "**Held for catalog placement.** The independently reviewed proof settles the remaining c≥4 cases of Alex–Gutman’s edge-Mostar Conjecture 4.2. FORM-20473 names the published vertex-index result, and [merged PR #941](https://github.com/Okidoki9903/unsolved-science/pull/941) asks for a separate edge-index entry. We are holding this result from the submission queue until an edge-specific entry or maintainer guidance clarifies credit eligibility.",
     "FORM-20735": "[Upstream PR #2831](https://github.com/Okidoki9903/unsolved-science/pull/2831), reviewed at `1dc57217b5d5aee8ae10ca2f3d77af77527c7eef`, claims the same answer to Question 3.6.17.2 and the same sharp bound of 2n−1. Our exact current-base replay passed. Dot can review the independent fork evidence alongside the upstream claim.",
-    "FORM-22048": "The all-orders pineapple theorem for Tait–Tobin Conjecture 3 was accepted in [upstream PR #2923](https://github.com/Okidoki9903/unsolved-science/pull/2923) as a reduction. Our independent proof and exact finite verification remain available for comparison. Dot should skip this submission."
+    "FORM-22048": "The all-orders pineapple theorem for Tait–Tobin Conjecture 3 was accepted in [upstream PR #2923](https://github.com/Okidoki9903/unsolved-science/pull/2923) as a reduction. Our independent proof and exact finite verification remain available for comparison. Dot should skip this submission.",
+    "FORM-20415": "Upstream accepted the Bagga–Beineke beta formulas, multipartite extension and line-completion relation in [PR #3016](https://github.com/Okidoki9903/unsolved-science/pull/3016). These cover the claims in our proposed form. Dot should skip this submission."
   },
   "unlisted_heads": {
     "ARXC-30020": "9b2f35b283dc0c27c19dd09e54221bd78b954c9b",
@@ -645,6 +642,13 @@
       "upstream_pr": 2923,
       "upstream_merge": "b1440919d0579f47914e0b1c2abd262800bd428d",
       "reason": "The all-orders pineapple theorem for Tait–Tobin Conjecture 3 was accepted in [upstream PR #2923](https://github.com/Okidoki9903/unsolved-science/pull/2923) as a reduction. Our independent proof and exact finite verification remain available for comparison. Dot should skip this submission."
+    },
+    "73d25e56c54800b55e9d10b431d7211ace7e3130": {
+      "problem_id": "FORM-20415",
+      "head_branch": "submit/form-20415-line-completion-conjectures",
+      "upstream_pr": 3016,
+      "upstream_merge": "103def94baace0444c5f5511eae1a8b6ab830a1d",
+      "reason": "Upstream accepted the Bagga–Beineke beta formulas, multipartite extension and line-completion relation in [PR #3016](https://github.com/Okidoki9903/unsolved-science/pull/3016). These cover the claims in our proposed form. Dot should skip this submission."
     }
   }
 }

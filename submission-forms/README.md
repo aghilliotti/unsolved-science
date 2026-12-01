@@ -4,7 +4,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (26)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (25)](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -113,10 +113,6 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 ### FORM-20069 · Solution: Decide realization of a graded Betti table
 
 **[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20069-betti-table-recognition?expand=1&title=%5BFORM-20069%5D+Solution%3A+Decide+realization+of+a+graded+Betti+table&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20069%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20069%2Faghilliotti-betti-table-recognition.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%2C+SymPy%0A%0A%23%23%23+Summary%0ADecides+Peeva%E2%80%93Stillman+Problem+8.1+for+any+finite+graded+Betti+table.+A+common+coordinate+flag+turns+the+rank-drop+height+conditions+into+Macaulay+matrices+at+Lazard%E2%80%99s+degree+bound.+Exact+Gr%C3%B6bner+unit-ideal+checks+on+their+full-rank+charts+decide+realizability.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AExact+solver+uses+Buchsbaum%E2%80%93Eisenbud%2C+projective+dimension+and+Lazard+%C2%A73.+Lean+checks+the+degree+span.+In+the+artifact+directory+run+%60python+verify.py%60+%28116+slices%2C+19+tables%29.+From+root+run+%60python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20069%2Fartifacts%2Faghilliotti-betti-table-recognition%2FBettiMacaulay.lean%60.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20069-betti-table-recognition-form.md)
-
-### FORM-20415 · Solution: Prove the beta partition formulas in the line-completion conjectures
-
-**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20415-line-completion-conjectures?expand=1&title=%5BFORM-20415%5D+Solution%3A+Prove+the+beta+partition+formulas+in+the+line-completion+conjectures&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20415%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20415%2Faghilliotti-multipartite-line-completion.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Python+exact%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AProves+the+remaining+Bagga%E2%80%93Beineke+beta+partition+formulas+and+both+multipartite+extensions.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+From+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20415%2Fartifacts%2Faghilliotti-multipartite-line-completion%2FCompletion.lean%60.+Lean+proves+the+exact+split+optima.+The+broader+graph+corollary+is+written.+Credits+Guti%C3%A9rrez%E2%80%93Llad%C3%B3+and+source+Theorems+3.8%E2%80%933.9.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20415-multipartite-line-completion-form.md)
 
 ### FORM-21805 · Solution: Borel classification of the structurally stable saturation
 
@@ -393,6 +389,10 @@ The graph-to-algebra reduction using Schur and trace bounds and the bracket argu
 [Review copy and research evidence](proof-scope/FORM-22048-ccb1c414288c8c28ffdf1dee02f62b29c174d01f.md)
 
 ## Evidence review hold
+
+### FORM-20415 · Prior multipartite line-completion formulas
+
+Upstream accepted the Bagga–Beineke beta formulas, multipartite extension and line-completion relation in [PR #3016](https://github.com/Okidoki9903/unsolved-science/pull/3016). These cover the claims in our proposed form. Dot should skip this submission. [Research and archived description](FORM-20415-multipartite-line-completion-form.md)
 
 ### FORM-22048 · Prior all-orders pineapple claim
 
