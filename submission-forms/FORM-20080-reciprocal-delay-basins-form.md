@@ -2,9 +2,7 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-**Current-base revalidation underway.** Last checked on upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`. The exact head is being replayed on `eeea7bc22b9913dcdafa941639f91c50e2f9999b`.
-
-The full upstream PR-event workflow passed locally for fork head `7e60f24d8b1b09cea35deb4f31c8d7967739b6de` against upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`.
+The full upstream PR-event workflow passed locally for fork head `7e60f24d8b1b09cea35deb4f31c8d7967739b6de` against upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:46 UTC.
 
 Credit requires maintainer review of the named open problem under this catalog ID.
 
@@ -14,7 +12,7 @@ Credit requires maintainer review of the named open problem under this catalog I
 
 [Open the short GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20080-reciprocal-delay-basins?expand=1&title=%5BFORM-20080%5D+Solution%3A+Open+Problem+4.8.1%3A+exact+reciprocal-delay+basins) if you need to copy the description below. [Submission and evidence](https://github.com/aghilliotti/unsolved-science/blob/7e60f24d8b1b09cea35deb4f31c8d7967739b6de/submissions/solutions/FORM-20080/aghilliotti-reciprocal-delay-basins.json)
 
-Official single-entry verification and comparison passed on upstream `bf864135b23d65edfb571b978d1e7f48870bc0b5` at 2026-12-01 00:12 UTC.
+Official single-entry verification and comparison passed on upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:48 UTC.
 
 ## Title
 
