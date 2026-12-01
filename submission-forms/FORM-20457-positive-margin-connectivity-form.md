@@ -2,15 +2,15 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-**Current-base revalidation underway.** Last checked on upstream `86b5a2d92f057382789c5a0a83c1a2648eb25b9f`. The exact head is being replayed on `eeea7bc22b9913dcdafa941639f91c50e2f9999b`.
+The upstream PR-event checks passed locally for fork head `24b81dd380cc6846ada1e7c952d535b815e14e6b` against upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:22 UTC, including the changed Lean proofs and Lean self-tests.
 
-The upstream PR-event checks passed locally for fork head `24b81dd380cc6846ada1e7c952d535b815e14e6b` against upstream `86b5a2d92f057382789c5a0a83c1a2648eb25b9f`, including the changed Lean proofs and Lean self-tests.
 
-Official single-entry verification and comparison passed on upstream `bf864135b23d65edfb571b978d1e7f48870bc0b5` at 2026-12-01 00:12 UTC.
 
 **[Open the prefilled GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20457-positive-margin-connectivity-reviewed?expand=1&title=%5BFORM-20457%5D+Solution%3A+Characterize+basic-move+connectivity+with+positive+margins&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20457%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20457%2Faghilliotti-positive-margin-connectivity.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0AYoshida%E2%80%99s+Problem+4.+Positive+finite+capacities+give+a+chordal+bipartite+criterion.+Unbounded+tables+admit+exact+padded-cycle+probes+and+a+sharp+I%2BJ%E2%88%923+cutoff.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+verify.py+--verify%60+in+artifacts+and+%60python3+tools%2Flean_check.py+--require-compile+--changed+origin%2Fmain%60+from+the+repo+root.+Lean+checks+the+reductions.+SOLUTION.md+proves+the+cycle+inputs+and+sharpness.%0A%0ACredited+contributor+%40aghilliotti.%0A)**
 
 [Open the short GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20457-positive-margin-connectivity-reviewed?expand=1&title=%5BFORM-20457%5D+Solution%3A+Characterize+basic-move+connectivity+with+positive+margins) if you need to copy the description below. [Submission and evidence](https://github.com/aghilliotti/unsolved-science/blob/24b81dd380cc6846ada1e7c952d535b815e14e6b/submissions/solutions/FORM-20457/aghilliotti-positive-margin-connectivity.json)
+
+Official single-entry verification and comparison passed on upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:23 UTC.
 
 ## Title
 
