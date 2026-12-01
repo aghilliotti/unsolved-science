@@ -2,9 +2,7 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-**Current-base revalidation underway.** Last checked on upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`. The exact head is being replayed on `eeea7bc22b9913dcdafa941639f91c50e2f9999b`.
-
-The full upstream PR-event workflow passed locally for fork head `e502c06d78fbc85a99433c3be398da736e8cc36e` against upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`.
+The full upstream PR-event workflow passed locally for fork head `e502c06d78fbc85a99433c3be398da736e8cc36e` against upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:33 UTC.
 
 [PR #1853](https://github.com/Okidoki9903/unsolved-science/pull/1853) audits Cantor-minimal conjugacy in Question 1.6. This result answers the separate smooth structural-stability saturation Question 1.5.
 
@@ -12,7 +10,7 @@ The full upstream PR-event workflow passed locally for fork head `e502c06d78fbc8
 
 [Open the short GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21805-borel-stable-saturation?expand=1&title=%5BFORM-21805%5D+Solution%3A+Borel+classification+of+the+structurally+stable+saturation) if you need to copy the description below. [Submission and evidence](https://github.com/aghilliotti/unsolved-science/blob/e502c06d78fbc85a99433c3be398da736e8cc36e/submissions/solutions/FORM-21805/aghilliotti-borel-stable-saturation.json)
 
-Official single-entry verification and comparison passed on upstream `bf864135b23d65edfb571b978d1e7f48870bc0b5` at 2026-12-01 00:12 UTC.
+Official single-entry verification and comparison passed on upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:35 UTC.
 
 ## Title
 
