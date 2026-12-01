@@ -212,33 +212,6 @@
       "statement_verification": "The checked theorem d2_ordinal_counterexample_from_corner constructs two reduced abelian 2-groups with opposite square discrimination and equal ranks of their actual Ulm quotients at every ordinal. The transfinite filtration vanishes at omega+1. The three host assumptions are supplied by Corner’s Theorem 6.1 and the established square-discrimination equivalence is Baumslag–Myasnikov–Remeslennikov Proposition 1. A single prime suffices for the counterexample to D2."
     },
     {
-      "problem_id": "FORM-20069",
-      "contribution_type": "solution",
-      "status": "BASE RECHECK IN PROGRESS",
-      "base_branch": "main",
-      "checked_base_sha": "eeea7bc22b9913dcdafa941639f91c50e2f9999b",
-      "live_comparison_base_sha": "eeea7bc22b9913dcdafa941639f91c50e2f9999b",
-      "checked_base_status": "historical",
-      "head_branch": "submit/form-20069-betti-table-recognition",
-      "head_sha": "ac452e86b6fcef7964fc5317ec6d7bcb6bdc79e9",
-      "title": "[FORM-20069] Solution: Decide realization of a graded Betti table",
-      "body": "## Contribution\n\n- **Type:** solution\n- **Problem:** FORM-20069\n- **Submission file:** submissions/solutions/FORM-20069/aghilliotti-betti-table-recognition.json\n- **Models / engines used:** GPT-6.2 Sol (medium), Lean 4.36, Mathlib, SymPy\n\n### Summary\nDecides Peeva–Stillman Problem 8.1 for any finite graded Betti table. A common coordinate flag turns the rank-drop height conditions into Macaulay matrices at Lazard’s degree bound. Exact Gröbner unit-ideal checks on their full-rank charts decide realizability.\n\n## Checklist (all PRs)\n- [x] Submission layout follows repository rules.\n- [x] Local CLI and PR-diff checks passed.\n- [x] Public handle only.\n- [x] Artifacts stay in the problem folder.\n- [x] Problem brief and known dead ends reviewed.\n- [x] Verifiers, tools, scripts, schemas and workflows unchanged.\n\n### Solution / milestone\n- [x] Solves the named source question.\n- [x] Anti-loophole rule followed.\n- No registered verifier. Manual statement review.\n\n## Notes for the maintainer\nExact solver uses Buchsbaum–Eisenbud, projective dimension and Lazard §3. Lean checks the degree span. In the artifact directory run `python verify.py` (116 slices, 19 tables). From root run `python tools/lean_check.py --require-compile submissions/solutions/FORM-20069/artifacts/aghilliotti-betti-table-recognition/BettiMacaulay.lean`.\n\nCredited contributor @aghilliotti.\n",
-      "prefilled_url": "https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20069-betti-table-recognition?expand=1&title=%5BFORM-20069%5D+Solution%3A+Decide+realization+of+a+graded+Betti+table&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20069%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20069%2Faghilliotti-betti-table-recognition.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%2C+SymPy%0A%0A%23%23%23+Summary%0ADecides+Peeva%E2%80%93Stillman+Problem+8.1+for+any+finite+graded+Betti+table.+A+common+coordinate+flag+turns+the+rank-drop+height+conditions+into+Macaulay+matrices+at+Lazard%E2%80%99s+degree+bound.+Exact+Gr%C3%B6bner+unit-ideal+checks+on+their+full-rank+charts+decide+realizability.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AExact+solver+uses+Buchsbaum%E2%80%93Eisenbud%2C+projective+dimension+and+Lazard+%C2%A73.+Lean+checks+the+degree+span.+In+the+artifact+directory+run+%60python+verify.py%60+%28116+slices%2C+19+tables%29.+From+root+run+%60python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20069%2Fartifacts%2Faghilliotti-betti-table-recognition%2FBettiMacaulay.lean%60.%0A%0ACredited+contributor+%40aghilliotti.%0A",
-      "contribution_path": "submissions/solutions/FORM-20069/aghilliotti-betti-table-recognition.json",
-      "files": [
-        "submissions/solutions/FORM-20069/aghilliotti-betti-table-recognition.json",
-        "submissions/solutions/FORM-20069/artifacts/aghilliotti-betti-table-recognition/BettiMacaulay.lean",
-        "submissions/solutions/FORM-20069/artifacts/aghilliotti-betti-table-recognition/SOLUTION.md",
-        "submissions/solutions/FORM-20069/artifacts/aghilliotti-betti-table-recognition/decide.py",
-        "submissions/solutions/FORM-20069/artifacts/aghilliotti-betti-table-recognition/verify.py"
-      ],
-      "points_if_merged": 500,
-      "separate_credit_review": false,
-      "fork_verification": "passed",
-      "form": "FORM-20069-betti-table-recognition-form.md",
-      "statement_verification": "The exact algorithm decides the source’s arbitrary finite graded Betti table problem over the specified algebraically closed field. Buchsbaum–Eisenbud checks exactness, the projective dimension theorem and a common generic flag reduce height to projective emptiness, Lazard Theorems 3.2(e) and 3.3 give the implemented degree bound, and the Gröbner tests apply the weak Nullstellensatz. The original source and cited hypotheses were independently reviewed. The executable also matched the independent graded-injection matching criterion on 100 one-variable cases."
-    },
-    {
       "problem_id": "FORM-21805",
       "contribution_type": "solution",
       "status": "BASE RECHECK IN PROGRESS",
@@ -365,57 +338,6 @@
       "statement_verification": "daroczy_regular_variation_nonunique proves existence, the exact recurrence on positive reals, regular variation and failure of the reciprocal classification."
     },
     {
-      "problem_id": "FORM-20080",
-      "contribution_type": "solution",
-      "status": "BASE RECHECK IN PROGRESS",
-      "base_branch": "main",
-      "checked_base_sha": "eeea7bc22b9913dcdafa941639f91c50e2f9999b",
-      "live_comparison_base_sha": "eeea7bc22b9913dcdafa941639f91c50e2f9999b",
-      "checked_base_status": "historical",
-      "head_branch": "submit/form-20080-reciprocal-delay-basins",
-      "head_sha": "7e60f24d8b1b09cea35deb4f31c8d7967739b6de",
-      "title": "[FORM-20080] Solution: Open Problem 4.8.1: exact reciprocal-delay basins",
-      "body": "## Contribution\n\n- **Type:** solution\n- **Problem:** FORM-20080\n- **Submission file:** submissions/solutions/FORM-20080/aghilliotti-reciprocal-delay-basins.json\n- **Models / engines used:** GPT-6.2 Sol (medium), Lean 4.36\n\n### Summary\nFor Kulenović and Ladas's Open Problem 4.8.1, a geometric-error series gives the phase-specific basin of every prescribed periodic solution of the two-delay reciprocal recurrence. The construction parametrizes the entire basin by one freely chosen normalized history per delay residue class.\n\n## Checklist (all PRs)\n- [x] Submission layout follows repository rules.\n- [x] Local CLI and PR-diff checks passed.\n- [x] Public handle only.\n- [x] Artifacts stay in the problem folder.\n- [x] Problem brief and known dead ends reviewed.\n- [x] Verifiers, tools, scripts, schemas and workflows unchanged.\n\n### Solution / milestone\n- [x] Solves the named source question.\n- [x] Anti-loophole rule followed.\n- No registered verifier. Manual statement review.\n\n## Notes for the maintainer\nFrom the artifact directory run `python3 verify.py`. From the repo root run `python3 tools/lean_check.py --require-compile submissions/solutions/FORM-20080/artifacts/aghilliotti-reciprocal-delay-basins/ReciprocalBasin.lean`. Lean checks normalized limits and basin scaling. Merged spec audit #1993 recommends archiving the card. Scope is printed Open Problem 4.8.1.\n\nCredited contributor @aghilliotti.\n",
-      "prefilled_url": "https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20080-reciprocal-delay-basins?expand=1&title=%5BFORM-20080%5D+Solution%3A+Open+Problem+4.8.1%3A+exact+reciprocal-delay+basins&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20080%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20080%2Faghilliotti-reciprocal-delay-basins.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AFor+Kulenovi%C4%87+and+Ladas%27s+Open+Problem+4.8.1%2C+a+geometric-error+series+gives+the+phase-specific+basin+of+every+prescribed+periodic+solution+of+the+two-delay+reciprocal+recurrence.+The+construction+parametrizes+the+entire+basin+by+one+freely+chosen+normalized+history+per+delay+residue+class.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+artifact+directory+run+%60python3+verify.py%60.+From+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20080%2Fartifacts%2Faghilliotti-reciprocal-delay-basins%2FReciprocalBasin.lean%60.+Lean+checks+normalized+limits+and+basin+scaling.+Merged+spec+audit+%231993+recommends+archiving+the+card.+Scope+is+printed+Open+Problem+4.8.1.%0A%0ACredited+contributor+%40aghilliotti.%0A",
-      "contribution_path": "submissions/solutions/FORM-20080/aghilliotti-reciprocal-delay-basins.json",
-      "files": [
-        "submissions/solutions/FORM-20080/aghilliotti-reciprocal-delay-basins.json",
-        "submissions/solutions/FORM-20080/artifacts/aghilliotti-reciprocal-delay-basins/ReciprocalBasin.lean",
-        "submissions/solutions/FORM-20080/artifacts/aghilliotti-reciprocal-delay-basins/SOLUTION.md",
-        "submissions/solutions/FORM-20080/artifacts/aghilliotti-reciprocal-delay-basins/verify.py"
-      ],
-      "points_if_merged": 500,
-      "separate_credit_review": true,
-      "fork_verification": "passed",
-      "form": "FORM-20080-reciprocal-delay-basins-form.md",
-      "statement_verification": "Lean proves normalized convergence, the phase limits and scaling for the coprime recurrence. Splitting by the gcd interleaves independent residue sequences in the original recurrence."
-    },
-    {
-      "problem_id": "FORM-20609",
-      "contribution_type": "solution",
-      "status": "BASE RECHECK IN PROGRESS",
-      "base_branch": "main",
-      "checked_base_sha": "eeea7bc22b9913dcdafa941639f91c50e2f9999b",
-      "live_comparison_base_sha": "eeea7bc22b9913dcdafa941639f91c50e2f9999b",
-      "checked_base_status": "historical",
-      "head_branch": "submit/form-20609-spherical-common-quotient",
-      "head_sha": "68b9869beccbd15c5cd091462fc78ea239a77c5e",
-      "title": "[FORM-20609] Solution: Equal lengths without a common round quotient manifold",
-      "body": "## Contribution\n\n- **Type:** solution\n- **Problem:** FORM-20609\n- **Submission file:** submissions/solutions/FORM-20609/aghilliotti-spherical-common-quotient.json\n- **Models / engines used:** GPT-6.2 Sol, Lean 4.36\n\n### Summary\nAnswers Lauret–Linowitz Q8.9 for common round quotient manifolds. L(5;1,1) and L(5;1,2) have the same length set and no common finite-degree Riemannian quotient manifold. Their deck groups do lie in a finite nonfree group, satisfying the subsequent finite-index condition read without freeness.\n\n## Checklist (all PRs)\n- [x] Submission layout follows repository rules.\n- [x] Local CLI and PR-diff checks passed.\n- [x] Public handle only.\n- [x] Artifacts stay in the problem folder.\n- [x] Problem brief and known dead ends reviewed.\n- [x] Verifiers, tools, scripts, schemas and workflows unchanged.\n\n### Solution / milestone\n- [x] Solves the named source question.\n- [x] Anti-loophole rule followed.\n- No registered verifier. Manual statement review.\n\n## Notes for the maintainer\nFrom the repo root run `python3 tools/lean_check.py --require-compile submissions/solutions/FORM-20609/artifacts/aghilliotti-spherical-common-quotient/Orders.lean`. Q8.9 uses a common Riemannian quotient manifold. A finite nonfree overgroup exists. Credits Cianci for lens periods. Lean checks the algebraic obstruction and residues (10 declarations). Geometry is written.\n\nCredited contributor @aghilliotti.\n",
-      "prefilled_url": "https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20609-spherical-common-quotient?expand=1&title=%5BFORM-20609%5D+Solution%3A+Equal+lengths+without+a+common+round+quotient+manifold&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20609%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20609%2Faghilliotti-spherical-common-quotient.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%0A%0A%23%23%23+Summary%0AAnswers+Lauret%E2%80%93Linowitz+Q8.9+for+common+round+quotient+manifolds.+L%285%3B1%2C1%29+and+L%285%3B1%2C2%29+have+the+same+length+set+and+no+common+finite-degree+Riemannian+quotient+manifold.+Their+deck+groups+do+lie+in+a+finite+nonfree+group%2C+satisfying+the+subsequent+finite-index+condition+read+without+freeness.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20609%2Fartifacts%2Faghilliotti-spherical-common-quotient%2FOrders.lean%60.+Q8.9+uses+a+common+Riemannian+quotient+manifold.+A+finite+nonfree+overgroup+exists.+Credits+Cianci+for+lens+periods.+Lean+checks+the+algebraic+obstruction+and+residues+%2810+declarations%29.+Geometry+is+written.%0A%0ACredited+contributor+%40aghilliotti.%0A",
-      "contribution_path": "submissions/solutions/FORM-20609/aghilliotti-spherical-common-quotient.json",
-      "files": [
-        "submissions/solutions/FORM-20609/aghilliotti-spherical-common-quotient.json",
-        "submissions/solutions/FORM-20609/artifacts/aghilliotti-spherical-common-quotient/Orders.lean",
-        "submissions/solutions/FORM-20609/artifacts/aghilliotti-spherical-common-quotient/SOLUTION.md"
-      ],
-      "points_if_merged": 500,
-      "separate_credit_review": false,
-      "fork_verification": "passed",
-      "form": "FORM-20609-spherical-common-quotient-form.md",
-      "statement_verification": "The checked group-order and eigenweight obstruction combines with the covering-space criterion for a free common quotient and the published lens period theorem. This addresses a manifold quotient; a common orbifold quotient does exist."
-    },
-    {
       "problem_id": "FORM-20125",
       "contribution_type": "solution",
       "status": "BASE RECHECK IN PROGRESS",
@@ -439,31 +361,6 @@
       "fork_verification": "passed",
       "form": "FORM-20125-thick-attracting-basin-form.md",
       "statement_verification": "question_2_14 uses a holomorphic automorphism with a proper attracting basin and proves the two Euclidean distance inequalities for every prescribed finite orbit length."
-    },
-    {
-      "problem_id": "FORM-21845",
-      "contribution_type": "solution",
-      "status": "BASE RECHECK IN PROGRESS",
-      "base_branch": "main",
-      "checked_base_sha": "eeea7bc22b9913dcdafa941639f91c50e2f9999b",
-      "live_comparison_base_sha": "eeea7bc22b9913dcdafa941639f91c50e2f9999b",
-      "checked_base_status": "historical",
-      "head_branch": "submit/form-21845-w1-radial-deformation",
-      "head_sha": "9259b1dbddadcaefd9c30cf6e796048c46bd83b6",
-      "title": "[FORM-21845] Solution: A nontrivial analytic deformation of the resolved conifold",
-      "body": "## Contribution\n\n- **Type:** solution\n- **Problem:** FORM-21845\n- **Submission file:** submissions/solutions/FORM-21845/aghilliotti-w1-radial-deformation.json\n- **Models / engines used:** GPT-6.2 Sol (medium), Lean 4.36, Mathlib\n\n### Summary\nQuestion 10 has an affirmative answer under Definition 6. An explicit holomorphic submersion is globally smoothly trivial over the disc. Its central fiber is the resolved conifold W1, and bounded holomorphic functions distinguish every noncentral fiber from W1.\n\n## Checklist (all PRs)\n- [x] Submission layout follows repository rules.\n- [x] Local CLI and PR-diff checks passed.\n- [x] Public handle only.\n- [x] Artifacts stay in the problem folder.\n- [x] Problem brief and known dead ends reviewed.\n- [x] Verifiers, tools, scripts, schemas and workflows unchanged.\n\n### Solution / milestone\n- [x] Solves the named source question.\n- [x] Anti-loophole rule followed.\n- No registered verifier. Manual statement review.\n\n## Notes for the maintainer\nExtends Buchweitz–Flenner Ex. 3.4.20 from the plane to W1 under Def. 6. Written atlas proof and Lean checks. From root run python tools/lean_check.py --require-compile submissions/solutions/FORM-21845/artifacts/aghilliotti-w1-radial-deformation/AtlasRadial.lean.\n\nCredited contributor @aghilliotti.\n",
-      "prefilled_url": "https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21845-w1-radial-deformation?expand=1&title=%5BFORM-21845%5D+Solution%3A+A+nontrivial+analytic+deformation+of+the+resolved+conifold&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21845%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21845%2Faghilliotti-w1-radial-deformation.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib%0A%0A%23%23%23+Summary%0AQuestion+10+has+an+affirmative+answer+under+Definition+6.+An+explicit+holomorphic+submersion+is+globally+smoothly+trivial+over+the+disc.+Its+central+fiber+is+the+resolved+conifold+W1%2C+and+bounded+holomorphic+functions+distinguish+every+noncentral+fiber+from+W1.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AExtends+Buchweitz%E2%80%93Flenner+Ex.+3.4.20+from+the+plane+to+W1+under+Def.+6.+Written+atlas+proof+and+Lean+checks.+From+root+run+python+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21845%2Fartifacts%2Faghilliotti-w1-radial-deformation%2FAtlasRadial.lean.%0A%0ACredited+contributor+%40aghilliotti.%0A",
-      "contribution_path": "submissions/solutions/FORM-21845/aghilliotti-w1-radial-deformation.json",
-      "files": [
-        "submissions/solutions/FORM-21845/aghilliotti-w1-radial-deformation.json",
-        "submissions/solutions/FORM-21845/artifacts/aghilliotti-w1-radial-deformation/AtlasRadial.lean",
-        "submissions/solutions/FORM-21845/artifacts/aghilliotti-w1-radial-deformation/SOLUTION.md"
-      ],
-      "points_if_merged": 500,
-      "separate_credit_review": false,
-      "fork_verification": "passed",
-      "form": "FORM-21845-w1-radial-deformation-form.md",
-      "statement_verification": "The source asks for a holomorphic submersion with locally smooth trivializations. The checked explicit charts cover the given open family in disc times W1; radial inverses and bounded holomorphic separation glue by the usual atlas definitions."
     },
     {
       "problem_id": "FORM-20781",
@@ -863,6 +760,42 @@
       "title": "[FORM-20069] Solution: Decide realization of a graded Betti table",
       "form": "proof-scope/FORM-20069-479e1694b67cdc9d3dba76a6cae3843ad7ddc3e6.md",
       "reason": "The exact implementation accepts arbitrary input tables. Statement-level verification of the uniform Macaulay degree cutoff and the simultaneous flag criterion is pending."
+    },
+    {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-20069",
+      "head_branch": "submit/form-20069-betti-table-recognition",
+      "head_sha": "ac452e86b6fcef7964fc5317ec6d7bcb6bdc79e9",
+      "title": "[FORM-20069] Solution: Decide realization of a graded Betti table",
+      "form": "proof-scope/FORM-20069-ac452e86b6fcef7964fc5317ec6d7bcb6bdc79e9.md",
+      "reason": "The current record identifies a Markdown manuscript as its proof. Under upstream’s machine-checked solution credit rule this head would earn 0 solution points. Verify the full theorem against a qualifying proof or registered verifier before requesting solution credit. [Credit rule](https://github.com/Okidoki9903/unsolved-science/commit/86a8b86c)."
+    },
+    {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-20080",
+      "head_branch": "submit/form-20080-reciprocal-delay-basins",
+      "head_sha": "7e60f24d8b1b09cea35deb4f31c8d7967739b6de",
+      "title": "[FORM-20080] Solution: Open Problem 4.8.1: exact reciprocal-delay basins",
+      "form": "proof-scope/FORM-20080-7e60f24d8b1b09cea35deb4f31c8d7967739b6de.md",
+      "reason": "The current record identifies a Markdown manuscript as its proof. Under upstream’s machine-checked solution credit rule this head would earn 0 solution points. Verify the full theorem against a qualifying proof or registered verifier before requesting solution credit. [Credit rule](https://github.com/Okidoki9903/unsolved-science/commit/86a8b86c)."
+    },
+    {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-20609",
+      "head_branch": "submit/form-20609-spherical-common-quotient",
+      "head_sha": "68b9869beccbd15c5cd091462fc78ea239a77c5e",
+      "title": "[FORM-20609] Solution: Equal lengths without a common round quotient manifold",
+      "form": "proof-scope/FORM-20609-68b9869beccbd15c5cd091462fc78ea239a77c5e.md",
+      "reason": "The current record identifies a Markdown manuscript as its proof. Under upstream’s machine-checked solution credit rule this head would earn 0 solution points. Verify the full theorem against a qualifying proof or registered verifier before requesting solution credit. [Credit rule](https://github.com/Okidoki9903/unsolved-science/commit/86a8b86c)."
+    },
+    {
+      "status": "PROOF SCOPE REVIEW HOLD",
+      "problem_id": "FORM-21845",
+      "head_branch": "submit/form-21845-w1-radial-deformation",
+      "head_sha": "9259b1dbddadcaefd9c30cf6e796048c46bd83b6",
+      "title": "[FORM-21845] Solution: A nontrivial analytic deformation of the resolved conifold",
+      "form": "proof-scope/FORM-21845-9259b1dbddadcaefd9c30cf6e796048c46bd83b6.md",
+      "reason": "The current record identifies a Markdown manuscript as its proof. Under upstream’s machine-checked solution credit rule this head would earn 0 solution points. Verify the full theorem against a qualifying proof or registered verifier before requesting solution credit. [Credit rule](https://github.com/Okidoki9903/unsolved-science/commit/86a8b86c)."
     }
   ],
   "current_base_revalidation": {
