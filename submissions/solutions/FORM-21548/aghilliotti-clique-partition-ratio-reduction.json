@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-21548",
+  "contribution_type": "reduction",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol",
+    "Python exact arithmetic",
+    "Lean 4.36.0",
+    "Mathlib v4.36.0"
+  ],
+  "agent": "Codex",
+  "summary": "Reduces the exact ratio constant to finite LP approximations with explicit error, proves strict attainment, and improves the known lower bound from 1/64 to 1/56. The exact value remains open.",
+  "date": "2026-12-01",
+  "artifact_file": "artifacts/aghilliotti-clique-partition-ratio-reduction/REDUCTION.md",
+  "proof_file": "artifacts/aghilliotti-clique-partition-ratio-reduction/CrossingBound.lean",
+  "reduction": {
+    "target": "The extremal clique partition to clique cover ratio of Erdős, Faudree and Ordman, Problem 102 in the UCSD concordance to Erdős on Graphs",
+    "argument": "An exact four-clique cover of a 7m-vertex graph gives a normalized ratio strictly above 1/56, with limiting ratio 1/56. The general Erdős–Goodman–Pósa partition bound excludes cover numbers at least 14 from improving this coefficient. A cover of at most 13 cliques represents each vertex by its membership set. For each clique-size cutoff, symmetrize a fractional packing by permutations within types. This gives an exact finite linear program in the densities of edges between types. The weighted finite-family packing theorem gives the limiting partition count at the chosen cutoff. Replacing any larger clique by affine-plane line partitions bounds the normalized truncation error by 32/q for allowed clique order 2q. Optimizing the finite programs over a rational simplex grid, with an explicit Lipschitz error, approximates the limiting normalized maximum to any prescribed absolute accuracy. REDUCTION.md proves the reduction, LOWER-BOUND.md proves the construction, and CrossingBound.lean checks its arithmetic. ENDPOINT.md uses a limiting dual certificate with a negative within-type edge weight to prove that the strict inequality at the optimal coefficient holds for every sufficiently large order. The exact coefficient remains open."
+  },
+  "references": [
+    "https://mathweb.ucsd.edu/~erdosproblems/erdos/",
+    "https://mathweb.ucsd.edu/~erdosproblems/All.html",
+    "https://mathweb.ucsd.edu/~erdosproblems/erdos/newproblems/CpOverCc.html",
+    "https://fanchung.ucsd.edu/wp/ramsey_survey.pdf#page=14",
+    "https://www.renyi.hu/~p_erdos/1988-04.pdf#page=4",
+    "https://doi.org/10.4153/CJM-1966-014-3",
+    "https://math.mit.edu/~urschel/publications/p2021d.pdf",
+    "https://arxiv.org/html/2608.11536v1",
+    "https://arxiv.org/html/2609.20305v1"
+  ]
+}
