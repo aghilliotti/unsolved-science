@@ -2,9 +2,7 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-**Current-base revalidation underway.** Last checked on upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`. The exact head is being replayed on `eeea7bc22b9913dcdafa941639f91c50e2f9999b`.
-
-The full upstream PR-event workflow passed locally for fork head `92c209fc0e2162af123cb8836965b6b04864fb57` against upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`.
+The full upstream PR-event workflow passed locally for fork head `92c209fc0e2162af123cb8836965b6b04864fb57` against upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:50 UTC.
 
 [PR #1151](https://github.com/Okidoki9903/unsolved-science/pull/1151) audits the paper-level catalog entry. This result disproves the uniform bound in the affine setting of Question 2.14.
 
@@ -12,7 +10,7 @@ The full upstream PR-event workflow passed locally for fork head `92c209fc0e2162
 
 [Open the short GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20125-thick-attracting-basin?expand=1&title=%5BFORM-20125%5D+Solution%3A+No+uniform+stopping+time+in+a+proper+affine+attracting+basin) if you need to copy the description below. [Submission and evidence](https://github.com/aghilliotti/unsolved-science/blob/92c209fc0e2162af123cb8836965b6b04864fb57/submissions/solutions/FORM-20125/aghilliotti-thick-attracting-basin.json)
 
-Official single-entry verification and comparison passed on upstream `bf864135b23d65edfb571b978d1e7f48870bc0b5` at 2026-12-01 00:12 UTC.
+Official single-entry verification and comparison passed on upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:52 UTC.
 
 ## Title
 
