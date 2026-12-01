@@ -6,7 +6,7 @@ Dot performs final review and opens upstream pull requests. Each form provides t
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
 
-[Ready for Dot table (0) · 22 awaiting verification](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
+[Ready for Dot table (1) · 22 awaiting verification](ready-to-submit.md) · [Other open upstream PRs (7)](upstream-pr-directory.md) · [Read-only Dot manifest](dot-manifest.json)
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
@@ -81,6 +81,10 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
 ## Ready for Dot
+
+### FORM-20959 · Solution: Classify fixed-order Euler–Sombor extremizers
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20959-ordered-sombor-family?expand=1&title=%5BFORM-20959%5D+Solution%3A+Classify+fixed-order+Euler%E2%80%93Sombor+extremizers&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20959%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20959%2Faghilliotti-sombor-extremizers.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36%2C+Python+exact+arithmetic%0A%0A%23%23%23+Summary%0A%0AFor+Problem+5.1+at+fixed+order+and+ordinary+domination+number%2C+a+pruned+state+recurrence+gives+both+Euler+Sombor+extrema+and+every+tied+graph+up+to+isomorphism%2C+for+both+unicyclic+and+bicyclic+graphs.%0A%0A%23%23+Checklist+%28all+PRs%29%0A%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+prior+work+reviewed.%0A-+%5Bx%5D+Submission+and+artifacts+only.%0A%0A%23%23%23+Solution+%2F+milestone%0A%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Uses+the+source+graph+and+domination+definitions.%0A%0A%23%23+Notes+for+the+maintainer%0A%0A%60python3+tools%2Flean_check.py+--require-compile+--sandbox+--require-kernel-recheck+submissions%2Fsolutions%2FFORM-20959%2Fartifacts%2Faghilliotti-sombor-extremizers%2FProof.lean%60%0A%0AThe+earlier+%60submit%2Fform-20959-sombor-extremizers%60+branch+and+preliminary+reductions+remain+held.+Merged+%23769+treats+Problem+5.2.+Separate+credit+depends+on+maintainer+scope+review.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20959-ordered-sombor-family-form.md)
 
 ### FORM-21548 · Reduction: Reduce the clique partition to cover ratio to finite linear programs
 

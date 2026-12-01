@@ -396,6 +396,10 @@
     "submit/form-21548-clique-partition-ratio-reduction": {
       "head": "3766a224745f8a06db6aaf1c5751f83136c6ae8d",
       "basis": "Source and exact proof independently reviewed. Exact local PR-event checks and live comparison passed."
+    },
+    "submit/form-20959-ordered-sombor-family": {
+      "head": "2f65bfeaca96d598604d00789be0e9e307bab007",
+      "basis": "Source and exact proof independently reviewed. Exact local PR-event checks and live comparison passed."
     }
   },
   "notice": "Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.",
