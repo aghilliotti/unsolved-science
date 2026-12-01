@@ -2,6 +2,8 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
+**Current-base revalidation underway.** Last checked on upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`. The exact head is being replayed on `eeea7bc22b9913dcdafa941639f91c50e2f9999b`.
+
 The full upstream PR-event workflow passed locally for fork head `68b9869beccbd15c5cd091462fc78ea239a77c5e` against upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`.
 
 [PR #1809](https://github.com/Okidoki9903/unsolved-science/pull/1809) audits the separate Question 1.15 and Theorem 1.16. This result answers Question 8.9 for common round quotient manifolds.
@@ -10,7 +12,7 @@ The full upstream PR-event workflow passed locally for fork head `68b9869beccbd1
 
 [Open the short GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20609-spherical-common-quotient?expand=1&title=%5BFORM-20609%5D+Solution%3A+Equal+lengths+without+a+common+round+quotient+manifold) if you need to copy the description below. [Submission and evidence](https://github.com/aghilliotti/unsolved-science/blob/68b9869beccbd15c5cd091462fc78ea239a77c5e/submissions/solutions/FORM-20609/aghilliotti-spherical-common-quotient.json)
 
-Official single-entry verification and comparison passed on upstream `a399d63885096ba4d0f20861a4576029f0c0baee` at 2026-11-30 23:24 UTC.
+Official single-entry verification and comparison passed on upstream `bf864135b23d65edfb571b978d1e7f48870bc0b5` at 2026-12-01 00:12 UTC.
 
 ## Title
 

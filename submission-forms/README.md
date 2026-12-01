@@ -1,5 +1,7 @@
 # Unsolved Science submission forms
 
+**Current-base revalidation underway.** Upstream main advanced to `eeea7bc22b9913dcdafa941639f91c50e2f9999b`. Rows awaiting replay show their last checked base. Their saved descriptions remain available for review.
+
 Dot performs final review and opens upstream pull requests. Each form provides the exact title, description and fork head for review. The submission record credits **@aghilliotti**. The site awards points after upstream review and merge.
 
 Use the Ready for Dot table for current forms. Dot performs final review and opens upstream pull requests. Evidence holds and previously opened PRs are listed separately.
@@ -78,21 +80,19 @@ Upstream now accepts contributor changes only under `submissions/`. Forms whose 
 - **FORM-20127** · [View upstream PR #2392](https://github.com/Okidoki9903/unsolved-science/pull/2392) (open)
 - **FORM-21572** · [View upstream PR #2393](https://github.com/Okidoki9903/unsolved-science/pull/2393) (open)
 
-## Ready for Dot · additional fork Lean pending
-
-### FORM-21137 · Solution: Rational gap masses do not force a polynomial Julia set
-
-[Copyable description](FORM-21137-rational-gap-julia-obstruction-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46538099193)
-
-### FORM-20457 · Solution: Characterize basic-move connectivity with positive margins
-
-[Copyable description](FORM-20457-positive-margin-connectivity-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46537483424)
+## Ready for Dot
 
 ### FORM-20742 · Solution: Sharp exponents for the convex integral ratio
 
-[Copyable description](FORM-20742-convex-integral-ratio-form.md) · [Full fork Lean scan](https://github.com/aghilliotti/unsolved-science/actions/runs/46537460979)
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20742-convex-integral-ratio?expand=1&title=%5BFORM-20742%5D+Solution%3A+Sharp+exponents+for+the+convex+integral+ratio&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20742%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20742%2Faghilliotti-sharp-convex-integral-ratio.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36+and+Mathlib%0A%0A%23%23%23+Summary%0AKashuri%E2%80%93Liko+Open+Problem+2+has+sharp+exponents+%CE%B4+%3D+%CE%BB+%E2%89%A5+1+for+a+nonnegative+numerator+moment+and+positive+denominator+moment.+No+pair+gives+a+defined+and+valid+quotient+for+the+full+printed+class.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0AFrom+the+repo+root+run+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-20742%2Fartifacts%2Faghilliotti-sharp-convex-integral-ratio%2FRatioProof.lean%60.+Equation+%281.5%29%2C+originally+Liu%E2%80%93Ng%C3%B4%E2%80%93Huy+%2835%29.+Positive+numerator+forces+positive+denominator.+The+distinct+power-integral+question+appears+in+%232361.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20742-convex-integral-ratio-form.md)
 
-## Ready for Dot
+### FORM-20457 · Solution: Characterize basic-move connectivity with positive margins
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20457-positive-margin-connectivity-reviewed?expand=1&title=%5BFORM-20457%5D+Solution%3A+Characterize+basic-move+connectivity+with+positive+margins&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-20457%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-20457%2Faghilliotti-positive-margin-connectivity.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol+%28medium%29%2C+Lean+4.36%2C+Mathlib+4.36%2C+Python+exact%0A%0A%23%23%23+Summary%0AYoshida%E2%80%99s+Problem+4.+Positive+finite+capacities+give+a+chordal+bipartite+criterion.+Unbounded+tables+admit+exact+padded-cycle+probes+and+a+sharp+I%2BJ%E2%88%923+cutoff.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+verify.py+--verify%60+in+artifacts+and+%60python3+tools%2Flean_check.py+--require-compile+--changed+origin%2Fmain%60+from+the+repo+root.+Lean+checks+the+reductions.+SOLUTION.md+proves+the+cycle+inputs+and+sharpness.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-20457-positive-margin-connectivity-form.md)
+
+### FORM-21137 · Solution: Rational gap masses do not force a polynomial Julia set
+
+**[Open prefilled GitHub PR form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-21137-rational-gap-julia-obstruction?expand=1&title=%5BFORM-21137%5D+Solution%3A+Rational+gap+masses+do+not+force+a+polynomial+Julia+set&body=%23%23+Contribution%0A%0A-+%2A%2AType%3A%2A%2A+solution%0A-+%2A%2AProblem%3A%2A%2A+FORM-21137%0A-+%2A%2ASubmission+file%3A%2A%2A+submissions%2Fsolutions%2FFORM-21137%2Faghilliotti-rational-gap-julia-obstruction.json%0A-+%2A%2AModels+%2F+engines+used%3A%2A%2A+GPT-6.2+Sol%2C+Lean+4.36+and+Mathlib%0A%0A%23%23%23+Summary%0AAn+explicit+dyadic+comb+gives+a+regular+nonpolar+real+compact+set+with+rational+equilibrium+masses+at+every+gap+and+no+nonlinear+polynomial+preimage+presentation.+This+answers+both+yes-or-no+questions+in+Alpan%E2%80%93Goncharov+Problem+9+negatively.%0A%0A%23%23+Checklist+%28all+PRs%29%0A-+%5Bx%5D+Submission+layout+follows+repository+rules.%0A-+%5Bx%5D+Local+CLI+and+PR-diff+checks+passed.%0A-+%5Bx%5D+Public+handle+only.%0A-+%5Bx%5D+Artifacts+stay+in+the+problem+folder.%0A-+%5Bx%5D+Problem+brief+and+known+dead+ends+reviewed.%0A-+%5Bx%5D+Verifiers%2C+tools%2C+scripts%2C+schemas+and+workflows+unchanged.%0A%0A%23%23%23+Solution+%2F+milestone%0A-+%5Bx%5D+Solves+the+named+source+question.%0A-+%5Bx%5D+Anti-loophole+rule+followed.%0A-+No+registered+verifier.+Manual+statement+review.%0A%0A%23%23+Notes+for+the+maintainer%0ARun+%60python3+tools%2Flean_check.py+--require-compile+submissions%2Fsolutions%2FFORM-21137%2Fartifacts%2Faghilliotti-rational-gap-julia-obstruction%2FGapObstruction.lean%60.+For+DRNA+%C2%A73+Problem+9%2C+Lean+checks+both+exclusions+from+the+cited+inverse+comb+correspondence+and+Green+pullback.%0A%0ACredited+contributor+%40aghilliotti.%0A)** · [Copyable description](FORM-21137-rational-gap-julia-obstruction-form.md)
 
 ### FORM-20096 · Solution: A nonnilpotent Fibonacci element in characteristic two
 

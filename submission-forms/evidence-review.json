@@ -439,10 +439,10 @@
     }
   },
   "dot_base_checkpoint": {
-    "upstream_main_sha": "a399d63885096ba4d0f20861a4576029f0c0baee",
-    "full_workflow_base_sha": "5b3013fcc8479b8e4b5a6181f1cade2a2ace5101",
-    "status": "verified",
-    "reason": "Each form lists its full PR-event workflow revision. Current single-entry, first-claim and file comparison checks were run against the upstream revision recorded here."
+    "upstream_main_sha": "eeea7bc22b9913dcdafa941639f91c50e2f9999b",
+    "full_workflow_base_sha": "eeea7bc22b9913dcdafa941639f91c50e2f9999b",
+    "status": "pending",
+    "reason": "Upstream changed the official Lean static checks and their tests. Each head needs a fresh replay."
   },
   "proof_scope_holds": {
     "acc425681f6d8bd81bb1e5be36c9213474b8f5f7": {

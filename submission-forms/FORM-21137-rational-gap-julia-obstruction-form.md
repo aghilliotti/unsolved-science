@@ -2,9 +2,11 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
+**Current-base revalidation underway.** Last checked on upstream `86b5a2d92f057382789c5a0a83c1a2648eb25b9f`. The exact head is being replayed on `eeea7bc22b9913dcdafa941639f91c50e2f9999b`.
+
 The upstream PR-event checks passed locally for fork head `813853db00401f0a250720243a94ad810ca0d0d5` against upstream `86b5a2d92f057382789c5a0a83c1a2648eb25b9f`, including the changed Lean proofs and Lean self-tests.
 
-Official single-entry verification and comparison passed on upstream `86b5a2d92f057382789c5a0a83c1a2648eb25b9f` at 2026-11-30 23:39 UTC. The additional hosted full-repository Lean scan is pending. [Fork Lean run](https://github.com/aghilliotti/unsolved-science/actions/runs/46538099193)
+Official single-entry verification and comparison passed on upstream `bf864135b23d65edfb571b978d1e7f48870bc0b5` at 2026-12-01 00:12 UTC.
 
 [PR #1539](https://github.com/Okidoki9903/unsolved-science/pull/1539) is a closed, unmerged specification audit of Problem 3. This result answers the separate Problem 9.
 
