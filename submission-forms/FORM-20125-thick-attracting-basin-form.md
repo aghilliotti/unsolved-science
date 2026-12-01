@@ -2,6 +2,8 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
+**Current-base revalidation underway.** Last checked on upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b`. The exact head is being replayed on `352b9c699ca8ceb4ea7d013f597bd10b1ee5bb41`.
+
 The full upstream PR-event workflow passed locally for fork head `92c209fc0e2162af123cb8836965b6b04864fb57` against upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:50 UTC.
 
 [PR #1151](https://github.com/Okidoki9903/unsolved-science/pull/1151) audits the paper-level catalog entry. This result disproves the uniform bound in the affine setting of Question 2.14.

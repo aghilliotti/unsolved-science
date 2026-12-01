@@ -2,6 +2,8 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
+**Current-base revalidation underway.** Last checked on upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b`. The exact head is being replayed on `352b9c699ca8ceb4ea7d013f597bd10b1ee5bb41`.
+
 The full upstream PR-event workflow passed locally for fork head `68b9869beccbd15c5cd091462fc78ea239a77c5e` against upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:47 UTC.
 
 [PR #1809](https://github.com/Okidoki9903/unsolved-science/pull/1809) audits the separate Question 1.15 and Theorem 1.16. This result answers Question 8.9 for common round quotient manifolds.

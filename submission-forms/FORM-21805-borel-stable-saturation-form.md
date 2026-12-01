@@ -2,6 +2,8 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
+**Current-base revalidation underway.** Last checked on upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b`. The exact head is being replayed on `352b9c699ca8ceb4ea7d013f597bd10b1ee5bb41`.
+
 The full upstream PR-event workflow passed locally for fork head `e502c06d78fbc85a99433c3be398da736e8cc36e` against upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:33 UTC.
 
 [PR #1853](https://github.com/Okidoki9903/unsolved-science/pull/1853) audits Cantor-minimal conjugacy in Question 1.6. This result answers the separate smooth structural-stability saturation Question 1.5.

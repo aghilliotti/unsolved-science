@@ -2,7 +2,7 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-**Current-base revalidation underway.** Last checked on upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`. The exact head is being replayed on `eeea7bc22b9913dcdafa941639f91c50e2f9999b`.
+**Current-base revalidation underway.** Last checked on upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`. The exact head is being replayed on `352b9c699ca8ceb4ea7d013f597bd10b1ee5bb41`.
 
 The full upstream PR-event workflow passed locally for fork head `69893598e8e0bbe233f1cd768fbb4ef531ef16b1` against upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`.
 

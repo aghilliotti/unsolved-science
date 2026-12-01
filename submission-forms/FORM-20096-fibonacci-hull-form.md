@@ -2,6 +2,8 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
+**Current-base revalidation underway.** Last checked on upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b`. The exact head is being replayed on `352b9c699ca8ceb4ea7d013f597bd10b1ee5bb41`.
+
 The upstream PR-event checks passed locally for fork head `b6820ee1732ce39c2447e580d4552dd3adf444a3` against upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:27 UTC, including the changed Lean proofs and Lean self-tests.
 
 

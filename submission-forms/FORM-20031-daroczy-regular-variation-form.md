@@ -2,6 +2,8 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
+**Current-base revalidation underway.** Last checked on upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b`. The exact head is being replayed on `352b9c699ca8ceb4ea7d013f597bd10b1ee5bb41`.
+
 The full upstream PR-event workflow passed locally for fork head `318ddb6247d09651dfe05efd228481df6d713c7b` against upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:46 UTC.
 
 [PR #815](https://github.com/Okidoki9903/unsolved-science/pull/815) audits the separate Schröder equation. This result answers the §6 uniqueness question for Daróczy’s equation.

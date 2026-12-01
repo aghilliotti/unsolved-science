@@ -2,6 +2,8 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
+**Current-base revalidation underway.** Last checked on upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b`. The exact head is being replayed on `352b9c699ca8ceb4ea7d013f597bd10b1ee5bb41`.
+
 The upstream PR-event checks passed locally for fork head `3766a224745f8a06db6aaf1c5751f83136c6ae8d` against upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b`, including the changed Lean proofs and Lean self-tests.
 
 Official single-entry verification and comparison passed on upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:25 UTC. Hosted fork checks unavailable. GitHub rejected both workflow dispatches because Actions is disabled on the fork. Local checks passed on the exact upstream comparison.

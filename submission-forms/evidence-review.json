@@ -443,10 +443,10 @@
     }
   },
   "dot_base_checkpoint": {
-    "upstream_main_sha": "eeea7bc22b9913dcdafa941639f91c50e2f9999b",
-    "full_workflow_base_sha": "eeea7bc22b9913dcdafa941639f91c50e2f9999b",
+    "upstream_main_sha": "352b9c699ca8ceb4ea7d013f597bd10b1ee5bb41",
+    "full_workflow_base_sha": "352b9c699ca8ceb4ea7d013f597bd10b1ee5bb41",
     "status": "pending",
-    "reason": "Upstream changed the official Lean static checks and their tests. Each head needs a fresh replay."
+    "reason": "Upstream now requires Docker isolation and an independent kernel recheck on changed Lean files."
   },
   "proof_scope_holds": {
     "acc425681f6d8bd81bb1e5be36c9213474b8f5f7": {

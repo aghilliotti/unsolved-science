@@ -2,6 +2,8 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
+**Current-base revalidation underway.** Last checked on upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b`. The exact head is being replayed on `352b9c699ca8ceb4ea7d013f597bd10b1ee5bb41`.
+
 The full upstream PR-event workflow passed locally for fork head `be0123b1db1c4aa15bcf9c374a86d3db7556a6b0` against upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:39 UTC.
 
 Source alias FORM-21880 covers the separate §6.5 ordered factorization lifting question.

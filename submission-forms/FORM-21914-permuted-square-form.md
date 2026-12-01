@@ -2,6 +2,8 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
+**Current-base revalidation underway.** Last checked on upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b`. The exact head is being replayed on `352b9c699ca8ceb4ea7d013f597bd10b1ee5bb41`.
+
 The full upstream PR-event workflow passed locally for fork head `3598a8a493dbf353afab85873d069aa4c9588f50` against upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:55 UTC.
 
 [PR #779](https://github.com/Okidoki9903/unsolved-science/pull/779) is a merged specification audit correcting the proposed two-digit descent argument. This result proves convergence for the exact decimal map.
