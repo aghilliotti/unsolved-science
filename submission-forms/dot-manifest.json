@@ -866,9 +866,9 @@
     }
   ],
   "current_base_revalidation": {
-    "upstream_main_sha": "96ad16e6184b136a5fa81715ee19c99c6625fb26",
-    "full_workflow_base_sha": "96ad16e6184b136a5fa81715ee19c99c6625fb26",
+    "upstream_main_sha": "f8185e6d29cb04fcdabb3b56cc13a294324db6eb",
+    "full_workflow_base_sha": "f8185e6d29cb04fcdabb3b56cc13a294324db6eb",
     "status": "pending",
-    "reason": "The repository-wide Lean integration test and strict community rebuild fail on line 309 of the merged FORM-20305 proof. The same integration failure reproduced on clean upstream. [Upstream source](https://github.com/Okidoki9903/unsolved-science/blob/96ad16e6184b136a5fa81715ee19c99c6625fb26/submissions/solutions/FORM-20305/artifacts/unbowedgod-linz15-uninorms/Linz15.lean#L309)."
+    "reason": "The FORM-20305 baseline test now passes. Verification is being repeated with the new PR-author and machine-checked credit rules. Dot must open qualified PRs as @aghilliotti for attribution."
   }
 }

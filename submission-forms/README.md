@@ -1,6 +1,6 @@
 # Unsolved Science submission forms
 
-**Current-base revalidation underway.** Upstream main advanced to `96ad16e6184b136a5fa81715ee19c99c6625fb26`. The repository-wide Lean integration test and strict community rebuild fail on line 309 of the merged FORM-20305 proof. The same integration failure reproduced on clean upstream. [Upstream source](https://github.com/Okidoki9903/unsolved-science/blob/96ad16e6184b136a5fa81715ee19c99c6625fb26/submissions/solutions/FORM-20305/artifacts/unbowedgod-linz15-uninorms/Linz15.lean#L309). Rows awaiting replay show their last checked base.
+**Current-base revalidation underway.** Upstream main advanced to `f8185e6d29cb04fcdabb3b56cc13a294324db6eb`. The FORM-20305 baseline test now passes. Verification is being repeated with the new PR-author and machine-checked credit rules. Dot must open qualified PRs as @aghilliotti for attribution. Rows awaiting replay show their last checked base.
 
 Dot performs final review and opens upstream pull requests. Each form provides the exact title, description and fork head for review. The submission record credits **@aghilliotti**. The site awards points after upstream review and merge.
 

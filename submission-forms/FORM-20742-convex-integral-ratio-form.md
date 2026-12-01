@@ -1,6 +1,6 @@
 # [FORM-20742] Solution: Sharp exponents for the convex integral ratio
 
-**Current-base revalidation underway.** Last checked on upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b`. Review is on hold for `96ad16e6184b136a5fa81715ee19c99c6625fb26`. The repository-wide Lean integration test and strict community rebuild fail on line 309 of the merged FORM-20305 proof. The same integration failure reproduced on clean upstream. [Upstream source](https://github.com/Okidoki9903/unsolved-science/blob/96ad16e6184b136a5fa81715ee19c99c6625fb26/submissions/solutions/FORM-20305/artifacts/unbowedgod-linz15-uninorms/Linz15.lean#L309).
+**Current-base revalidation underway.** Last checked on upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b`. Review is on hold for `f8185e6d29cb04fcdabb3b56cc13a294324db6eb`. The FORM-20305 baseline test now passes. Verification is being repeated with the new PR-author and machine-checked credit rules. Dot must open qualified PRs as @aghilliotti for attribution.
 
 **Saved form for Dot.** Wait for current-base verification before opening the upstream PR.
 

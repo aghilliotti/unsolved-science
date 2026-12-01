@@ -2,7 +2,7 @@
 
 Dot handles final review and opens upstream pull requests. Each contribution credits @aghilliotti. Each form has the exact title and description for review. Older entries under evidence review are listed in the main index.
 
-**Current-base revalidation underway.** Upstream main advanced to `96ad16e6184b136a5fa81715ee19c99c6625fb26`. The repository-wide Lean integration test and strict community rebuild fail on line 309 of the merged FORM-20305 proof. The same integration failure reproduced on clean upstream. [Upstream source](https://github.com/Okidoki9903/unsolved-science/blob/96ad16e6184b136a5fa81715ee19c99c6625fb26/submissions/solutions/FORM-20305/artifacts/unbowedgod-linz15-uninorms/Linz15.lean#L309). Rows awaiting replay show their last checked base.
+**Current-base revalidation underway.** Upstream main advanced to `f8185e6d29cb04fcdabb3b56cc13a294324db6eb`. The FORM-20305 baseline test now passes. Verification is being repeated with the new PR-author and machine-checked credit rules. Dot must open qualified PRs as @aghilliotti for attribution. Rows awaiting replay show their last checked base.
 
 **Existing PR for Dot · #772.** The open MATH-10162 reduction still has the blank template. [Copy the checked replacement description](https://github.com/aghilliotti/unsolved-science/blob/8cb6cacbd8ffc5e03e949daaf88c5c9700b8b1ce/submission-forms/open-pr-edits/PR-772.md).
 
