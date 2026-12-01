@@ -2,9 +2,7 @@
 
 **Ready for Dot.** Dot performs final review and opens the upstream PR.
 
-**Current-base revalidation underway.** Last checked on upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`. The exact head is being replayed on `eeea7bc22b9913dcdafa941639f91c50e2f9999b`.
-
-The full upstream PR-event workflow passed locally for fork head `318ddb6247d09651dfe05efd228481df6d713c7b` against upstream `5b3013fcc8479b8e4b5a6181f1cade2a2ace5101`.
+The full upstream PR-event workflow passed locally for fork head `318ddb6247d09651dfe05efd228481df6d713c7b` against upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:46 UTC.
 
 [PR #815](https://github.com/Okidoki9903/unsolved-science/pull/815) audits the separate Schröder equation. This result answers the §6 uniqueness question for Daróczy’s equation.
 
@@ -12,7 +10,7 @@ The full upstream PR-event workflow passed locally for fork head `318ddb6247d096
 
 [Open the short GitHub form](https://github.com/Okidoki9903/unsolved-science/compare/main...aghilliotti:unsolved-science:submit/form-20031-daroczy-regular-variation?expand=1&title=%5BFORM-20031%5D+Solution%3A+Nonunique+regularly+varying+Dar%C3%B3czy+solutions) if you need to copy the description below. [Submission and evidence](https://github.com/aghilliotti/unsolved-science/blob/318ddb6247d09651dfe05efd228481df6d713c7b/submissions/solutions/FORM-20031/aghilliotti-daroczy-regular-variation.json)
 
-Official single-entry verification and comparison passed on upstream `bf864135b23d65edfb571b978d1e7f48870bc0b5` at 2026-12-01 00:12 UTC.
+Official single-entry verification and comparison passed on upstream `eeea7bc22b9913dcdafa941639f91c50e2f9999b` at 2026-12-01 00:47 UTC.
 
 ## Title
 
