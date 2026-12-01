@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "FORM-20959",
+  "contribution_type": "solution",
+  "github_handle": "aghilliotti",
+  "models_or_engines": [
+    "GPT-6.2 Sol",
+    "Lean 4.36",
+    "Python 3 exact graph arithmetic"
+  ],
+  "date": "2026-12-01",
+  "agent": "Codex",
+  "summary": "For each order, ordinary domination number, and cyclomatic number one or two, an exact recurrence on marked ordered-tree and forest states gives both Euler–Sombor extrema and reconstructs all extremal graph isomorphism types, including ties.",
+  "proof_file": "artifacts/aghilliotti-sombor-extremizers/Proof.lean",
+  "artifact_file": "artifacts/aghilliotti-sombor-extremizers/exact.py",
+  "references": [
+    "https://doi.org/10.61091/ars167-04",
+    "https://doi.org/10.3934/math.2025289",
+    "https://doi.org/10.3934/math.20261505",
+    "https://doi.org/10.47443/ejm.2026.036",
+    "https://github.com/Okidoki9903/unsolved-science/pull/769"
+  ],
+  "payload": {
+    "claim": "For each order, ordinary domination number, and cyclomatic number one or two, an exact recurrence on marked ordered-tree and forest states gives both Euler–Sombor extrema and reconstructs all extremal graph isomorphism types, including ties.",
+    "source_scope": "Sekar et al., Problem 5.1, printed page 74. Connected simple graphs of fixed order and prescribed ordinary domination number. The fixed-order convention is the one used by the surrounding extremal problems.",
+    "verification_scope": "Lean verifies graph coverage in both directions, the exact domination signature, the true graph objective, the pruned recurrence, and completeness of the tied graph reconstruction. The Python implementation independently runs the recurrence using integer bounds on radical sums. The accompanying nauty cross-check compares values and all tied isomorphism types through order nine.",
+    "prior_work": "Su and Tang classify the unconstrained fixed-order extrema. Fang and Huang fix matching number. Cao, Ren and Wang study total domination on trees. Merged #769 treats Problem 5.2 on trees with fixed independence number."
+  }
+}
